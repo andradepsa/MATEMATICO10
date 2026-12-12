@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chat K10</title>
+  <title>Chat K10 — Login Google</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <style>
     * { box-sizing: border-box; }
@@ -665,6 +665,16 @@
     .dark-mode .progress-bar {
       background-color: #444;
     }
+
+    .google-auth-screen { min-height: 100vh; display:flex; align-items:center; justify-content:center; padding:24px; background:#f4f4f4; }
+    .google-auth-card { width:100%; max-width:440px; background:#fff; border-radius:14px; padding:30px; box-shadow:0 8px 30px rgba(0,0,0,.12); text-align:center; }
+    .google-auth-card h1 { margin:0 0 10px; color:#202124; }
+    .google-auth-card p { color:#5f6368; line-height:1.5; }
+    .google-auth-button { border:0; border-radius:6px; padding:12px 18px; background:#1a73e8; color:#fff; font-size:15px; font-weight:bold; cursor:pointer; }
+    .google-auth-button:disabled { opacity:.6; cursor:wait; }
+    .google-auth-error { color:#b3261e !important; font-size:13px; }
+    .google-account-line { font-size:12px; color:#5f6368; margin-top:8px; }
+
     @media (max-width: 768px) {
       #root { padding: 10px; }
       .app-title { font-size: 18px; }
@@ -695,6 +705,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.1/peerjs.min.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
 
   <script type="text/babel">
     // ### 1. Estrutura HTML e Estilização CSS
@@ -704,10 +715,12 @@
     // FIM
 
     // ### 2. Configuração Inicial e Gerenciamento de Erros
-    // ErrorBoundary, perfil-por-aba (arquivo único: a 1ª aba usa o localStorage
-    // com as chaves originais do app; abas extras usam sessionStorage próprio),
-    // utilitários e o hook usePersistentId.
-    console.log("Chat K10: script carregando");
+    // ErrorBoundary, instância A/B (namespace de chaves por arquivo — os dois
+    // HTMLs podem ficar abertos no mesmo navegador sem colisão de ID),
+    // perfil-por-aba dentro de cada arquivo (1ª aba = localStorage, abas
+    // extras = sessionStorage próprio), migração dos dados do app original
+    // (somente a instância A, a herdeira), utilitários e o hook usePersistentId.
+    console.log("Chat K10 (instância A): script carregando");
 
     const { useState, useEffect, useRef, useMemo } = React;
 
@@ -735,24 +748,24 @@
       }
     }
 
-    // ---- Perfil por aba (arquivo único) ----
-    // A primeira aba do arquivo usa o localStorage (perfil principal,
-    // persistente, com as chaves originais do aplicativo — preserva os dados
-    // salvos pelo app original). Abas adicionais do mesmo arquivo detectam-se
-    // via BroadcastChannel e usam o sessionStorage (perfil próprio por aba:
-    // ID, contatos e mensagens independentes) — assim um único arquivo abre
-    // dois usuários completos no mesmo navegador, sem colisão de ID.
+    // ---- Instância do arquivo + perfil por aba ----
+    // Cada arquivo (A ou B) tem seu próprio namespace de chaves: os dois HTMLs
+    // podem ficar abertos no mesmo navegador sem colisão de ID do PeerJS.
+    // Dentro de cada arquivo, a primeira aba usa o localStorage (perfil
+    // principal, persistente) e abas adicionais do MESMO arquivo detectam-se
+    // via BroadcastChannel e usam o sessionStorage (perfil próprio por aba).
+    const APP_INSTANCE = 'A';
     const TAB_TOKEN = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
     const TAB_STARTED_AT = Date.now();
     let IS_PRIMARY_TAB = true;
     let APP_STORAGE = window.localStorage;
 
     const K = {
-      id: 'p2pChatClientId',
-      messages: 'p2pChatMessages',
-      contacts: 'p2pContacts',
-      userName: 'p2pUserName',
-      darkMode: 'p2pDarkMode'
+      id: 'p2pChatClientId_' + APP_INSTANCE,
+      messages: 'p2pChatMessages_' + APP_INSTANCE,
+      contacts: 'p2pContacts_' + APP_INSTANCE,
+      userName: 'p2pUserName_' + APP_INSTANCE,
+      darkMode: 'p2pDarkMode_' + APP_INSTANCE
     };
     const MESSAGES_STORAGE_KEY = K.messages;
     const PEER_ID_STORAGE_KEY = K.id;
@@ -775,9 +788,34 @@
 
     const presenceChannel = (() => {
       try {
-        return (typeof BroadcastChannel !== 'undefined') ? new BroadcastChannel('chatk10_tabs') : null;
+        return (typeof BroadcastChannel !== 'undefined') ? new BroadcastChannel('chatk10_tabs_' + APP_INSTANCE) : null;
       } catch (err) { return null; }
     })();
+
+    // Migração dos dados do app original (chaves sem sufixo): SOMENTE a
+    // instância A, na aba primária, herda nome/ID/contatos/mensagens/tema —
+    // o arquivo B nunca rouba esses dados.
+    const migrateOriginalKeys = () => {
+      if (APP_INSTANCE !== 'A' || !IS_PRIMARY_TAB) return;
+      try {
+        const pairs = [
+          ['p2pChatClientId', K.id],
+          ['p2pChatMessages', K.messages],
+          ['p2pContacts', K.contacts],
+          ['p2pUserName', K.userName]
+        ];
+        pairs.forEach(([orig, dest]) => {
+          if (localStorage.getItem(dest) === null) {
+            const value = localStorage.getItem(orig);
+            if (value !== null) localStorage.setItem(dest, value);
+          }
+        });
+        if (localStorage.getItem(K.darkMode) === null) {
+          const modo = localStorage.getItem('modo');
+          if (modo !== null) localStorage.setItem(K.darkMode, (modo === '1' || modo === 'dark') ? '1' : '0');
+        }
+      } catch (err) { /* migração é best-effort */ }
+    };
 
     // Handshake: define se esta aba é a primária (localStorage) ou secundária
     // (sessionStorage). Desempate por idade de abertura quando duas abas
@@ -1765,6 +1803,143 @@
     //   chamada "pendurada" na interface).
     // - Servidores STUN reais (a lista original tinha ~80 domínios inexistentes).
     //
+    // ---- Login Google + agenda privada no Google Drive (AppDataFolder) ----
+    // O Drive guarda somente a agenda: contatos e os metadados de identidade
+    // (nome/ID permanente) dentro do próprio arquivo da agenda. Mensagens,
+    // arquivos e chamadas continuam locais/P2P e nunca são enviados ao Drive.
+    const GOOGLE_CLIENT_ID = '441461826577-09iffu9qiglkn4c966igtad13et3tcam.apps.googleusercontent.com';
+    const GOOGLE_SCOPES = 'openid email profile https://www.googleapis.com/auth/drive.appdata';
+    const GOOGLE_AGENDA_FILE = 'ChatK10_agenda.json';
+    let googleAccessToken = null;
+    let googleTokenClient = null;
+    let googleAgendaFileId = null;
+    let googleAccount = null;
+
+    const googleApi = async (url, options = {}) => {
+      if (!googleAccessToken) throw new Error('Sua sessão Google expirou. Entre novamente.');
+      const headers = Object.assign({}, options.headers || {}, { Authorization: 'Bearer ' + googleAccessToken });
+      const response = await fetch(url, Object.assign({}, options, { headers }));
+      if (response.status === 401) throw new Error('A autorização Google expirou. Atualize a página e entre novamente.');
+      if (!response.ok) {
+        let detail = '';
+        try { const body = await response.json(); detail = body.error && body.error.message ? ': ' + body.error.message : ''; } catch (_) {}
+        throw new Error('Google Drive respondeu ' + response.status + detail);
+      }
+      if (response.status === 204) return null;
+      return response.json();
+    };
+
+    const loadGoogleAgenda = async () => {
+      const q = encodeURIComponent("name='" + GOOGLE_AGENDA_FILE + "' and trashed=false");
+      const result = await googleApi('https://www.googleapis.com/drive/v3/files?spaces=appDataFolder&q=' + q + '&pageSize=10&fields=files(id,name,modifiedTime)');
+      const file = (result.files || [])[0];
+      if (!file) return null;
+      googleAgendaFileId = file.id;
+      const data = await googleApi('https://www.googleapis.com/drive/v3/files/' + encodeURIComponent(file.id) + '?alt=media');
+      return data && typeof data === 'object' ? data : null;
+    };
+
+    const saveGoogleAgenda = async (payload) => {
+      const body = JSON.stringify(payload);
+      if (!googleAgendaFileId) {
+        const created = await googleApi('https://www.googleapis.com/drive/v3/files?fields=id', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: GOOGLE_AGENDA_FILE, mimeType: 'application/json', parents: ['appDataFolder'] })
+        });
+        googleAgendaFileId = created.id;
+      }
+      await googleApi('https://www.googleapis.com/upload/drive/v3/files/' + encodeURIComponent(googleAgendaFileId) + '?uploadType=media', {
+        method: 'PATCH', headers: { 'Content-Type': 'application/json; charset=UTF-8' }, body
+      });
+    };
+
+    const GoogleAuthGate = () => {
+      const [busy, setBusy] = useState(false);
+      const [error, setError] = useState('');
+      const [account, setAccount] = useState(null);
+      const [ready, setReady] = useState(false);
+
+      const finishLogin = async (tokenResponse) => {
+        if (!tokenResponse || !tokenResponse.access_token) throw new Error('O Google não retornou um token de acesso.');
+        googleAccessToken = tokenResponse.access_token;
+        const profile = await googleApi('https://www.googleapis.com/oauth2/v3/userinfo');
+        if (!profile || !profile.sub) throw new Error('Não foi possível identificar sua Conta Google.');
+        googleAccount = profile;
+        setAccount(profile);
+
+        // Se outra conta Google entrar neste navegador, isola os dados locais.
+        const previousSub = APP_STORAGE.getItem('chatk10_google_sub_' + APP_INSTANCE);
+        if (previousSub && previousSub !== profile.sub) {
+          [K.id, K.messages, K.contacts, K.userName].forEach((key) => { try { APP_STORAGE.removeItem(key); } catch (_) {} });
+        }
+        APP_STORAGE.setItem('chatk10_google_sub_' + APP_INSTANCE, profile.sub);
+
+        const agenda = await loadGoogleAgenda();
+        // Na primeira entrada, migra a agenda local existente para o Drive.
+        let localContacts = [];
+        try { const raw = APP_STORAGE.getItem(K.contacts); const parsed = raw ? JSON.parse(raw) : []; if (Array.isArray(parsed)) localContacts = parsed; } catch (_) {}
+        const localId = APP_STORAGE.getItem(K.id);
+        const localName = APP_STORAGE.getItem(K.userName);
+        const permanentId = agenda && isValidPeerIdFormat(agenda.permanentId) ? agenda.permanentId : (isValidPeerIdFormat(localId) ? localId : generateId());
+        const displayName = (agenda && typeof agenda.userName === 'string' && agenda.userName.trim()) || (typeof localName === 'string' && localName.trim()) || profile.name || profile.given_name || '';
+        const sourceContacts = agenda && Array.isArray(agenda.contacts) ? agenda.contacts : localContacts;
+        const contacts = sourceContacts.filter(c => c && typeof c.name === 'string' && typeof c.peerId === 'string' && isValidPeerIdFormat(c.peerId));
+        // Preparar o perfil antes de montar React/PeerJS evita gerar um ID novo.
+        APP_STORAGE.setItem(K.id, permanentId);
+        APP_STORAGE.setItem(K.userName, displayName);
+        APP_STORAGE.setItem(K.contacts, JSON.stringify(contacts));
+        await saveGoogleAgenda({ version: 1, permanentId, userName: displayName, contacts, updatedAt: new Date().toISOString() });
+        setReady(true);
+      };
+
+      const login = () => {
+        setBusy(true); setError('');
+        try {
+          if (!window.google || !google.accounts || !google.accounts.oauth2) throw new Error('O serviço de login do Google ainda está carregando. Aguarde alguns segundos e tente novamente.');
+          if (!googleTokenClient) {
+            googleTokenClient = google.accounts.oauth2.initTokenClient({
+              client_id: GOOGLE_CLIENT_ID,
+              scope: GOOGLE_SCOPES,
+              callback: async (response) => {
+                try { await finishLogin(response); }
+                catch (err) { console.error('Google login/agenda:', err); setError(err.message || 'Falha ao carregar sua agenda.'); }
+                finally { setBusy(false); }
+              },
+              error_callback: (err) => { setError((err && err.message) || 'Não foi possível autorizar o acesso Google.'); setBusy(false); }
+            });
+          }
+          googleTokenClient.requestAccessToken({ prompt: 'consent' });
+        } catch (err) { setError(err.message || String(err)); setBusy(false); }
+      };
+
+      if (ready) return <App />;
+      return (
+        <div className="google-auth-screen">
+          <div className="google-auth-card">
+            <div style={{fontSize:'42px',marginBottom:'12px'}}>💬</div>
+            <h1>Chat K10</h1>
+            <p>Entre com sua Conta Google para carregar seu nome, seu ID e sua agenda privada de contatos.</p>
+            <button className="google-auth-button" onClick={login} disabled={busy}>
+              {busy ? 'Conectando ao Google…' : 'Entrar com Google'}
+            </button>
+            {account && <div className="google-account-line">Conta: {account.email || ''}</div>}
+            {error && <p className="google-auth-error">{error}</p>}
+            <p style={{fontSize:'12px',marginTop:'20px'}}>Somente a agenda é sincronizada no Google Drive. Mensagens e mídias permanecem neste dispositivo e nas conexões P2P.</p>
+          </div>
+        </div>
+      );
+    };
+
+    const syncGoogleAgenda = async (contacts, userName, permanentId) => {
+      if (!googleAccessToken || !googleAccount) return;
+      try {
+        await saveGoogleAgenda({ version: 1, permanentId, userName, contacts, updatedAt: new Date().toISOString() });
+      } catch (err) {
+        console.error('Falha ao sincronizar agenda no Google Drive:', err);
+        // Não interrompe mensagens/chamadas se o Drive estiver temporariamente indisponível.
+      }
+    };
+
     // PARTE 5: Componente Principal App
     const App = () => {
       // Se a leitura inicial do armazenamento falhar (transiente), TODA a
@@ -1824,18 +1999,8 @@
       const [isPeerInitialized, setIsPeerInitialized] = useState(false);
       const [pendingPeers, setPendingPeers] = useState([]);
       const [darkMode, setDarkMode] = useState(() => {
-        let value = appStorage.getItem(K.darkMode);
+        const value = appStorage.getItem(K.darkMode);
         if (value === undefined) { storageOkRef.current = false; return false; }
-        if (value === null && IS_PRIMARY_TAB) {
-          // Migração do app original (chave 'modo').
-          try { value = localStorage.getItem('modo'); } catch (err) { value = null; }
-          if (value !== null) {
-            const migrated = value === '1' || value === 'dark' ? '1' : '0';
-            appStorage.setItem(K.darkMode, migrated);
-            try { localStorage.removeItem('modo'); } catch (err) { /* noop */ }
-            value = migrated;
-          }
-        }
         return value === '1';
       });
       const [toasts, setToasts] = useState([]);
@@ -2382,15 +2547,13 @@
           if (disposed) return;
           console.error('PeerJS: erro:', err && err.type, err);
           if (err && err.type === 'unavailable-id') {
-            if (idRetriesRef.current >= 5) {
-              notify('Não foi possível obter um ID único (ID já em uso). Recarregue a página.', 'error');
-              return;
-            }
-            idRetriesRef.current += 1;
-            const newId = generateId();
-            safeSetItem(PEER_ID_STORAGE_KEY, newId);
-            notify('ID já em uso (outra aba com o mesmo arquivo?). Novo ID gerado: ' + newId, 'info');
-            setPeerId(newId);
+            // O ID é permanente e está vinculado à conta Google. Não o trocamos
+            // automaticamente: isso quebraria os contatos salvos em outros
+            // dispositivos. Apenas uma sessão PeerJS por conta/ID pode ficar
+            // conectada simultaneamente nesta versão sem servidor de presença.
+            notify('Este ID permanente já está conectado em outra sessão. Feche a outra sessão e recarregue esta página.', 'error');
+            setServerStatus('offline');
+            return;
           } else if (err && err.type === 'peer-unavailable') {
             const match = /([A-Za-z0-9]{4,16})[\s.,]*$/.exec(String(err.message || ''));
             const deadPeer = match ? match[1] : null;
@@ -2718,6 +2881,12 @@
         safeSetItem(K.contacts, JSON.stringify(contacts));
       }, [contacts]);
 
+      useEffect(() => {
+        if (!googleAccessToken || !googleAccount || !peerId) return;
+        const timer = setTimeout(() => syncGoogleAgenda(contacts, userName, peerId), 700);
+        return () => clearTimeout(timer);
+      }, [contacts, userName, peerId]);
+
       const serverStatusChip =
         serverStatus === 'online' ? (
           <span className="status-chip online" data-testid="server-status" data-status="online">servidor: online</span>
@@ -2922,11 +3091,13 @@
       );
     };
 
-    // Renderização do aplicativo (após o handshake que define o perfil da aba)
+    // Renderização do aplicativo (após o handshake que define o perfil da
+    // aba e a migração dos dados do app original, quando aplicável)
     setupTabNamespace().then(() => {
+      migrateOriginalKeys();
       ReactDOM.createRoot(document.getElementById('root')).render(
         <ErrorBoundary>
-          <App />
+          <GoogleAuthGate />
         </ErrorBoundary>
       );
     });
