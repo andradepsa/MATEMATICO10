@@ -1865,6 +1865,8 @@
       const peerIdRef = useRef('');
       const fileInputRef = useRef(null);
       const pendingFiles = useRef({});
+      const pendingTransferBytesRef = useRef(0);
+      const pendingConnectionsRef = useRef(new Map());
       const audioRefs = useRef({});
       const videoRefs = useRef({});
       const localVideoRef = useRef(null);
@@ -1880,6 +1882,11 @@
         clearTimeout(pendingTimersRef.current[pid]);
         pendingTimersRef.current[pid] = setTimeout(() => {
           setPendingPeers((prev) => prev.filter((p) => p !== pid));
+          const pendingConn = pendingConnectionsRef.current.get(pid);
+          if (pendingConn && !pendingConn.open) {
+            pendingConnectionsRef.current.delete(pid);
+            try { pendingConn.close(); } catch (err) { /* já encerrada */ }
+          }
           if (!connectionsRef.current.some((c) => c.peer === pid && c.open)) {
             notify('Não foi possível conectar com ' + getContactName(pid) + '. Verifique se o contato está online e tente reconectar.', 'error');
           }
@@ -1989,7 +1996,16 @@
       const finalizeTransfer = (transferId) => {
         const pending = pendingFiles.current[transferId];
         if (!pending) return;
+        // Só finaliza quando os intervalos recebidos cobrem exatamente o arquivo.
+        let cursor = 0;
+        const ranges = pending.ranges.slice().sort((a, b) => a.start - b.start);
+        for (const range of ranges) {
+          if (range.start !== cursor) return;
+          cursor = range.end;
+        }
+        if (cursor !== pending.totalSize) return;
         delete pendingFiles.current[transferId];
+        pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
         const blob = new Blob(pending.chunks ? [pending.chunks] : [], { type: pending.fileType || 'application/octet-stream' });
         const url = URL.createObjectURL(blob);
         setMessages((prev) =>
@@ -2008,6 +2024,7 @@
           if (now - pending.lastActivity > PENDING_TRANSFER_TIMEOUT_MS) {
             console.warn('App: transferência órfã descartada:', transferId);
             delete pendingFiles.current[transferId];
+            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
             markTransferFailed(transferId, 'Transferência interrompida (tempo esgotado).');
           }
         });
@@ -2073,11 +2090,19 @@
           const idKey = isFile ? 'fileId' : 'audioId';
           const transferId = String(data[idKey] || '');
           const size = Number(data[sizeKey]);
-          if (!transferId || !Number.isFinite(size) || size < 0 || size > MAX_FILE_SIZE) {
+          if (!transferId || transferId.length > 160 || !Number.isFinite(size) || !Number.isSafeInteger(size) || size < 0 || size > MAX_FILE_SIZE) {
             notify('Transferência inválida recebida (tamanho ou identificador).', 'error');
             return;
           }
           sweepPendingTransfers();
+          const activeTransferCount = Object.keys(pendingFiles.current).length;
+          const MAX_ACTIVE_TRANSFERS = 3;
+          const MAX_PENDING_TRANSFER_BYTES = 220 * 1024 * 1024;
+          if (pendingFiles.current[transferId] || activeTransferCount >= MAX_ACTIVE_TRANSFERS || pendingTransferBytesRef.current + size > MAX_PENDING_TRANSFER_BYTES) {
+            notify('Limite de transferências simultâneas ou de memória atingido. Tente novamente depois.', 'error');
+            return;
+          }
+          pendingTransferBytesRef.current += size;
           pendingFiles.current[transferId] = {
             fileName: isFile
               ? String(data.fileName || 'arquivo').slice(0, 120)
@@ -2087,6 +2112,9 @@
               : (typeof data.fileType === 'string' && data.fileType ? data.fileType : 'audio/webm'),
             chunks: size > 0 ? new Uint8Array(size) : null,
             receivedBytes: 0,
+            ranges: [],
+            ownerPeer: fromPeer,
+            isFile,
             totalSize: size,
             lastActivity: Date.now(),
             messageId: id,
@@ -2104,34 +2132,36 @@
           const idKey = isFile ? 'fileId' : 'audioId';
           const transferId = String(data[idKey] || '');
           const pending = pendingFiles.current[transferId];
-          if (!pending) return; // chunk sem início correspondente: ignora
+          if (!pending || pending.ownerPeer !== fromPeer || pending.isFile !== isFile) return; // transferência vinculada ao remetente e tipo originais
           const chunk = coerceChunk(data.chunk);
           const offset = Number(data.offset);
           if (
-            !chunk || chunk.length === 0 ||
+            !chunk || chunk.length === 0 || chunk.length > CHUNK_SIZE ||
             !Number.isInteger(offset) || offset < 0 ||
-            offset + chunk.length > pending.totalSize
+            offset + chunk.length > pending.totalSize ||
+            pending.ranges.some((r) => offset < r.end && offset + chunk.length > r.start)
           ) {
             delete pendingFiles.current[transferId];
+            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
             markTransferFailed(transferId, 'Dados recebidos corrompidos na transferência.');
             return;
           }
           pending.chunks.set(chunk, offset);
+          pending.ranges.push({ start: offset, end: offset + chunk.length });
           pending.receivedBytes += chunk.length;
           pending.lastActivity = Date.now();
           const progress = pending.totalSize > 0
             ? Math.min(100, Math.floor((pending.receivedBytes / pending.totalSize) * 100))
             : 100;
           setMessages((prev) => prev.map((m) => (m.id === pending.messageId ? { ...m, progress } : m)));
-          if (pending.receivedBytes >= pending.totalSize) finalizeTransfer(transferId);
+          if (pending.receivedBytes === pending.totalSize) finalizeTransfer(transferId);
           return;
         } else if (data.type === 'transfer-cancel') {
           const transferId = String(data.id || '');
-          if (pendingFiles.current[transferId]) {
+          if (pendingFiles.current[transferId] && pendingFiles.current[transferId].ownerPeer === fromPeer) {
+            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pendingFiles.current[transferId].totalSize);
             delete pendingFiles.current[transferId];
             markTransferFailed(transferId, 'O remetente cancelou a transferência.');
-          } else {
-            markTransferFailed(transferId, null);
           }
           return;
         }
@@ -2313,6 +2343,7 @@
         conn.on('open', () => {
           console.log('PeerJS: conexão de dados aberta com', conn.peer);
           clearPending(conn.peer);
+          if (pendingConnectionsRef.current.get(conn.peer) === conn) pendingConnectionsRef.current.delete(conn.peer);
           connHealthRef.current.set(conn, { lastPong: Date.now() });
           setConnections((prev) => {
             if (prev.some((c) => c === conn)) return prev;
@@ -2336,11 +2367,13 @@
         conn.on('close', () => {
           console.log('PeerJS: conexão de dados fechada com', conn.peer);
           connHealthRef.current.delete(conn);
+          if (pendingConnectionsRef.current.get(conn.peer) === conn) pendingConnectionsRef.current.delete(conn.peer);
           removeConnection(conn);
         });
         conn.on('error', (err) => {
           console.error('PeerJS: erro na conexão de dados com', conn.peer, err);
           clearPending(conn.peer);
+          if (pendingConnectionsRef.current.get(conn.peer) === conn) pendingConnectionsRef.current.delete(conn.peer);
           connHealthRef.current.delete(conn);
           removeConnection(conn);
         });
@@ -2433,19 +2466,12 @@
 
         peer.on('call', (call) => {
           const callType = (call && call.metadata && call.metadata.type) || 'video';
-          console.log('PeerJS: recebendo chamada', callType, 'de', call.peer);
-          try {
-            call.answer(null);
-            setActiveCalls((prev) => [
-              ...prev,
-              { peerId: call.peer, call, localStream: null, type: callType, direction: 'incoming' }
-            ]);
-            attachCallHandlers(call, callType, call.peer);
-          } catch (err) {
-            console.error('PeerJS: erro ao atender chamada', callType, err);
-            try { call.close(); } catch (e) { /* noop */ }
-            notify('Erro ao atender a chamada.', 'error');
-          }
+          console.log('PeerJS: chamada recebida', callType, 'de', call.peer);
+          // Não abrir microfone/câmera nem sinalizar atendimento sem consentimento.
+          // O fluxo atual não possui uma tela de aceitar/recusar chamada recebida;
+          // portanto a chamada é encerrada com aviso em vez de ser atendida às cegas.
+          try { call.close(); } catch (err) { /* chamada já encerrada */ }
+          notify('Chamada recebida de ' + getContactName(call.peer) + '. Para proteger sua privacidade, ela foi recusada automaticamente; inicie a chamada pelo contato.', 'info');
         });
 
         return () => {
@@ -2463,6 +2489,9 @@
             console.log('App (limpeza): stream local encerrada', key);
           });
           localStreamsRef.current.clear();
+          Object.keys(pendingFiles.current).forEach((transferId) => delete pendingFiles.current[transferId]);
+          pendingTransferBytesRef.current = 0;
+          pendingConnectionsRef.current.clear();
           setActiveCalls([]);
           setRemoteStreams([]);
           setIsLocalVideoVisible(false);
@@ -2489,10 +2518,16 @@
           setSelectedContact(clean);
           return true;
         }
+        const pendingConnection = pendingConnectionsRef.current.get(clean);
+        if (pendingConnection && (pendingConnection.open || pendingConnection._connecting)) {
+          setSelectedContact(clean);
+          return true;
+        }
         console.log('App: conectando ao peer', clean);
         try {
           const conn = peerRef.current.connect(clean, { reliable: true });
           if (!conn) throw new Error('Não foi possível criar a conexão');
+          pendingConnectionsRef.current.set(clean, conn);
           markPending(clean);
           attachDataHandlers(conn);
           setSelectedContact(clean);
