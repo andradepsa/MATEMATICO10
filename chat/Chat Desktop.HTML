@@ -1814,6 +1814,8 @@
     let googleTokenClient = null;
     let googleAgendaFileId = null;
     let googleAccount = null;
+    const GOOGLE_SESSION_KEY = 'chatk10_google_session_' + APP_INSTANCE;
+    const GOOGLE_EMAIL_KEY = 'chatk10_google_email_' + APP_INSTANCE;
 
     const googleApi = async (url, options = {}) => {
       if (!googleAccessToken) throw new Error('Sua sessão Google expirou. Entre novamente.');
@@ -1857,7 +1859,10 @@
       const [busy, setBusy] = useState(false);
       const [error, setError] = useState('');
       const [account, setAccount] = useState(null);
-      const [ready, setReady] = useState(false);
+      const hasSavedSession = APP_STORAGE.getItem(GOOGLE_SESSION_KEY) === '1' && !!APP_STORAGE.getItem(K.id);
+      const [ready, setReady] = useState(hasSavedSession);
+      const [silentAttempted, setSilentAttempted] = useState(false);
+      const [silentStatus, setSilentStatus] = useState(hasSavedSession ? 'Reconectando à Conta Google…' : '');
 
       const finishLogin = async (tokenResponse) => {
         if (!tokenResponse || !tokenResponse.access_token) throw new Error('O Google não retornou um token de acesso.');
@@ -1866,6 +1871,8 @@
         if (!profile || !profile.sub) throw new Error('Não foi possível identificar sua Conta Google.');
         googleAccount = profile;
         setAccount(profile);
+        APP_STORAGE.setItem(GOOGLE_SESSION_KEY, '1');
+        APP_STORAGE.setItem(GOOGLE_EMAIL_KEY, profile.email || '');
 
         // Se outra conta Google entrar neste navegador, isola os dados locais.
         const previousSub = APP_STORAGE.getItem('chatk10_google_sub_' + APP_INSTANCE);
@@ -1892,27 +1899,74 @@
         setReady(true);
       };
 
-      const login = () => {
-        setBusy(true); setError('');
-        try {
-          if (!window.google || !google.accounts || !google.accounts.oauth2) throw new Error('O serviço de login do Google ainda está carregando. Aguarde alguns segundos e tente novamente.');
-          if (!googleTokenClient) {
-            googleTokenClient = google.accounts.oauth2.initTokenClient({
-              client_id: GOOGLE_CLIENT_ID,
-              scope: GOOGLE_SCOPES,
-              callback: async (response) => {
-                try { await finishLogin(response); }
-                catch (err) { console.error('Google login/agenda:', err); setError(err.message || 'Falha ao carregar sua agenda.'); }
-                finally { setBusy(false); }
-              },
-              error_callback: (err) => { setError((err && err.message) || 'Não foi possível autorizar o acesso Google.'); setBusy(false); }
-            });
-          }
-          googleTokenClient.requestAccessToken({ prompt: 'consent' });
-        } catch (err) { setError(err.message || String(err)); setBusy(false); }
+      const createTokenClient = () => {
+        if (!window.google || !google.accounts || !google.accounts.oauth2) throw new Error('O serviço de login do Google ainda está carregando. Aguarde alguns segundos e tente novamente.');
+        if (!googleTokenClient) {
+          googleTokenClient = google.accounts.oauth2.initTokenClient({
+            client_id: GOOGLE_CLIENT_ID,
+            scope: GOOGLE_SCOPES,
+            callback: async (response) => {
+              try {
+                if (response && response.access_token) {
+                  await finishLogin(response);
+                  setSilentStatus('');
+                  setError('');
+                } else if (response && response.error) {
+                  if (!APP_STORAGE.getItem(GOOGLE_SESSION_KEY)) setError('Não foi possível autorizar o acesso Google. Clique em Entrar com Google.');
+                  else setSilentStatus('Aplicativo aberto. A sincronização da agenda será retomada quando o Google autorizar novamente.');
+                }
+              } catch (err) {
+                console.error('Google login/agenda:', err);
+                if (!APP_STORAGE.getItem(GOOGLE_SESSION_KEY)) setError(err.message || 'Falha ao carregar sua agenda.');
+                else setSilentStatus('Aplicativo aberto. Não foi possível atualizar a agenda agora.');
+              } finally { setBusy(false); }
+            },
+            error_callback: (err) => {
+              const message = (err && err.message) || 'Não foi possível autorizar o acesso Google.';
+              if (!APP_STORAGE.getItem(GOOGLE_SESSION_KEY)) setError(message);
+              else setSilentStatus('Aplicativo aberto. A autorização da agenda precisa ser renovada.');
+              setBusy(false);
+            }
+          });
+        }
+        return googleTokenClient;
       };
 
-      if (ready) return <App />;
+      const login = () => {
+        setBusy(true); setError('');
+        try { createTokenClient().requestAccessToken({ prompt: 'consent' }); }
+        catch (err) { setError(err.message || String(err)); setBusy(false); }
+      };
+
+      useEffect(() => {
+        if (!hasSavedSession || silentAttempted) return;
+        setSilentAttempted(true);
+        let tries = 0;
+        const trySilent = () => {
+          tries += 1;
+          if (window.google && google.accounts && google.accounts.oauth2) {
+            try { createTokenClient().requestAccessToken({ prompt: '' }); }
+            catch (err) { console.warn('Reconexão silenciosa Google:', err); setSilentStatus('Aplicativo aberto. A agenda pode precisar de nova autorização.'); }
+          } else if (tries < 20) {
+            setTimeout(trySilent, 250);
+          } else {
+            setSilentStatus('Aplicativo aberto. Não foi possível reconectar ao Google em segundo plano.');
+          }
+        };
+        trySilent();
+      }, []);
+
+      const disconnect = () => {
+        try { APP_STORAGE.removeItem(GOOGLE_SESSION_KEY); APP_STORAGE.removeItem(GOOGLE_EMAIL_KEY); } catch (_) {}
+        googleAccessToken = null;
+        googleAccount = null;
+        setAccount(null);
+        setError('');
+        setSilentStatus('');
+        setReady(false);
+      };
+
+      if (ready) return <App onDisconnect={disconnect} />;
       return (
         <div className="google-auth-screen">
           <div className="google-auth-card">
@@ -1922,8 +1976,9 @@
             <button className="google-auth-button" onClick={login} disabled={busy}>
               {busy ? 'Conectando ao Google…' : 'Entrar com Google'}
             </button>
-            {account && <div className="google-account-line">Conta: {account.email || ''}</div>}
+            {(account || hasSavedSession) && <div className="google-account-line">Conta: {(account && account.email) || APP_STORAGE.getItem(GOOGLE_EMAIL_KEY) || ''}</div>}
             {error && <p className="google-auth-error">{error}</p>}
+            {silentStatus && <p style={{fontSize:'12px',color:'#5f6368'}}>{silentStatus}</p>}
             <p style={{fontSize:'12px',marginTop:'20px'}}>Somente a agenda é sincronizada no Google Drive. Mensagens e mídias permanecem neste dispositivo e nas conexões P2P.</p>
           </div>
         </div>
@@ -1941,7 +1996,7 @@
     };
 
     // PARTE 5: Componente Principal App
-    const App = () => {
+    const App = ({ onDisconnect }) => {
       // Se a leitura inicial do armazenamento falhar (transiente), TODA a
       // persistência desta sessão é bloqueada — um estado default vazio nunca
       // pode sobrescrever dados reais que apenas não conseguimos ler.
@@ -2915,6 +2970,7 @@
           <div className="app-header">
             <h1 className="app-title">Chat K10</h1>
             <div className="header-buttons">
+              <button className="header-button" onClick={onDisconnect} title="Desconectar da Conta Google" aria-label="Desconectar" data-testid="google-disconnect-button">Desconectar</button>
               <button
                 onClick={() => setShowContacts(true)}
                 className="header-button"
