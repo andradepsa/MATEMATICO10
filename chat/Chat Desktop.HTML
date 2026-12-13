@@ -579,14 +579,32 @@
       max-width: min(340px, calc(100vw - 30px));
     }
     .toast {
-      padding: 10px 14px;
-      border-radius: 5px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 8px;
       color: white;
       font-size: 14px;
+      line-height: 1.45;
       box-shadow: 0 2px 8px rgba(0,0,0,0.25);
       animation: toast-in 0.2s ease;
       word-wrap: break-word;
       overflow-wrap: anywhere;
+    }
+    .toast-text { flex: 1; }
+    .toast-close {
+      flex: 0 0 auto;
+      min-width: 32px;
+      min-height: 32px;
+      margin: -6px -8px -6px 0;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.18);
+      color: white;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
     }
     .toast-success { background-color: #28a745; }
     .toast-error { background-color: #dc3545; }
@@ -1235,6 +1253,91 @@
       return ok;
     };
 
+    // ---- Câmera/microfone: diagnóstico e liberação ----
+    // getUserMedia rejeita por causas bem diferentes; tratar tudo como
+    // "permissão negada" manda o usuário para a correção errada. Estes
+    // helpers traduzem o erro, garantem a parada das tracks e, numa chamada
+    // de vídeo cuja câmera falha, tentam continuar só com voz.
+    const stopMediaStream = (stream) => {
+      if (!stream || !stream.getTracks) return;
+      stream.getTracks().forEach((track) => { try { track.stop(); } catch (err) { /* já parado */ } });
+    };
+    const mediaDeviceLabel = (kind) => kind === 'voice' ? 'o microfone' : 'a câmera/microfone';
+    const mediaErrorName = (err) => (err && err.name) || '';
+    const mediaErrorReason = (err, kind) => {
+      const name = mediaErrorName(err);
+      if (!window.isSecureContext || name === 'SecurityError') return 'o navegador bloqueou o acesso neste endereço';
+      if (name === 'NotAllowedError' || name === 'PermissionDeniedError') return 'a permissão foi negada';
+      if (name === 'NotFoundError' || name === 'DevicesNotFoundError') return 'nenhum dispositivo foi encontrado';
+      if (name === 'NotReadableError' || name === 'TrackStartError') return 'o dispositivo está ocupado ou bloqueado pelo sistema';
+      if (name === 'OverconstrainedError' || name === 'ConstraintNotSatisfiedError') return 'o dispositivo não atende ao formato pedido';
+      if (name === 'AbortError') return 'o acesso foi interrompido';
+      if (name === 'NotSupportedError' || name === 'TypeError') return 'o navegador não oferece esse acesso aqui';
+      return 'o navegador recusou o acesso' + (name ? ' (' + name + ')' : '');
+    };
+    const mediaErrorMessage = (err, kind) => {
+      const name = mediaErrorName(err);
+      const label = mediaDeviceLabel(kind);
+      if (!window.isSecureContext || name === 'SecurityError') {
+        return 'Não foi possível acessar ' + label + ': este endereço não é seguro para câmera/microfone. Abra o chat pelo endereço HTTPS oficial e tente novamente.';
+      }
+      if (name === 'NotAllowedError' || name === 'PermissionDeniedError') {
+        return 'Permissão negada para ' + label + '. Clique no ícone de ajustes/cadeado ao lado do endereço, permita câmera e microfone para este site, recarregue a página e tente novamente.';
+      }
+      if (name === 'NotFoundError' || name === 'DevicesNotFoundError') {
+        return 'Nenhum dispositivo encontrado para ' + label + '. Conecte/ative a câmera ou o microfone, confira o dispositivo selecionado no navegador/sistema e tente novamente.';
+      }
+      if (name === 'NotReadableError' || name === 'TrackStartError') {
+        return 'Não foi possível acessar ' + label + ': o dispositivo está ocupado por outro aplicativo/aba ou bloqueado pelo sistema. Feche Zoom, Teams, Meet ou outra aba do chat e tente novamente.';
+      }
+      if (name === 'OverconstrainedError' || name === 'ConstraintNotSatisfiedError') {
+        return 'A câmera/microfone não atende ao formato pedido pelo navegador. Feche outros aplicativos que estejam usando o dispositivo, selecione outra câmera/microfone se houver e tente novamente.';
+      }
+      if (name === 'AbortError') {
+        return 'O acesso a ' + label + ' foi interrompido. Feche outros aplicativos/abas que estejam usando o dispositivo e tente novamente.';
+      }
+      if (name === 'NotSupportedError' || name === 'TypeError') {
+        return 'Este navegador não oferece acesso a ' + label + ' aqui. Abra o chat em um navegador atualizado, pelo endereço HTTPS oficial.';
+      }
+      return 'Não foi possível acessar ' + label + ': ' + mediaErrorReason(err, kind) + '. Feche outros aplicativos/abas que estejam usando o dispositivo, confira a permissão do site e tente novamente.';
+    };
+    const requireMediaTracks = (stream, kind) => {
+      const audio = stream && stream.getAudioTracks ? stream.getAudioTracks() : [];
+      const video = stream && stream.getVideoTracks ? stream.getVideoTracks() : [];
+      if (!audio.length || (kind === 'video' && !video.length)) {
+        stopMediaStream(stream);
+        const err = new Error('dispositivo de mídia ausente');
+        err.name = 'NotFoundError';
+        throw err;
+      }
+      return stream;
+    };
+    // Retorna { stream, audioOnly, videoError }. Em vídeo, a falha da câmera
+    // não derruba a conversa inteira se o microfone estiver disponível.
+    const acquireCallMedia = async (kind) => {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        const err = new Error('getUserMedia indisponível');
+        err.name = window.isSecureContext ? 'NotSupportedError' : 'SecurityError';
+        throw err;
+      }
+      if (kind === 'voice') {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+        return { stream: requireMediaTracks(stream, 'voice'), audioOnly: false, videoError: null };
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+        return { stream: requireMediaTracks(stream, 'video'), audioOnly: false, videoError: null };
+      } catch (videoError) {
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+          return { stream: requireMediaTracks(stream, 'voice'), audioOnly: true, videoError };
+        } catch (audioError) {
+          audioError.videoError = videoError;
+          throw audioError;
+        }
+      }
+    };
+
     const usePersistentId = () => {
       const [peerId, setPeerId] = useState('');
 
@@ -1338,7 +1441,8 @@
         }
         setStarting(true);
         try {
-          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          const acquired = await acquireCallMedia('voice');
+          const stream = acquired.stream;
           if (unmountedRef.current) {
             stream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
             return;
@@ -1398,7 +1502,7 @@
           }, 5 * 60 * 1000);
         } catch (err) {
           releaseStream();
-          notify('Erro ao acessar o microfone: ' + (err && err.message ? err.message : String(err)), 'error');
+          notify(mediaErrorMessage(err, 'voice'), 'error', 15000);
         } finally {
           setStarting(false);
         }
@@ -1411,7 +1515,10 @@
           stoppingRef.current = true;
           try { recorder.stop(); } catch (err) {
             stoppingRef.current = false;
+            generationRef.current += 1;
+            releaseStream();
             console.error('VoiceRecorder: erro ao parar gravação', err);
+            notify('Erro ao encerrar a gravação; o microfone foi liberado.', 'error');
           }
         }
         setIsRecording(false);
@@ -2676,13 +2783,18 @@
         }
       }, []);
 
-      const notify = (text, kind) => {
+      const notify = (text, kind, durationMs) => {
         const id = 't' + (++toastSeqRef.current);
-        setToasts((prev) => [...prev.slice(-(MAX_TOASTS - 1)), { id, text: String(text || ''), kind: kind || 'info' }]);
+        const message = String(text || '');
+        setToasts((prev) => [...prev.slice(-(MAX_TOASTS - 1)), { id, text: message, kind: kind || 'info' }]);
+        // Instruções longas (ex.: câmera/microfone) ficam tempo suficiente
+        // para ler; o botão × fecha antes, se a pessoa quiser.
+        const duration = durationMs || (kind === 'error' ? (message.length > 110 ? 15000 : 8000) : 5000);
         setTimeout(() => {
           setToasts((prev) => prev.filter((t) => t.id !== id));
-        }, kind === 'error' ? 6000 : 4000);
+        }, duration);
       };
+      const dismissToast = (id) => setToasts((prev) => prev.filter((t) => t.id !== id));
 
       const getContactName = (pId) => {
         const contact = contactsRef.current.find((c) => c.peerId === pId);
@@ -3127,7 +3239,9 @@
           if (entry && entry.localStream) {
             entry.localStream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
           }
-          localStreamsRef.current.delete(callPeerId + '_' + callType);
+          if (entry && localStreamsRef.current.get(callPeerId + '_' + callType) === entry.localStream) {
+            localStreamsRef.current.delete(callPeerId + '_' + callType);
+          }
           setActiveCalls((prev) => prev.filter((c) => c.call !== call));
           setRemoteStreams((prev) => prev.filter((s) => s.callRef !== call));
           refreshLocalVideo();
@@ -3244,13 +3358,13 @@
         setIncomingCall((prev) => (prev ? { ...prev, accepting: true } : prev));
         let stream = null;
         try {
-          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-            throw new Error('getUserMedia indisponível neste navegador');
-          }
           // Mídia só agora, após o aceite explícito, adequada ao tipo.
-          stream = await navigator.mediaDevices.getUserMedia(
-            entry.type === 'voice' ? { audio: true, video: false } : { video: true, audio: true }
-          );
+          // Se a câmera falhar mas o microfone funcionar, atende só com voz.
+          const acquired = await acquireCallMedia(entry.type);
+          stream = acquired.stream;
+          if (acquired.audioOnly) {
+            notify('Câmera indisponível: ' + mediaErrorReason(acquired.videoError, 'video') + '. A chamada continuará só com voz.', 'info');
+          }
           if (entry.status === 'ended' || incomingCallRef.current !== entry) {
             // Quem chamava desistiu enquanto a permissão era pedida.
             stream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
@@ -3271,7 +3385,9 @@
           if (stream) {
             stream.getTracks().forEach((t) => { try { t.stop(); } catch (e) { /* noop */ } });
           }
-          localStreamsRef.current.delete(entry.peerId + '_' + entry.type);
+          if (!stream || localStreamsRef.current.get(entry.peerId + '_' + entry.type) === stream) {
+            localStreamsRef.current.delete(entry.peerId + '_' + entry.type);
+          }
           setActiveCalls((prev) => prev.filter((c) => c.call !== entry.call));
           refreshLocalVideo();
           const wasEnded = entry.status === 'ended';
@@ -3279,11 +3395,7 @@
           clearIncomingCall(entry);
           try { entry.call.close(); } catch (e) { /* noop */ }
           if (!wasEnded) {
-            notify(
-              'Não foi possível acessar ' + (entry.type === 'voice' ? 'o microfone' : 'a câmera/microfone') +
-                '. A chamada foi encerrada; verifique a permissão do navegador.',
-              'error'
-            );
+            notify(mediaErrorMessage(err, entry.type) + ' A chamada foi encerrada.', 'error', 15000);
           }
         }
       };
@@ -3720,7 +3832,8 @@
         outgoingCallGuardRef.current.add(guardKey);
         try {
           console.log('App: iniciando chamada de voz com', peerIdToCall);
-          const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
+          const acquired = await acquireCallMedia('voice');
+          const stream = acquired.stream;
           try {
             if (!peerRef.current || peerRef.current.destroyed) {
               stream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
@@ -3741,7 +3854,7 @@
           }
         } catch (err) {
           console.error('App: erro ao iniciar chamada de voz', err);
-          notify('Erro ao acessar microfone: ' + (err && err.message ? err.message : String(err)), 'error');
+          notify(mediaErrorMessage(err, 'voice'), 'error', 15000);
         } finally {
           outgoingCallGuardRef.current.delete(guardKey);
         }
@@ -3765,11 +3878,17 @@
           // Desliga a câmera: encerra apenas as chamadas de vídeo cujo stream
           // local é nosso (mantém as recebidas, para continuar vendo o parceiro).
           console.log('App: desligando câmera para', peerIdToCall);
-          myVideoCalls
-            .filter((c) => c.localStream)
-            .forEach((entry) => {
-              try { entry.call.close(); } catch (err) { /* noop */ }
-            });
+          const ownVideoCalls = myVideoCalls.filter((c) => c.localStream);
+          ownVideoCalls.forEach((entry) => {
+            // Libera a câmera já, sem depender do evento close do PeerJS.
+            stopMediaStream(entry.localStream);
+            if (localStreamsRef.current.get(peerIdToCall + '_video') === entry.localStream) {
+              localStreamsRef.current.delete(peerIdToCall + '_video');
+            }
+            try { entry.call.close(); } catch (err) { /* noop */ }
+          });
+          setActiveCalls((prev) => prev.filter((c) => ownVideoCalls.indexOf(c) === -1));
+          refreshLocalVideo();
           return;
         }
 
@@ -3783,30 +3902,42 @@
         outgoingCallGuardRef.current.add(guardKey);
         try {
           console.log('App: obtendo stream de vídeo para', peerIdToCall);
-          const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
+          const acquired = await acquireCallMedia('video');
+          const stream = acquired.stream;
+          const effectiveType = acquired.audioOnly ? 'voice' : 'video';
           try {
             if (!peerRef.current || peerRef.current.destroyed) {
-              stream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
+              stopMediaStream(stream);
               return;
             }
-            localStreamsRef.current.set(peerIdToCall + '_video', stream);
+            if (acquired.audioOnly && activeCallsRef.current.some((c) => c.peerId === peerIdToCall && c.type === 'voice')) {
+              stopMediaStream(stream);
+              notify('Câmera indisponível: ' + mediaErrorReason(acquired.videoError, 'video') + '. Você já está em chamada de voz com este contato.', 'info');
+              return;
+            }
+            if (acquired.audioOnly) {
+              notify('Câmera indisponível: ' + mediaErrorReason(acquired.videoError, 'video') + '. Ligando só com voz.', 'info');
+            }
+            localStreamsRef.current.set(peerIdToCall + '_' + effectiveType, stream);
             refreshLocalVideo();
-            const call = peerRef.current.call(peerIdToCall, stream, { metadata: { type: 'video' } });
+            const call = peerRef.current.call(peerIdToCall, stream, { metadata: { type: effectiveType } });
             setActiveCalls((prev) => [
               ...prev,
-              { peerId: peerIdToCall, call, localStream: stream, type: 'video', direction: 'outgoing' }
+              { peerId: peerIdToCall, call, localStream: stream, type: effectiveType, direction: 'outgoing' }
             ]);
-            attachCallHandlers(call, 'video', peerIdToCall);
-            armRingingTimeout(peerIdToCall, 'video');
+            attachCallHandlers(call, effectiveType, peerIdToCall);
+            armRingingTimeout(peerIdToCall, effectiveType);
           } catch (err) {
-            stream.getTracks().forEach((t) => { try { t.stop(); } catch (e) { /* noop */ } });
-            localStreamsRef.current.delete(peerIdToCall + '_video');
+            stopMediaStream(stream);
+            if (localStreamsRef.current.get(peerIdToCall + '_' + effectiveType) === stream) {
+              localStreamsRef.current.delete(peerIdToCall + '_' + effectiveType);
+            }
             refreshLocalVideo();
             throw err;
           }
         } catch (err) {
           console.error('App: erro ao iniciar vídeo', err);
-          notify('Erro ao acessar câmera/microfone: ' + (err && err.message ? err.message : String(err)), 'error');
+          notify(mediaErrorMessage(err, 'video'), 'error', 15000);
         } finally {
           outgoingCallGuardRef.current.delete(guardKey);
         }
@@ -4117,8 +4248,10 @@
 
           <div className="toast-container" role="status" aria-live="polite">
             {toasts.map((toast) => (
-              <div key={toast.id} className={'toast toast-' + toast.kind} data-testid="toast">
-                {toast.text}
+              <div key={toast.id} className={'toast toast-' + toast.kind} data-testid="toast" role={toast.kind === 'error' ? 'alert' : 'status'}>
+                <span className="toast-text">{toast.kind === 'error' ? '⚠ ' : ''}{toast.text}</span>
+                <button type="button" className="toast-close" data-testid="toast-close"
+                  aria-label="Fechar aviso" title="Fechar aviso" onClick={() => dismissToast(toast.id)}>×</button>
               </div>
             ))}
           </div>
