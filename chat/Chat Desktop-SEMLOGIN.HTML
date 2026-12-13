@@ -2,11 +2,14 @@
 <html lang="pt-br">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Chat K10 — Instância A</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Chat K10 — Sem login (instância B)</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
   <style>
     * { box-sizing: border-box; }
+    :focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
+    .sync-banner { display:flex; gap:10px; align-items:center; flex-wrap:wrap; background:#fff3cd; color:#664d03; border:1px solid #ffecb5; border-radius:5px; padding:10px 14px; margin-bottom:20px; font-size:14px; }
+    .sync-banner button { background:#664d03; color:#fff; border:none; border-radius:4px; padding:6px 12px; cursor:pointer; }
     body {
       font-family: Arial, sans-serif;
       margin: 0;
@@ -665,31 +668,280 @@
     .dark-mode .progress-bar {
       background-color: #444;
     }
-    @media (max-width: 768px) {
-      #root { padding: 10px; }
-      .app-title { font-size: 18px; }
-      .chat-main-container {
+    /* Fase 2 — aviso de chamada recebida (aceitar/recusar). Nenhuma mídia
+       é ativada antes do aceite explícito do usuário. */
+    .incoming-call-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 10001;
+      background-color: rgba(0,0,0,0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+    }
+    .incoming-call-card {
+      background-color: white;
+      color: #333;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.35);
+    }
+    .dark-mode .incoming-call-card { background-color: #1e1e1e; color: #e0e0e0; }
+    .incoming-call-icon { font-size: 44px; margin-bottom: 8px; }
+    .incoming-call-card h2 { margin: 0 0 8px; font-size: 22px; }
+    .incoming-call-name { margin: 0; font-size: 18px; font-weight: bold; overflow-wrap: anywhere; }
+    .incoming-call-id { margin: 4px 0 0; font-size: 13px; color: #666; overflow-wrap: anywhere; }
+    .dark-mode .incoming-call-id { color: #999; }
+    .incoming-call-note { margin: 12px 0 0; font-size: 14px; color: #555; }
+    .dark-mode .incoming-call-note { color: #bbb; }
+    .incoming-call-actions { display: flex; gap: 12px; margin-top: 20px; }
+    .incoming-call-actions button {
+      flex: 1;
+      min-height: 52px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+    }
+    .incoming-call-actions button:disabled { opacity: 0.6; cursor: wait; }
+    .incoming-call-accept { background-color: #28a745; }
+    .incoming-call-reject { background-color: #dc3545; }
+
+    /* Fase 1 — responsividade: no celular/tablet estreito o chat vira um
+       aplicativo de tela cheia (100dvh): cabecalho e paineis compactos,
+       lista de conversas limitada, area de mensagens flexivel que encolhe
+       (inclusive com o teclado virtual aberto) e campo de mensagem sempre
+       visivel. Desktop (>768px e altura normal) nao e alterado. */
+    @media (max-width: 768px), (orientation: landscape) and (max-height: 500px) and (max-width: 1024px) {
+      html, body { height: 100%; }
+      body { overflow: hidden; }
+      #root {
+        max-width: none;
+        height: 100vh;
+        height: 100dvh;
+        padding: max(8px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
+        display: flex;
         flex-direction: column;
-        height: auto;
+      }
+      .app-shell {
+        flex: 1;
         min-height: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      .app-header {
+        flex: none;
+        padding: 4px 8px 4px 12px;
+        margin-bottom: 8px;
+        border-radius: 8px;
+      }
+      .app-title { font-size: 18px; min-width: 0; overflow-wrap: anywhere; }
+      .header-buttons { flex: none; gap: 4px; }
+      .header-button {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .user-info-container, .peer-id-container {
+        flex: none;
+        padding: 6px 10px;
+        margin-bottom: 8px;
+        border-radius: 8px;
+      }
+      .username, .peer-id-text, .conversation-name, .chat-header-title {
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      .peer-id-container { flex-wrap: nowrap; gap: 6px; }
+      .peer-id-text { font-size: 14px; white-space: nowrap; }
+      .peer-id-container > div { flex: none; flex-wrap: nowrap !important; gap: 6px !important; }
+      .status-chip { font-size: 11px; padding: 2px 7px; white-space: nowrap; }
+      .peer-id-container button { padding: 8px 10px; }
+      .user-name-form { flex-wrap: nowrap; }
+      .user-name-form input {
+        flex: 1;
+        min-width: 0;
+        width: auto;
+        max-width: none;
+        min-height: 44px;
+      }
+      .user-edit-button, .user-name-form button, .peer-id-container button,
+      .contact-form button, .back-button, .call-end-button, .reconnect-button {
+        min-height: 44px;
+        padding: 8px 14px;
+      }
+      input, textarea, select { font-size: 16px; }
+      .video-container {
+        flex: 0 1 auto;
+        min-height: 0;
+        max-height: 34dvh;
+        overflow-y: auto;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 8px;
+      }
+      .video-player, .local-video-player {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        max-height: 30dvh;
+      }
+      .audio-call-container { flex: none; padding: 8px 10px; margin-bottom: 8px; }
+      .chat-manager, .contacts-screen {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+      }
+      .contacts-screen { overflow-y: auto; }
+      .contacts-screen h2 { margin: 4px 0 12px; font-size: 20px; }
+      .contact-form { padding: 12px; margin-bottom: 12px; }
+      .contact-form-row { flex-direction: column; align-items: stretch; }
+      .contact-form input { min-height: 44px; width: 100%; min-width: 0; }
+      .peer-item { min-height: 56px; padding: 8px 10px; overflow-wrap: anywhere; }
+      .peer-item button { min-width: 44px; min-height: 44px; }
+      .chat-main-container {
+        flex: 1;
+        min-height: 0;
+        height: auto;
+        flex-direction: column;
+        gap: 8px;
       }
       .conversations-list {
+        flex: 0 1 auto;
         width: 100%;
-        max-height: 240px;
+        max-height: min(190px, 27dvh);
+        border-radius: 8px;
       }
+      .conversation-item { min-height: 56px; padding: 10px 12px; }
+      .conversation-peer-id { overflow-wrap: anywhere; }
+      [data-testid="start-voice-button"], [data-testid="end-voice-button"],
+      [data-testid="toggle-video-button"] {
+        width: 44px !important;
+        height: 44px !important;
+        min-width: 44px;
+        min-height: 44px;
+      }
+      .chat-messages-container { flex: 1; min-height: 0; border-radius: 8px; }
+      .chat-header { flex: none; padding: 6px 10px; }
       .chat-messages {
-        min-height: 280px;
-        max-height: 55vh;
+        flex: 1;
+        min-height: 0;
+        max-height: none;
+        padding: 10px;
       }
-      .contact-form-row { flex-direction: column; align-items: stretch; }
-      .video-container { justify-content: center; }
-      .message-bubble { max-width: 88%; }
-      .app-header { padding: 10px 12px; }
+      .message-bubble { max-width: 88%; overflow-wrap: anywhere; }
+      .message-bubble img, .message-bubble video, .audio-player { max-width: 100%; }
+      .chat-input-container {
+        flex: none;
+        gap: 6px;
+        padding: 8px;
+        padding-bottom: max(8px, env(safe-area-inset-bottom));
+      }
+      .voice-button, .attach-button, .send-button {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+      }
+      .emoji-button {
+        width: 44px;
+        height: 44px;
+        min-width: 44px;
+        min-height: 44px;
+        margin-right: 0;
+        flex: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .message-input {
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 16px;
+      }
+      .emoji-panel {
+        width: min(300px, calc(100vw - 32px));
+        max-width: calc(100vw - 32px);
+        max-height: 45dvh;
+        bottom: 54px;
+      }
+      .emoji-item { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+      .emoji-close { min-width: 44px; min-height: 44px; }
+      .toast-container {
+        top: max(10px, env(safe-area-inset-top));
+        right: max(10px, env(safe-area-inset-right));
+        left: max(10px, env(safe-area-inset-left));
+        max-width: none;
+      }
+      .error-message { margin: 8px; max-height: 100%; overflow-y: auto; }
+      .google-auth-screen {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        padding: max(16px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+      }
+      .google-auth-card { padding: 22px 18px; }
+      .google-auth-button { width: 100%; min-height: 48px; font-size: 16px; }
+    }
+    /* Paisagem em tela baixa (celular deitado): lista ao lado da conversa. */
+    @media (orientation: landscape) and (max-height: 500px) and (max-width: 1024px) {
+      .app-header, .user-info-container, .peer-id-container { margin-bottom: 5px; }
+      .user-info-container, .peer-id-container { padding: 4px 10px; }
+      .chat-main-container { flex-direction: row; gap: 8px; }
+      .conversations-list {
+        flex: none;
+        width: min(260px, 34vw);
+        max-height: none;
+      }
+      .chat-messages-container { min-width: 0; }
+      .video-container { max-height: 26dvh; }
+    }
+    /* Altura muito baixa (teclado virtual aberto): compacta o topo e a lista
+       para o campo de mensagem continuar visivel. */
+    @media (max-width: 768px) and (max-height: 500px) {
+      #root { padding-top: max(5px, env(safe-area-inset-top)); padding-bottom: max(5px, env(safe-area-inset-bottom)); }
+      .app-header, .user-info-container, .peer-id-container { margin-bottom: 5px; }
+      .user-info-container, .peer-id-container { padding: 4px 10px; }
+      .conversations-list { max-height: 16dvh; }
+      .chat-header { padding: 4px 10px; }
+      .chat-input-container { padding-top: 6px; padding-bottom: max(6px, env(safe-area-inset-bottom)); }
     }
   </style>
 </head>
 <body>
   <div id="root"></div>
+  <div id="cdn-fallback" hidden style="max-width:560px;margin:40px auto;padding:24px;font-family:Arial,sans-serif;text-align:center;background:#fff;border-radius:8px;box-shadow:0 2px 10px rgba(0,0,0,.12)">
+    <h1>Chat K10</h1>
+    <p>Não foi possível carregar o aplicativo. As bibliotecas são baixadas de um CDN (cdnjs) e a conexão pode ter falhado ou sido bloqueada pela rede.</p>
+    <p>Verifique sua conexão com a internet e <button type="button" onclick="window.location.reload()">recarregue a página</button>.</p>
+  </div>
+  <noscript><p style="text-align:center;font-family:Arial,sans-serif">O Chat K10 precisa de JavaScript ativado para funcionar.</p></noscript>
+  <script>
+    // Fallback sem CDN: se o React não montar em alguns segundos, avisa em
+    // vez de deixar uma tela branca silenciosa. Some assim que o app monta.
+    (function () {
+      var tries = 0;
+      var iv = setInterval(function () {
+        var root = document.getElementById('root');
+        var fb = document.getElementById('cdn-fallback');
+        if (!root || !fb) { clearInterval(iv); return; }
+        if (root.childElementCount > 0) { fb.hidden = true; clearInterval(iv); return; }
+        tries += 1;
+        if (tries >= 10) fb.hidden = false;
+        if (tries >= 120) clearInterval(iv);
+      }, 500);
+    })();
+  </script>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
@@ -709,7 +961,7 @@
     // perfil-por-aba dentro de cada arquivo (1ª aba = localStorage, abas
     // extras = sessionStorage próprio), migração dos dados do app original
     // (somente a instância A, a herdeira), utilitários e o hook usePersistentId.
-    console.log("Chat K10 (instância A): script carregando");
+    console.log("Chat K10 (instância B, sem login): script carregando");
 
     const { useState, useEffect, useRef, useMemo } = React;
 
@@ -743,7 +995,7 @@
     // Dentro de cada arquivo, a primeira aba usa o localStorage (perfil
     // principal, persistente) e abas adicionais do MESMO arquivo detectam-se
     // via BroadcastChannel e usam o sessionStorage (perfil próprio por aba).
-    const APP_INSTANCE = 'A';
+    const APP_INSTANCE = 'B';
     const TAB_TOKEN = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 8);
     const TAB_STARTED_AT = Date.now();
     let IS_PRIMARY_TAB = true;
@@ -785,8 +1037,26 @@
     // instância A, na aba primária, herda nome/ID/contatos/mensagens/tema —
     // o arquivo B nunca rouba esses dados.
     const migrateOriginalKeys = () => {
-      if (APP_INSTANCE !== 'A' || !IS_PRIMARY_TAB) return;
+      if (!IS_PRIMARY_TAB) return;
       try {
+        if (APP_INSTANCE === 'B') {
+          // Ate a Fase 3 os dois arquivos usavam a instancia 'A' e
+          // compartilhavam ID/contatos/mensagens. Na primeira abertura do
+          // arquivo B, copia o perfil _A para _B (sem apagar o _A): nada se
+          // perde e, a partir dai, cada arquivo tem seu namespace. Se os
+          // dois forem abertos juntos logo apos a migracao, o PeerJS acusa
+          // o ID duplicado neste arquivo e um ID novo e gerado com aviso.
+          [['p2pChatClientId_A', K.id], ['p2pChatMessages_A', K.messages],
+           ['p2pContacts_A', K.contacts], ['p2pUserName_A', K.userName],
+           ['p2pDarkMode_A', K.darkMode]].forEach(([orig, dest]) => {
+            if (localStorage.getItem(dest) === null) {
+              const value = localStorage.getItem(orig);
+              if (value !== null) localStorage.setItem(dest, value);
+            }
+          });
+          return;
+        }
+        if (APP_INSTANCE !== 'A') return;
         const pairs = [
           ['p2pChatClientId', K.id],
           ['p2pChatMessages', K.messages],
@@ -852,6 +1122,17 @@
     const MAX_PERSISTED_MESSAGES = 3000;
     const PENDING_TRANSFER_TIMEOUT_MS = 90000;
     const MAX_TOASTS = 5;
+    // Tempo máximo tocando sem resposta antes de encerrar como não
+    // atendida (~40s). Sobrescrevível apenas para testes automatizados
+    // via window.__CHATK10_INCOMING_CALL_TIMEOUT_MS (padrão inalterado).
+    const INCOMING_CALL_TIMEOUT_MS = (() => {
+      const override = Number(window.__CHATK10_INCOMING_CALL_TIMEOUT_MS);
+      return Number.isFinite(override) && override > 0 ? override : 40000;
+    })();
+    const OUTGOING_CALL_TIMEOUT_MS = (() => {
+      const override = Number(window.__CHATK10_OUTGOING_CALL_TIMEOUT_MS);
+      return Number.isFinite(override) && override > 0 ? override : 40000;
+    })();
 
     // Apenas servidores STUN públicos reais e funcionais.
     // (A lista original continha ~80 domínios inexistentes, o que atrasava
@@ -897,6 +1178,45 @@
       const p = (n) => String(n).padStart(2, '0');
       return p(d.getHours()) + ':' + p(d.getMinutes()) + ':' + p(d.getSeconds());
     };
+
+    // Nome de arquivo vindo do peer: sem separadores de caminho nem
+    // caracteres de controle (evita confusão ao salvar e nomes disfarçados).
+    const sanitizeFileName = (name) => {
+      const clean = String(name || 'arquivo').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').trim().slice(0, 120);
+      return clean || 'arquivo';
+    };
+    const DANGEROUS_FILE_RE = /\.(exe|bat|cmd|com|scr|msi|html?|js|mjs|jar|apk|sh|ps1|vbs|svg)$/i;
+    const ACTIVE_FILE_TYPES = ['text/html', 'image/svg+xml', 'application/javascript', 'text/javascript'];
+    // Tipo MIME declarado pelo peer só é aceito em formato simples; tipos
+    // "ativos" (HTML/JS/SVG) viram octet-stream para não executarem ao abrir.
+    const safeFileType = (declared, fileName, fallback) => {
+      const type = typeof declared === 'string' && /^[\w.+-]+\/[\w.+-]+$/.test(declared) ? declared : fallback;
+      if (ACTIVE_FILE_TYPES.indexOf(type) !== -1 || DANGEROUS_FILE_RE.test(fileName || '')) {
+        return 'application/octet-stream';
+      }
+      return type;
+    };
+    // Links clicáveis sem HTML injetado: só http(s) vira <a> (React escapa o
+    // resto); javascript:/data: continuam texto puro.
+    const renderTextWithLinks = (text) => {
+      const str = String(text || '');
+      const parts = str.split(/(https?:\/\/[^\s<>"']+)/g);
+      if (parts.length === 1) return str;
+      return parts.map((part, i) => {
+        if (!/^https?:\/\//.test(part)) return part;
+        const trailing = part.match(/[).,;:!?]+$/);
+        const url = trailing ? part.slice(0, -trailing[0].length) : part;
+        const suffix = trailing ? trailing[0] : '';
+        return (
+          <React.Fragment key={i}>
+            <a href={url} target="_blank" rel="noopener noreferrer">{url}</a>{suffix}
+          </React.Fragment>
+        );
+      });
+    };
+    // Aviso de armazenamento a mostrar quando o App montar (leitura inicial
+    // acontece antes de existir o sistema de toasts).
+    let storageWarning = null;
 
     const safeSetItem = (key, value) => {
       const ok = appStorage.setItem(key, value);
@@ -955,6 +1275,9 @@
       const streamRef = useRef(null);
       const targetContactRef = useRef(null);
       const unmountedRef = useRef(false);
+      const generationRef = useRef(0);
+      const stoppingRef = useRef(false);
+      const maxTimerRef = useRef(null);
 
       const pickMimeType = () => {
         if (typeof MediaRecorder === 'undefined') return null;
@@ -981,6 +1304,8 @@
       useEffect(() => {
         return () => {
           unmountedRef.current = true;
+          generationRef.current += 1;
+          if (maxTimerRef.current) clearTimeout(maxTimerRef.current);
           try {
             if (mediaRecorderRef.current && mediaRecorderRef.current.state !== 'inactive') {
               mediaRecorderRef.current.stop();
@@ -991,7 +1316,7 @@
       }, []);
 
       const startRecording = async () => {
-        if (isRecording || starting) return;
+        if (isRecording || starting || stoppingRef.current) return;
         if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
           notify('Gravação de áudio não é suportada neste navegador.', 'error');
           return;
@@ -1009,23 +1334,35 @@
           }
           streamRef.current = stream;
           targetContactRef.current = selectedContact || null;
-          audioChunksRef.current = [];
+          const generation = ++generationRef.current;
+          const localChunks = [];
+          audioChunksRef.current = localChunks;
 
           const mimeType = pickMimeType();
           const recorder = mimeType ? new MediaRecorder(stream, { mimeType }) : new MediaRecorder(stream);
           mediaRecorderRef.current = recorder;
 
           recorder.ondataavailable = (event) => {
-            if (event.data && event.data.size > 0) audioChunksRef.current.push(event.data);
+            if (generation === generationRef.current && event.data && event.data.size > 0) {
+              localChunks.push(event.data);
+            }
           };
 
           recorder.onstop = () => {
-            const type = ((recorder.mimeType || mimeType || 'audio/webm').split(';')[0]) || 'audio/webm';
-            const blob = new Blob(audioChunksRef.current, { type });
-            audioChunksRef.current = [];
+            stoppingRef.current = false;
+            if (maxTimerRef.current) { clearTimeout(maxTimerRef.current); maxTimerRef.current = null; }
+            setIsRecording(false);
             releaseStream();
+            // Desmontado ou substituido por outra gravacao: nao envia.
+            if (unmountedRef.current || generation !== generationRef.current) return;
+            const type = ((recorder.mimeType || mimeType || 'audio/webm').split(';')[0]) || 'audio/webm';
+            const blob = new Blob(localChunks, { type });
             if (blob.size === 0) {
               notify('Nenhum áudio capturado.', 'error');
+              return;
+            }
+            if (blob.size > MAX_FILE_SIZE) {
+              notify('Áudio grande demais para enviar (máx. 200 MB).', 'error');
               return;
             }
             onRecordingComplete(blob, targetContactRef.current);
@@ -1033,12 +1370,21 @@
 
           recorder.onerror = (event) => {
             console.error('VoiceRecorder: erro no MediaRecorder', event);
+            generationRef.current += 1; // invalida o onstop desta gravacao
+            stoppingRef.current = false;
+            if (maxTimerRef.current) { clearTimeout(maxTimerRef.current); maxTimerRef.current = null; }
+            setIsRecording(false);
             releaseStream();
             notify('Erro na gravação de áudio.', 'error');
           };
 
           recorder.start(200);
           setIsRecording(true);
+          // Teto de duracao: evita blob gigante que o receptor rejeitaria.
+          maxTimerRef.current = setTimeout(() => {
+            notify('Gravação encerrada no limite de 5 minutos.', 'info');
+            stopRecording();
+          }, 5 * 60 * 1000);
         } catch (err) {
           releaseStream();
           notify('Erro ao acessar o microfone: ' + (err && err.message ? err.message : String(err)), 'error');
@@ -1049,8 +1395,13 @@
 
       const stopRecording = () => {
         const recorder = mediaRecorderRef.current;
+        if (stoppingRef.current) return;
         if (recorder && recorder.state !== 'inactive') {
-          try { recorder.stop(); } catch (err) { console.error('VoiceRecorder: erro ao parar gravação', err); }
+          stoppingRef.current = true;
+          try { recorder.stop(); } catch (err) {
+            stoppingRef.current = false;
+            console.error('VoiceRecorder: erro ao parar gravação', err);
+          }
         }
         setIsRecording(false);
       };
@@ -1141,7 +1492,7 @@
       };
 
       return (
-        <div>
+        <div className="contacts-screen">
           <button className="back-button" onClick={onBack}>← Voltar</button>
           <h2>Lista de Contatos</h2>
 
@@ -1189,6 +1540,15 @@
                   key={contact.peerId}
                   className="peer-item"
                   onClick={() => onSelectContact(contact.peerId)}
+                  tabIndex={0}
+                  role="button"
+                  aria-label={'Conversar com ' + contact.name}
+                  onKeyDown={(e) => {
+                    if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('button')) {
+                      e.preventDefault();
+                      onSelectContact(contact.peerId);
+                    }
+                  }}
                   data-testid="contact-item"
                 >
                   <span style={{ flex: 1 }}>
@@ -1297,7 +1657,6 @@
       setNewMessage,
       showEmojiPanel,
       setShowEmojiPanel,
-      populateEmojiPanel,
       getContactName,
       selectedContact,
       setSelectedContact,
@@ -1329,8 +1688,21 @@
             list.push({ peer: pid, open: false, pending: true });
           }
         });
+        // Historico: conversas com mensagens salvas continuam acessiveis
+        // apos recarregar, mesmo com o contato offline (antes so apareciam
+        // ao reconectar via Contatos).
+        const historyLatest = {};
+        (messages || []).forEach((msg) => {
+          const peer = msg.sender === 'you' ? msg.recipient : msg.sender;
+          if (!peer || peer === 'you' || seen[peer]) return;
+          const ts = typeof msg.timestamp === 'number' ? msg.timestamp : 0;
+          if (!(peer in historyLatest) || ts > historyLatest[peer]) historyLatest[peer] = ts;
+        });
+        Object.keys(historyLatest)
+          .sort((a, b) => historyLatest[b] - historyLatest[a])
+          .forEach((peer) => list.push({ peer, open: false, history: true }));
         return list;
-      }, [connections, pendingPeers]);
+      }, [connections, pendingPeers, messages]);
 
       const targetConnected =
         !!selectedContact && connections.some((c) => c.peer === selectedContact && c.open);
@@ -1393,11 +1765,27 @@
         }
       };
 
+      const revokeMessageUrls = (msgs) => {
+        msgs.forEach((msg) => {
+          [msg.fileData, msg.audioData].forEach((url) => {
+            if (typeof url === 'string' && url.indexOf('blob:') === 0) {
+              try { URL.revokeObjectURL(url); } catch (err) { /* ja revogada */ }
+            }
+          });
+        });
+      };
+
       const deleteMessage = (messageId) => {
+        revokeMessageUrls(messages.filter((msg) => msg.id === messageId));
         setMessages((prev) => prev.filter((msg) => msg.id !== messageId));
       };
 
       const deleteMessagesByContact = (contactPeerId) => {
+        revokeMessageUrls(messages.filter(
+          (msg) =>
+            (msg.sender === contactPeerId && msg.recipient === 'you') ||
+            (msg.sender === 'you' && msg.recipient === contactPeerId)
+        ));
         setMessages((prev) =>
           prev.filter(
             (msg) =>
@@ -1462,8 +1850,15 @@
             setShowEmojiPanel(false);
           }
         };
+        const onKeyDown = (event) => {
+          if (event.key === 'Escape') setShowEmojiPanel(false);
+        };
         document.addEventListener('mousedown', onPointerDown);
-        return () => document.removeEventListener('mousedown', onPointerDown);
+        document.addEventListener('keydown', onKeyDown);
+        return () => {
+          document.removeEventListener('mousedown', onPointerDown);
+          document.removeEventListener('keydown', onKeyDown);
+        };
       }, [showEmojiPanel, setShowEmojiPanel]);
 
       const renderEmojiPanel = () => (
@@ -1485,7 +1880,15 @@
                 key={index}
                 className="emoji-item"
                 role="button"
+                tabIndex={0}
+                aria-label={'Inserir emoji ' + emoji}
                 onClick={() => insertEmoji(emoji)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    insertEmoji(emoji);
+                  }
+                }}
               >
                 {emoji}
               </span>
@@ -1514,7 +1917,7 @@
       };
 
       return (
-        <div>
+        <div className="chat-manager">
           <div className="chat-main-container">
             <div className="conversations-list" data-testid="conversations-list">
               <h4 style={{ padding: '10px', margin: '0', borderBottom: '1px solid #eee' }}>Conversas</h4>
@@ -1536,6 +1939,15 @@
                       key={item.peer}
                       className={'conversation-item' + (isSelected ? ' selected' : '')}
                       onClick={() => setSelectedContact(item.peer)}
+                      tabIndex={0}
+                      role="button"
+                      aria-label={'Abrir conversa com ' + getContactName(item.peer)}
+                      onKeyDown={(e) => {
+                        if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('button')) {
+                          e.preventDefault();
+                          setSelectedContact(item.peer);
+                        }
+                      }}
                       data-testid="conversation-item"
                       data-peer={item.peer}
                     >
@@ -1544,7 +1956,7 @@
                           <div className="conversation-name">{getContactName(item.peer)}</div>
                           <div className="conversation-peer-id">{item.peer}</div>
                           <div className={'conversation-status' + (item.open ? '' : ' connecting')}>
-                            {item.open ? '● online' : 'conectando...'}
+                            {item.open ? '● online' : item.pending ? 'conectando...' : '● offline'}
                           </div>
                         </div>
                         <div
@@ -1555,7 +1967,15 @@
                           }}
                           title="Apagar todas as mensagens deste contato"
                           role="button"
+                          tabIndex={0}
                           aria-label="Apagar todas as mensagens deste contato"
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter' || e.key === ' ') {
+                              e.preventDefault();
+                              e.stopPropagation();
+                              deleteMessagesByContact(item.peer);
+                            }
+                          }}
                         >
                           <i className="fas fa-trash"></i>
                         </div>
@@ -1651,7 +2071,7 @@
                         {msg.sender === 'you' ? (userName || 'Você') : getContactName(msg.sender)}
                       </div>
                       {msg.type === 'text' ? (
-                        <div>{msg.text}</div>
+                        <div>{renderTextWithLinks(msg.text)}</div>
                       ) : msg.type === 'file' ? (
                         <div>
                           <i className="fas fa-file"></i>{' '}
@@ -1669,6 +2089,9 @@
                               {msg.expired ? <span className="file-note"> — arquivo disponível apenas na sessão em que foi enviado</span> : null}
                             </span>
                           )}
+                          {msg.fileName && DANGEROUS_FILE_RE.test(msg.fileName) ? (
+                            <span className="file-note"> ⚠️ extensão potencialmente perigosa — só abra se confiar no remetente</span>
+                          ) : null}
                           {renderProgress(msg)}
                         </div>
                       ) : msg.type === 'audio' ? (
@@ -1690,7 +2113,14 @@
                         onClick={() => deleteMessage(msg.id)}
                         title="Remover mensagem"
                         role="button"
+                        tabIndex={0}
                         aria-label="Remover mensagem"
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            deleteMessage(msg.id);
+                          }
+                        }}
                       >
                         <i className="fas fa-trash"></i>
                       </div>
@@ -1817,15 +2247,64 @@
           if (saved === undefined) { storageOkRef.current = false; return []; }
           const parsed = saved ? JSON.parse(saved) : [];
           if (!Array.isArray(parsed)) return [];
-          return parsed
-            .filter((m) => m && typeof m === 'object' && !Array.isArray(m))
-            .map((msg, index) => ({
-              ...msg,
-              id: typeof msg.id === 'string' && msg.id ? msg.id : 'm' + (msg.timestamp || 0) + '-old' + index,
-              timestamp: typeof msg.timestamp === 'number' ? msg.timestamp : Date.now() + index
-            }));
+          // Schema estrito na leitura: registro antigo/corrompido/adulterado
+          // nao pode derrubar o render nem virar href perigoso (so blob:).
+          const seenIds = new Set();
+          const clean = [];
+          parsed.forEach((msg, index) => {
+            if (!msg || typeof msg !== 'object' || Array.isArray(msg)) return;
+            if (msg.type !== 'text' && msg.type !== 'file' && msg.type !== 'audio') return;
+            if (typeof msg.sender !== 'string' || !msg.sender || msg.sender.length > 64) return;
+            if (typeof msg.recipient !== 'string' || !msg.recipient || msg.recipient.length > 64) return;
+            let id = typeof msg.id === 'string' && msg.id ? msg.id.slice(0, 160) : 'm-old-' + index;
+            if (seenIds.has(id)) return;
+            seenIds.add(id);
+            const ts = typeof msg.timestamp === 'number' && Number.isFinite(msg.timestamp) &&
+              msg.timestamp > 0 && msg.timestamp < Date.now() + 86400000
+              ? msg.timestamp : Date.now() + index;
+            const entry = {
+              id,
+              type: msg.type,
+              sender: msg.sender,
+              recipient: msg.recipient,
+              senderName: typeof msg.senderName === 'string' ? msg.senderName.slice(0, 60) : '',
+              timestamp: ts,
+              time: typeof msg.time === 'string' && /^\d{1,2}:\d{2}(:\d{2})?$/.test(msg.time)
+                ? msg.time : formatTime(new Date(ts)),
+              direct: true
+            };
+            if (msg.type === 'text') {
+              if (typeof msg.text !== 'string' || !msg.text) return;
+              entry.text = msg.text.slice(0, MAX_MESSAGE_LEN);
+            } else if (msg.type === 'file') {
+              entry.fileName = sanitizeFileName(msg.fileName);
+              if (typeof msg.fileId === 'string') entry.fileId = msg.fileId.slice(0, 160);
+              if (typeof msg.fileData === 'string' && msg.fileData.indexOf('blob:') === 0) {
+                entry.fileData = msg.fileData;
+              } else {
+                entry.expired = true;
+              }
+            } else {
+              if (typeof msg.audioId === 'string') entry.audioId = msg.audioId.slice(0, 160);
+              if (typeof msg.audioData === 'string' && msg.audioData.indexOf('blob:') === 0) {
+                entry.audioData = msg.audioData;
+              } else {
+                entry.expired = true;
+              }
+            }
+            if (msg.failed === true) entry.failed = true;
+            clean.push(entry);
+          });
+          return clean;
         } catch (err) {
           console.error('Erro ao ler mensagens salvas:', err);
+          try {
+            const raw = appStorage.getItem(MESSAGES_STORAGE_KEY);
+            if (typeof raw === 'string' && raw) {
+              appStorage.setItem(MESSAGES_STORAGE_KEY + '_backup_corrompido', raw.slice(0, 200000));
+            }
+          } catch (e) { /* backup best-effort */ }
+          storageWarning = 'O histórico salvo estava corrompido e foi isolado (backup guardado). As conversas começam vazias nesta sessão.';
           appStorage.removeItem(MESSAGES_STORAGE_KEY);
           return [];
         }
@@ -1838,17 +2317,27 @@
           if (saved === undefined) { storageOkRef.current = false; return []; }
           const parsed = saved ? JSON.parse(saved) : [];
           if (!Array.isArray(parsed)) return [];
-          return parsed.filter(
-            (c) => c && typeof c === 'object' && typeof c.peerId === 'string' && typeof c.name === 'string'
-          );
-        } catch (err) { return []; }
+          const seenContacts = new Set();
+          return parsed.filter((c) => {
+            if (!c || typeof c !== 'object' || typeof c.name !== 'string' || !c.name.trim()) return false;
+            if (!isValidPeerIdFormat(c.peerId) || seenContacts.has(c.peerId)) return false;
+            seenContacts.add(c.peerId);
+            c.name = c.name.slice(0, MAX_NAME_LEN);
+            return true;
+          });
+        } catch (err) {
+          storageWarning = storageWarning || 'A lista de contatos salva estava corrompida e foi isolada.';
+          return [];
+        }
       });
       const [activeCalls, setActiveCalls] = useState([]);
+      const [incomingCall, setIncomingCall] = useState(null);
       const [remoteStreams, setRemoteStreams] = useState([]);
       const [isLocalVideoVisible, setIsLocalVideoVisible] = useState(false);
       const [showEmojiPanel, setShowEmojiPanel] = useState(false);
       const [selectedContact, setSelectedContact] = useState(null);
       const [isPeerInitialized, setIsPeerInitialized] = useState(false);
+      const [peerEpoch, setPeerEpoch] = useState(0);
       const [pendingPeers, setPendingPeers] = useState([]);
       const [darkMode, setDarkMode] = useState(() => {
         const value = appStorage.getItem(K.darkMode);
@@ -1861,6 +2350,8 @@
       const connectionsRef = useRef([]);
       const contactsRef = useRef([]);
       const activeCallsRef = useRef([]);
+      const incomingCallRef = useRef(null);
+      const incomingCallTimeoutRef = useRef(null);
       const userNameRef = useRef(userName);
       const peerIdRef = useRef('');
       const fileInputRef = useRef(null);
@@ -1875,6 +2366,14 @@
       const toastSeqRef = useRef(0);
       const pendingTimersRef = useRef({});
       const connHealthRef = useRef(new Map()); // heartbeat por conexão
+      const reconnectAttemptsRef = useRef(0);
+      const reconnectTimerRef = useRef(null);
+      const peerEpochRef = useRef(0);
+      const outgoingCallGuardRef = useRef(new Set());
+      const ringingTimersRef = useRef(new Map());
+      const incomingRateRef = useRef(new Map());
+      const serverPeersRef = useRef(new Set());
+      const quotaWarnedRef = useRef(false);
 
       // Conexões pendentes: feedback na lista de conversas + timeout com aviso.
       const markPending = (pid) => {
@@ -1914,6 +2413,11 @@
       useEffect(() => {
         if (!storageOkRef.current) {
           console.warn('App: leitura do armazenamento falhou — persistência desativada nesta sessão.');
+          notify('Não foi possível ler os dados salvos neste navegador. Para não sobrescrever nada, esta sessão não salvará alterações.', 'error');
+        }
+        if (storageWarning) {
+          notify(storageWarning, 'error');
+          storageWarning = null;
         }
       }, []);
 
@@ -1996,9 +2500,10 @@
       const finalizeTransfer = (transferId) => {
         const pending = pendingFiles.current[transferId];
         if (!pending) return;
-        // Só finaliza quando os intervalos recebidos cobrem exatamente o arquivo.
+        // Só finaliza quando os intervalos recebidos cobrem exatamente o
+        // arquivo (chunk repetido/sobreposto nao conta duas vezes).
         let cursor = 0;
-        const ranges = pending.ranges.slice().sort((a, b) => a.start - b.start);
+        const ranges = (pending.ranges || []).slice().sort((a, b) => a.start - b.start);
         for (const range of ranges) {
           if (range.start !== cursor) return;
           cursor = range.end;
@@ -2017,14 +2522,21 @@
         );
       };
 
+      const dropPendingTransfer = (transferId) => {
+        const pending = pendingFiles.current[transferId];
+        if (!pending) return false;
+        delete pendingFiles.current[transferId];
+        pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
+        return true;
+      };
+
       const sweepPendingTransfers = () => {
         const now = Date.now();
         Object.keys(pendingFiles.current).forEach((transferId) => {
           const pending = pendingFiles.current[transferId];
           if (now - pending.lastActivity > PENDING_TRANSFER_TIMEOUT_MS) {
             console.warn('App: transferência órfã descartada:', transferId);
-            delete pendingFiles.current[transferId];
-            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
+            dropPendingTransfer(transferId);
             markTransferFailed(transferId, 'Transferência interrompida (tempo esgotado).');
           }
         });
@@ -2049,7 +2561,12 @@
               health = { lastPong: now };
               connHealthRef.current.set(conn, health);
             }
-            if (now - health.lastPong > 30000) {
+            if (typeof document !== 'undefined' && document.hidden) {
+              // Aba oculta: timers sao estrangulados; nao encerra canal bom.
+              health.lastPong = now;
+              return;
+            }
+            if (now - health.lastPong > 45000) {
               console.warn('App: conexão sem resposta (heartbeat) — encerrando', conn.peer);
               try { conn.close(); } catch (err) { /* já fechada */ }
               removeConnection(conn);
@@ -2063,10 +2580,39 @@
       }, []);
 
       const handleIncomingData = (data, fromPeer) => {
-        if (!data || typeof data !== 'object') return;
-        const ts = typeof data.timestamp === 'number' ? data.timestamp : Date.now();
-        const messageTime = typeof data.time === 'string' ? data.time : formatTime(new Date(ts));
-        const id = typeof data.id === 'string' && data.id ? data.id : makeMsgId();
+        if (!data || typeof data !== 'object' || Array.isArray(data)) return;
+        if (data.type === 'server-info') {
+          if (!serverPeersRef.current.has(fromPeer)) {
+            serverPeersRef.current.add(fromPeer);
+            notify('Conectado ao servidor K10 (' + fromPeer + '): mensagens desta conversa são redistribuídas para o grupo.', 'info');
+          }
+          return;
+        }
+        // Rate-limit por peer (texto e inicio de transferencia): flood nao
+        // pode travar a aba nem expulsar o historico legitimo.
+        if (data.type === 'message' || data.type === 'file-start' || data.type === 'audio-start') {
+          const nowMs = Date.now();
+          let bucket = incomingRateRef.current.get(fromPeer);
+          if (!bucket || nowMs - bucket.windowStart > 10000) {
+            bucket = { windowStart: nowMs, count: 0, warned: false };
+            incomingRateRef.current.set(fromPeer, bucket);
+          }
+          bucket.count += 1;
+          if (bucket.count > 120) {
+            if (!bucket.warned) {
+              bucket.warned = true;
+              notify('Muitas mensagens de ' + getContactName(fromPeer) + ' em pouco tempo; o excedente foi ignorado.', 'error');
+            }
+            return;
+          }
+        }
+        const nowTs = Date.now();
+        const ts = typeof data.timestamp === 'number' && Number.isFinite(data.timestamp) &&
+          data.timestamp > 946684800000 && data.timestamp < nowTs + 86400000
+          ? data.timestamp : nowTs;
+        const messageTime = typeof data.time === 'string' && /^\d{1,2}:\d{2}(:\d{2})?$/.test(data.time)
+          ? data.time : formatTime(new Date(ts));
+        const id = typeof data.id === 'string' && data.id && data.id.length <= 160 ? data.id : makeMsgId();
         const base = {
           id,
           sender: fromPeer,
@@ -2102,29 +2648,30 @@
             notify('Limite de transferências simultâneas ou de memória atingido. Tente novamente depois.', 'error');
             return;
           }
+          const cleanName = isFile ? sanitizeFileName(data.fileName) : 'Mensagem de voz';
+          if (isFile && DANGEROUS_FILE_RE.test(cleanName)) {
+            notify('Arquivo recebido com extensão potencialmente perigosa: ' + cleanName, 'error');
+          }
           pendingTransferBytesRef.current += size;
           pendingFiles.current[transferId] = {
-            fileName: isFile
-              ? String(data.fileName || 'arquivo').slice(0, 120)
-              : 'Mensagem de voz',
+            fileName: cleanName,
             fileType: isFile
-              ? (typeof data.fileType === 'string' && data.fileType ? data.fileType : 'application/octet-stream')
-              : (typeof data.fileType === 'string' && data.fileType ? data.fileType : 'audio/webm'),
+              ? safeFileType(data.fileType, cleanName, 'application/octet-stream')
+              : (typeof data.fileType === 'string' && /^audio\/[\w.+-]+$/.test(data.fileType) ? data.fileType : 'audio/webm'),
             chunks: size > 0 ? new Uint8Array(size) : null,
             receivedBytes: 0,
             ranges: [],
             ownerPeer: fromPeer,
-            isFile,
             totalSize: size,
             lastActivity: Date.now(),
+            lastProgress: 0,
             messageId: id,
             isFile
           };
           messageToAdd = isFile
-            ? { ...base, fileId: transferId, fileName: pendingFiles.current[transferId].fileName, type: 'file', receiving: true, progress: 0 }
+            ? { ...base, fileId: transferId, fileName: cleanName, type: 'file', receiving: true, progress: 0 }
             : { ...base, audioId: transferId, type: 'audio', receiving: true, progress: 0 };
           if (size === 0) {
-            // Arquivo vazio: conclui assim que a mensagem existir no estado.
             setTimeout(() => finalizeTransfer(transferId), 0);
           }
         } else if (data.type === 'file-chunk' || data.type === 'audio-chunk') {
@@ -2132,7 +2679,7 @@
           const idKey = isFile ? 'fileId' : 'audioId';
           const transferId = String(data[idKey] || '');
           const pending = pendingFiles.current[transferId];
-          if (!pending || pending.ownerPeer !== fromPeer || pending.isFile !== isFile) return; // transferência vinculada ao remetente e tipo originais
+          if (!pending || pending.ownerPeer !== fromPeer || pending.isFile !== isFile) return;
           const chunk = coerceChunk(data.chunk);
           const offset = Number(data.offset);
           if (
@@ -2141,8 +2688,7 @@
             offset + chunk.length > pending.totalSize ||
             pending.ranges.some((r) => offset < r.end && offset + chunk.length > r.start)
           ) {
-            delete pendingFiles.current[transferId];
-            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pending.totalSize);
+            dropPendingTransfer(transferId);
             markTransferFailed(transferId, 'Dados recebidos corrompidos na transferência.');
             return;
           }
@@ -2153,14 +2699,16 @@
           const progress = pending.totalSize > 0
             ? Math.min(100, Math.floor((pending.receivedBytes / pending.totalSize) * 100))
             : 100;
-          setMessages((prev) => prev.map((m) => (m.id === pending.messageId ? { ...m, progress } : m)));
+          if (progress !== pending.lastProgress) {
+            pending.lastProgress = progress;
+            setMessages((prev) => prev.map((m) => (m.id === pending.messageId ? { ...m, progress } : m)));
+          }
           if (pending.receivedBytes === pending.totalSize) finalizeTransfer(transferId);
           return;
         } else if (data.type === 'transfer-cancel') {
           const transferId = String(data.id || '');
           if (pendingFiles.current[transferId] && pendingFiles.current[transferId].ownerPeer === fromPeer) {
-            pendingTransferBytesRef.current = Math.max(0, pendingTransferBytesRef.current - pendingFiles.current[transferId].totalSize);
-            delete pendingFiles.current[transferId];
+            dropPendingTransfer(transferId);
             markTransferFailed(transferId, 'O remetente cancelou a transferência.');
           }
           return;
@@ -2253,9 +2801,10 @@
           }
 
           try {
-            const buffer = await blob.arrayBuffer();
             let offset = 0;
             let sinceYield = 0;
+            let lastProgress = 0;
+            let backpressureSince = 0;
             while (offset < total) {
               if (!conn || !conn.open) {
                 failTransfer('Conexão perdida com ' + getContactName(conn.peer) + ' durante o envio.');
@@ -2263,15 +2812,26 @@
               }
               const dc = conn.dataChannel;
               if (dc && dc.bufferedAmount > 8 * CHUNK_SIZE) {
+                if (!backpressureSince) backpressureSince = Date.now();
+                if (Date.now() - backpressureSince > 30000) {
+                  failTransfer('Envio travado (canal sem escoar por 30s). Tente novamente.');
+                  return;
+                }
                 await new Promise((res) => setTimeout(res, 30)); // contrapressão
                 continue;
               }
+              backpressureSince = 0;
               const end = Math.min(offset + CHUNK_SIZE, total);
-              conn.send({ type: typePrefix + '-chunk', [idKey]: transferId, chunk: buffer.slice(offset, end), offset, direct: true });
+              // Le em fatias: nao copia o arquivo inteiro para a memoria.
+              const chunkBuffer = await blob.slice(offset, end).arrayBuffer();
+              conn.send({ type: typePrefix + '-chunk', [idKey]: transferId, chunk: chunkBuffer, offset, direct: true });
               offset = end;
               sinceYield++;
               const progress = total > 0 ? Math.min(100, Math.floor((offset / total) * 100)) : 100;
-              setMessages((prev) => prev.map((m) => (m.id === messageId ? { ...m, progress } : m)));
+              if (progress !== lastProgress) {
+                lastProgress = progress;
+                setMessages((prev) => prev.map((m) => (m.id === messageId ? { ...m, progress } : m)));
+              }
               // Cede o event loop periodicamente (não em cada chunk: setTimeout
               // é limitado a ~1 s em abas em segundo plano).
               if (sinceYield >= 32) {
@@ -2289,14 +2849,24 @@
       };
 
       // ---- Chamadas ----
+      const clearRingingTimer = (callPeerId, callType) => {
+        const key = callPeerId + '_' + callType;
+        if (ringingTimersRef.current.has(key)) {
+          clearTimeout(ringingTimersRef.current.get(key));
+          ringingTimersRef.current.delete(key);
+        }
+      };
+
       const attachCallHandlers = (call, callType, callPeerId) => {
         call.on('stream', (remoteStream) => {
+          clearRingingTimer(callPeerId, callType);
           setRemoteStreams((prev) => [
             ...prev.filter((s) => !(s.peerId === callPeerId && s.type === callType)),
             { peerId: callPeerId, stream: remoteStream, type: callType, callRef: call }
           ]);
         });
         call.on('close', () => {
+          clearRingingTimer(callPeerId, callType);
           // Remove apenas a entrada DESSA chamada (não derruba outras).
           const entry = activeCallsRef.current.find((c) => c.call === call);
           if (entry && entry.localStream) {
@@ -2314,6 +2884,7 @@
       };
 
       const endCall = (peerIdToEnd, callType) => {
+        clearRingingTimer(peerIdToEnd, callType);
         activeCallsRef.current
           .filter((c) => c.peerId === peerIdToEnd && c.type === callType)
           .forEach((entry) => {
@@ -2326,6 +2897,140 @@
         setActiveCalls((prev) => prev.filter((c) => !(c.peerId === peerIdToEnd && c.type === callType)));
         setRemoteStreams((prev) => prev.filter((s) => !(s.peerId === peerIdToEnd && s.type === callType)));
         refreshLocalVideo();
+      };
+
+      // ---- Chamada recebida: permissão antes de qualquer mídia ----
+      // A chamada NÃO é atendida automaticamente: mostramos um aviso com
+      // Aceitar/Recusar e só após o aceite pedimos getUserMedia e chamamos
+      // call.answer(stream). Limitacao do PeerJS: não existe um "rejeitar"
+      // formal no protocolo — recusar/timeout e fechar a MediaConnection
+      // (call.close()) sem nunca ter ativado microfone/câmera.
+      const clearIncomingCall = (entry) => {
+        if (incomingCallTimeoutRef.current) {
+          clearTimeout(incomingCallTimeoutRef.current);
+          incomingCallTimeoutRef.current = null;
+        }
+        if (!entry || incomingCallRef.current === entry) {
+          incomingCallRef.current = null;
+          setIncomingCall(null);
+        }
+      };
+
+      const finishIncomingCall = (entry, message, kind, closeCall) => {
+        if (!entry || entry.status === 'ended' || entry.status === 'accepted') return;
+        entry.status = 'ended';
+        clearIncomingCall(entry);
+        if (closeCall) {
+          try { entry.call.close(); } catch (err) { /* chamada já encerrada */ }
+        }
+        if (message) notify(message, kind || 'info');
+      };
+
+      const handleIncomingCall = (call) => {
+        const callType = call && call.metadata && call.metadata.type === 'voice' ? 'voice' : 'video';
+        const callerId = call && call.peer;
+        console.log('PeerJS: chamada recebida', callType, 'de', callerId);
+        if (!call || !callerId) {
+          try { call && call.close(); } catch (err) { /* noop */ }
+          return;
+        }
+        const pending = incomingCallRef.current;
+        if (pending) {
+          // Ja ha um aviso pendente: não empilha. Duplicada do mesmo peer e
+          // encerrada em silêncio; outro peer recebe "ocupado" (fechamento).
+          try { call.close(); } catch (err) { /* noop */ }
+          if (pending.peerId !== callerId) {
+            notify('Chamada recebida de ' + getContactName(callerId) + ' enquanto outra chamada aguardava resposta; ela foi encerrada.', 'info');
+          }
+          return;
+        }
+        if (activeCallsRef.current.some((c) => c.peerId === callerId && c.type === callType)) {
+          try { call.close(); } catch (err) { /* noop */ }
+          return;
+        }
+        const entry = { call, peerId: callerId, type: callType, status: 'ringing' };
+        incomingCallRef.current = entry;
+        setIncomingCall({ peerId: callerId, type: callType, name: getContactName(callerId), accepting: false });
+        // Quem chama desistiu (ou deu erro) antes do aceite: o aviso some e
+        // nada fica pendurado. Após o aceite estes handlers viram no-op
+        // (status 'accepted') e quem cuida é o attachCallHandlers.
+        call.on('close', () => {
+          if (entry.status === 'ringing' || entry.status === 'accepting') {
+            finishIncomingCall(entry, getContactName(callerId) + ' encerrou a chamada antes do aceite.', 'info', false);
+          }
+        });
+        call.on('error', (err) => {
+          console.error('App: erro em chamada recebida de', callerId, err);
+          if (entry.status === 'ringing' || entry.status === 'accepting') {
+            finishIncomingCall(entry, 'A chamada recebida de ' + getContactName(callerId) + ' falhou e foi encerrada.', 'error', true);
+          }
+        });
+        incomingCallTimeoutRef.current = setTimeout(() => {
+          if (incomingCallRef.current === entry && entry.status === 'ringing') {
+            finishIncomingCall(entry, 'Chamada não atendida de ' + getContactName(callerId) + '.', 'info', true);
+          }
+        }, INCOMING_CALL_TIMEOUT_MS);
+      };
+
+      const rejectIncomingCall = () => {
+        const entry = incomingCallRef.current;
+        if (!entry || entry.status !== 'ringing') return;
+        finishIncomingCall(entry, 'Chamada de ' + getContactName(entry.peerId) + ' recusada.', 'info', true);
+      };
+
+      const acceptIncomingCall = async () => {
+        const entry = incomingCallRef.current;
+        if (!entry || entry.status !== 'ringing') return;
+        entry.status = 'accepting';
+        if (incomingCallTimeoutRef.current) {
+          clearTimeout(incomingCallTimeoutRef.current);
+          incomingCallTimeoutRef.current = null;
+        }
+        setIncomingCall((prev) => (prev ? { ...prev, accepting: true } : prev));
+        let stream = null;
+        try {
+          if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            throw new Error('getUserMedia indisponível neste navegador');
+          }
+          // Mídia só agora, após o aceite explícito, adequada ao tipo.
+          stream = await navigator.mediaDevices.getUserMedia(
+            entry.type === 'voice' ? { audio: true, video: false } : { video: true, audio: true }
+          );
+          if (entry.status === 'ended' || incomingCallRef.current !== entry) {
+            // Quem chamava desistiu enquanto a permissão era pedida.
+            stream.getTracks().forEach((t) => { try { t.stop(); } catch (err) { /* noop */ } });
+            return;
+          }
+          entry.status = 'accepted';
+          localStreamsRef.current.set(entry.peerId + '_' + entry.type, stream);
+          if (entry.type === 'video') refreshLocalVideo();
+          clearIncomingCall(entry);
+          setActiveCalls((prev) => [
+            ...prev.filter((c) => c.call !== entry.call),
+            { peerId: entry.peerId, call: entry.call, localStream: stream, type: entry.type, direction: 'incoming' }
+          ]);
+          attachCallHandlers(entry.call, entry.type, entry.peerId);
+          entry.call.answer(stream);
+        } catch (err) {
+          console.error('App: erro ao aceitar chamada recebida', err);
+          if (stream) {
+            stream.getTracks().forEach((t) => { try { t.stop(); } catch (e) { /* noop */ } });
+          }
+          localStreamsRef.current.delete(entry.peerId + '_' + entry.type);
+          setActiveCalls((prev) => prev.filter((c) => c.call !== entry.call));
+          refreshLocalVideo();
+          const wasEnded = entry.status === 'ended';
+          entry.status = 'ended';
+          clearIncomingCall(entry);
+          try { entry.call.close(); } catch (e) { /* noop */ }
+          if (!wasEnded) {
+            notify(
+              'Não foi possível acessar ' + (entry.type === 'voice' ? 'o microfone' : 'a câmera/microfone') +
+                '. A chamada foi encerrada; verifique a permissão do navegador.',
+              'error'
+            );
+          }
+        }
       };
 
       const removeConnection = (conn) => {
@@ -2409,21 +3114,38 @@
           setIsPeerInitialized(true);
           setServerStatus('online');
           idRetriesRef.current = 0;
+          reconnectAttemptsRef.current = 0;
         });
 
         peer.on('disconnected', () => {
           if (disposed) return;
           console.warn('PeerJS: desconectado do servidor, tentando reconectar...');
+          setIsPeerInitialized(false);
           setServerStatus('offline');
-          setTimeout(() => {
+          const scheduleReconnect = () => {
             if (disposed || peer.destroyed) return;
-            try { peer.reconnect(); } catch (err) { console.error('PeerJS: falha ao reconectar', err); }
-          }, 1500);
+            if (reconnectAttemptsRef.current >= 8) {
+              notify('Não foi possível reconectar ao servidor de sinalização. Verifique sua conexão e recarregue a página.', 'error');
+              return;
+            }
+            reconnectAttemptsRef.current += 1;
+            const delay = Math.min(30000, 1500 * Math.pow(2, reconnectAttemptsRef.current - 1));
+            clearTimeout(reconnectTimerRef.current);
+            reconnectTimerRef.current = setTimeout(() => {
+              if (disposed || peer.destroyed) return;
+              try { peer.reconnect(); } catch (err) {
+                console.error('PeerJS: falha ao reconectar', err);
+                scheduleReconnect();
+              }
+            }, delay);
+          };
+          scheduleReconnect();
         });
 
         peer.on('close', () => {
           if (disposed) return;
           console.warn('PeerJS: conexão com o servidor encerrada.');
+          setIsPeerInitialized(false);
           setServerStatus('offline');
           notify('Conexão com o servidor de sinalização encerrada. Recarregue a página para reconectar.', 'error');
         });
@@ -2454,24 +3176,31 @@
               notify('Usuário offline.', 'error');
             }
           } else {
-            setServerStatus((prev) => (prev === 'connecting' ? 'offline' : prev));
+            if (err && ['network', 'server-error', 'socket-error', 'socket-closed', 'invalid-id', 'browser-incompatible'].indexOf(err.type) !== -1) {
+              setIsPeerInitialized(false);
+              setServerStatus('offline');
+            } else {
+              setServerStatus((prev) => (prev === 'connecting' ? 'offline' : prev));
+            }
             notify('Erro de conexão PeerJS: ' + (err && err.type ? err.type : 'desconhecido'), 'error');
           }
         });
 
         peer.on('connection', (conn) => {
           console.log('PeerJS: conexão de dados recebida de', conn.peer);
+          const pendingOut = pendingConnectionsRef.current.get(conn.peer);
+          if (pendingOut && pendingOut !== conn && !pendingOut.open) {
+            // Os dois lados conectaram ao mesmo tempo: mantem a de saida.
+            try { conn.close(); } catch (err) { /* noop */ }
+            return;
+          }
           attachDataHandlers(conn);
         });
 
         peer.on('call', (call) => {
-          const callType = (call && call.metadata && call.metadata.type) || 'video';
-          console.log('PeerJS: chamada recebida', callType, 'de', call.peer);
-          // Não abrir microfone/câmera nem sinalizar atendimento sem consentimento.
-          // O fluxo atual não possui uma tela de aceitar/recusar chamada recebida;
-          // portanto a chamada é encerrada com aviso em vez de ser atendida às cegas.
-          try { call.close(); } catch (err) { /* chamada já encerrada */ }
-          notify('Chamada recebida de ' + getContactName(call.peer) + '. Para proteger sua privacidade, ela foi recusada automaticamente; inicie a chamada pelo contato.', 'info');
+          // Não atende sozinha: mostra Aceitar/Recusar e só após o aceite
+          // pede microfone/camera (ver handleIncomingCall).
+          handleIncomingCall(call);
         });
 
         return () => {
@@ -2492,13 +3221,23 @@
           Object.keys(pendingFiles.current).forEach((transferId) => delete pendingFiles.current[transferId]);
           pendingTransferBytesRef.current = 0;
           pendingConnectionsRef.current.clear();
+          if (incomingCallTimeoutRef.current) {
+            clearTimeout(incomingCallTimeoutRef.current);
+            incomingCallTimeoutRef.current = null;
+          }
+          if (incomingCallRef.current) {
+            incomingCallRef.current.status = 'ended';
+            try { incomingCallRef.current.call.close(); } catch (err) { /* noop */ }
+            incomingCallRef.current = null;
+          }
+          setIncomingCall(null);
           setActiveCalls([]);
           setRemoteStreams([]);
           setIsLocalVideoVisible(false);
           setIsPeerInitialized(false);
           if (localVideoRef.current) localVideoRef.current.srcObject = null;
         };
-      }, [peerId]);
+      }, [peerId, peerEpoch]);
 
       const connectToPeer = (targetId) => {
         const clean = String(targetId || '').trim().toUpperCase();
@@ -2538,6 +3277,32 @@
           return false;
         }
       };
+
+      // Status reflete a rede do navegador na hora (sem esperar o PeerJS).
+      useEffect(() => {
+        const onOffline = () => {
+          setServerStatus('offline');
+          notify('Sem conexão com a internet.', 'error');
+        };
+        const onOnline = () => {
+          notify('Conexão com a internet restabelecida.', 'success');
+          const peer = peerRef.current;
+          if (peer && peer.disconnected && !peer.destroyed) {
+            setServerStatus('connecting');
+            try { peer.reconnect(); } catch (err) { /* backoff do disconnected cuida */ }
+          } else if (peer) {
+            setIsPeerInitialized(true);
+            setServerStatus('online');
+          }
+        };
+        window.addEventListener('offline', onOffline);
+        window.addEventListener('online', onOnline);
+        if (typeof navigator !== 'undefined' && navigator.onLine === false) setServerStatus('offline');
+        return () => {
+          window.removeEventListener('offline', onOffline);
+          window.removeEventListener('online', onOnline);
+        };
+      }, []);
 
       const saveUserName = () => {
         const trimmed = (userName || '').trim();
@@ -2588,6 +3353,24 @@
       const removeContact = (contactPeerId) => {
         console.log('App: removendo contato', contactPeerId);
         setContacts((prev) => prev.filter((c) => c.peerId !== contactPeerId));
+        // Remover tambem encerra a conversa: sem isso o contato removido
+        // continuava conectado e trocando mensagens.
+        clearPending(contactPeerId);
+        const pendingConn = pendingConnectionsRef.current.get(contactPeerId);
+        if (pendingConn) {
+          pendingConnectionsRef.current.delete(contactPeerId);
+          try { pendingConn.close(); } catch (err) { /* noop */ }
+        }
+        connectionsRef.current
+          .filter((c) => c.peer === contactPeerId)
+          .forEach((conn) => {
+            try { conn.close(); } catch (err) { /* noop */ }
+            removeConnection(conn);
+          });
+        endCall(contactPeerId, 'voice');
+        endCall(contactPeerId, 'video');
+        setSelectedContact((prev) => (prev === contactPeerId ? null : prev));
+        notify('Contato removido e conversa desconectada. O histórico salvo foi mantido.', 'info');
       };
 
       const handleFileChange = (e) => {
@@ -2615,7 +3398,7 @@
         if (file.size > 50 * 1024 * 1024) {
           notify('Arquivo grande — a transferência pode demorar.', 'info');
         }
-        sendChunkedData(conn, 'fileId', file, 'file', { fileName: file.name.slice(0, 120) });
+        sendChunkedData(conn, 'fileId', file, 'file', { fileName: sanitizeFileName(file.name) });
       };
 
       const handleAudioRecording = (audioBlob, targetContact) => {
@@ -2636,6 +3419,21 @@
         sendChunkedData(conn, 'audioId', audioBlob, 'audio', {});
       };
 
+      const armRingingTimeout = (peerIdToCall, callType) => {
+        clearRingingTimer(peerIdToCall, callType);
+        const timer = setTimeout(() => {
+          ringingTimersRef.current.delete(peerIdToCall + '_' + callType);
+          const stillCalling = activeCallsRef.current.some(
+            (c) => c.peerId === peerIdToCall && c.type === callType && c.direction === 'outgoing'
+          );
+          if (stillCalling) {
+            endCall(peerIdToCall, callType);
+            notify(getContactName(peerIdToCall) + ' não atendeu a chamada.', 'info');
+          }
+        }, OUTGOING_CALL_TIMEOUT_MS);
+        ringingTimersRef.current.set(peerIdToCall + '_' + callType, timer);
+      };
+
       const startVoiceCall = async (peerIdToCall) => {
         if (!peerRef.current || !isPeerInitialized) {
           notify('Peer não inicializado. Aguarde a conexão com o servidor.', 'error');
@@ -2651,6 +3449,9 @@
           notify('Contato ' + getContactName(peerIdToCall) + ' está offline.', 'error');
           return;
         }
+        const guardKey = peerIdToCall + '_voice';
+        if (outgoingCallGuardRef.current.has(guardKey)) return;
+        outgoingCallGuardRef.current.add(guardKey);
         try {
           console.log('App: iniciando chamada de voz com', peerIdToCall);
           const stream = await navigator.mediaDevices.getUserMedia({ audio: true, video: false });
@@ -2666,6 +3467,7 @@
               { peerId: peerIdToCall, call, localStream: stream, type: 'voice', direction: 'outgoing' }
             ]);
             attachCallHandlers(call, 'voice', peerIdToCall);
+            armRingingTimeout(peerIdToCall, 'voice');
           } catch (err) {
             stream.getTracks().forEach((t) => { try { t.stop(); } catch (e) { /* noop */ } });
             localStreamsRef.current.delete(peerIdToCall + '_voice');
@@ -2674,6 +3476,8 @@
         } catch (err) {
           console.error('App: erro ao iniciar chamada de voz', err);
           notify('Erro ao acessar microfone: ' + (err && err.message ? err.message : String(err)), 'error');
+        } finally {
+          outgoingCallGuardRef.current.delete(guardKey);
         }
       };
 
@@ -2708,6 +3512,9 @@
           notify('Contato ' + getContactName(peerIdToCall) + ' está offline.', 'error');
           return;
         }
+        const guardKey = peerIdToCall + '_video';
+        if (outgoingCallGuardRef.current.has(guardKey)) return;
+        outgoingCallGuardRef.current.add(guardKey);
         try {
           console.log('App: obtendo stream de vídeo para', peerIdToCall);
           const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: true });
@@ -2724,6 +3531,7 @@
               { peerId: peerIdToCall, call, localStream: stream, type: 'video', direction: 'outgoing' }
             ]);
             attachCallHandlers(call, 'video', peerIdToCall);
+            armRingingTimeout(peerIdToCall, 'video');
           } catch (err) {
             stream.getTracks().forEach((t) => { try { t.stop(); } catch (e) { /* noop */ } });
             localStreamsRef.current.delete(peerIdToCall + '_video');
@@ -2733,6 +3541,8 @@
         } catch (err) {
           console.error('App: erro ao iniciar vídeo', err);
           notify('Erro ao acessar câmera/microfone: ' + (err && err.message ? err.message : String(err)), 'error');
+        } finally {
+          outgoingCallGuardRef.current.delete(guardKey);
         }
       };
 
@@ -2760,6 +3570,12 @@
             for (let keep = 500; keep >= 100 && !ok; keep = Math.floor(keep / 2)) {
               ok = safeSetItem(MESSAGES_STORAGE_KEY, JSON.stringify(persistable.slice(-keep)));
             }
+            if (!quotaWarnedRef.current) {
+              quotaWarnedRef.current = true;
+              notify(ok
+                ? 'Armazenamento cheio: só as mensagens mais recentes estão sendo salvas neste navegador.'
+                : 'Armazenamento cheio: não foi possível salvar o histórico neste navegador.', 'error');
+            }
           }
         }, 300);
         return () => clearTimeout(timer);
@@ -2785,7 +3601,7 @@
       const remoteVideoStreams = remoteStreams.filter((s) => s.type === 'video');
 
       return (
-        <div>
+        <div className="app-shell">
           <input
             type="file"
             ref={fileInputRef}
@@ -2920,6 +3736,50 @@
               ></audio>
             </div>
           ))}
+
+          {incomingCall && (
+            <div className="incoming-call-overlay" data-testid="incoming-call-banner">
+              <div
+                className="incoming-call-card"
+                data-testid="incoming-call-modal"
+                role="alertdialog"
+                aria-modal="true"
+                aria-label={'Chamada de ' + (incomingCall.type === 'voice' ? 'voz' : 'vídeo') + ' recebida de ' + incomingCall.name}
+              >
+                <div className="incoming-call-icon">{incomingCall.type === 'voice' ? '📞' : '📹'}</div>
+                <h2>Chamada de {incomingCall.type === 'voice' ? 'voz' : 'vídeo'} recebida</h2>
+                <p className="incoming-call-name">{incomingCall.name}</p>
+                {incomingCall.name !== incomingCall.peerId && (
+                  <p className="incoming-call-id">ID: {incomingCall.peerId}</p>
+                )}
+                <p className="incoming-call-note">
+                  {incomingCall.accepting
+                    ? 'Conectando…'
+                    : 'Aceitar ativa ' + (incomingCall.type === 'voice' ? 'o microfone' : 'a câmera e o microfone') + '.'}
+                </p>
+                <div className="incoming-call-actions">
+                  <button
+                    type="button"
+                    className="incoming-call-reject"
+                    onClick={rejectIncomingCall}
+                    disabled={incomingCall.accepting}
+                    data-testid="reject-call-button"
+                  >
+                    Recusar
+                  </button>
+                  <button
+                    type="button"
+                    className="incoming-call-accept"
+                    onClick={acceptIncomingCall}
+                    disabled={incomingCall.accepting}
+                    data-testid="accept-call-button"
+                  >
+                    Aceitar
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
 
           {showContacts ? (
             <ContactsScreen
