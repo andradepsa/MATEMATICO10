@@ -9,7 +9,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V70 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V73 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -26,8 +26,11 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V67.tex` e `O_Eterno_Aprendiz-V67-sem-anotacoes.pdf` — versão 67
 - `O_Eterno_Aprendiz-V68.tex` e `O_Eterno_Aprendiz-V68-sem-anotacoes.pdf` — versão 68
 - `O_Eterno_Aprendiz-V69.tex` e `O_Eterno_Aprendiz-V69-sem-anotacoes.pdf` — versão 69
-- `O_Eterno_Aprendiz-V70.tex` e `O_Eterno_Aprendiz-V70-sem-anotacoes.pdf` — versão 70, a atual
-- A próxima versão será `V71`, e assim por diante.
+- `O_Eterno_Aprendiz-V70.tex` e `O_Eterno_Aprendiz-V70-sem-anotacoes.pdf` — versão 70
+- `O_Eterno_Aprendiz-V71.tex` e `O_Eterno_Aprendiz-V71-sem-anotacoes.pdf` — versão 71
+- `O_Eterno_Aprendiz-V72.tex` e `O_Eterno_Aprendiz-V72-sem-anotacoes.pdf` — versão 72
+- `O_Eterno_Aprendiz-V73.tex` e `O_Eterno_Aprendiz-V73-sem-anotacoes.pdf` — versão 73, a atual
+- A próxima versão será `V74`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -91,14 +94,26 @@ Rodada 5 e entrada da décima equipe transversal, por ordem de Paulo: 11 correç
 
 Rodada 2 da décima equipe: dois erros transversais provados — ponto final acrescentado em «Verba volant, scripta manent.» na epígrafe do capítulo 22 e «taoismo» corrigido para «Taoismo» em 25.8, pela caixa dominante das tradições nomeadas. Depois, rodadas limpas até os oito blocos, o grupo 9 e o grupo 10 transversal fecharem com **três rodadas limpas seguidas cada um** nesta etapa. Cruzamento final abertura/introdução × corpo inteiro limpo, sem contradição provada. Conferência final: PDF de 792 páginas A5 neste ambiente de compilação, sumário de 323 entradas com 322 títulos na página indicada e a exceção adjudicada da Parte IX (sumário 592 × corpo 591, diferença de ambiente), 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo explicativo = 2.684 ocorrências, 65 práticas, 105 referências e portão visual página por página sem estouro de margem, respeitados os 26 liberados.
 
+### V71 (2026-12-15)
+
+Nova etapa de correção sobre a V70, tudo completo e do zero, já com os tipos novos de correção (ambiguidade provada, acessibilidade, leitura em voz alta, repetição literal, pronome sem referente, tempo verbal, unidade e medida, nome de obra e autor, práticas uma a uma, coesão entre capítulos) e as funções novas da décima equipe (lógica da estrutura do livro inteiro e conselho que eleva). Rodada 1: um erro provado no bloco 3 — em 10.13, o teorema de Hong & Page (PNAS 2004) estava afirmado sem as condições; «supera consistentemente» virou «pode superar», como no enunciado original condicional. Neste ambiente de compilação o PDF passou a 784 páginas A5; a diferença para as 792 da V70 é de ambiente/fonte, não de texto.
+
+### V72 (2026-12-15)
+
+Rodada 2: três erros provados no bloco 2 — em 6.8, a data de Ebbinghaus (1885 é a publicação; os testes foram entre 1879 e 1884); em 6.33, «a única diferença entre os grupos foi o sono» contradizia o desenho descrito no próprio trecho e virou «a diferença decisiva»; em 7.24, «livro da virtude» não é nome de Franklin (ele chamava o caderno de «little book») e virou «pequeno livro de registro diário».
+
+### V73 (2026-12-15) — etapa fechada
+
+Rodada 3, já com o princípio do livro vivo (opinião, propósito, questionamento, provocação e verdade dura do autor nunca são erro; correção tira erro objetivo provado, não tira a alma do livro): quatro erros provados — 6.37 «processamento de fundo» virou «processamento profundo»; 6.45 ambiguidade provada do diagrama corrigida; 44.10 «linhas de repouso, os nódulos» virou «as linhas nodais» (figuras de Chladni); 46.1 «20 watts de energia» virou «de potência» (watt é potência no SI). Depois, rodadas limpas até os oito blocos, o grupo 9 e o grupo 10 fecharem com **três rodadas limpas seguidas cada um** (blocos 1, 4, 5, 7, 8 e grupos 9 e 10 nas rodadas 1–3; bloco 3 nas rodadas 2–4; blocos 2 e 6 nas rodadas 4–6), cada equipe na sua função e achado da nona/décima re-verificado por elas mesmas. Cruzamento final abertura/introdução × corpo inteiro limpo e portão visual página por página limpo (784 páginas renderizadas, 110.358 palavras por coordenadas, nenhuma fora dos limites). Total da etapa: 8 erros objetivos provados corrigidos. Estrutura: 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo, 65 práticas, 105 referências, naipes ♥376, ♣250, ♦219, ♠219, respeitados os 26 liberados.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V70.tex
-xelatex O_Eterno_Aprendiz-V70.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V70.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V73.tex
+xelatex O_Eterno_Aprendiz-V73.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V73.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
