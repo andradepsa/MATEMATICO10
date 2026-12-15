@@ -9,7 +9,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V73 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V75 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -29,8 +29,10 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V70.tex` e `O_Eterno_Aprendiz-V70-sem-anotacoes.pdf` — versão 70
 - `O_Eterno_Aprendiz-V71.tex` e `O_Eterno_Aprendiz-V71-sem-anotacoes.pdf` — versão 71
 - `O_Eterno_Aprendiz-V72.tex` e `O_Eterno_Aprendiz-V72-sem-anotacoes.pdf` — versão 72
-- `O_Eterno_Aprendiz-V73.tex` e `O_Eterno_Aprendiz-V73-sem-anotacoes.pdf` — versão 73, a atual
-- A próxima versão será `V74`, e assim por diante.
+- `O_Eterno_Aprendiz-V73.tex` e `O_Eterno_Aprendiz-V73-sem-anotacoes.pdf` — versão 73
+- `O_Eterno_Aprendiz-V74.tex` e `O_Eterno_Aprendiz-V74-sem-anotacoes.pdf` — versão 74
+- `O_Eterno_Aprendiz-V75.tex` e `O_Eterno_Aprendiz-V75-sem-anotacoes.pdf` — versão 75, a atual
+- A próxima versão será `V76`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -106,14 +108,22 @@ Rodada 2: três erros provados no bloco 2 — em 6.8, a data de Ebbinghaus (1885
 
 Rodada 3, já com o princípio do livro vivo (opinião, propósito, questionamento, provocação e verdade dura do autor nunca são erro; correção tira erro objetivo provado, não tira a alma do livro): quatro erros provados — 6.37 «processamento de fundo» virou «processamento profundo»; 6.45 ambiguidade provada do diagrama corrigida; 44.10 «linhas de repouso, os nódulos» virou «as linhas nodais» (figuras de Chladni); 46.1 «20 watts de energia» virou «de potência» (watt é potência no SI). Depois, rodadas limpas até os oito blocos, o grupo 9 e o grupo 10 fecharem com **três rodadas limpas seguidas cada um** (blocos 1, 4, 5, 7, 8 e grupos 9 e 10 nas rodadas 1–3; bloco 3 nas rodadas 2–4; blocos 2 e 6 nas rodadas 4–6), cada equipe na sua função e achado da nona/décima re-verificado por elas mesmas. Cruzamento final abertura/introdução × corpo inteiro limpo e portão visual página por página limpo (784 páginas renderizadas, 110.358 palavras por coordenadas, nenhuma fora dos limites). Total da etapa: 8 erros objetivos provados corrigidos. Estrutura: 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo, 65 práticas, 105 referências, naipes ♥376, ♣250, ♦219, ♠219, respeitados os 26 liberados.
 
+### V74 (2026-12-15)
+
+Nova etapa completa sobre a V73, todas as equipes do zero (blocos 1–8, grupo 9 e grupo 10, chefe + três, equipes novas a cada rodada, só erro objetivo provado, livro vivo para todas as equipes). Rodada 1: um erro provado no bloco 5 — em 32.11, a enumeração «Conceitos que o português não captura com uma só palavra» incluía «o português *saudade*», exemplo inverso sem marcador; inserido «e, em sentido inverso,» antes de *saudade* (ambiguidade provada).
+
+### V75 (2026-12-15) — etapa fechada
+
+Rodadas 2 e 3 limpas nos dez grupos; na rodada 4, só do bloco 5, um erro provado — em 32.9, a acentuação da transliteração grega «atomós» virou «átomos» (tônica na primeira sílaba, como «kósmos» no mesmo sintagma). Depois, rodadas 5, 6 e 7 limpas do bloco 5: os dez grupos fecharam com **três rodadas limpas seguidas cada um**, cada equipe na sua função. Cruzamento final abertura/introdução × corpo inteiro limpo e portão visual página por página limpo (784 páginas renderizadas, 110.361 palavras por coordenadas, nenhuma fora dos limites). Total da etapa: 2 erros objetivos provados corrigidos. Estrutura: 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo, 65 práticas, 105 referências, naipes ♥376, ♣250, ♦219, ♠219, respeitados os 26 liberados.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V73.tex
-xelatex O_Eterno_Aprendiz-V73.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V73.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V75.tex
+xelatex O_Eterno_Aprendiz-V75.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V75.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
