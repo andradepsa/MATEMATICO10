@@ -7,7 +7,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V59 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V62 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -18,7 +18,8 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 Cada versão nova entra com número novo no nome do arquivo, sem apagar as anteriores:
 
 - `O_Eterno_Aprendiz-V59.tex` e `O_Eterno_Aprendiz-V59-sem-anotacoes.pdf` — versão 59
-- A próxima versão será `V60`, depois `V61`, e assim por diante.
+- `O_Eterno_Aprendiz-V62.tex` — versão 62, a atual (o PDF da V62 entra em seguida)
+- A próxima versão será `V63`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -38,18 +39,30 @@ Nova etapa de correção sobre a V58, com os critérios abaixo. Oito correções
 
 PDF resultante: 787 páginas A5, sem mudança de estrutura.
 
+### V60 (2026-12-15)
+
+Reconferência completa do texto da V59 (não do cabeçalho), nos nove grupos. Dezenas de correções de erro objetivo provado: concordâncias e regências (ex.: 6.10, 7.28, 18.8, 23.9, 24.2), hifenização («não linear», «ponto a ponto», «casos-limite»), epígrafes e atribuições corrigidas (Confúcio → «Sócrates, atribuído»; Voltaire → duque de Lévis; Frankl desatribuído; Le Guin com a frase real; «Aristóteles, atribuído» e «Confúcio, atribuído»), fatos corrigidos (Adler 1940/edição revista de 1972; Hofstadter *Surfaces and Essences*; Wigner no lugar de Kline; *steeling effect*), «polimata» → «polímata» em todo o livro e bibliografia ampliada de 98 para 105 entradas, em ordem alfabética.
+
+### V61 (2026-12-15)
+
+Rodada K da reconferência: um erro novo provado — 33.11, «a mesma aula, o mesmo livro, o mesmo professor pode transformar» corrigido para «podem transformar» (sujeito composto). Folha de rosto e copyright atualizados para v61.
+
+### V62 (2026-12-15) — reconferência fechada
+
+Rodada L: epígrafe de Gandhi passou a «Mahatma Gandhi, atribuído» (atribuição disputada); epígrafe do capítulo 1, assinada «Provérbio», identificada como letra de Phil Collins, “Son of Man” (*Tarzan*, 1999); pontuação duplicada corrigida na referência a Schrödinger. Depois, rodadas M, N e O limpas: os nove grupos fecharam com **três rodadas limpas seguidas por bloco** sobre o texto, e o cruzamento final abertura/introdução × corpo inteiro não achou contradição provada. Conferência final: 1.064 versículos, 2.681 destinos íntegros, 65 práticas, 105 referências. PDF de 782 páginas A5 neste ambiente de compilação (a V59 recompila 779 aqui contra 787 no ambiente original — diferença de ambiente, não do texto).
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-lualatex O_Eterno_Aprendiz-V59.tex
-lualatex O_Eterno_Aprendiz-V59.tex   # segunda vez, para sumário e referências
+lualatex O_Eterno_Aprendiz-V62.tex
+lualatex O_Eterno_Aprendiz-V62.tex   # segunda vez, para sumário e referências
 ```
 
 ## Naipes e referências cruzadas
 
-A página [`naipes-e-referencias.html`](naipes-e-referencias.html) explica o código dos naipes (♥ ♦ ♠ ♣) e o código das referências cruzadas de *O Eterno Aprendiz*, com exemplos reais do texto.
+A página [`naipes-e-referencias.html`](o-eterno-aprendiz/naipes-e-referencias.html) explica o código dos naipes (♥ ♦ ♠ ♣) e o código das referências cruzadas de *O Eterno Aprendiz*, com exemplos reais do texto.
 
 ## Critérios de correção
 
