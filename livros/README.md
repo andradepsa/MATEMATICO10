@@ -9,7 +9,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V65 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V70 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -21,8 +21,13 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 
 - `O_Eterno_Aprendiz-V59.tex` e `O_Eterno_Aprendiz-V59-sem-anotacoes.pdf` — versão 59
 - `O_Eterno_Aprendiz-V62.tex` e `O_Eterno_Aprendiz-V62-sem-anotacoes.pdf` — versão 62
-- `O_Eterno_Aprendiz-V65.tex` — versão 65, a atual (o PDF da V65 entra em seguida)
-- A próxima versão será `V66`, e assim por diante.
+- `O_Eterno_Aprendiz-V65.tex` e `O_Eterno_Aprendiz-V65-sem-anotacoes.pdf` — versão 65
+- `O_Eterno_Aprendiz-V66.tex` e `O_Eterno_Aprendiz-V66-sem-anotacoes.pdf` — versão 66
+- `O_Eterno_Aprendiz-V67.tex` e `O_Eterno_Aprendiz-V67-sem-anotacoes.pdf` — versão 67
+- `O_Eterno_Aprendiz-V68.tex` e `O_Eterno_Aprendiz-V68-sem-anotacoes.pdf` — versão 68
+- `O_Eterno_Aprendiz-V69.tex` e `O_Eterno_Aprendiz-V69-sem-anotacoes.pdf` — versão 69
+- `O_Eterno_Aprendiz-V70.tex` e `O_Eterno_Aprendiz-V70-sem-anotacoes.pdf` — versão 70, a atual
+- A próxima versão será `V71`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -66,13 +71,34 @@ Rodada 2: erros provados nos blocos 2 e 4 — Ebbinghaus ainda falava em retenç
 
 Rodada 4: erros provados nos blocos 3 e 4 — citação de William James fiel em 13.20 («voluntariamente» e reticências na frase omitida); Tristan Harris em 13.24, «máquina caça-níqueis» no lugar de «cassino»; «Academia Olímpia» no lugar de «Clube Olímpico» (19.2). Depois, rodadas limpas até todos os nove grupos fecharem com **três rodadas limpas seguidas por bloco** nesta etapa, e o cruzamento final abertura/introdução × corpo inteiro não achou contradição provada. Conferência final: 1.064 versículos, 2.681 destinos íntegros, 65 práticas, 105 referências, PDF de 782 páginas A5.
 
+### V66 (2026-12-15)
+
+Nova etapa de correção sobre a V65, todos os blocos começando do zero e com todos os critérios antigos e novos juntos. Rodada 1: 17 correções de erro objetivo provado nos blocos 1, 2, 3 e 8 — entre elas, epígrafe do Prefácio corrigida para Platão, *Apologia de Sócrates*, 21d; percentuais sem fonte retirados em 2.4–2.5; Rumi em 1.23 corrigido para «Venda sua esperteza»; atribuições e paráfrases marcadas com honestidade; e «quotidiana» uniformizada para «cotidiana» em 61.4. Detalhe item por item no cabeçalho do LaTeX da V66.
+
+### V67 (2026-12-15)
+
+Rodada 2: 14 correções nos blocos 2, 4, 5, 6, 7 e 8/grupo 9 — citações sem fonte primária marcadas como atribuídas, adaptadas ou paráfrases; e a entrada Karnal das Referências corrigida para *Pecar e perdoar: Deus e o homem na história* (HarperCollins Brasil, 2018). Neste ambiente de compilação o PDF passou a 792 páginas A5; recompilar a V66 no mesmo ambiente também dá 792, portanto a diferença para as 782 anteriores é de ambiente/fonte, não de texto.
+
+### V68 (2026-12-15)
+
+Rodada 4: dois erros provados de grafia única no bloco 5 — «instrumentos conceptuais» virou «instrumentos conceituais» em 31.5 e «ser spinozista» virou «ser espinosista» em 33.29, pela grafia dominante do próprio livro.
+
+### V69 (2026-12-15)
+
+Rodada 5 e entrada da décima equipe transversal, por ordem de Paulo: 11 correções provadas — «Moses Maimônides» virou «Moisés Maimônides» em 33.12; «purgatório» virou «Purgatório» em 50.4; e, no olhar transversal, ARISTOTLE virou ARISTÓTELES nas Referências, Zen virou zen no corpo, budismo virou Budismo, Philadelphia virou Filadélfia como lugar de publicação e a assinatura da epígrafe do capítulo 47 passou a «Provérbio epistêmico». Achado da décima equipe não reabre bloco liberado para as outras equipes: quem re-verifica os pontos transversais é a própria décima equipe.
+
+### V70 (2026-12-15) — etapa fechada
+
+Rodada 2 da décima equipe: dois erros transversais provados — ponto final acrescentado em «Verba volant, scripta manent.» na epígrafe do capítulo 22 e «taoismo» corrigido para «Taoismo» em 25.8, pela caixa dominante das tradições nomeadas. Depois, rodadas limpas até os oito blocos, o grupo 9 e o grupo 10 transversal fecharem com **três rodadas limpas seguidas cada um** nesta etapa. Cruzamento final abertura/introdução × corpo inteiro limpo, sem contradição provada. Conferência final: PDF de 792 páginas A5 neste ambiente de compilação, sumário de 323 entradas com 322 títulos na página indicada e a exceção adjudicada da Parte IX (sumário 592 × corpo 591, diferença de ambiente), 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo explicativo = 2.684 ocorrências, 65 práticas, 105 referências e portão visual página por página sem estouro de margem, respeitados os 26 liberados.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-lualatex O_Eterno_Aprendiz-V65.tex
-lualatex O_Eterno_Aprendiz-V65.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V70.tex
+xelatex O_Eterno_Aprendiz-V70.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V70.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
@@ -87,10 +113,11 @@ Estes são os critérios que governam cada etapa de correção do livro:
 2. **Só erro objetivo provado entra.** Opinião subjetiva de estilo não corrige nada. Cada achado precisa de prova: trecho citado, localização (capítulo.versículo ou página) e, quando for fato ou citação, a fonte.
 3. **Indemonstrável fica aprovado.** O que, depois de investigação adequada, não pode ser provado certo nem errado, fica como está e conta como aprovado. Divergência entre catálogos, ou atribuição disputada, sozinha não prova erro.
 4. **Conferir o texto, não o cabeçalho.** A conferência é do texto corrido do livro (versículos, práticas, notas, sumário). Anotação antiga no cabeçalho do LaTeX não é prova de nada e não substitui a leitura do texto.
-5. **Nove grupos de conferência.** Oito blocos de cerca de 100 páginas (1–100, 101–200, 201–300, 301–400, 401–500, 501–600, 601–700 e 701–787) mais um grupo separado só para a estrutura do livro inteiro, as referências cruzadas e as referências bibliográficas.
-6. **Quatro agentes por bloco, com funções distintas:** A — texto e português; B — fatos e citações, com fonte; C — estrutura local, versículos, naipes, letras e destinos das referências; D — duplicações, referências do bloco e práticas.
+5. **Dez grupos de conferência.** Oito blocos de 100 em 100 páginas, um grupo 9 separado só para a estrutura do livro inteiro, as referências cruzadas e as referências bibliográficas, e um grupo 10 transversal que olha o livro inteiro só para o que atravessa os blocos: grafia única e nomes próprios, números/datas/contas repetidos, termos que mudam de nome e caixa/pontuação de títulos e epígrafes. Achado do grupo 10 não reabre bloco liberado para as outras equipes; quem re-verifica os pontos transversais é o próprio grupo 10.
+6. **Quatro agentes por bloco/grupo, com funções distintas:** um chefe que coordena e adjudica com prova, e três que corrigem com olhares distintos. Nos blocos: texto/português; fatos/citações/números/datas/contas com fonte; estrutura local, duplicações, referências do bloco e práticas. No grupo 9: estrutura inteira, referências cruzadas e referências bibliográficas. No grupo 10: grafia/nomes, números/datas/contas repetidos e termos/títulos/epígrafes.
 7. **Três rodadas limpas seguidas liberam o bloco.** Cada rodada usa equipes novas e independentes, que auditam sozinhas antes de comparar evidências. Achado só vira correção depois de adjudicado com prova. Erro provado zera a contagem do bloco: corrige e recomeçam as três rodadas naquele bloco. Isso vale também para bloco sem correção — sem três rodadas limpas, o bloco não está liberado.
-8. **Versão nova nasce da anterior preservada**, com histórico item por item das correções, recompilação do PDF e nova verificação da versão nova com grupos novos. A numeração segue a regra acima: V59, V60, V61..., sem apagar as anteriores.
+8. **Critérios acrescentados valem junto com os antigos, sem exceção:** lista fechada do que conta como erro por olhar; prova obrigatória com trecho, página e capítulo/versículo; amostra limpa obrigatória; números, datas e contas um por um; nomes próprios com grafia única e lista de grafias; citação só com fonte primária, senão «atribuído» ou paráfrase/adaptado; registro de adjudicações, que só descarta igualdade exata nomeada; e portão final visual página por página — margem, quebra, viúva/órfã e título sozinho — antes da entrega. Critério novo não entra em conflito com o existente, não reabre bloco liberado nem desfaz correção adjudicada.
+9. **Versão nova nasce da anterior preservada**, com histórico item por item das correções, recompilação do PDF e nova verificação da versão nova com grupos novos. A numeração segue a regra acima: V59, V60, V61..., sem apagar as anteriores.
 
 ## Direitos autorais
 
