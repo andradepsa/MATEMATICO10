@@ -18,7 +18,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 Cada versão nova entra com número novo no nome do arquivo, sem apagar as anteriores:
 
 - `O_Eterno_Aprendiz-V59.tex` e `O_Eterno_Aprendiz-V59-sem-anotacoes.pdf` — versão 59
-- `O_Eterno_Aprendiz-V62.tex` — versão 62, a atual (o PDF da V62 entra em seguida)
+- `O_Eterno_Aprendiz-V62.tex` e `O_Eterno_Aprendiz-V62-sem-anotacoes.pdf` — versão 62, a atual
 - A próxima versão será `V63`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
