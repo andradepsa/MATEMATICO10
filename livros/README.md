@@ -7,7 +7,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V62 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V65 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -18,8 +18,9 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 Cada versão nova entra com número novo no nome do arquivo, sem apagar as anteriores:
 
 - `O_Eterno_Aprendiz-V59.tex` e `O_Eterno_Aprendiz-V59-sem-anotacoes.pdf` — versão 59
-- `O_Eterno_Aprendiz-V62.tex` e `O_Eterno_Aprendiz-V62-sem-anotacoes.pdf` — versão 62, a atual
-- A próxima versão será `V63`, e assim por diante.
+- `O_Eterno_Aprendiz-V62.tex` e `O_Eterno_Aprendiz-V62-sem-anotacoes.pdf` — versão 62
+- `O_Eterno_Aprendiz-V65.tex` — versão 65, a atual (o PDF da V65 entra em seguida)
+- A próxima versão será `V66`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -51,13 +52,25 @@ Rodada K da reconferência: um erro novo provado — 33.11, «a mesma aula, o me
 
 Rodada L: epígrafe de Gandhi passou a «Mahatma Gandhi, atribuído» (atribuição disputada); epígrafe do capítulo 1, assinada «Provérbio», identificada como letra de Phil Collins, “Son of Man” (*Tarzan*, 1999); pontuação duplicada corrigida na referência a Schrödinger. Depois, rodadas M, N e O limpas: os nove grupos fecharam com **três rodadas limpas seguidas por bloco** sobre o texto, e o cruzamento final abertura/introdução × corpo inteiro não achou contradição provada. Conferência final: 1.064 versículos, 2.681 destinos íntegros, 65 práticas, 105 referências. PDF de 782 páginas A5 neste ambiente de compilação (a V59 recompila 779 aqui contra 787 no ambiente original — diferença de ambiente, não do texto).
 
+### V63 (2026-12-15)
+
+Nova etapa de correção sobre a V62, com equipes de quatro agentes por bloco (um chefe e três que corrigem), todos os blocos começando do zero. Rodada 1: erros provados nos blocos 2, 3, 6 e 7 — epígrafe do capítulo 7 passou a «Einstein, atribuído»; Ebbinghaus corrigido para economia ao reaprender (6.8, 6.9, tabela e 39.8); «Filadélfia»; minúsculas no Convite do capítulo 10; «Sol» com maiúscula (três ocorrências); zeugma em 13.23; epígrafes de Keats e Taleb marcadas como adaptadas; citação de Wigner fiel (44.18); parágrafo próprio em 58.8; citação de Galileu fiel (60.14).
+
+### V64 (2026-12-15)
+
+Rodada 2: erros provados nos blocos 2 e 4 — Ebbinghaus ainda falava em retenção em 6.9/6.10 e na nota da tabela, corrigido para economia ao reaprender; grafia «Mihaly Csikszentmihalyi» uniformizada (6.43); epígrafe das árvores, dada como «Provérbio grego», é moderna, passou a provérbio moderno de autoria incerta; epígrafes dos capítulos 26 (Pascal) e 27 (Sêneca) marcadas como variação inspirada.
+
+### V65 (2026-12-15) — etapa fechada
+
+Rodada 4: erros provados nos blocos 3 e 4 — citação de William James fiel em 13.20 («voluntariamente» e reticências na frase omitida); Tristan Harris em 13.24, «máquina caça-níqueis» no lugar de «cassino»; «Academia Olímpia» no lugar de «Clube Olímpico» (19.2). Depois, rodadas limpas até todos os nove grupos fecharem com **três rodadas limpas seguidas por bloco** nesta etapa, e o cruzamento final abertura/introdução × corpo inteiro não achou contradição provada. Conferência final: 1.064 versículos, 2.681 destinos íntegros, 65 práticas, 105 referências, PDF de 782 páginas A5.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-lualatex O_Eterno_Aprendiz-V62.tex
-lualatex O_Eterno_Aprendiz-V62.tex   # segunda vez, para sumário e referências
+lualatex O_Eterno_Aprendiz-V65.tex
+lualatex O_Eterno_Aprendiz-V65.tex   # segunda vez, para sumário e referências
 ```
 
 ## Naipes e referências cruzadas
