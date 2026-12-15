@@ -10,3 +10,20 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - A próxima versão será `V60`, depois `V61`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
+
+## Naipes e referências cruzadas
+
+A página [`naipes-e-referencias.html`](naipes-e-referencias.html) explica o código dos naipes (♥ ♦ ♠ ♣) e o código das referências cruzadas de *O Eterno Aprendiz*, com exemplos reais do texto.
+
+## Critérios de correção
+
+Estes são os critérios que governam cada etapa de correção do livro:
+
+1. **Corrigir, não reescrever.** A meta é correção. A estrutura, os capítulos, os versículos, os naipes, as conexões (referências cruzadas), as práticas e as referências são preservados; o método do livro não é redesenhado.
+2. **Só erro objetivo provado entra.** Opinião subjetiva de estilo não corrige nada. Cada achado precisa de prova: trecho citado, localização (capítulo.versículo ou página) e, quando for fato ou citação, a fonte.
+3. **Indemonstrável fica aprovado.** O que, depois de investigação adequada, não pode ser provado certo nem errado, fica como está e conta como aprovado. Divergência entre catálogos, ou atribuição disputada, sozinha não prova erro.
+4. **Conferir o texto, não o cabeçalho.** A conferência é do texto corrido do livro (versículos, práticas, notas, sumário). Anotação antiga no cabeçalho do LaTeX não é prova de nada e não substitui a leitura do texto.
+5. **Nove grupos de conferência.** Oito blocos de cerca de 100 páginas (1–100, 101–200, 201–300, 301–400, 401–500, 501–600, 601–700 e 701–787) mais um grupo separado só para a estrutura do livro inteiro, as referências cruzadas e as referências bibliográficas.
+6. **Quatro agentes por bloco, com funções distintas:** A — texto e português; B — fatos e citações, com fonte; C — estrutura local, versículos, naipes, letras e destinos das referências; D — duplicações, referências do bloco e práticas.
+7. **Três rodadas limpas seguidas liberam o bloco.** Cada rodada usa equipes novas e independentes, que auditam sozinhas antes de comparar evidências. Achado só vira correção depois de adjudicado com prova. Erro provado zera a contagem do bloco: corrige e recomeçam as três rodadas naquele bloco. Isso vale também para bloco sem correção — sem três rodadas limpas, o bloco não está liberado.
+8. **Versão nova nasce da anterior preservada**, com histórico item por item das correções, recompilação do PDF e nova verificação da versão nova com grupos novos. A numeração segue a regra acima: V59, V60, V61..., sem apagar as anteriores.
