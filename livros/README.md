@@ -2,6 +2,17 @@
 
 Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 
+## Índice dos livros
+
+| Livro | Versão atual | Onde está |
+|---|---|---|
+| *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
+| *O Eterno Aprendiz* | V59 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
+| *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
+| *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
+| *The Hidden Mathematics of the Universe* | miolo de 400 páginas | Aguardando publicação em 2026-12-19 |
+
 ## Numeração das versões
 
 Cada versão nova entra com número novo no nome do arquivo, sem apagar as anteriores:
@@ -10,6 +21,31 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - A próxima versão será `V60`, depois `V61`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
+
+## Histórico de versões de *O Eterno Aprendiz*
+
+### V59 (2026-12-15)
+
+Nova etapa de correção sobre a V58, com os critérios abaixo. Oito correções de erro objetivo provado:
+
+1. 7.14 e quadro do capítulo 8: «por quê» substantivado corrigido para «porquê».
+2. 7.19: «escondê-los/expô-los» corrigido para «escondê-lo/expô-lo».
+3. 14.4: «quem se está se tornando» corrigido para «quem está se tornando».
+4. Interlúdio: «que mais o resistiram» corrigido para «que mais lhe resistiram».
+5. 59.2: «parecem terem confiado» corrigido para «parecem ter confiado».
+6. Nota do 3.11: aspas de «vale do desespero» padronizadas.
+7. Prática 65 no Sumário de Práticas: restituída a frase final «E o Verbo que estava no princípio ainda está falando.»
+
+PDF resultante: 787 páginas A5, sem mudança de estrutura.
+
+## Como compilar o LaTeX
+
+O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
+
+```bash
+lualatex O_Eterno_Aprendiz-V59.tex
+lualatex O_Eterno_Aprendiz-V59.tex   # segunda vez, para sumário e referências
+```
 
 ## Naipes e referências cruzadas
 
@@ -27,3 +63,7 @@ Estes são os critérios que governam cada etapa de correção do livro:
 6. **Quatro agentes por bloco, com funções distintas:** A — texto e português; B — fatos e citações, com fonte; C — estrutura local, versículos, naipes, letras e destinos das referências; D — duplicações, referências do bloco e práticas.
 7. **Três rodadas limpas seguidas liberam o bloco.** Cada rodada usa equipes novas e independentes, que auditam sozinhas antes de comparar evidências. Achado só vira correção depois de adjudicado com prova. Erro provado zera a contagem do bloco: corrige e recomeçam as três rodadas naquele bloco. Isso vale também para bloco sem correção — sem três rodadas limpas, o bloco não está liberado.
 8. **Versão nova nasce da anterior preservada**, com histórico item por item das correções, recompilação do PDF e nova verificação da versão nova com grupos novos. A numeração segue a regra acima: V59, V60, V61..., sem apagar as anteriores.
+
+## Direitos autorais
+
+© Paulo Sérgio de Andrade. Todos os direitos reservados. Os livros e arquivos desta pasta são obra do autor; é proibida a cópia, reprodução ou distribuição, total ou parcial, sem autorização expressa do autor.
