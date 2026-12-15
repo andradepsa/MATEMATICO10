@@ -2,6 +2,8 @@
 
 Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 
+> **Aviso:** tudo que for produzido vai para o GitHub. Toda versão nova e todo material de livro entra nesta pasta `livros/` na mesma entrega em que é produzido, numerado, sem apagar as versões anteriores.
+
 ## Índice dos livros
 
 | Livro | Versão atual | Onde está |
