@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Falar com Muse</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:#111;color:#fff;text-align:center;padding:20px}
+h1{font-size:28px}button{border:0;border-radius:16px;padding:22px 34px;font-size:26px;font-weight:700;margin:8px;cursor:pointer}
+#falar{background:#16a34a;color:#fff}#parar{background:#dc2626;color:#fff}
+#estado{font-size:20px;margin:18px}#texto{font-size:24px;background:#222;border-radius:14px;padding:18px;min-height:90px;max-width:760px;margin:14px auto;white-space:pre-wrap}
+#resposta{font-size:22px;color:#bbf7d0;max-width:760px;margin:14px auto;white-space:pre-wrap}
+.pequeno{font-size:15px;color:#ccc}.codigo{font-size:24px;letter-spacing:2px;background:#222;display:inline-block;padding:10px 16px;border-radius:10px}
+input,textarea{font-size:20px;padding:12px;border-radius:10px;width:min(680px,92vw)}textarea{min-height:90px}
+.secundario{background:#374151;color:#fff;font-size:17px;padding:12px 18px}
+</style>
+</head>
+<body>
+<h1>Falar com Muse</h1>
+<div id="paulo">
+  <button id="falar">🎤 Falar</button>
+  <button id="parar">Parar</button>
+  <div id="estado">Toque em Falar e fale.</div>
+  <div id="texto"></div>
+  <div id="resposta"></div>
+  <p class="pequeno">Código de ligação (mostre só para o Muse, uma vez):</p>
+  <div class="codigo" id="codigo"></div><br>
+  <button class="secundario" id="copiar">Copiar código</button>
+  <button class="secundario" id="novo">Trocar código</button>
+</div>
+<div id="muse" hidden>
+  <p>Modo Muse: digite o código de ligação do Paulo.</p>
+  <input id="codigoMuse" autocomplete="off" placeholder="Código">
+  <button class="secundario" id="entrar">Entrar</button>
+  <div id="estadoMuse">Aguardando código.</div>
+  <div id="comando"></div>
+  <textarea id="respostaMuse" placeholder="Resposta para a página falar"></textarea><br>
+  <button class="secundario" id="enviar">Enviar resposta</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.1/peerjs.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const modoMuse=new URLSearchParams(location.search).has('muse');
+async function sha(s){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+async function idDoCodigo(c){return 'm10voz-'+(await sha(c)).slice(0,40)}
+function falar(t){$('resposta').textContent=t;const u=new SpeechSynthesisUtterance(t);u.lang='pt-BR';speechSynthesis.cancel();speechSynthesis.speak(u)}
+if(modoMuse){
+  $('paulo').hidden=true;$('muse').hidden=false;
+  let conn=null;
+  $('entrar').onclick=async()=>{
+    const codigo=$('codigoMuse').value.trim().toUpperCase();if(!codigo)return;
+    const peer=new Peer(await idDoCodigo(codigo),{host:'0.peerjs.com',port:443,secure:true});
+    peer.on('open',()=>{$('estadoMuse').textContent='Online. Esperando o Paulo falar.'});
+    peer.on('error',e=>{$('estadoMuse').textContent='Erro: '+e.type});
+    peer.on('connection',c=>{
+      conn=c;let ok=false;
+      c.on('open',async()=>{c.send({tipo:'ola',prova:await sha(codigo+':muse')})});
+      c.on('data',async d=>{
+        if(d.tipo==='ola'){ok=d.prova===await sha(codigo+':paulo');if(ok)$('estadoMuse').textContent='Paulo conectado. Esperando ele falar.';return}
+        if(ok&&d.tipo==='comando'){$('comando').textContent=d.texto;$('estadoMuse').textContent='Comando recebido.'}
+      });
+      c.on('close',()=>{$('estadoMuse').textContent='Paulo desconectou.'});
+    });
+    $('enviar').onclick=()=>{if(conn&&conn.open){conn.send({tipo:'resposta',texto:$('respostaMuse').value});$('estadoMuse').textContent='Resposta enviada.'}};
+  };
+}else{
+  let codigo=localStorage.getItem('vozCodigo');
+  if(!codigo){const a=new Uint8Array(10);crypto.getRandomValues(a);codigo=[...a].map(x=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[x%32]).join('');localStorage.setItem('vozCodigo',codigo)}
+  $('codigo').textContent=codigo;
+  $('copiar').onclick=()=>navigator.clipboard&&navigator.clipboard.writeText(codigo);
+  $('novo').onclick=()=>{localStorage.removeItem('vozCodigo');location.reload()};
+  let conn=null,pronto=false,fila=[];
+  const peer=new Peer({host:'0.peerjs.com',port:443,secure:true});
+  async function ligar(){
+    if(conn&&conn.open)return;
+    conn=peer.connect(await idDoCodigo(codigo),{reliable:true});
+    conn.on('open',async()=>{conn.send({tipo:'ola',prova:await sha(codigo+':paulo')})});
+    conn.on('data',async d=>{
+      if(d.tipo==='ola'&&d.prova===await sha(codigo+':muse')){pronto=true;$('estado').textContent='Muse conectado. Toque em Falar.';fila.forEach(t=>conn.send({tipo:'comando',texto:t}));fila=[]}
+      if(d.tipo==='resposta')falar(d.texto);
+    });
+    conn.on('close',()=>{pronto=false});
+    conn.on('error',()=>{pronto=false});
+  }
+  peer.on('open',()=>{ligar();setInterval(ligar,5000)});
+  const Rec=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let rec=null;
+  $('falar').onclick=()=>{
+    if(!Rec){$('estado').textContent='Este navegador não reconhece voz. Use o Chrome.';return}
+    rec=new Rec();rec.lang='pt-BR';rec.interimResults=true;
+    $('estado').textContent='Ouvindo… pode falar.';
+    rec.onresult=e=>{
+      let t='';for(const r of e.results)t+=r[0].transcript;
+      $('texto').textContent=t;
+      if(e.results[e.results.length-1].isFinal&&t.trim()){
+        if(pronto&&conn&&conn.open){conn.send({tipo:'comando',texto:t.trim()});$('estado').textContent='Entendi. Executando agora.'}
+        else{fila.push(t.trim());$('estado').textContent='Guardei. O Muse ainda não entrou nesta página.'}
+      }
+    };
+    rec.onerror=e=>{$('estado').textContent='Microfone: '+e.error};
+    rec.start();
+  };
+  $('parar').onclick=()=>{if(rec)rec.stop();speechSynthesis.cancel();$('estado').textContent='Parado.'};
+}
+</script>
+</body>
+</html>
