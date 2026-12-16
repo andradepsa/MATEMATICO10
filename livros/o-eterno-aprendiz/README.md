@@ -2,7 +2,7 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V95** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Versão atual: V96** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
 - **Próxima versão: V96.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
 - Correção completa fechada na V84 e nova verificação sobre ela (agora com grupo 11, só palavras que não existem) fechada na V93: V85–V93 corrigem erros provados achados rodada a rodada; na rodada 11 o bloco 5 liberou com três limpas seguidas e na rodada 12 o grupo 10 liberou com três limpas seguidas, fechando os onze grupos. Cruzamento final e portão visual limpos. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
@@ -42,8 +42,9 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91
 - `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92
 - `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93
-- `O_Eterno_Aprendiz-V94.tex` — versão 94 (PDF local aguardando upload pela interface web)
-- `O_Eterno_Aprendiz-V95.tex` — versão 95, a atual (PDF local aguardando upload pela interface web)
+- `O_Eterno_Aprendiz-V94.tex` — versão 94, com PDF nesta pasta
+- `O_Eterno_Aprendiz-V96.tex` — versão 95, com PDF nesta pasta
+- `O_Eterno_Aprendiz-V96.tex` — versão 96, a atual (PDF local aguardando upload pela interface web)
 - A próxima versão será `V96`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
@@ -180,14 +181,18 @@ Nova etapa completa normal sobre a V93, blocos 1 a 8 e grupos 9, 10 e 11 com equ
 
 Rodada 3 sobre a V94: blocos 2 a 8 e grupos 9 e 11 liberados com três limpas seguidas, bloco 1 limpo com 2/3 e grupo 10 com um erro provado — a técnica Feynman tinha contagem divergente: capítulo 3, «A técnica Feynman em 4 passos», com o passo 4 incluindo «simplifique ainda mais», e a prática do capítulo 3, «em quatro passos», contra o quadro «Como aplicar a técnica de Feynman» do capítulo 17, com lista de 1 a 5 e «5. Simplifique» separado. Uniformizado para 4 passos no capítulo 17, juntando os passos 4 e 5, sem reescrever o método. Adjudicação pela skill de livros: paráfrase não é erro, frase não localizada não prova erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
 
+### V96 (2026-12-16)
+
+Nova etapa sobre a V95, equipes novas e cabeçalho separado das equipes. Rodada 1: blocos 1 a 8 e grupos 9 e 11 limpos com 1/3 limpas seguidas; grupo 10 com um erro provado — a sigla P2P aparecia sem expansão na primeira ocorrência (47.2 «sistemas descentralizados ponto a ponto», título «A sala de aula P2P» e 47.6), contra o padrão do livro de expandir as siglas na primeira ocorrência. Em 47.2 passou a «sistemas descentralizados ponto a ponto (P2P, do inglês *peer-to-peer*)». Adjudicação pela skill de livros: paráfrase não é erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V95.tex
-xelatex O_Eterno_Aprendiz-V95.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V95.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V96.tex
+xelatex O_Eterno_Aprendiz-V96.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V96.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
