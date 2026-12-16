@@ -3,7 +3,7 @@
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
 - **Versão atual: V96** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V96.**
+- **Próxima versão: V97.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
 - Correção completa fechada na V84 e nova verificação sobre ela (agora com grupo 11, só palavras que não existem) fechada na V93: V85–V93 corrigem erros provados achados rodada a rodada; na rodada 11 o bloco 5 liberou com três limpas seguidas e na rodada 12 o grupo 10 liberou com três limpas seguidas, fechando os onze grupos. Cruzamento final e portão visual limpos. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
 
