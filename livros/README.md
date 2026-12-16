@@ -9,7 +9,7 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 | Livro | Versão atual | Onde está |
 |---|---|---|
 | *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V75 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *O Eterno Aprendiz* | V84 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
@@ -31,8 +31,17 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V72.tex` e `O_Eterno_Aprendiz-V72-sem-anotacoes.pdf` — versão 72
 - `O_Eterno_Aprendiz-V73.tex` e `O_Eterno_Aprendiz-V73-sem-anotacoes.pdf` — versão 73
 - `O_Eterno_Aprendiz-V74.tex` e `O_Eterno_Aprendiz-V74-sem-anotacoes.pdf` — versão 74
-- `O_Eterno_Aprendiz-V75.tex` e `O_Eterno_Aprendiz-V75-sem-anotacoes.pdf` — versão 75, a atual
-- A próxima versão será `V76`, e assim por diante.
+- `O_Eterno_Aprendiz-V75.tex` e `O_Eterno_Aprendiz-V75-sem-anotacoes.pdf` — versão 75
+- `O_Eterno_Aprendiz-V76.tex` e `O_Eterno_Aprendiz-V76-sem-anotacoes.pdf` — versão 76
+- `O_Eterno_Aprendiz-V77.tex` e `O_Eterno_Aprendiz-V77-sem-anotacoes.pdf` — versão 77
+- `O_Eterno_Aprendiz-V78.tex` e `O_Eterno_Aprendiz-V78-sem-anotacoes.pdf` — versão 78
+- `O_Eterno_Aprendiz-V79.tex` e `O_Eterno_Aprendiz-V79-sem-anotacoes.pdf` — versão 79
+- `O_Eterno_Aprendiz-V80.tex` e `O_Eterno_Aprendiz-V80-sem-anotacoes.pdf` — versão 80
+- `O_Eterno_Aprendiz-V81.tex` e `O_Eterno_Aprendiz-V81-sem-anotacoes.pdf` — versão 81
+- `O_Eterno_Aprendiz-V82.tex` e `O_Eterno_Aprendiz-V82-sem-anotacoes.pdf` — versão 82
+- `O_Eterno_Aprendiz-V83.tex` e `O_Eterno_Aprendiz-V83-sem-anotacoes.pdf` — versão 83
+- `O_Eterno_Aprendiz-V84.tex` e `O_Eterno_Aprendiz-V84-sem-anotacoes.pdf` — versão 84, a atual
+- A próxima versão será `V85`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -116,14 +125,22 @@ Nova etapa completa sobre a V73, todas as equipes do zero (blocos 1–8, grupo 9
 
 Rodadas 2 e 3 limpas nos dez grupos; na rodada 4, só do bloco 5, um erro provado — em 32.9, a acentuação da transliteração grega «atomós» virou «átomos» (tônica na primeira sílaba, como «kósmos» no mesmo sintagma). Depois, rodadas 5, 6 e 7 limpas do bloco 5: os dez grupos fecharam com **três rodadas limpas seguidas cada um**, cada equipe na sua função. Cruzamento final abertura/introdução × corpo inteiro limpo e portão visual página por página limpo (784 páginas renderizadas, 110.361 palavras por coordenadas, nenhuma fora dos limites). Total da etapa: 2 erros objetivos provados corrigidos. Estrutura: 1.064 versículos, 1.064 notas, 2.681 destinos nas notas + 3 do exemplo, 65 práticas, 105 referências, naipes ♥376, ♣250, ♦219, ♠219, respeitados os 26 liberados.
 
+### V76 (2026-12-15) — teste sem cabeçalho e decisão de Paulo
+
+Paulo mandou tirar todo o cabeçalho de erros/histórico da V75, guardar em arquivo separado e rodar a correção completa com equipes sem acesso ao cabeçalho nem aos liberados, conferindo cada achado contra o cabeçalho guardado e verificando com prova se os julgamentos registrados estavam corretos. Sem cabeçalho, as equipes propuseram mexer em quase tudo que estava liberado; na verificação item por item, o cabeçalho registrava corretamente que Paulo liberara cada item, mas no fato as equipes cegas tinham razão em 16 itens: eram erros reais mantidos por decisão. Paulo decidiu: «se dá para provar que está errado, tem que corrigir», mesmo estando liberado, com certeza da correção e registro no cabeçalho. A V76 corrige os 16 itens verificados (Toffler/Gerjuoy, Sun Microsystems 8.12, Sagan/Tyson 11.16, epígrafe Darwin, Bjork 1994, taxonomia da memória 27.4, *prosochê*, Pitágoras, Comte 1835, fração de 32.5, «qubit»/«multiverso» 32.9, homologia 37.3, Platão 61.6, ORCID duplicado, exemplo 58.5 e sumário da Parte IX), mais 3 erros novos do teste («com você», entrada LE GUIN, pontuação das Práticas 13/22) e a entrada ANDRADE. Referências 105→108. Detalhe item por item no cabeçalho do LaTeX da V76.
+
+### V77 a V84 (2026-12-15) — correção completa sobre a V76, etapa fechada na V84
+
+Correção completa sobre a V76 (blocos 1–8, grupo 9 e grupo 10, chefe + três, equipes novas a cada rodada, três limpas seguidas cada grupo na sua função, só erro objetivo provado, livro vivo para todas), com a coordenação conferindo cada achado e re-verificando correções já registradas no cabeçalho. Rodada 1 (V77): Lévis com sentido alterado, Bjork no corpo, «nas estruturas homólogas», folíolos de abacaxi→olhos, «lâmpada de LED fraca», Virgílio no *Purgatório* XXX, «Meta» 58.10, 5 citações formais sem entrada e 4 oscilações transversais. Rodada 2 (V78): Bjork fiel ao original, «nas *Investigações* tardias», edições de OAKLEY e TALEB corrigidas, aspas uniformizadas em «», Suzuki «especialista» e 15 entradas novas nas Referências (108→128). Rodada 3 (V79): EUCLIDES, PLATÃO *Timeu* e WITTGENSTEIN *Investigações Filosóficas* nas Referências (128→131) e 3 oscilações. Rodada 4 (V80): «maestria», «mentorado», «versus» e «recall ativo». Rodada 5 (V81): grafia única da citação de Suzuki, «intersecção» e reticências; os oito blocos fecharam liberados. Rodada 6 (V82): grupo 9 liberado; enumeradores de prática do cap. 10 e das Práticas 13/22 corrigidos, revertendo a uniformização da V76 item 19, que fora na direção errada. Rodada 8 (V83): títulos de prática do cap. 6 em caixa de frase. Rodada 9 (V84): gênero feminino dos termos alquímicos em 39.15 («A Nigredo, a Albedo, a Rubedo»). Rodadas 10, 11 e 12 limpas do grupo 10 sobre a V84: os dez grupos fecharam com **três rodadas limpas seguidas cada um**. Cruzamento final abertura/introdução × corpo inteiro limpo (sumário 398/398 títulos presentes, 1.064 versículos, 2.684 alvos de referências cruzadas sem destino inexistente, práticas 65=65) e portão visual página por página limpo (784 páginas renderizadas, nenhuma tinta na borda, 0 erros de compilação, sumário da Parte IX na página real da divisória, 583). Estrutura final: 1.064 versículos, 65 práticas, 131 referências, naipes ♥376, ♣250, ♦219, ♠219. Na Amazon continua o miolo V58, sem alteração nesta etapa.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V75.tex
-xelatex O_Eterno_Aprendiz-V75.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V75.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V84.tex
+xelatex O_Eterno_Aprendiz-V84.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V84.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
