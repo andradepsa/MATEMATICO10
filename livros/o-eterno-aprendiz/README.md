@@ -2,8 +2,8 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V94** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V95.**
+- **Versão atual: V95** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V96.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
 - Correção completa fechada na V84 e nova verificação sobre ela (agora com grupo 11, só palavras que não existem) fechada na V93: V85–V93 corrigem erros provados achados rodada a rodada; na rodada 11 o bloco 5 liberou com três limpas seguidas e na rodada 12 o grupo 10 liberou com três limpas seguidas, fechando os onze grupos. Cruzamento final e portão visual limpos. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
 
@@ -42,8 +42,9 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91
 - `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92
 - `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93
-- `O_Eterno_Aprendiz-V94.tex` — versão 94, a atual (PDF local aguardando upload pela interface web)
-- A próxima versão será `V94`, e assim por diante.
+- `O_Eterno_Aprendiz-V94.tex` — versão 94 (PDF local aguardando upload pela interface web)
+- `O_Eterno_Aprendiz-V95.tex` — versão 95, a atual (PDF local aguardando upload pela interface web)
+- A próxima versão será `V96`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -175,14 +176,18 @@ Rodada 9: um erro provado do grupo 10 em dez ocorrências — títulos de seçã
 
 Nova etapa completa normal sobre a V93, blocos 1 a 8 e grupos 9, 10 e 11 com equipes novas e cabeçalho separado das equipes. Rodada 1 fechou suja com 11 erros provados: bloco 1 com 4 — 3.20 «implicasse em apagar» virou «implicasse apagar»; a epígrafe de Holmes, na abertura e no capítulo 6, ganhou «Paráfrase a partir de Oliver Wendell Holmes»; em 2.3 saiu o «nome técnico» sem fonte de Brené Brown; e em Como Usar Este Livro, «cada parágrafo é um versículo» virou «os parágrafos principais são versículos». Bloco 7 com 7 epígrafes que eram paráfrase apresentada como citação de obra determinada, agora com o qualificador «Paráfrase a partir de...» na assinatura, sem reescrever a frase: capítulo 52 Prigogine e Stengers, *A Nova Aliança*; capítulo 53 Campbell, corrigido para *O Poder do Mito*; capítulo 54 Fromm, *O Medo à Liberdade*; capítulo 55 Taleb, *Antifrágil*; capítulo 57 Nietzsche, sem a atribuição ao *Assim Falou Zaratustra*; capítulo 58 William James, *The Principles of Psychology*; capítulo 59 Campbell, *O Herói de Mil Faces*. Demais blocos e grupos limpos na rodada 1, com 1/3 limpas seguidas; blocos 1 e 7 zerados. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
 
+### V95 (2026-12-16)
+
+Rodada 3 sobre a V94: blocos 2 a 8 e grupos 9 e 11 liberados com três limpas seguidas, bloco 1 limpo com 2/3 e grupo 10 com um erro provado — a técnica Feynman tinha contagem divergente: capítulo 3, «A técnica Feynman em 4 passos», com o passo 4 incluindo «simplifique ainda mais», e a prática do capítulo 3, «em quatro passos», contra o quadro «Como aplicar a técnica de Feynman» do capítulo 17, com lista de 1 a 5 e «5. Simplifique» separado. Uniformizado para 4 passos no capítulo 17, juntando os passos 4 e 5, sem reescrever o método. Adjudicação pela skill de livros: paráfrase não é erro, frase não localizada não prova erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V94.tex
-xelatex O_Eterno_Aprendiz-V94.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V94.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V95.tex
+xelatex O_Eterno_Aprendiz-V95.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V95.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
