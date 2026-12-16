@@ -2,8 +2,8 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V96** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V97.**
+- **Versão atual: V98** (2026-12-16), nesta pasta em LaTeX; PDFs V96–V98 locais aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V99.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
 - Correção completa fechada na V84 e nova verificação sobre ela (agora com grupo 11, só palavras que não existem) fechada na V93: V85–V93 corrigem erros provados achados rodada a rodada; na rodada 11 o bloco 5 liberou com três limpas seguidas e na rodada 12 o grupo 10 liberou com três limpas seguidas, fechando os onze grupos. Cruzamento final e portão visual limpos. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
 
@@ -43,9 +43,11 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92
 - `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93
 - `O_Eterno_Aprendiz-V94.tex` — versão 94, com PDF nesta pasta
-- `O_Eterno_Aprendiz-V96.tex` — versão 95, com PDF nesta pasta
-- `O_Eterno_Aprendiz-V96.tex` — versão 96, a atual (PDF local aguardando upload pela interface web)
-- A próxima versão será `V96`, e assim por diante.
+- `O_Eterno_Aprendiz-V95.tex` — versão 95, com PDF nesta pasta
+- `O_Eterno_Aprendiz-V96.tex` — versão 96 (PDF local aguardando upload pela interface web)
+- `O_Eterno_Aprendiz-V97.tex` — versão 97 (PDF local aguardando upload pela interface web)
+- `O_Eterno_Aprendiz-V98.tex` — versão 98, a atual (PDF local aguardando upload pela interface web)
+- A próxima versão será `V99`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -185,14 +187,22 @@ Rodada 3 sobre a V94: blocos 2 a 8 e grupos 9 e 11 liberados com três limpas se
 
 Nova etapa sobre a V95, equipes novas e cabeçalho separado das equipes. Rodada 1: blocos 1 a 8 e grupos 9 e 11 limpos com 1/3 limpas seguidas; grupo 10 com um erro provado — a sigla P2P aparecia sem expansão na primeira ocorrência (47.2 «sistemas descentralizados ponto a ponto», título «A sala de aula P2P» e 47.6), contra o padrão do livro de expandir as siglas na primeira ocorrência. Em 47.2 passou a «sistemas descentralizados ponto a ponto (P2P, do inglês *peer-to-peer*)». Adjudicação pela skill de livros: paráfrase não é erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
 
+### V97 (2026-12-16)
+
+Rodada 2 sobre a V96: blocos 1 a 8 e grupo 11 limpos com 2/3 limpas seguidas, grupo 10 limpo com 1/3 e grupo 9 com um erro provado — a entrada LAO TZU nas Referências estava sem data, século, edição ou local, única assim no livro, contra o padrão das obras antigas com data aproximada. Passou a «LAO TZU. *Tao Te Ching*. [Século IV a.C.] Tradição taoista chinesa.», sem inventar edição. Adjudicação pela skill de livros: paráfrase não é erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
+### V98 (2026-12-16)
+
+Rodada 3 sobre a V97: blocos 1 a 8 e grupo 11 liberados com três limpas seguidas, grupo 9 limpo com 1/3 e grupo 10 com um erro provado — «Técnica Feynman» com maiúscula no meio da frase em 2 ocorrências (prática do capítulo 3 e Sumário de Práticas, Prática 6), contra o padrão dominante «técnica» minúscula em 8 ocorrências. Uniformizado para «técnica Feynman» nas duas. Rodadas seguintes com equipes novas liberaram grupo 9 e grupo 10 com três limpas seguidas; etapa fechada limpa na V98, todos os 11 grupos liberados, tabela final mostrada a Paulo antes de postar. Adjudicação pela skill de livros: paráfrase não é erro, só erro objetivo provado. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V96.tex
-xelatex O_Eterno_Aprendiz-V96.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V96.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V98.tex
+xelatex O_Eterno_Aprendiz-V98.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V98.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
