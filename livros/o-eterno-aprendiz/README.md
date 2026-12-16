@@ -2,10 +2,10 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V84** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58.
-- **Próxima versão: V85.**
+- **Versão atual: V88** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V89.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
-- Correção completa fechada na V84: blocos 1–8 e grupos 9 e 10 liberados com três rodadas limpas seguidas cada um, cruzamento final e portão visual limpos.
+- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V88 corrigem erros provados achados rodada a rodada; bloco 5 e grupo 10 ainda rodando, os demais liberados.
 
 ## Numeração das versões
 
@@ -32,8 +32,12 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V81.tex` e `O_Eterno_Aprendiz-V81-sem-anotacoes.pdf` — versão 81
 - `O_Eterno_Aprendiz-V82.tex` e `O_Eterno_Aprendiz-V82-sem-anotacoes.pdf` — versão 82
 - `O_Eterno_Aprendiz-V83.tex` e `O_Eterno_Aprendiz-V83-sem-anotacoes.pdf` — versão 83
-- `O_Eterno_Aprendiz-V84.tex` e `O_Eterno_Aprendiz-V84-sem-anotacoes.pdf` — versão 84, a atual
-- A próxima versão será `V85`, e assim por diante.
+- `O_Eterno_Aprendiz-V84.tex` e `O_Eterno_Aprendiz-V84-sem-anotacoes.pdf` — versão 84
+- `O_Eterno_Aprendiz-V85.tex` e `O_Eterno_Aprendiz-V85-sem-anotacoes.pdf` — versão 85
+- `O_Eterno_Aprendiz-V86.tex` e `O_Eterno_Aprendiz-V86-sem-anotacoes.pdf` — versão 86
+- `O_Eterno_Aprendiz-V87.tex` e `O_Eterno_Aprendiz-V87-sem-anotacoes.pdf` — versão 87
+- `O_Eterno_Aprendiz-V88.tex` e `O_Eterno_Aprendiz-V88-sem-anotacoes.pdf` — versão 88, a atual
+- A próxima versão será `V89`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -125,14 +129,30 @@ Paulo mandou tirar todo o cabeçalho de erros/histórico da V75, guardar em arqu
 
 Correção completa sobre a V76 (blocos 1–8, grupo 9 e grupo 10, chefe + três, equipes novas a cada rodada, três limpas seguidas cada grupo na sua função, só erro objetivo provado, livro vivo para todas), com a coordenação conferindo cada achado e re-verificando correções já registradas no cabeçalho. Rodada 1 (V77): Lévis com sentido alterado, Bjork no corpo, «nas estruturas homólogas», folíolos de abacaxi→olhos, «lâmpada de LED fraca», Virgílio no *Purgatório* XXX, «Meta» 58.10, 5 citações formais sem entrada e 4 oscilações transversais. Rodada 2 (V78): Bjork fiel ao original, «nas *Investigações* tardias», edições de OAKLEY e TALEB corrigidas, aspas uniformizadas em «», Suzuki «especialista» e 15 entradas novas nas Referências (108→128). Rodada 3 (V79): EUCLIDES, PLATÃO *Timeu* e WITTGENSTEIN *Investigações Filosóficas* nas Referências (128→131) e 3 oscilações. Rodada 4 (V80): «maestria», «mentorado», «versus» e «recall ativo». Rodada 5 (V81): grafia única da citação de Suzuki, «intersecção» e reticências; os oito blocos fecharam liberados. Rodada 6 (V82): grupo 9 liberado; enumeradores de prática do cap. 10 e das Práticas 13/22 corrigidos, revertendo a uniformização da V76 item 19, que fora na direção errada. Rodada 8 (V83): títulos de prática do cap. 6 em caixa de frase. Rodada 9 (V84): gênero feminino dos termos alquímicos em 39.15 («A Nigredo, a Albedo, a Rubedo»). Rodadas 10, 11 e 12 limpas do grupo 10 sobre a V84: os dez grupos fecharam com **três rodadas limpas seguidas cada um**. Cruzamento final abertura/introdução × corpo inteiro limpo (sumário 398/398 títulos presentes, 1.064 versículos, 2.684 alvos de referências cruzadas sem destino inexistente, práticas 65=65) e portão visual página por página limpo (784 páginas renderizadas, nenhuma tinta na borda, 0 erros de compilação, sumário da Parte IX na página real da divisória, 583). Estrutura final: 1.064 versículos, 65 práticas, 131 referências, naipes ♥376, ♣250, ♦219, ♠219. Na Amazon continua o miolo V58, sem alteração nesta etapa.
 
+### V85 (2026-12-15)
+
+Nova verificação completa sobre a V84, mesmo procedimento, cabeçalho separado das equipes. Rodada 1: três erros provados — título de 16.1 «O gap que ninguém fala» virou «O gap de que ninguém fala»; 28.12 «menos conhecido dos anteriores» virou «menos conhecido do que os anteriores»; 34.12 «polimatético» (palavra que não existe nem por derivação regular) virou «polimático».
+
+### V86 (2026-12-15)
+
+Rodada 2: um erro provado — em 31.1, a frase atribuída a Lord Kelvin em 1895 não tem fonte primária conhecida; «declarou categoricamente» virou «É frequentemente atribuída a Lord Kelvin, em 1895, a declaração categórica», sem excluir nem reescrever o trecho. Nesta etapa entrou o grupo 11 de emergência, função única: palavra que não existe, palavra por palavra contra dicionário da língua portuguesa.
+
+### V87 (2026-12-15)
+
+Rodada 3: um erro provado do grupo 10 em três ocorrências — a pontuação da citação de Suzuki oscilava contra a forma dominante do livro em 1.24, 3.29 e 39.13; uniformizada para «possibilidades; na mente do especialista, há poucas».
+
+### V88 (2026-12-15)
+
+Rodada 4: um erro provado do grupo 10 em 25 ocorrências — títulos de seção dos capítulos 11, 33, 50 e 60 em caixa alta de substantivos, contra a caixa de frase dominante nas outras 218 seções; os 25 foram para caixa de frase, no corpo e no sumário, mantendo nomes próprios. Bloco 3 e grupo 11 liberados nesta rodada; bloco 5 e grupo 10 seguem rodando. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V84.tex
-xelatex O_Eterno_Aprendiz-V84.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V84.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V88.tex
+xelatex O_Eterno_Aprendiz-V88.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V88.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
