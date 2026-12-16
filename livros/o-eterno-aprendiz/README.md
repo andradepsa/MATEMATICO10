@@ -2,10 +2,10 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V92** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V93.**
+- **Versão atual: V93** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V94.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
-- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V92 corrigem erros provados achados rodada a rodada; bloco 5 com 1/3 limpas seguidas e grupo 10 zerado pela rodada 9 (títulos de seção em Title Case e assinatura do capítulo 22, para a V93), os demais liberados.
+- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V93 corrigem erros provados achados rodada a rodada; bloco 5 com 1/3 limpas seguidas e grupo 10 zerado pela rodada 9, os demais liberados; correção continuada autorizada até a V100.
 
 ## Numeração das versões
 
@@ -40,8 +40,9 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V89.tex` e `O_Eterno_Aprendiz-V89-sem-anotacoes.pdf` — versão 89
 - `O_Eterno_Aprendiz-V90.tex` e `O_Eterno_Aprendiz-V90-sem-anotacoes.pdf` — versão 90
 - `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91
-- `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92, a atual
-- A próxima versão será `V93`, e assim por diante.
+- `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92
+- `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93, a atual
+- A próxima versão será `V94`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -165,14 +166,18 @@ Rodada 7: um erro provado do grupo 10 — DNA, CRISPR e IA ainda sem forma por e
 
 Rodada 8: dois erros provados do bloco 5 — em 32.7, «"Quark" era combinação sem sentido» virou «combinação sem sentido físico», porque a palavra veio de *Finnegans Wake*, de Joyce, e do alemão; e em 32.5, «vocabulário ativo do português» virou «vocabulário do português», porque "vocabulário ativo" é termo técnico para as palavras que um indivíduo usa, não para o total de uma língua. Rodada 9: bloco 5 limpo, com 1/3 limpas seguidas; grupo 10 achou dez títulos de seção ainda em Title Case contra a caixa de frase dominante (frontispício A Luz, capítulos 46–47 e apêndice) e a assinatura «(provérbio latino)» do capítulo 22 com inicial minúscula, para a V93. PDF de 784 páginas A5, LaTeX e PDF nesta pasta. Na Amazon continua o miolo V58, sem alteração.
 
+### V93 (2026-12-15)
+
+Rodada 9: um erro provado do grupo 10 em dez ocorrências — títulos de seção ainda em Title Case contra a caixa de frase dominante, mesmo critério da V88. Foram para caixa de frase, mantendo nomes próprios (Logos, P2P): no frontispício A Luz, «A física da luz: o que a ciência descobriu», «A luz na filosofia: da caverna ao Logos», «A luz nas tradições religiosas», «A luz como metáfora do aprendizado» e «Uma palavra antes de começar»; nos capítulos 46–47, «A mente como máquina termodinâmica», «A rede que pensa» e «A sala de aula P2P»; no apêndice, «Clássicos da formação interior» e «Uma nota final sobre estes livros». E a assinatura da epígrafe do capítulo 22, «(provérbio latino)», única com inicial minúscula entre as assinaturas genéricas, passou a «(Provérbio latino)». Paulo autorizou a correção continuada até a V100, sem pedir autorização por versão, até bloco 5 e grupo 10 liberarem com três limpas seguidas cada um. PDF de 784 páginas A5, LaTeX nesta pasta e PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V92.tex
-xelatex O_Eterno_Aprendiz-V92.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V92.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V93.tex
+xelatex O_Eterno_Aprendiz-V93.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V93.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
