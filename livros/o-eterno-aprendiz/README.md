@@ -161,17 +161,7 @@ A página [`naipes-e-referencias.html`](o-eterno-aprendiz/naipes-e-referencias.h
 
 ## Critérios de correção
 
-Estes são os critérios que governam cada etapa de correção do livro:
-
-1. **Corrigir, não reescrever.** A meta é correção. A estrutura, os capítulos, os versículos, os naipes, as conexões (referências cruzadas), as práticas e as referências são preservados; o método do livro não é redesenhado.
-2. **Só erro objetivo provado entra.** Opinião subjetiva de estilo não corrige nada. Cada achado precisa de prova: trecho citado, localização (capítulo.versículo ou página) e, quando for fato ou citação, a fonte.
-3. **Indemonstrável fica aprovado.** O que, depois de investigação adequada, não pode ser provado certo nem errado, fica como está e conta como aprovado. Divergência entre catálogos, ou atribuição disputada, sozinha não prova erro.
-4. **Conferir o texto, não o cabeçalho.** A conferência é do texto corrido do livro (versículos, práticas, notas, sumário). Anotação antiga no cabeçalho do LaTeX não é prova de nada e não substitui a leitura do texto.
-5. **Dez grupos de conferência.** Oito blocos de 100 em 100 páginas, um grupo 9 separado só para a estrutura do livro inteiro, as referências cruzadas e as referências bibliográficas, e um grupo 10 transversal que olha o livro inteiro só para o que atravessa os blocos: grafia única e nomes próprios, números/datas/contas repetidos, termos que mudam de nome e caixa/pontuação de títulos e epígrafes. Achado do grupo 10 não reabre bloco liberado para as outras equipes; quem re-verifica os pontos transversais é o próprio grupo 10.
-6. **Quatro agentes por bloco/grupo, com funções distintas:** um chefe que coordena e adjudica com prova, e três que corrigem com olhares distintos. Nos blocos: texto/português; fatos/citações/números/datas/contas com fonte; estrutura local, duplicações, referências do bloco e práticas. No grupo 9: estrutura inteira, referências cruzadas e referências bibliográficas. No grupo 10: grafia/nomes, números/datas/contas repetidos e termos/títulos/epígrafes.
-7. **Três rodadas limpas seguidas liberam o bloco.** Cada rodada usa equipes novas e independentes, que auditam sozinhas antes de comparar evidências. Achado só vira correção depois de adjudicado com prova. Erro provado zera a contagem do bloco: corrige e recomeçam as três rodadas naquele bloco. Isso vale também para bloco sem correção — sem três rodadas limpas, o bloco não está liberado.
-8. **Critérios acrescentados valem junto com os antigos, sem exceção:** lista fechada do que conta como erro por olhar; prova obrigatória com trecho, página e capítulo/versículo; amostra limpa obrigatória; números, datas e contas um por um; nomes próprios com grafia única e lista de grafias; citação só com fonte primária, senão «atribuído» ou paráfrase/adaptado; registro de adjudicações, que só descarta igualdade exata nomeada; e portão final visual página por página — margem, quebra, viúva/órfã e título sozinho — antes da entrega. Critério novo não entra em conflito com o existente, não reabre bloco liberado nem desfaz correção adjudicada.
-9. **Versão nova nasce da anterior preservada**, com histórico item por item das correções, recompilação do PDF e nova verificação da versão nova com grupos novos. A numeração segue a regra acima: V59, V60, V61..., sem apagar as anteriores.
+Os critérios de correção são da escrita de livros em geral e ficam na pasta `livros/`, em [`../criterios-de-correcao.md`](../criterios-de-correcao.md), valendo para este livro como para os outros. Aqui ficam só as informações de *O Eterno Aprendiz*: versão atual, histórico, como compilar, naipes e referências cruzadas e direitos autorais.
 
 ## Direitos autorais
 
