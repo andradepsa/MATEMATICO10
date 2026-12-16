@@ -8,8 +8,8 @@ Arquivos dos livros de Paulo Sérgio de Andrade, organizados por versão.
 
 | Livro | Versão atual | Onde está |
 |---|---|---|
-| *Código Matemático* | edição corrigida de 2026-12-14 (127 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
-| *O Eterno Aprendiz* | V88 nesta pasta (na Amazon, miolo V58) | Publicado na Amazon KDP (ebook e capa comum) |
+| *Código Matemático* | V2 da nova linha de correção (127 páginas, 2026-12-16) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
+| *O Eterno Aprendiz* | V98 (784 páginas, 2026-12-16) | Publicado na Amazon KDP (ebook e capa comum) |
 | *The Shop of Almosts* | edição publicada em 2026-12-14 (294 páginas) | Publicado na Amazon KDP (ebook, capa comum e capa dura) |
 | *The Riddle of the Five Houses* | miolo v2 (300 páginas) | Publicado na Amazon KDP (capa comum e capa dura) |
 | *Riddles at the Hotel of Infinity* | miolo v2 (246 páginas) | Aguardando publicação em 2026-12-19 |
