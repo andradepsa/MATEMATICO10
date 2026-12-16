@@ -2,10 +2,10 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V88** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V89.**
+- **Versão atual: V90** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V91.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
-- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V88 corrigem erros provados achados rodada a rodada; bloco 5 e grupo 10 ainda rodando, os demais liberados.
+- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V90 corrigem erros provados achados rodada a rodada; bloco 5 com 2/3 limpas e grupo 10 ainda rodando, os demais liberados.
 
 ## Numeração das versões
 
@@ -36,8 +36,10 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V85.tex` e `O_Eterno_Aprendiz-V85-sem-anotacoes.pdf` — versão 85
 - `O_Eterno_Aprendiz-V86.tex` e `O_Eterno_Aprendiz-V86-sem-anotacoes.pdf` — versão 86
 - `O_Eterno_Aprendiz-V87.tex` e `O_Eterno_Aprendiz-V87-sem-anotacoes.pdf` — versão 87
-- `O_Eterno_Aprendiz-V88.tex` e `O_Eterno_Aprendiz-V88-sem-anotacoes.pdf` — versão 88, a atual
-- A próxima versão será `V89`, e assim por diante.
+- `O_Eterno_Aprendiz-V88.tex` e `O_Eterno_Aprendiz-V88-sem-anotacoes.pdf` — versão 88
+- `O_Eterno_Aprendiz-V89.tex` e `O_Eterno_Aprendiz-V89-sem-anotacoes.pdf` — versão 89
+- `O_Eterno_Aprendiz-V90.tex` e `O_Eterno_Aprendiz-V90-sem-anotacoes.pdf` — versão 90, a atual
+- A próxima versão será `V91`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -145,14 +147,22 @@ Rodada 3: um erro provado do grupo 10 em três ocorrências — a pontuação da
 
 Rodada 4: um erro provado do grupo 10 em 25 ocorrências — títulos de seção dos capítulos 11, 33, 50 e 60 em caixa alta de substantivos, contra a caixa de frase dominante nas outras 218 seções; os 25 foram para caixa de frase, no corpo e no sumário, mantendo nomes próprios. Bloco 3 e grupo 11 liberados nesta rodada; bloco 5 e grupo 10 seguem rodando. Na Amazon continua o miolo V58, sem alteração.
 
+### V89 (2026-12-15)
+
+Rodada 5: quatro erros provados — epígrafe do capítulo 31 passou a «Atribuído a Sócrates (cf. Platão, *Apologia*)», porque a frase não consta da *Apologia*; em 34.1, «mônades» virou «mônadas», como em 33.18 e 60.10; em 50.2, AGI ganhou a forma por extenso na primeira ocorrência («Inteligência Artificial Geral (AGI, do inglês *Artificial General Intelligence*)»); e as assinaturas «Atribuído a Leonardo da Vinci» (capítulo 34) e «Atribuído a Frank Zappa» (capítulo 35) foram para o molde dominante «Nome, atribuído». PDF de 784 páginas A5, LaTeX e PDF nesta pasta.
+
+### V90 (2026-12-15)
+
+Rodada 6: um erro provado do grupo 10 — siglas sem forma por extenso na primeira ocorrência. Expandidas: KDP nos créditos («Amazon Kindle Direct Publishing (KDP)»); CDI em 2.18 (Certificado de Depósito Interbancário); UCLA em 6.15 (Universidade da Califórnia em Los Angeles); UC Berkeley em 6.31 (Universidade da Califórnia em Berkeley); REM em 6.32 (*rapid eye movement*, movimento rápido dos olhos); NASA em 7.21 (Administração Nacional de Aeronáutica e Espaço); MIT em 9.16 (Instituto de Tecnologia de Massachusetts); CEO em 18.8 (*chief executive officer*, diretor-executivo); e UFC, UFRGS, MEC e IFRS por extenso em Sobre o Autor. Rodada 7: bloco 5 limpo, com 2/3 limpas seguidas; grupo 10 achou DNA, CRISPR e IA ainda sem forma por extenso, para a V91. PDF de 784 páginas A5, LaTeX e PDF nesta pasta. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V88.tex
-xelatex O_Eterno_Aprendiz-V88.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V88.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V90.tex
+xelatex O_Eterno_Aprendiz-V90.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V90.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
