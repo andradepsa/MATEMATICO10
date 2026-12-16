@@ -2,10 +2,10 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V91** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V92.**
+- **Versão atual: V92** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V93.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
-- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V91 corrigem erros provados achados rodada a rodada; bloco 5 zerado pela rodada 8 e grupo 10 com 1/3 limpas, os demais liberados.
+- Correção completa fechada na V84 e nova verificação em andamento sobre ela (agora com grupo 11, só palavras que não existem): V85–V92 corrigem erros provados achados rodada a rodada; bloco 5 com 1/3 limpas seguidas e grupo 10 zerado pela rodada 9 (títulos de seção em Title Case e assinatura do capítulo 22, para a V93), os demais liberados.
 
 ## Numeração das versões
 
@@ -39,8 +39,9 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V88.tex` e `O_Eterno_Aprendiz-V88-sem-anotacoes.pdf` — versão 88
 - `O_Eterno_Aprendiz-V89.tex` e `O_Eterno_Aprendiz-V89-sem-anotacoes.pdf` — versão 89
 - `O_Eterno_Aprendiz-V90.tex` e `O_Eterno_Aprendiz-V90-sem-anotacoes.pdf` — versão 90
-- `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91, a atual
-- A próxima versão será `V92`, e assim por diante.
+- `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91
+- `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92, a atual
+- A próxima versão será `V93`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
 
@@ -160,14 +161,18 @@ Rodada 6: um erro provado do grupo 10 — siglas sem forma por extenso na primei
 
 Rodada 7: um erro provado do grupo 10 — DNA, CRISPR e IA ainda sem forma por extenso na primeira ocorrência. DNA em 11.16 ganhou glosa editorial «[ácido desoxirribonucleico]» dentro da citação de Sagan, sem alterar a frase citada; CRISPR em 32.9 foi expandida («do inglês *clustered regularly interspaced short palindromic repeats*, repetições palindrômicas curtas agrupadas e regularmente espaçadas»); IA em 34.10 passou a «A inteligência artificial (IA)». Rodada 8: grupo 10 limpo, com 1/3 limpas seguidas; bloco 5 achou dois erros provados novos, para a V92 — em 32.7, «"Quark" era combinação sem sentido», quando a palavra veio de *Finnegans Wake*, de Joyce, e do alemão; e em 32.5, «vocabulário ativo do português», quando "vocabulário ativo" é termo técnico para as palavras que um indivíduo usa, não para o total de uma língua. PDF de 784 páginas A5, LaTeX e PDF nesta pasta. Na Amazon continua o miolo V58, sem alteração.
 
+### V92 (2026-12-15)
+
+Rodada 8: dois erros provados do bloco 5 — em 32.7, «"Quark" era combinação sem sentido» virou «combinação sem sentido físico», porque a palavra veio de *Finnegans Wake*, de Joyce, e do alemão; e em 32.5, «vocabulário ativo do português» virou «vocabulário do português», porque "vocabulário ativo" é termo técnico para as palavras que um indivíduo usa, não para o total de uma língua. Rodada 9: bloco 5 limpo, com 1/3 limpas seguidas; grupo 10 achou dez títulos de seção ainda em Title Case contra a caixa de frase dominante (frontispício A Luz, capítulos 46–47 e apêndice) e a assinatura «(provérbio latino)» do capítulo 22 com inicial minúscula, para a V93. PDF de 784 páginas A5, LaTeX e PDF nesta pasta. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V91.tex
-xelatex O_Eterno_Aprendiz-V91.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V91.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V92.tex
+xelatex O_Eterno_Aprendiz-V92.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V92.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
