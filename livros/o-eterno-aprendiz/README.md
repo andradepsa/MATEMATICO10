@@ -2,8 +2,8 @@
 
 Livro de Paulo Sérgio de Andrade. Educação, filosofia da educação e espiritualidade.
 
-- **Versão atual: V93** (2026-12-15), nesta pasta, em LaTeX e PDF. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
-- **Próxima versão: V94.**
+- **Versão atual: V94** (2026-12-16), nesta pasta em LaTeX; PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
+- **Próxima versão: V95.**
 - Estrutura: 10 partes, capítulos 0–60 mais apêndice 61, 1.064 versículos, 65 práticas, 131 referências.
 - Correção completa fechada na V84 e nova verificação sobre ela (agora com grupo 11, só palavras que não existem) fechada na V93: V85–V93 corrigem erros provados achados rodada a rodada; na rodada 11 o bloco 5 liberou com três limpas seguidas e na rodada 12 o grupo 10 liberou com três limpas seguidas, fechando os onze grupos. Cruzamento final e portão visual limpos. Na Amazon continua o miolo V58; nada de Amazon nesta etapa, só correção e GitHub.
 
@@ -41,7 +41,8 @@ Cada versão nova entra com número novo no nome do arquivo, sem apagar as anter
 - `O_Eterno_Aprendiz-V90.tex` e `O_Eterno_Aprendiz-V90-sem-anotacoes.pdf` — versão 90
 - `O_Eterno_Aprendiz-V91.tex` e `O_Eterno_Aprendiz-V91-sem-anotacoes.pdf` — versão 91
 - `O_Eterno_Aprendiz-V92.tex` e `O_Eterno_Aprendiz-V92-sem-anotacoes.pdf` — versão 92
-- `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93, a atual
+- `O_Eterno_Aprendiz-V93.tex` e `O_Eterno_Aprendiz-V93-sem-anotacoes.pdf` — versão 93
+- `O_Eterno_Aprendiz-V94.tex` — versão 94, a atual (PDF local aguardando upload pela interface web)
 - A próxima versão será `V94`, e assim por diante.
 
 Assim dá para ver a evolução do livro versão a versão, e nenhuma versão antiga se perde.
@@ -170,14 +171,18 @@ Rodada 8: dois erros provados do bloco 5 — em 32.7, «"Quark" era combinação
 
 Rodada 9: um erro provado do grupo 10 em dez ocorrências — títulos de seção ainda em Title Case contra a caixa de frase dominante, mesmo critério da V88. Foram para caixa de frase, mantendo nomes próprios (Logos, P2P): no frontispício A Luz, «A física da luz: o que a ciência descobriu», «A luz na filosofia: da caverna ao Logos», «A luz nas tradições religiosas», «A luz como metáfora do aprendizado» e «Uma palavra antes de começar»; nos capítulos 46–47, «A mente como máquina termodinâmica», «A rede que pensa» e «A sala de aula P2P»; no apêndice, «Clássicos da formação interior» e «Uma nota final sobre estes livros». E a assinatura da epígrafe do capítulo 22, «(provérbio latino)», única com inicial minúscula entre as assinaturas genéricas, passou a «(Provérbio latino)». Paulo autorizou a correção continuada até a V100, sem pedir autorização por versão, até bloco 5 e grupo 10 liberarem com três limpas seguidas cada um. Rodadas 10 e 11 limpas nos dois: bloco 5 liberado com três limpas seguidas na rodada 11; rodada 12 limpa do grupo 10, liberado com três limpas seguidas — os onze grupos fechados, etapa encerrada na V93, antes da V100. Cruzamento final limpo: sumário com 323 entradas e todos os títulos presentes no corpo (Parte IX na página real da divisória, 583), 1.064 versículos, 2.681 destinos de referências cruzadas sem destino inexistente, práticas 65 no corpo e 65 no Sumário de Práticas, naipes ♥376, ♣250, ♦219, ♠219. Portão visual limpo: 784 páginas A5 renderizadas, 110.829 palavras por coordenadas, nenhuma fora dos limites, 0 erros de compilação. PDF de 784 páginas A5, LaTeX nesta pasta e PDF local aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
 
+### V94 (2026-12-16)
+
+Nova etapa completa normal sobre a V93, blocos 1 a 8 e grupos 9, 10 e 11 com equipes novas e cabeçalho separado das equipes. Rodada 1 fechou suja com 11 erros provados: bloco 1 com 4 — 3.20 «implicasse em apagar» virou «implicasse apagar»; a epígrafe de Holmes, na abertura e no capítulo 6, ganhou «Paráfrase a partir de Oliver Wendell Holmes»; em 2.3 saiu o «nome técnico» sem fonte de Brené Brown; e em Como Usar Este Livro, «cada parágrafo é um versículo» virou «os parágrafos principais são versículos». Bloco 7 com 7 epígrafes que eram paráfrase apresentada como citação de obra determinada, agora com o qualificador «Paráfrase a partir de...» na assinatura, sem reescrever a frase: capítulo 52 Prigogine e Stengers, *A Nova Aliança*; capítulo 53 Campbell, corrigido para *O Poder do Mito*; capítulo 54 Fromm, *O Medo à Liberdade*; capítulo 55 Taleb, *Antifrágil*; capítulo 57 Nietzsche, sem a atribuição ao *Assim Falou Zaratustra*; capítulo 58 William James, *The Principles of Psychology*; capítulo 59 Campbell, *O Herói de Mil Faces*. Demais blocos e grupos limpos na rodada 1, com 1/3 limpas seguidas; blocos 1 e 7 zerados. PDF de 784 páginas A5 compilado localmente, LaTeX nesta pasta e PDF aguardando upload pela interface web. Na Amazon continua o miolo V58, sem alteração.
+
 ## Como compilar o LaTeX
 
 O arquivo usa `fontspec` (fonte DejaVu Serif), então compila com **LuaLaTeX** ou **XeLaTeX**, não com pdfLaTeX:
 
 ```bash
-xelatex O_Eterno_Aprendiz-V93.tex
-xelatex O_Eterno_Aprendiz-V93.tex   # segunda vez, para sumário e referências
-xelatex O_Eterno_Aprendiz-V93.tex   # terceira vez, para fechar a paginação
+xelatex O_Eterno_Aprendiz-V94.tex
+xelatex O_Eterno_Aprendiz-V94.tex   # segunda vez, para sumário e referências
+xelatex O_Eterno_Aprendiz-V94.tex   # terceira vez, para fechar a paginação
 ```
 
 ## Naipes e referências cruzadas
