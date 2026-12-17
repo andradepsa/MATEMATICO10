@@ -59,7 +59,9 @@ MATEMATICO10/
 - Gamificação: streak diário, anti-repetição (últimas 300), atalhos de teclado
 - Cache API: funciona offline após primeira visita
 
-### 🧰 Ferramentas de manutenção (`tools/`)
+### 🧰 Ferramentas de manutenção (`tools/` no PROJETOS-MATEMATICO10)
+
+Movidas para https://github.com/andradepsa/PROJETOS-MATEMATICO10/tree/main/tools
 
 - `python tools/buscar_videos.py "progressão aritmética" --n 3` — busca novas videoaulas no YouTube **sem API** (extrai da página pública de resultados e confirma cada id via oEmbed); imprime JSON pronto para o `CURADOS` do `topicos.js`
 
