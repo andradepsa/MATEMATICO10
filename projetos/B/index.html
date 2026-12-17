@@ -250,8 +250,8 @@ footer { text-align: center; color: #9aa8c4; font-size: 12px; padding: 18px 0 4p
 </nav>
 <div id="app">
   <div id="home">
-    <div class="hero"><h1>📚 Central de Estudos</h1><p>13 matérias · +500 mil questões · grátis</p></div>
-    <a href="trilhas" style="display:block;text-align:center;margin:0 0 14px;padding:16px;border-radius:20px;background:linear-gradient(135deg,#58cc02,#3f9e02);color:#062b00;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.4)">🧭 Trilhas guiadas de matemática<br><span style="font-size:13px;font-weight:700">estudar passo a passo, tema por tema →</span></a>
+    <div class="hero"><h1>📚 Central de Estudos</h1><p>6 disciplinas em trilhas guiadas · grátis</p></div>
+    <a href="trilhas" style="display:block;text-align:center;margin:0 0 14px;padding:16px;border-radius:20px;background:linear-gradient(135deg,#58cc02,#3f9e02);color:#062b00;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.4)">🧭 Trilhas guiadas<br><span style="font-size:13px;font-weight:700">escolha uma disciplina e estude passo a passo, tema por tema →</span></a>
     <div id="streak"></div>
     <button id="revisarbox" style="display:none"><span class="cl">🔁 REVISAR ERROS</span><span class="ct"></span><span class="ca">▶</span><span class="ce">🔁</span></button>
     <button id="continuarbox" style="display:none"><span class="cl">CONTINUAR DE ONDE PAROU</span><span class="ct"></span><span class="ca">▶</span><span class="ce"></span></button>
@@ -5459,14 +5459,14 @@ var VIDEOS = [];
 var TOTAL = 10;
 
 var SUBJECTS = [
-  { id: "mat",  name: "Matemática",     emoji: "➗", gen: GMAT,  banco: "matematica", c: "#58cc02" },
-  { id: "por",  name: "Português",      emoji: "📗", gen: GPORT, banco: null,         c: "#00c2a8" },
+  { id: "mat",  name: "Matemática",     emoji: "➗", gen: GMAT,  banco: "matematica", c: "#58cc02", trilha: "matematica" },
+  { id: "por",  name: "Português",      emoji: "📗", gen: GPORT, banco: null,         c: "#00c2a8", trilha: "portugues" },
   { id: "ing",  name: "Inglês",         emoji: "🌎", gen: GING,  banco: null,         c: "#7d5fff" },
   { id: "quim", name: "Química",        emoji: "⚗️", gen: GQUIM, banco: null,         c: "#ff867a" },
-  { id: "fis",  name: "Física",         emoji: "⚛️", gen: GFIS,  banco: "fisica",     c: "#1cb0f6" },
-  { id: "hist", name: "História",      emoji: "📜", gen: GHIST, banco: "historia",   c: "#ce82ff" },
-  { id: "geo",  name: "Geografia",      emoji: "🌍", gen: GGEO,  banco: "geografia",  c: "#ff9600" },
-  { id: "bio",  name: "Biologia",       emoji: "🧬", gen: GBIO,  banco: "biologia",   c: "#e8503a" },
+  { id: "fis",  name: "Física",         emoji: "⚛️", gen: GFIS,  banco: "fisica",     c: "#1cb0f6", trilha: "fisica" },
+  { id: "hist", name: "História",      emoji: "📜", gen: GHIST, banco: "historia",   c: "#ce82ff", trilha: "historia" },
+  { id: "geo",  name: "Geografia",      emoji: "🌍", gen: GGEO,  banco: "geografia",  c: "#ff9600", trilha: "geografia" },
+  { id: "bio",  name: "Biologia",       emoji: "🧬", gen: GBIO,  banco: "biologia",   c: "#e8503a", trilha: "biologia" },
   { id: "fil",  name: "Filosofia",      emoji: "🦉", gen: GFIL,  banco: null,         c: "#a78bfa" },
   { id: "soc",  name: "Sociologia",     emoji: "🧑‍🤝‍🧑", gen: GSOC, banco: null,         c: "#38bdf8" },
   { id: "lit",  name: "Literatura",     emoji: "🎭", gen: GLIT,  banco: null,         c: "#f77fbe" },
@@ -5768,23 +5768,26 @@ function renderHome() {
     cb.querySelector(".ce").textContent = last.emoji;
     cb.onclick = function () {
       var s = SUBJECTS.find(function (x) { return x.id === last.id; });
-      if (s) iniciar(s);
+      if (s && s.trilha) window.location.href = "trilhas-" + s.trilha;
+      else if (s) iniciar(s);
     };
   } else { cb.style.display = "none"; }
   var g = document.getElementById("grid");
   g.innerHTML = "";
-  SUBJECTS.forEach(function (s) {
+  var cards = SUBJECTS.filter(function (s) { return s.trilha; });
+  cards.forEach(function (s) {
     var b = document.createElement("button");
     b.className = "subj";
+    b.setAttribute("aria-label", "Abrir trilha de " + s.name);
     b.style.setProperty("--c", s.c || "#58cc02");
     var m = st.mat && st.mat[s.id];
     var pct = m && m.to >= 5 ? Math.round(m.ac / m.to * 100) : null;
     b.innerHTML = '<span class="ic">' + s.emoji + '</span><span class="nm">' + s.name + '</span>' +
       (pct !== null ? '<span class="dom">' + (pct >= 80 ? '🥇' : pct >= 50 ? '🥈' : '🥉') + ' ' + pct + '%</span>' : '');
-    b.onclick = function () { iniciar(s); };
+    b.onclick = function () { window.location.href = "trilhas-" + s.trilha; };
     g.appendChild(b);
   });
-  if (SUBJECTS.length % 3) { g.lastElementChild.style.gridColumn = "1 / -1"; }
+  if (cards.length % 3) { g.lastElementChild.style.gridColumn = "1 / -1"; }
   var ul = document.getElementById("reclist");
   if (ul && !ul.children.length) {
     RECURSOS.forEach(function (r) {
