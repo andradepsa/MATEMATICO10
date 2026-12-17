@@ -7,13 +7,14 @@ https://www.matematico10.com.br (Cloudflare Pages, branch `main`).
 
 ```
 MATEMATICO10/
-├── index.html          ← página inicial limpa
-├── assets/             ← k10.css e k10.js, usados pela Central/trilhas
+├── index.html          ← página inicial, modelo atual sem rádio
+├── assets/             ← capa da home e k10.css/k10.js da Central/trilhas
 ├── livros/             ← fontes dos livros (fora do sitemap)
 ├── projetos/
 │   ├── B/              ← Central de Estudos e trilhas guiadas
 │   ├── enem/           ← guia ENEM
 │   └── VídeosK10.html  ← Videoteca
+├── .nojekyll
 ├── 404.html
 ├── _redirects
 ├── _headers
