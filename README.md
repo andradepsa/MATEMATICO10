@@ -1,92 +1,42 @@
-﻿# MATEMÁTICO 10 — Ecossistema Educacional
+# MATEMÁTICO 10
 
-Plataforma educacional gratuita de matemática e disciplinas gerais: quiz gamificado com 95 mil questões, videoteca com 48 mil videoaulas, e ferramentas de estudo — tudo em HTML/JS puro, sem dependências, funcionando offline.
+Site educacional gratuito de Paulo Sérgio de Andrade, publicado em
+https://www.matematico10.com.br (Cloudflare Pages, a partir da branch `main`
+deste repositório).
 
-## 🌐 Ambientes de publicação
-
-| Ambiente | URL | Origem |
-|---|---|---|
-| **Matemática Dez** (produção principal) | `https://www.matematico10.com.br` | Cloudflare Pages |
-| Espelho Cloudflare | `https://matematico10.pages.dev` | Cloudflare Pages |
-| GitHub Pages | `https://andradepsa.github.io/MATEMATICO10/` | branch `main` |
-| **CYGNA** (portal acadêmico) | Cloudflare Pages | pasta `projetos/F/` |
-
-> ⚠️ Os redirecionamentos de URLs antigas ficam em `_redirects` (Cloudflare) e `404.html` (GitHub Pages). Ao mover arquivos, atualize ambos.
-
-## 📁 Estrutura do repositório
+## Estrutura atual
 
 ```
 MATEMATICO10/
-├── index.html            ← PÁGINA MATEMÁTICA DEZ (portal principal — matematico10.com.br)
-├── projetos/VídeosK10.html        ← Videoteca: 48.172 videoaulas do YouTube
-├── PainelIA.html         ← CODEX: painel de comando IA (Gemini/Grok)
-├── perfilUdemy.html      ← Publicações acadêmicas (Zenodo/DOI)
-├── 404.html              ← Fallback GitHub Pages (redireciona URLs antigas)
-├── _redirects            ← Redirecionamentos 301 (Cloudflare Pages)
-├── README.md             ← Este arquivo
-│
-├── assets/               ← DESIGN SYSTEM K10 (DNA visual compartilhado)
-│   ├── k10.css           ← Tokens: escuro #0b0e17 · dourado #f5a623 · Inter
-│   └── k10.js            ← Navbar unificada (injetada em todas as páginas)
-│
-├── MeusLinks/            ← Agregador de links pessoais (links.json)
-├── chat/                 ← Chat P2P K10
-│
-└── projetos/
-    ├── B/                ← ★ CENTRAL DE ESTUDOS (quiz gamificado)
-    │   ├── index.html    ←   app principal (311 geradores de questões)
-    │   ├── matematica.json  … ← bancos: 95 mil questões
-    │   └── TESTE/        ←   versão original legada (não publicar)
-    ├── C/                ← Provas OBMEP
-    ├── F/                ← ★ CYGNA — portal acadêmico (Cloudflare)
-    ├── ferramentas/      ← Ferramentas ativas (Museu, Resolvedor, Xadrez…)
-    └── legado/           ← Versões antigas preservadas
+├── index.html                  ← página inicial
+├── arquivo-cursos-856a6e6ded6d.html
+├── assets/                     ← design system K10 (k10.css, k10.js, imagens)
+├── livros/                     ← fontes dos livros (LaTeX/PDF, fora do sitemap)
+├── projetos/
+│   ├── B/                      ← Central de Estudos: trilhas guiadas (13 disciplinas)
+│   ├── enem/                   ← guia ENEM: 15 temas + página-índice
+│   └── VídeosK10.html          ← Videoteca
+├── 404.html                    ← fallback com mapa de endereços antigos
+├── _redirects                  ← redirecionamentos 301 (Cloudflare Pages)
+├── _headers
+├── robots.txt
+└── sitemap.xml
 ```
 
-★ = projetos críticos — **não mover sem atualizar os deployments do Cloudflare**.
+## Endereços principais
 
-## 🎮 Central de Estudos (`projetos/B/`)
+- Página inicial: https://www.matematico10.com.br/
+- Central de Estudos: https://www.matematico10.com.br/projetos/B/
+- Guia ENEM: https://www.matematico10.com.br/projetos/enem/
+  (o endereço antigo `/enem/` redireciona 301 para o novo)
+- Videoteca: https://www.matematico10.com.br/projetos/V%C3%ADdeosK10
 
-- **13 matérias**: Matemática, Português, Inglês, Química, Física, História, Geografia, Biologia, Filosofia, Sociologia, Literatura, Conhecimentos Gerais, **Informática**
-- **319 geradores** de questões (matemática paramétrica: nunca repete) — inclui geometria analítica, conjuntos, óptica, eletromagnetismo, botânica, evolução, mundo antigo, Brasil contemporâneo e ciência/cultura
-- **~95 mil questões** em 6 bancos JSON (ENEM + vestibares)
-- **Player na mesma página**: o vídeo abre num modal (Esc / ✕ fecha e reseta o player)
-- **Papers Zenodo por tema da sessão**: busca por `metadata.title` com frases exatas + filtro de relevância do título (nenhum relevante = seção oculta)
-- Gamificação: streak diário, anti-repetição (últimas 300), atalhos de teclado
-- Cache API: funciona offline após primeira visita
+Chat e ferramentas de manutenção (`tools/`) moram no repositório
+PROJETOS-MATEMATICO10; os endereços antigos `/chat/*` e `/tools/*`
+redirecionam para lá.
 
-### 🧰 Ferramentas de manutenção (`tools/` no PROJETOS-MATEMATICO10)
+## Deploy
 
-Movidas para https://github.com/andradepsa/PROJETOS-MATEMATICO10/tree/main/tools
-
-- `python tools/buscar_videos.py "progressão aritmética" --n 3` — busca novas videoaulas no YouTube **sem API** (extrai da página pública de resultados e confirma cada id via oEmbed)
-
-## 🎨 Design System K10 (`assets/`)
-
-Todas as páginas compartilham o mesmo DNA visual — **mesma cara em tudo**:
-
-```html
-<!-- incluir em qualquer página do ecossistema -->
-<link rel="stylesheet" href="assets/k10.css">
-<script defer src="assets/k10.js" data-page="iddapagina"></script>
-```
-
-| Token | Valor |
-|---|---|
-| Fundo | `#0b0e17` |
-| Card | `#121827` |
-| Dourado (accent) | `#f5a623` |
-| Texto | `#eaeef5` |
-| Fonte | Inter |
-
-A navbar é injetada automaticamente pelo `k10.js`, com a página atual destacada.
-
-## 🔗 Correlação entre páginas
-
-Tudo conversa: cada recurso usa **caminhos relativos** para os demais (funciona tanto no GitHub Pages quanto no Cloudflare). A navbar K10 aparece em: Home, Central, Videoteca, Painel IA, Meus Links, Publicações e Chat.
-
-## 🚀 Deploy
-
-- **GitHub Pages**: push na `main` publica automaticamente
-- **Cloudflare** (matematico10.com.br e CYGNA): deploy conectado a este repositório — pushes disparam builds
-
+Push na `main` publica o site. Ao mover ou apagar página, atualizar na mesma
+leva: links internos, canonical, `sitemap.xml`, `_redirects` e o mapa do
+`404.html`.
