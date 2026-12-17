@@ -23,7 +23,7 @@
   var LINKS = [
     { id: 'inicio',     ico: '🏠', lbl: 'Início',             href: root + 'index.html' },
     { id: 'central',    ico: '🎮', lbl: 'Central de Estudos', href: root + 'projetos/B/' },
-    { id: 'videoteca',  ico: '▶️', lbl: 'Videoteca',          href: root + 'V%C3%ADdeosK10.html' },
+    { id: 'videoteca',  ico: '▶️', lbl: 'Videoteca',          href: root + 'projetos/V%C3%ADdeosK10' },
           ];
 
   // 4. Montar navbar

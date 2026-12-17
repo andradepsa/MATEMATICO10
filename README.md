@@ -18,7 +18,7 @@ Plataforma educacional gratuita de matemática e disciplinas gerais: quiz gamifi
 ```
 MATEMATICO10/
 ├── index.html            ← PÁGINA MATEMÁTICA DEZ (portal principal — matematico10.com.br)
-├── VídeosK10.html        ← Videoteca: 48.172 videoaulas do YouTube
+├── projetos/VídeosK10.html        ← Videoteca: 48.172 videoaulas do YouTube
 ├── PainelIA.html         ← CODEX: painel de comando IA (Gemini/Grok)
 ├── perfilUdemy.html      ← Publicações acadêmicas (Zenodo/DOI)
 ├── 404.html              ← Fallback GitHub Pages (redireciona URLs antigas)
