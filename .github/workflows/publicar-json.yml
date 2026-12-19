@@ -1,0 +1,38 @@
+name: Publicar JSON automático
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'entrada-json/*.json'
+      - 'entrada-json/*.zip'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar-json
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validar, gerar e preparar publicação
+        run: python3 programa/automatico.py --repo .
+      - name: Commitar páginas, sitemap e arquivo das entradas
+        run: |
+          git config user.name "programa-matematico10"
+          git config user.email "programa@matematico10.com.br"
+          git add projetos/B sitemap.xml entrada-json
+          if git diff --cached --quiet; then
+            echo "nada para commitar"
+            exit 0
+          fi
+          git commit -m "Publicacao automatica JSON [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep 5
+          done
+          exit 1
