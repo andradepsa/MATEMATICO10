@@ -84,6 +84,14 @@ python3 testes.py   # bateria completa: 52/52</pre>
 <pre>python3 publicar_lote.py --sitemap sitemap-atual.xml --out publish-lote entrada.json pasta/ pacote-01-100.zip
 # saída: LOTE: N aprovados, M reprovados/duplicados, sitemap X-&gt;Y</pre>
 <p>Prova real (2026-12-19): fila de 24 JSON (13 avulsos + pacote 1/100 com 10 + 1 novo) validada em lote em segundos — <b>9 aprovados publicados num único commit</b> (<code>7dceaf0</code>, sitemap 4438 → 4447, página conferida ao vivo inteira) e 15 reprovados por etapa sem tag/texto/título, devolvidos para correção sem publicar página fina.</p></section>
+<section class="card"><h2>🚫 Verificador de tema por semelhança (em produção)</h2>
+<p>Ordem do Paulo (2026-12-19): <b>tema parecido também é repetição</b> — não precisa ser igualzinho. Antes de gerar qualquer página, o <code>verificador_tema.py</code> (dentro do <code>publicar_lote.py</code>) compara slug e título do JSON com os temas das <b>4.370 trilhas existentes</b> no sitemap:</p>
+<ul>
+<li>Normaliza acento, palavras vazias e radical leve; traduz sinônimos inglês→português (present perfect = presente perfeito, passive voice = voz passiva, false friends = falsos cognatos, gerund/infinitive = gerúndio/infinitivo, comparatives/superlatives, conditionals, relative clauses);</li>
+<li>Bloqueia se contenção ≥ 0,5, Jaccard ≥ 0,5 ou razão textual ≥ 0,82 — slug e título conferidos separados;</li>
+<li>Tema bloqueado <b>não gera página</b>, entra no relatório com a trilha semelhante e volta para a IA dona escolher tema novo na listagem <code>temas-existentes.md</code> (por disciplina, entregue a cada IA).</li>
+</ul>
+<p>Prova real (2026-12-19, produção liberada pelo Paulo): as 29 páginas de tema repetido foram excluídas (sitemap 4447 → 4418); a fila grande seguinte — 68 JSON (pacotes de 10 + correções + avulsos) — passou pelo programa: <b>0 aprovados, 68 barrados</b> (tema já existente, duplicado ou etapa sem tag/texto), <b>nada repetido publicado</b>. Bateria do programinha: 52/52 OK.</p></section>
 <section class="card"><h2>🧾 Conferências do programinha (sem faltar)</h2><ul>
 <li><b>Entrada:</b> JSON legível e objeto; matéria só entre as 13; slug válido e limpo; título com “| Matemático 10”; descrição SEO de 50–170 caracteres; autor = Paulo Sérgio de Andrade; BNCC válido e presente; e-mail da equipe válido.</li>
 <li><b>Conteúdo:</b> exatamente 5 etapas × 2 questões = 10; 3 alternativas distintas e não-vazias por questão; resposta dentro das opções; porquê obrigatório; exemplos e erros comuns presentes; nenhum placeholder.</li>
@@ -892,4 +900,64 @@ Padrão visual (corrigido 2026-12-19 pelos links de Paulo): casca EXATA de proje
 `etapas` agora é OBRIGATÓRIO: exatamente 5 etapas × 2 questões = 10 questões, cada uma com 3 alternativas distintas, `resposta` dentro das opções e `porque`. JSON sem etapas/sem alternativas REPROVA, lista todos os erros e nada gera (ramo legado sem alternativas removido). Os 4 JSON da equipe (velocidade média, cognatos, cadeia alimentar, era Vargas) + probabilidade foram completados reaproveitando o material, com etapas/alternativas conferidas. Testes: 52/52. Página teste regenerada completa (10 quiz, 30 botões). Postagem parada: nada postado.
 </pre></details>
 <p><a href="./">← Voltar à Central de Estudos</a></p>
+<details class="card"><summary><b>verificador_tema.py — verificador de tema por semelhança</b> — código completo (4307 bytes) · <a href="https://github.com/andradepsa/PROJETOS-MATEMATICO10/blob/main/documentacao-equipe/gerador-pagina-padrao/verificador_tema.py">abrir no GitHub</a></summary><pre>#!/usr/bin/env python3
+&quot;&quot;&quot;Verificador de tema por SEMELHANÇA (não só igual).
+Compara slug+título do JSON com temas das trilhas existentes no sitemap.
+Normaliza: acento, stopwords, radical leve, sinônimos EN-&gt;PT.
+Bloqueia se contenção&gt;=0.5 ou Jaccard&gt;=0.5 ou razão textual&gt;=0.82.&quot;&quot;&quot;
+import re, unicodedata
+from difflib import SequenceMatcher
+STOP={&#x27;a&#x27;,&#x27;o&#x27;,&#x27;e&#x27;,&#x27;de&#x27;,&#x27;do&#x27;,&#x27;da&#x27;,&#x27;dos&#x27;,&#x27;das&#x27;,&#x27;em&#x27;,&#x27;no&#x27;,&#x27;na&#x27;,&#x27;nos&#x27;,&#x27;nas&#x27;,&#x27;para&#x27;,&#x27;com&#x27;,&#x27;por&#x27;,&#x27;ao&#x27;,&#x27;aos&#x27;,&#x27;um&#x27;,&#x27;uma&#x27;,&#x27;que&#x27;,&#x27;se&#x27;,&#x27;enem&#x27;,&#x27;trilha&#x27;,&#x27;trilhas&#x27;,&#x27;passo&#x27;,&#x27;guia&#x27;,&#x27;tema&#x27;,&#x27;the&#x27;,&#x27;and&#x27;,&#x27;of&#x27;,&#x27;to&#x27;,&#x27;in&#x27;,&#x27;on&#x27;,&#x27;for&#x27;,&#x27;with&#x27;}
+SIN={&#x27;present&#x27;:&#x27;presente&#x27;,&#x27;perfect&#x27;:&#x27;perfeito&#x27;,&#x27;passive&#x27;:&#x27;passiva&#x27;,&#x27;voice&#x27;:&#x27;voz&#x27;,&#x27;reported&#x27;:&#x27;indireto&#x27;,&#x27;speech&#x27;:&#x27;discurso&#x27;,&#x27;simple&#x27;:&#x27;simples&#x27;,&#x27;past&#x27;:&#x27;passado&#x27;,&#x27;future&#x27;:&#x27;futuro&#x27;,&#x27;continuous&#x27;:&#x27;continuo&#x27;,&#x27;modal&#x27;:&#x27;modais&#x27;,&#x27;verbs&#x27;:&#x27;verbos&#x27;,&#x27;verb&#x27;:&#x27;verbo&#x27;,&#x27;linking&#x27;:&#x27;ligacao&#x27;,&#x27;words&#x27;:&#x27;palavras&#x27;,&#x27;word&#x27;:&#x27;palavra&#x27;,&#x27;cognates&#x27;:&#x27;cognatos&#x27;,&#x27;reading&#x27;:&#x27;leitura&#x27;,&#x27;writing&#x27;:&#x27;escrita&#x27;,&#x27;listening&#x27;:&#x27;escuta&#x27;,&#x27;phrasal&#x27;:&#x27;frasal&#x27;,&#x27;conditional&#x27;:&#x27;condicional&#x27;,&#x27;question&#x27;:&#x27;pergunta&#x27;,&#x27;questions&#x27;:&#x27;perguntas&#x27;,&#x27;tags&#x27;:&#x27;etiquetas&#x27;,&#x27;reported-speech&#x27;:&#x27;discurso-indireto&#x27;,&#x27;comparatives&#x27;:&#x27;comparativos&#x27;,&#x27;comparative&#x27;:&#x27;comparativo&#x27;,&#x27;superlatives&#x27;:&#x27;superlativo&#x27;,&#x27;superlative&#x27;:&#x27;superlativo&#x27;,&#x27;conditionals&#x27;:&#x27;condicional&#x27;,&#x27;conditional&#x27;:&#x27;condicional&#x27;,&#x27;relative&#x27;:&#x27;relativas&#x27;,&#x27;clauses&#x27;:&#x27;oracoes&#x27;,&#x27;clause&#x27;:&#x27;oracao&#x27;,&#x27;false&#x27;:&#x27;falsos&#x27;,&#x27;friends&#x27;:&#x27;cognatos&#x27;,&#x27;friend&#x27;:&#x27;cognato&#x27;,&#x27;gerund&#x27;:&#x27;gerundio&#x27;,&#x27;infinitive&#x27;:&#x27;infinitivo&#x27;,&#x27;articles&#x27;:&#x27;artigos&#x27;,&#x27;article&#x27;:&#x27;artigo&#x27;,&#x27;pronouns&#x27;:&#x27;pronomes&#x27;,&#x27;pronoun&#x27;:&#x27;pronome&#x27;,&#x27;prepositions&#x27;:&#x27;preposicoes&#x27;,&#x27;preposition&#x27;:&#x27;preposicao&#x27;,&#x27;quantifiers&#x27;:&#x27;quantificadores&#x27;}
+DISC={&#x27;matematica&#x27;,&#x27;portugues&#x27;,&#x27;ingles&#x27;,&#x27;quimica&#x27;,&#x27;fisica&#x27;,&#x27;historia&#x27;,&#x27;geografia&#x27;,&#x27;biologia&#x27;,&#x27;filosofia&#x27;,&#x27;sociologia&#x27;,&#x27;literatura&#x27;,&#x27;conhecimentos&#x27;,&#x27;gerais&#x27;,&#x27;informatica&#x27;,&#x27;mat&#x27;,&#x27;geometria&#x27;,&#x27;algebra&#x27;}
+def norm_tokens(texto):
+    t=unicodedata.normalize(&#x27;NFKD&#x27;,str(texto).lower())
+    t=&#x27;&#x27;.join(c for c in t if not unicodedata.combining(c))
+    toks=[]
+    for w in re.split(r&#x27;[^a-z0-9]+&#x27;,t):
+        if not w or w in STOP: continue
+        w=SIN.get(w,w)
+        for suf in (&#x27;coes&#x27;,&#x27;cao&#x27;,&#x27;mente&#x27;,&#x27;idades&#x27;,&#x27;idade&#x27;,&#x27;adores&#x27;,&#x27;adora&#x27;,&#x27;ador&#x27;,&#x27;ismo&#x27;,&#x27;ista&#x27;,&#x27;ivas&#x27;,&#x27;iva&#x27;,&#x27;ivos&#x27;,&#x27;ivo&#x27;,&#x27;adas&#x27;,&#x27;ada&#x27;,&#x27;ados&#x27;,&#x27;ado&#x27;,&#x27;oes&#x27;,&#x27;ao&#x27;,&#x27;es&#x27;,&#x27;s&#x27;):
+            if len(w)&gt;5 and w.endswith(suf): w=w[:-len(suf)]; break
+        if w not in STOP and len(w)&gt;2: toks.append(w)
+    return toks
+def temas_existentes(sitemap_xml):
+    temas=[]
+    for loc in re.findall(r&#x27;&lt;loc&gt;([^&lt;]+)&lt;/loc&gt;&#x27;,sitemap_xml):
+        m=re.search(r&#x27;/projetos/B/(.+)$&#x27;,loc)
+        if not m: continue
+        slug=m.group(1).strip(&#x27;/&#x27;)
+        toks=norm_tokens(slug)
+        while toks and toks[0] in DISC: toks=toks[1:]
+        if toks: temas.append((slug,set(toks),&#x27; &#x27;.join(toks)))
+    return temas
+def verificar_tema(slug,titulo,sitemap_xml,temas=None):
+    &quot;&quot;&quot;Retorna (bloqueado, motivo, mais_parecido, score).&quot;&quot;&quot;
+    # slug e título separados: título longo não dilui tema do slug
+    r1=_verificar(set(norm_tokens(slug)),temas,sitemap_xml)
+    if r1[0]: return r1
+    return _verificar(set(norm_tokens(titulo)),temas,sitemap_xml)
+def _verificar(novo,temas,sitemap_xml):
+    novo={t for t in novo if t not in DISC}
+    if not novo: return (True,&#x27;tema vazio&#x27;,&#x27;&#x27;,0.0)
+    texto=&#x27; &#x27;.join(sorted(novo)); melhor=(0.0,&#x27;&#x27;,0.0,0.0,0.0)
+    for eslug,etoks,etexto in (temas if temas is not None else temas_existentes(sitemap_xml)):
+        if not etoks: continue
+        inter=len(novo&amp;etoks)
+        if not inter: continue
+        cont=inter/min(len(novo),len(etoks)); jac=inter/len(novo|etoks)
+        raz=SequenceMatcher(None,texto,&#x27; &#x27;.join(sorted(etoks))).ratio()
+        score=max(cont,jac,raz)
+        if score&gt;melhor[0]: melhor=(score,eslug,cont,jac,raz)
+    score,eslug,cont,jac,raz=melhor
+    bloqueado=cont&gt;=0.5 or jac&gt;=0.5 or raz&gt;=0.82
+    motivo=(f&#x27;tema semelhante a trilha existente {eslug} (contenção {cont:.2f}, jaccard {jac:.2f}, razão {raz:.2f})&#x27; if bloqueado else &#x27;&#x27;)
+    return (bloqueado,motivo,eslug,round(score,3))
+if __name__==&#x27;__main__&#x27;:
+    import sys,pathlib,json
+    sm=pathlib.Path(sys.argv[1]).read_text(encoding=&#x27;utf-8&#x27;); temas=temas_existentes(sm)
+    for a in sys.argv[2:]:
+        d=json.loads(pathlib.Path(a).read_text(encoding=&#x27;utf-8&#x27;))
+        print(a,verificar_tema(d.get(&#x27;slug&#x27;,&#x27;&#x27;),d.get(&#x27;titulo&#x27;,&#x27;&#x27;),sm,temas))
+</pre></details>
 </main><footer>Matemático 10 · Prof. Paulo Sérgio de Andrade</footer></body></html>
