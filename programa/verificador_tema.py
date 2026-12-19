@@ -5,9 +5,9 @@ Normaliza: acento, stopwords, radical leve, sinônimos EN->PT.
 Bloqueia se contenção>=0.5 ou Jaccard>=0.5 ou razão textual>=0.82."""
 import re, unicodedata
 from difflib import SequenceMatcher
-STOP={'a','o','e','de','do','da','dos','das','em','no','na','nos','nas','para','com','por','ao','aos','um','uma','que','se','enem','trilha','trilhas','passo','guia','tema','the','and','of','to','in','on','for','with'}
+STOP={'a','o','e','de','do','da','dos','das','em','no','na','nos','nas','para','com','por','ao','aos','um','uma','que','se','enem','matematico','10','trilha','trilhas','passo','guia','tema','the','and','of','to','in','on','for','with'}
 SIN={'present':'presente','perfect':'perfeito','passive':'passiva','voice':'voz','reported':'indireto','speech':'discurso','simple':'simples','past':'passado','future':'futuro','continuous':'continuo','modal':'modais','verbs':'verbos','verb':'verbo','linking':'ligacao','words':'palavras','word':'palavra','cognates':'cognatos','reading':'leitura','writing':'escrita','listening':'escuta','phrasal':'frasal','conditional':'condicional','question':'pergunta','questions':'perguntas','tags':'etiquetas','reported-speech':'discurso-indireto','comparatives':'comparativos','comparative':'comparativo','superlatives':'superlativo','superlative':'superlativo','conditionals':'condicional','conditional':'condicional','relative':'relativas','clauses':'oracoes','clause':'oracao','false':'falsos','friends':'cognatos','friend':'cognato','gerund':'gerundio','infinitive':'infinitivo','articles':'artigos','article':'artigo','pronouns':'pronomes','pronoun':'pronome','prepositions':'preposicoes','preposition':'preposicao','quantifiers':'quantificadores'}
-DISC={'matematica','portugues','ingles','quimica','fisica','historia','geografia','biologia','filosofia','sociologia','literatura','conhecimentos','gerais','informatica','mat','geometria','algebra'}
+DISC={'matematica','portugues','portugu','ingles','ingl','quimica','fisica','historia','geografia','biologia','filosofia','sociologia','literatura','conhecimentos','gerais','informatica','mat','geometria','algebra'}
 def norm_tokens(texto):
     t=unicodedata.normalize('NFKD',str(texto).lower())
     t=''.join(c for c in t if not unicodedata.combining(c))
@@ -26,7 +26,7 @@ def temas_existentes(sitemap_xml):
         if not m: continue
         slug=m.group(1).strip('/')
         toks=norm_tokens(slug)
-        while toks and toks[0] in DISC: toks=toks[1:]
+        toks=[t for t in toks if t not in DISC]
         if toks: temas.append((slug,set(toks),' '.join(toks)))
     return temas
 def verificar_tema(slug,titulo,sitemap_xml,temas=None):
@@ -38,7 +38,7 @@ def verificar_tema(slug,titulo,sitemap_xml,temas=None):
 def _verificar(novo,temas,sitemap_xml):
     novo={t for t in novo if t not in DISC}
     if not novo: return (True,'tema vazio','',0.0)
-    texto=' '.join(sorted(novo)); melhor=(0.0,'',0.0,0.0,0.0)
+    texto=' '.join(sorted(novo)); melhor=(0.0,'',0.0,0.0,0.0,0,0)
     for eslug,etoks,etexto in (temas if temas is not None else temas_existentes(sitemap_xml)):
         if not etoks: continue
         inter=len(novo&etoks)
@@ -46,9 +46,9 @@ def _verificar(novo,temas,sitemap_xml):
         cont=inter/min(len(novo),len(etoks)); jac=inter/len(novo|etoks)
         raz=SequenceMatcher(None,texto,' '.join(sorted(etoks))).ratio()
         score=max(cont,jac,raz)
-        if score>melhor[0]: melhor=(score,eslug,cont,jac,raz)
-    score,eslug,cont,jac,raz=melhor
-    bloqueado=cont>=0.5 or jac>=0.5 or raz>=0.82
+        if score>melhor[0]: melhor=(score,eslug,cont,jac,raz,inter,len(etoks))
+    score,eslug,cont,jac,raz,inter,netoks=melhor
+    bloqueado=(cont>=0.5 and (inter>=2 or len(novo)==1 or netoks==1)) or jac>=0.5 or raz>=0.82
     motivo=(f'tema semelhante a trilha existente {eslug} (contenção {cont:.2f}, jaccard {jac:.2f}, razão {raz:.2f})' if bloqueado else '')
     return (bloqueado,motivo,eslug,round(score,3))
 if __name__=='__main__':

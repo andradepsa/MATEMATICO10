@@ -39,8 +39,8 @@ def main():
         vistos_slug.add(slug); vistos_hash.add(h); vistos_titulo.add(titulo)
         destino=out/f'projetos/B/{slug}.html'
         r=subprocess.run([sys.executable,str(BASE/'gerar_pagina.py'),str(f),str(destino)],capture_output=True,text=True)
-        if pausado and r.returncode==0: ok.append((slug,d.get('materia',''),titulo,url)); destino.unlink(missing_ok=True); temas.append((slug,set(norm_tokens(slug+' '+titulo)),slug))
-        elif r.returncode==0 and destino.exists(): ok.append((slug,d.get('materia',''),titulo,url)); temas.append((slug,set(norm_tokens(slug+' '+titulo)),slug))
+        if pausado and r.returncode==0: ok.append((slug,d.get('materia',''),titulo,url)); destino.unlink(missing_ok=True); temas.append((slug,set(norm_tokens(slug)),slug))
+        elif r.returncode==0 and destino.exists(): ok.append((slug,d.get('materia',''),titulo,url)); temas.append((slug,set(norm_tokens(slug)),slug))
         else: falhas.append((f.name,(r.stdout+r.stderr).strip()[:600]))
     novos='' if pausado else ''.join(f'<url><loc>{u}</loc></url>\n' for _,_,_,u in ok)
     (out/'sitemap.xml').write_text(sitemap.replace('</urlset>',novos+'</urlset>'),encoding='utf-8')
