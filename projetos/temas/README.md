@@ -1,19 +1,19 @@
-# Temas — material anti-repetido
+# Temas — BNCC, currículos estaduais e referências internacionais
 
-Pasta própria de temas do projeto de questões do Matemático 10.
+Pasta de temas do Matemático 10. Objetivo: gerar temas seguindo a BNCC, sem repetir tema já existente.
 
 ## Regra
+1. Escolher habilidade BNCC (código) antes de produzir.
+2. Conferir tema na listagem de temas existentes; igual/semelhante não produz.
+3. Tema novo = habilidade + objeto de conhecimento + recorte ainda não publicado.
+4. Registrar código BNCC no JSON/página.
 
-**Conferir o tema antes de produzir.** Tema igual ou semelhante a trilha que já existe na Central de Estudos não produz: escolhe outro. Material repetido é barrado pelo programa e não publica — é token gasto à toa.
+## Arquivos
+- `bncc-oficial.md` — site oficial, estrutura, competências, etapas
+- `codificacao-bncc.md` — códigos tipo CID da educação: como ler EF/EM, siglas, exemplos
+- `habilidades-por-disciplina-ano.md` — mapa por disciplina/ano e áreas EM
+- `curriculos-estaduais.md` — SP, RJ, MG, PR, CE, RS e como usar
+- `referencias-internacionais.md` — UNESCO/ONU, OCDE, ISCED
+- `como-gerar-temas-sem-repetir.md` — método prático para a equipe/GLM
 
-## Material
-
-- Listagem de temas existentes: https://github.com/andradepsa/PROJETOS-MATEMATICO10/blob/main/documentacao-equipe/gerador-pagina-padrao/temas-existentes.md
-- Verificador de tema por semelhança: `programa/verificador_tema.py` neste repositório
-- Página do programa (fluxo completo, de ponta a ponta): https://www.matematico10.com.br/projetos/B/projeto
-
-## Como usar
-
-1. Antes de mandar o GLM produzir, confira o tema na listagem da sua disciplina.
-2. Igual ou semelhante: não produz.
-3. Só entrega tema novo, conferido, em pacote de 10 JSON para andradepsageral2@gmail.com ou em `entrada-json/`.
+Atualizado em 2026-12-19. Só material gratuito/oficial.
