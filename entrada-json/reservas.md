@@ -76,3 +76,7 @@ RESERVADO | media-geometrica-e-taxas-de-crescimento-no-enem | Matemática | andr
 | doenca-rara-na-familia-que-pula-uma-geracao-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CNT302 | RESERVADO |
 | fumaca-de-queimada-que-piora-a-asma-das-criancas-do-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CNT303 | RESERVADO |
 | felicidade-prometida-pela-compra-do-celular-novo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CHS101 | RESERVADO |
+PUBLICADO | fonema-no-enem | https://www.matematico10.com.br/projetos/B/fonema-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
+PUBLICADO | implicatura-no-enem | https://www.matematico10.com.br/projetos/B/implicatura-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
+PUBLICADO | lexema-no-enem | https://www.matematico10.com.br/projetos/B/lexema-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
+PUBLICADO | morfema-no-enem | https://www.matematico10.com.br/projetos/B/morfema-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
