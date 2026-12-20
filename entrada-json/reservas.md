@@ -174,3 +174,9 @@ PUBLICADO | hermeneutica-no-enem | https://www.matematico10.com.br/projetos/B/he
 | mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT201 | RESERVADO |
 | justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS101 | RESERVADO |
 | foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS102 | RESERVADO |
+
+PUBLICADO | boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | https://www.matematico10.com.br/projetos/B/boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
+PUBLICADO | planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | https://www.matematico10.com.br/projetos/B/planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
+PUBLICADO | mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | https://www.matematico10.com.br/projetos/B/mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
+PUBLICADO | justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | https://www.matematico10.com.br/projetos/B/justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
+PUBLICADO | foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | https://www.matematico10.com.br/projetos/B/foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
