@@ -35,3 +35,8 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | slug | disciplina | IA | reserva (America/Sao_Paulo) | BNCC | status |
 |---|---|---|---|---|---|
 | bairro-novo-perto-da-fabrica-com-aluguel-subindo-em-poucos-meses-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:10 | EF07GE03 | RESERVADO (teste do protocolo) |
+| mariposas-claras-e-escuras-numa-cidade-que-escureceu-com-fuligem-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CNT105 | RESERVADO |
+| fossil-de-peixe-com-nadadeiras-parecidas-com-patas-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CNT201 | RESERVADO |
+| cor-dos-olhos-dos-filhos-de-pais-de-olhos-castanhos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CNT302 | RESERVADO |
+| mentira-piedosa-para-proteger-um-amigo-de-noticia-ruim-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CHS101 | RESERVADO |
+| furar-a-fila-do-posto-de-saude-por-conhecer-o-atendente-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CHS301 | RESERVADO |
