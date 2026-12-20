@@ -315,3 +315,9 @@ PUBLICADO | manchete-de-jornal-antigo-e-o-que-ela-revela-da-epoca-em-que-circulo
 PUBLICADO | pronome-que-aponta-para-a-pessoa-errada-e-confusao-na-noticia-curta-no-enem | https://www.matematico10.com.br/projetos/B/pronome-que-aponta-para-a-pessoa-errada-e-confusao-na-noticia-curta-no-enem | andradepsageral@gmail.com | 2026-12-20 20:20 -03
 BARRADO | prosopografia-no-enem | tema semelhante a trilha existente trilha-ingles-storytelling-escrito-arco-tensao-e-dialogo-que-revela-personagem (contenção 0.50) | andradepsageral@gmail.com | 2026-12-20 20:20 -03
 BARRADO | sotaque-do-interior-em-entrevista-de-emprego-e-julgamento-do-entrevistador-no-enem | tema semelhante a trilha existente trilha-sociologia-lingua-e-poder-simbolico-sotaque-norma-culta-e-preconceito-linguistico (contenção 0.50) | andradepsageral@gmail.com | 2026-12-20 20:20 -03
+
+| madeira-certificada-de-manejo-que-custa-mais-que-a-de-desmatamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03, expira 22:40 | EM13CNT309 | RESERVADO |
+| poeira-do-deserto-que-leva-ferro-e-fertiliza-o-plancton-do-oceano-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03, expira 22:40 | EM13CNT105 | RESERVADO |
+| clonagem-de-animal-de-estimacao-morto-cobrada-a-preco-de-apartamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03, expira 22:40 | EM13CHS504 | RESERVADO |
+| jornalista-ameacado-de-morte-por-investigar-milicia-que-controla-bairro-da-cidade-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03, expira 22:40 | EM13CHS605 | RESERVADO |
+| medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-pacientes-em-estado-grave-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03, expira 22:40 | EM13CHS501 | RESERVADO |
