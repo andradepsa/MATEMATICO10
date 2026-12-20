@@ -281,3 +281,7 @@ PUBLICADO | peripecia-no-enem | https://www.matematico10.com.br/projetos/B/perip
 
 
 
+
+| aluno-que-testa-se-violencia-no-bairro-caiu-por-causa-de-iluminacao-nova-ou-de-mudanca-no-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS103 | RESERVADO |
+| filosofo-que-distingue-correlacao-de-causa-ao-analisar-aumento-de-depressao-e-uso-de-celul-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS103 | RESERVADO |
+| grafite-autorizado-no-muro-da-escola-e-pichacao-apagada-no-dia-seguinte-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS601 | RESERVADO |
