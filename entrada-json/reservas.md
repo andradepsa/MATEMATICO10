@@ -137,3 +137,9 @@ PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese
 | regra-da-escola-que-pune-todos-pela-falta-de-um-aluno-so-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
 | empresario-que-recusa-suborno-para-vencer-licitacao-mesmo-perdendo-contrato-grande-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
 | cartaz-de-emprego-pedindo-boa-aparencia-como-codigo-para-excluir-candidatos-negros-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS502 | RESERVADO |
+
+PUBLICADO | manguezal-bercario-da-vida-marinha-e-protecao-da-costa-no-enem | https://www.matematico10.com.br/projetos/B/manguezal-bercario-da-vida-marinha-e-protecao-da-costa-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
+PUBLICADO | panpsiquismo-consciencia-em-toda-a-materia-no-enem | https://www.matematico10.com.br/projetos/B/panpsiquismo-consciencia-em-toda-a-materia-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
+PUBLICADO | perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | https://www.matematico10.com.br/projetos/B/perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
+PUBLICADO | tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | https://www.matematico10.com.br/projetos/B/tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
+PUBLICADO | liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | https://www.matematico10.com.br/projetos/B/liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
