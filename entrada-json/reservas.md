@@ -232,3 +232,6 @@ PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase
 | conceito-de-evolucao-aplicado-a-linguas-como-se-uma-fosse-mais-evoluida-que-outra-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS102 | RESERVADO |
 | turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS103 | RESERVADO |
 | campanha-de-alunos-que-mapeia-locais-acessiveis-para-cadeirantes-no-entorno-da-escola-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS502 | RESERVADO |
+
+| serpente-com-esporoes-onde-antes-havia-patas-traseiras-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:35 -03, expira 20:35 | EM13CNT201 | RESERVADO |
+
