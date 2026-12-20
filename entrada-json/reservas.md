@@ -293,3 +293,8 @@ PUBLICADO | peripecia-no-enem | https://www.matematico10.com.br/projetos/B/perip
 
 | confucio-e-a-piedade-filial-orientando-cuidado-com-pais-idosos-na-china-contemporanea-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:50 -03, expira 21:50 | EM13CHS501 | RESERVADO |
 
+PUBLICADO | predio-antigo-demolido-para-virar-estacionamento-no-enem | https://www.matematico10.com.br/projetos/B/predio-antigo-demolido-para-virar-estacionamento-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
+PUBLICADO | filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | https://www.matematico10.com.br/projetos/B/filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
+PUBLICADO | cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | https://www.matematico10.com.br/projetos/B/cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
+PUBLICADO | corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | https://www.matematico10.com.br/projetos/B/corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
+PUBLICADO | doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | https://www.matematico10.com.br/projetos/B/doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
