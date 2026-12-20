@@ -80,3 +80,6 @@ PUBLICADO | fonema-no-enem | https://www.matematico10.com.br/projetos/B/fonema-n
 PUBLICADO | implicatura-no-enem | https://www.matematico10.com.br/projetos/B/implicatura-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
 PUBLICADO | lexema-no-enem | https://www.matematico10.com.br/projetos/B/lexema-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
 PUBLICADO | morfema-no-enem | https://www.matematico10.com.br/projetos/B/morfema-no-enem | andradepsageral@gmail.com | 2026-12-20 14:44 -03
+
+| horta-comunitaria-no-terreno-que-antes-juntava-lixo-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:48 -03, expira 16:48 | EM13CNT303 | RESERVADO |
+| certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:48 -03, expira 16:48 | EM13CHS102 | RESERVADO |
