@@ -241,3 +241,14 @@ PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase
 | barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CNT303 | RESERVADO |
 | voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS301 | RESERVADO |
 | grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS501 | RESERVADO |
+
+| relogio-interno-da-planta-que-abre-a-flor-mesmo-no-escuro-total-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CNT101 | RESERVADO |
+| arvore-que-troca-sinais-quimicos-com-vizinhas-atacadas-por-insetos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CNT101 | RESERVADO |
+| esgoto-rico-em-fosforo-que-faz-o-lago-ficar-verde-de-algas-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CNT105 | RESERVADO |
+| agua-parada-no-pneu-do-quintal-e-criadouro-do-mosquito-da-dengue-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CNT206 | RESERVADO |
+| milho-atual-comparado-ao-teosinto-de-espiga-minuscula-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CNT201 | RESERVADO |
+| foto-fora-de-contexto-que-muda-o-sentido-de-um-acontecimento-real-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS406 | RESERVADO |
+| ideia-de-desenvolvimento-que-mede-pais-so-pelo-pib-ignorando-rio-poluido-e-trabalho-nao-pa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS102 | RESERVADO |
+| piada-sobre-sotaque-nordestino-contada-em-programa-de-tv-como-humor-inocente-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS502 | RESERVADO |
+| seguranca-de-shopping-seguindo-adolescente-negro-em-loja-de-roupa-cara-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS502 | RESERVADO |
+| trabalhador-resgatado-de-condicao-analoga-a-escravidao-em-fazenda-de-gado-no-para-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS605 | RESERVADO |
