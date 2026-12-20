@@ -44,8 +44,8 @@ footer{color:var(--muted);font-size:.95rem;margin-top:18px}footer ul{margin:.4em
 <p class="hora">Confere sozinho a cada 30 segundos.<br><span id="status">Carregando…</span></p></div>
 </section>
 <section class="card"><h2>Por disciplina</h2>
-<table><thead><tr><th>Disciplina</th><th class="n">Total hoje</th><th>Início–fim</th><th class="barra"></th></tr></thead>
-<tbody id="placar"><tr><td colspan="4">Carregando…</td></tr></tbody></table></section>
+<table><thead><tr><th>Disciplina</th><th class="n">Total hoje</th><th class="n">Postagens do dia</th><th>Início–fim</th><th class="barra"></th></tr></thead>
+<tbody id="placar"><tr><td colspan="5">Carregando…</td></tr></tbody></table></section>
 <section class="card"><h2>10 últimas postagens</h2><ol id="ultimas"><li>Carregando…</li></ol></section>
 <footer id="rodape"></footer>
 <p><a href="./">← Central de Estudos</a> · <a href="./projeto">O programa e o método</a></p>
@@ -84,6 +84,36 @@ async function buscarItens(){
  }));
  return itens;
 }
+
+function semAcento(x){return String(x||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toUpperCase()}
+async function buscarDia(itens){
+ const hoje=diaFmt.format(new Date());
+ const porSlug={}; for(const i of itens) if(i.materia&&i.materia!=="—") porSlug[i.slug]=i.materia;
+ const desde=new Date(hoje+"T03:00:00Z").toISOString();
+ const lista=await (await fetch("https://api.github.com/repos/andradepsa/MATEMATICO10/commits?since="+desde+"&per_page=100",{cache:"no-store"})).json();
+ if(!Array.isArray(lista)) throw new Error("commits");
+ const achados=new Map();
+ await Promise.all(lista.map(async c=>{
+  const quando=new Date(c.commit.author.date);
+  if(diaFmt.format(quando)!==hoje) return;
+  let patch=""; try{patch=await (await fetch(c.html_url+".patch",{cache:"no-store"})).text();}catch(err){return;}
+  for(const m of patch.matchAll(/^\+\+\+ b\/projetos\/B\/([a-z0-9-]+-no-enem)\.html$/gm)){
+   if(!achados.has(m[1])||quando<achados.get(m[1])) achados.set(m[1],quando);
+  }
+ }));
+ const cont={}; for(const d of DISCIPLINAS) cont[d]=0;
+ await Promise.all([...achados.keys()].map(async slug=>{
+  let materia=porSlug[slug];
+  if(!materia){
+   try{const html=await (await fetch("./"+slug,{cache:"no-store"})).text();
+    const m=html.match(/CENTRAL DE ESTUDOS\s*·\s*([^·<]+?)\s*·/i);
+    if(m) materia=DISCIPLINAS.find(d=>semAcento(d)===semAcento(m[1].trim()));
+   }catch(err){}
+  }
+  if(materia&&cont[materia]!=null) cont[materia]++;
+ }));
+ return cont;
+}
 async function carregar(forcar){
  try{
   const rel=await (await fetch(RAW+"entrada-json/ultimo-relatorio.json",{cache:"no-store"})).json().catch(()=>null);
@@ -93,6 +123,7 @@ async function carregar(forcar){
   const grupos={}; for(const d of DISCIPLINAS) grupos[d]={n:0,min:null,max:null};
   for(const i of deHoje){ const g=grupos[i.materia]||(grupos[i.materia]={n:0,min:null,max:null});
    g.n++; if(!g.min||i.quando<g.min)g.min=i.quando; if(!g.max||i.quando>g.max)g.max=i.quando; }
+  let diaCont=null; try{diaCont=await buscarDia(itens);}catch(e){}
   const linhas=Object.entries(grupos).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],"pt-BR"));
   const maior=Math.max(1,...linhas.map(([,g])=>g.n));
   document.getElementById("dataLabel").textContent=dataFmt.format(new Date());
@@ -100,7 +131,7 @@ async function carregar(forcar){
   const pj=proximaJanela();
   document.getElementById("janela").innerHTML="Próxima janela<br><b>"+pj.hora+"</b> · "+esc(pj.ia)+"<br><span class='hora'>em "+pj.em+" min</span>";
   document.getElementById("placar").innerHTML=linhas.map(([d,g])=>
-   "<tr><td>"+esc(d)+"</td><td class='n'>"+g.n+"</td><td class='hora'>"+(g.n?fmt.format(g.min)+"–"+fmt.format(g.max):"—")+
+   "<tr><td>"+esc(d)+"</td><td class='n'>"+g.n+"</td><td class='n'>"+(diaCont?diaCont[d]??g.n:g.n)+"</td><td class='hora'>"+(g.n?fmt.format(g.min)+"–"+fmt.format(g.max):"—")+
    "</td><td class='barra'><div class='bar'><i style='width:"+Math.round(g.n/maior*100)+"%'></i></div></td></tr>").join("");
   document.getElementById("ultimas").innerHTML=itens.slice(0,10).map((i,idx)=>
    "<li><span class='hora'>"+fmt.format(i.quando)+"</span><a href='./"+esc(i.slug)+"'>"+esc(i.titulo)+"</a>"+
