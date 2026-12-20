@@ -290,3 +290,6 @@ PUBLICADO | peripecia-no-enem | https://www.matematico10.com.br/projetos/B/perip
 | cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CNT201 | RESERVADO |
 | corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CNT201 | RESERVADO |
 | doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EF09CI09 | RESERVADO |
+
+| confucio-e-a-piedade-filial-orientando-cuidado-com-pais-idosos-na-china-contemporanea-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:50 -03, expira 21:50 | EM13CHS501 | RESERVADO |
+
