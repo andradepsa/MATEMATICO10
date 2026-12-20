@@ -143,3 +143,9 @@ PUBLICADO | panpsiquismo-consciencia-em-toda-a-materia-no-enem | https://www.mat
 PUBLICADO | perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | https://www.matematico10.com.br/projetos/B/perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
 PUBLICADO | tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | https://www.matematico10.com.br/projetos/B/tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
 PUBLICADO | liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | https://www.matematico10.com.br/projetos/B/liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03
+
+RESERVADO | analepse-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP46
+RESERVADO | prolepse-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP46
+RESERVADO | narratario-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP46
+RESERVADO | eufonia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP01
+RESERVADO | hermeneutica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP01
