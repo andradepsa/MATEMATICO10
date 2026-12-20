@@ -191,3 +191,8 @@ PUBLICADO | foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | http
 | transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS504 | RESERVADO |
 | jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS103 | RESERVADO |
 | musica-considerada-barulho-pelos-pais-e-identidade-pelos-adolescentes-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS601 | RESERVADO |
+RESERVADO | grafema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
+RESERVADO | mimese-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP46
+RESERVADO | morfologia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
+RESERVADO | pragmatica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
+RESERVADO | semiotica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
