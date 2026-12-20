@@ -65,3 +65,8 @@ RESERVADO | morfema-no-enem | Português | andradepsageral@gmail.com | 2026-12-2
 | boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CHS102 | RESERVADO |
 
 RESERVADO | media-geometrica-e-taxas-de-crescimento-no-enem | Matemática | andradepsageral2@gmail.com | 2026-12-20 14:00 -03 | expira 16:00 | EM13MAT304
+| semente-levada-pelo-vento-que-coloniza-terreno-baldio-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT201 | RESERVADO |
+| planta-de-ervilha-alta-cruzada-com-planta-baixa-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT302 | RESERVADO |
+| agua-parada-no-pneu-que-vira-criadouro-de-mosquito-da-dengue-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT303 | RESERVADO |
+| justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CHS101 | RESERVADO |
+| foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CHS102 | RESERVADO |
