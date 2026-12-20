@@ -304,3 +304,9 @@ PUBLICADO | doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | 
 | estudante-que-cola-na-prova-alegando-que-todos-colam-e-o-sistema-e-injusto-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS501 | RESERVADO |
 | vigilancia-por-cameras-com-reconhecimento-facial-em-escola-publica-de-ensino-medio-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS504 | RESERVADO |
 | familia-que-expulsa-filha-lesbica-de-casa-invocando-valores-religiosos-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS502 | RESERVADO |
+
+| hipotipose-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 20:10 -03, expira 22:10 | EM13LP46 | RESERVADO |
+| prosopografia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 20:10 -03, expira 22:10 | EM13LP46 | RESERVADO |
+| manchete-de-jornal-antigo-e-o-que-ela-revela-da-epoca-em-que-circulou-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 20:10 -03, expira 22:10 | EM13LP13 | RESERVADO |
+| pronome-que-aponta-para-a-pessoa-errada-e-confusao-na-noticia-curta-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 20:10 -03, expira 22:10 | EM13LP08 | RESERVADO |
+| sotaque-do-interior-em-entrevista-de-emprego-e-julgamento-do-entrevistador-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 20:10 -03, expira 22:10 | EM13LP09 | RESERVADO |
