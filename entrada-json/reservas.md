@@ -168,3 +168,9 @@ PUBLICADO | hermeneutica-no-enem | https://www.matematico10.com.br/projetos/B/he
 | empresa-vendendo-dados-de-localizacao-de-usuarios-para-anunciantes-sem-consentimento-claro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS504 | RESERVADO |
 | carro-autonomo-programado-para-escolher-entre-atropelar-pedestre-ou-bater-e-ferir-passagei-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS504 | RESERVADO |
 | ubuntu-africano-eu-sou-porque-nos-somos-confrontado-com-individualismo-liberal-ocidental-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS501 | RESERVADO |
+
+| boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS102 | RESERVADO |
+| planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT105 | RESERVADO |
+| mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT201 | RESERVADO |
+| justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS101 | RESERVADO |
+| foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS102 | RESERVADO |
