@@ -70,3 +70,6 @@ RESERVADO | media-geometrica-e-taxas-de-crescimento-no-enem | Matemática | andr
 | agua-parada-no-pneu-que-vira-criadouro-de-mosquito-da-dengue-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT303 | RESERVADO |
 | justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CHS101 | RESERVADO |
 | foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CHS102 | RESERVADO |
+
+| planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT105 | RESERVADO |
+| mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT201 | RESERVADO |
