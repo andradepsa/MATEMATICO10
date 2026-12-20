@@ -258,3 +258,13 @@ PUBLICADO | certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | https://
 PUBLICADO | barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | https://www.matematico10.com.br/projetos/B/barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
 PUBLICADO | voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | https://www.matematico10.com.br/projetos/B/voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
 PUBLICADO | grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | https://www.matematico10.com.br/projetos/B/grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
+| anagnorise-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 19:12 -03, expira 21:12 | EM13LP46 | RESERVADO |
+| epigrafe-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 19:12 -03, expira 21:12 | EM13LP46 | RESERVADO |
+| hamartia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 19:12 -03, expira 21:12 | EM13LP46 | RESERVADO |
+| metalepse-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 19:12 -03, expira 21:12 | EM13LP46 | RESERVADO |
+| peripecia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 19:12 -03, expira 21:12 | EM13LP46 | RESERVADO |
+
+
+
+
+
