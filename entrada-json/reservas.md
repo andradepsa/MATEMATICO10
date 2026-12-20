@@ -180,3 +180,14 @@ PUBLICADO | planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem 
 PUBLICADO | mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | https://www.matematico10.com.br/projetos/B/mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
 PUBLICADO | justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | https://www.matematico10.com.br/projetos/B/justica-na-divisao-de-tarefas-entre-irmaos-em-casa-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
 PUBLICADO | foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | https://www.matematico10.com.br/projetos/B/foto-fora-de-contexto-usada-como-prova-numa-discussao-no-enem | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03
+
+| animal-microscopico-que-sobrevive-congelado-e-volta-a-se-mover-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CNT101 | RESERVADO |
+| pesca-de-arrasto-que-revolve-o-fundo-e-captura-filhotes-sem-valor-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CNT203 | RESERVADO |
+| tilapia-solta-em-lagoa-que-passa-a-comer-os-peixes-nativos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CNT203 | RESERVADO |
+| lencol-freatico-que-demora-decadas-para-se-recarregar-apos-o-bombeamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CNT105 | RESERVADO |
+| cardume-pescado-alem-da-reposicao-que-some-da-costa-em-poucos-anos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CNT309 | RESERVADO |
+| eleitor-que-compara-promessa-de-candidato-com-orcamento-real-da-prefeitura-antes-de-votar-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS103 | RESERVADO |
+| aluno-com-deficiencia-auditiva-sem-interprete-assistindo-aula-so-pelo-movimento-dos-labios-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS502 | RESERVADO |
+| transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS504 | RESERVADO |
+| jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS103 | RESERVADO |
+| musica-considerada-barulho-pelos-pais-e-identidade-pelos-adolescentes-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:10 -03, expira 19:10 | EM13CHS601 | RESERVADO |
