@@ -196,3 +196,14 @@ RESERVADO | mimese-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20
 RESERVADO | morfologia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
 RESERVADO | pragmatica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
 RESERVADO | semiotica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 17:14 -03 | expira 19:14 -03 | EM13LP01
+
+| fosfato-importado-para-fertilizante-que-encarece-o-alimento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CNT309 | RESERVADO |
+| bacteria-que-resiste-ao-antibiotico-depois-de-tratamento-interrompido-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CNT105 | RESERVADO |
+| metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CNT309 | RESERVADO |
+| recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CNT202 | RESERVADO |
+| larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CNT101 | RESERVADO |
+| crianca-apatrida-nascida-em-campo-de-refugiados-sem-nacionalidade-reconhecida-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS605 | RESERVADO |
+| mutirao-de-bairro-reconstruindo-casa-de-vizinha-apos-incendio-sem-esperar-o-poder-publico-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS501 | RESERVADO |
+| boato-repetido-no-grupo-da-familia-ate-parecer-fato-confirmado-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS406 | RESERVADO |
+| declaracao-de-1948-proclamada-por-paises-que-ainda-mantinham-colonias-na-africa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS605 | RESERVADO |
+| cooperativismo-de-assentamento-rural-comparado-ao-individualismo-do-agronegocio-exportador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS102 | RESERVADO |
