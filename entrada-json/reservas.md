@@ -211,3 +211,8 @@ PUBLICADO | grafema-no-enem | https://www.matematico10.com.br/projetos/B/grafema
 PUBLICADO | mimese-no-enem | https://www.matematico10.com.br/projetos/B/mimese-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
 PUBLICADO | morfologia-no-enem | https://www.matematico10.com.br/projetos/B/morfologia-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
 PUBLICADO | semiotica-no-enem | https://www.matematico10.com.br/projetos/B/semiotica-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
+RESERVADO | anacronismo-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP46
+RESERVADO | arcaismo-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP01
+RESERVADO | deitico-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP01
+RESERVADO | ecfrase-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP46
+RESERVADO | isotopia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP01
