@@ -123,3 +123,6 @@ PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese
 | perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CHS201 | RESERVADO |
 | tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CNT302 | RESERVADO |
 | liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CHS101 | RESERVADO |
+
+| madeira-certificada-de-manejo-que-custa-mais-que-a-de-desmatamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:50 -03, expira 17:50 | EM13CNT309 | RESERVADO |
+
