@@ -157,3 +157,14 @@ PUBLICADO | prolepse-no-enem | https://www.matematico10.com.br/projetos/B/prolep
 PUBLICADO | narratario-no-enem | https://www.matematico10.com.br/projetos/B/narratario-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
 PUBLICADO | eufonia-no-enem | https://www.matematico10.com.br/projetos/B/eufonia-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
 PUBLICADO | hermeneutica-no-enem | https://www.matematico10.com.br/projetos/B/hermeneutica-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
+
+| barragem-nova-que-impede-o-peixe-de-subir-o-rio-para-desovar-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT203 | RESERVADO |
+| osso-do-quadril-da-baleia-sem-pernas-para-sustentar-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT201 | RESERVADO |
+| planta-de-ervilha-alta-cruzada-com-baixa-e-altura-da-geracao-seguinte-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EF09CI09 | RESERVADO |
+| vasos-do-xilema-que-levam-agua-da-raiz-ate-a-folha-mais-alta-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT202 | RESERVADO |
+| varzea-drenada-para-plantio-que-deixa-de-amortecer-as-cheias-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CNT203 | RESERVADO |
+| edicao-genetica-de-embriao-humano-para-evitar-doenca-hereditaria-grave-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS504 | RESERVADO |
+| denuncia-anonima-de-irregularidade-e-protecao-de-quem-denuncia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS501 | RESERVADO |
+| empresa-vendendo-dados-de-localizacao-de-usuarios-para-anunciantes-sem-consentimento-claro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS504 | RESERVADO |
+| carro-autonomo-programado-para-escolher-entre-atropelar-pedestre-ou-bater-e-ferir-passagei-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS504 | RESERVADO |
+| ubuntu-africano-eu-sou-porque-nos-somos-confrontado-com-individualismo-liberal-ocidental-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:40 -03, expira 18:40 | EM13CHS501 | RESERVADO |
