@@ -188,6 +188,19 @@ def conferir_completo(d, locs):
         erros.append(f'cta.url domínio não reconhecido: {host}')
     if len(str(cta.get('texto', ''))) < 5:
         erros.append('cta.texto curto demais')
+    # CTA pela matéria da página (Paulo, 2026-12-19): nunca outra disciplina
+    for m in ("Matemática", "Português", "Inglês", "Química", "Física",
+              "História", "Geografia", "Biologia", "Filosofia", "Sociologia",
+              "Literatura", "Conhecimentos Gerais", "Informática"):
+        if m != materia and re.search(rf'\b{re.escape(m)}\b',
+                                      str(cta.get('texto', '')), re.I):
+            erros.append(f'cta.texto cita {m}, mas a matéria da página é {materia}')
+    # Rota 10 é SÓ Matemática (Paulo, 2026-12-19)
+    if materia == 'Matemática':
+        if not re.search(r'\bMatemática\b', str(cta.get('texto', '')), re.I):
+            erros.append('cta.texto de Matemática deve citar Matemática (Rota 10 é só Matemática)')
+    elif 'rota 10' in str(cta.get('texto', '')).lower() or host == 'go.hotmart.com':
+        avisos.append('cta Rota 10/Hotmart fora de Matemática: gerador descarta e põe índice da matéria')
     for t in d.get('trilhas', []) if isinstance(d.get('trilhas'), list) else []:
         if not isinstance(t, dict):
             continue

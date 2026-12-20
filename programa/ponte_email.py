@@ -170,9 +170,16 @@ def publicar_lote_aguardando(estado):
 def main():
     estado = json.loads(ESTADO.read_text()) if ESTADO.exists() else {'processados': []}
     conhecidos = set(estado.get('processados', [])) | set(estado.get('pretestados', []))
-    out = run(GMAIL, 'gmail', '+triage', '--query',
-              'has:attachment (filename:zip OR filename:json) after:2026/12/19',
-              '--max', '50', '--format', 'json')
+    # Gmail no limite não pode travar a publicação do lote já aguardando
+    r = subprocess.run([GMAIL, 'gmail', '+triage', '--query',
+                        'has:attachment (filename:zip OR filename:json) after:2026/12/19',
+                        '--max', '50', '--format', 'json'],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        print('PONTE AVISO: Gmail indisponível nesta rodada, segue com a fila aguardando')
+        out = '{"messages": []}'
+    else:
+        out = r.stdout
     msgs = [m for m in json.loads(out)['messages']
             if m['id'] not in conhecidos
             and m['from'].split('<')[-1].strip('> ') in EQUIPE]

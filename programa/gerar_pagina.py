@@ -60,6 +60,16 @@ def validar(d):
     for p in ["utm_source","utm_medium","utm_campaign"]:
         if not q.get(p): erro(f"cta.url sem {p}")
     if not str(cta.get("texto","")).strip(): erro("cta.texto vazio")
+    # CTA pela matéria da página (Paulo, 2026-12-19): nunca outra disciplina
+    # no CTA (ex.: "aprofundar Português" em página de Matemática/Biologia).
+    for m in MATERIAS:
+        if m != d.get("materia") and re.search(rf'\b{re.escape(m)}\b', str(cta.get("texto","")), re.I):
+            erro(f"cta.texto cita {m}, mas a matéria da página é {d.get('materia')}")
+    # Rota 10 é SÓ Matemática (Paulo, 2026-12-19): em Matemática o CTA cita
+    # Matemática; nas outras matérias o gerador descarta o CTA Rota/Hotmart e
+    # põe link do índice da matéria (nunca Rota fora de Matemática).
+    if d.get("materia")=="Matemática" and not re.search(r'\bMatemática\b', str(cta.get("texto","")), re.I):
+        erro("cta.texto de página de Matemática deve citar Matemática (Rota 10 é só Matemática)")
     for i,tr in enumerate(lista("trilhas"),1):
         if not isinstance(tr,dict): erro(f"trilhas[{i}] deve ser objeto"); continue
         if not str(tr.get("titulo","")).strip(): erro(f"trilhas[{i}].titulo vazio (slug cru proibido)")
@@ -118,9 +128,15 @@ def gerar(d):
             corpo.append(f'<div class="quiz" data-q="e{i}q{n}" data-answer="{e(q["resposta"])}" data-why="{e(q["porque"])}">'
               f'<p class="q">{n}) {e(q["q"])}</p><div class="opts">{opts}</div><div class="fb" aria-live="polite"></div></div>')
         corpo.append('</section>')
-    cta_texto=d['cta']['texto'] if d['cta']['texto'].rstrip().endswith('→') else d['cta']['texto']+' →'
-    corpo.append(f'<section class="step"><p class="tag">Continue estudando</p><h2>Rota 10 — Treino ENEM</h2>'
-      f'<p><a class="start" href="{e(d["cta"]["url"])}" rel="noopener">{e(cta_texto)}</a></p></section>')
+    if d["materia"]=="Matemática":  # Rota 10 só em Matemática
+        cta_texto=d['cta']['texto'] if d['cta']['texto'].rstrip().endswith('→') else d['cta']['texto']+' →'
+        corpo.append(f'<section class="step"><p class="tag">Continue estudando</p><h2>Rota 10 — Treino ENEM de Matemática</h2>'
+          f'<p><a class="start" href="{e(d["cta"]["url"])}" rel="noopener">{e(cta_texto)}</a></p></section>')
+    else:  # outras matérias: sem Rota/Hotmart, continua no índice da matéria
+        import unicodedata
+        slug_mat='-'.join(''.join(c for c in unicodedata.normalize('NFD',d["materia"].lower()) if unicodedata.category(c)!='Mn').split())
+        corpo.append(f'<section class="step"><p class="tag">Continue estudando</p><h2>Mais {e(d["materia"])} na Central de Estudos</h2>'
+          f'<p><a class="start" href="trilhas-{slug_mat}">Ver todas as trilhas de {e(d["materia"])} →</a></p></section>')
     ident=d["identificacao"]
     corpo.append(f'<section class="step"><p class="tag">Fontes e rigor</p><h2>De onde vem esta trilha</h2>'
       f'<p>Autor: {e(ident["autor"])} · Equipe: {e(ident["email_equipe"])} · Fonte: {e(ident["fonte"])} · BNCC: {e(bncc)}. '
@@ -150,7 +166,8 @@ def conferir_html(h,d):
       "title": f"<title>{html.escape(d['titulo'])}</title>" in h,
       "canonical_B": f'rel="canonical" href="https://www.matematico10.com.br/projetos/B/{d["slug"]}"' in h,
       "um_h1": h.count("<h1>")==1,
-      "cta_utm": all(p in h for p in ["utm_source=","utm_medium=","utm_campaign="]),
+      "cta_utm": d["materia"]!="Matemática" or all(p in h for p in ["utm_source=","utm_medium=","utm_campaign="]),
+      "rota_so_matematica": d["materia"]=="Matemática" or ("Rota 10" not in h and "go.hotmart.com" not in h),
       "sem_casca_enem": not any(x in h for x in ['class="navbar"','class="hero"','class="footer-grid"','class="ecossistema"']),
       "casca_trilhas_v2": all(x in h for x in ['data-padrao="trilhas-v2"','id="k10bar"','../../assets/k10.css','class="step"','class="start"','Seu progresso:']),
       "sem_link_apos_footer": "<a " not in h.split("</footer>")[1].split("<script>")[0],

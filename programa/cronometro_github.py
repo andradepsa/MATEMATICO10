@@ -128,7 +128,7 @@ def status(agora=None, forcar=False):
     d['consultado_em'] = e.get('consultado_em')
     pausa = BASE / 'PAUSADO-POSTAGEM.txt'
     if pausa.exists():
-        d['pausado'] = pausa.read_text().strip().splitlines()[0]
+        d['pausado'] = (pausa.read_text().strip().splitlines() or ['pausado'])[0]
         if d['estado'] == 'LIBERADO':
             d['estado'] = 'PAUSADO'
     return d
