@@ -252,3 +252,9 @@ PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase
 | piada-sobre-sotaque-nordestino-contada-em-programa-de-tv-como-humor-inocente-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS502 | RESERVADO |
 | seguranca-de-shopping-seguindo-adolescente-negro-em-loja-de-roupa-cara-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS502 | RESERVADO |
 | trabalhador-resgatado-de-condicao-analoga-a-escravidao-em-fazenda-de-gado-no-para-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:00 -03, expira 21:00 | EM13CHS605 | RESERVADO |
+
+PUBLICADO | felicidade-prometida-pela-compra-do-celular-novo-no-enem | https://www.matematico10.com.br/projetos/B/felicidade-prometida-pela-compra-do-celular-novo-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
+PUBLICADO | certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | https://www.matematico10.com.br/projetos/B/certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
+PUBLICADO | barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | https://www.matematico10.com.br/projetos/B/barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
+PUBLICADO | voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | https://www.matematico10.com.br/projetos/B/voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
+PUBLICADO | grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | https://www.matematico10.com.br/projetos/B/grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03
