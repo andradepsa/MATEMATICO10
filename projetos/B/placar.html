@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placar de postagem por disciplina | Matemático 10</title>
+<meta name="description" content="Placar ao vivo das postagens da Central de Estudos do Matemático 10: total de hoje por disciplina, horário de início e fim e as 10 últimas postagens.">
+<link rel="canonical" href="https://www.matematico10.com.br/projetos/B/placar">
+<meta property="og:title" content="Placar de postagem por disciplina | Matemático 10"><meta property="og:description" content="Total de hoje por disciplina e as 10 últimas postagens, atualizando automaticamente."><meta property="og:type" content="website"><meta property="og:url" content="https://www.matematico10.com.br/projetos/B/placar">
+<meta name="robots" content="index,follow">
+<link rel="stylesheet" href="../../assets/k10.css">
+<style>body{background:var(--k10-bg);color:var(--k10-text);font-family:var(--k10-font);margin:0;line-height:1.65}main{max-width:860px;margin:0 auto;padding:28px 20px 70px}h1{font-size:2.1rem;line-height:1.15;margin:.3em 0}a{color:var(--k10-gold);font-weight:700}#k10bar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;min-height:56px;padding:0 16px;background:var(--k10-bg);border-bottom:1px solid var(--k10-border)}#k10bar a{text-decoration:none}.tag{color:var(--k10-gold);font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.82rem}.lead{color:var(--k10-text-muted);font-size:1.1rem}.card{background:var(--k10-card);border:1px solid var(--k10-border);border-radius:16px;padding:22px;margin:16px 0}table{width:100%;border-collapse:collapse}th,td{padding:9px 8px;border-bottom:1px solid var(--k10-border);text-align:left}td.n,th.n{text-align:right;font-weight:800}ol li{margin:.45em 0}.hora{color:var(--k10-text-muted);font-size:.92rem}footer{border-top:1px solid var(--k10-border);padding:20px;text-align:center;color:var(--k10-text-muted)}</style></head>
+<body><nav id="k10bar"><a href="../../">MATEMÁTICO <b>10</b></a><a href="./">📚 Central de Estudos</a></nav>
+<main>
+<p class="tag">Placar · atualiza sozinho</p>
+<h1>Placar de postagem por disciplina</h1>
+<p class="lead">Postagens de <b>hoje</b> na Central de Estudos, direto do repositório. A página confere de novo a cada 2 minutos.</p>
+<p class="hora" id="status">Carregando…</p>
+<section class="card"><h2>Hoje por disciplina</h2>
+<table><thead><tr><th>Disciplina</th><th class="n">Total</th><th>Início–fim</th></tr></thead><tbody id="placar"><tr><td colspan="3">Carregando…</td></tr></tbody></table>
+<p class="hora" id="total"></p></section>
+<section class="card"><h2>10 últimas postagens</h2><ol id="ultimas"><li>Carregando…</li></ol></section>
+<p><a href="./">← Central de Estudos</a> · <a href="./projeto">O programa e o método</a></p>
+</main>
+<footer>Matemático 10 · Prof. Paulo Sérgio de Andrade</footer>
+<script>
+const API="https://api.github.com/repos/andradepsa/MATEMATICO10/git/trees/main?recursive=1";
+const RAW="https://raw.githubusercontent.com/andradepsa/MATEMATICO10/main/";
+const fmt=new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit"});
+const diaFmt=new Intl.DateTimeFormat("en-CA",{timeZone:"America/Sao_Paulo",year:"numeric",month:"2-digit",day:"2-digit"});
+function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function carregar(){
+ try{
+  const r=await fetch(API,{cache:"no-store"}); if(!r.ok) throw new Error("GitHub "+r.status);
+  const tree=(await r.json()).tree||[];
+  const itens=[];
+  for(const t of tree){
+   const m=t.path.match(/^entrada-json\/processados\/(\d{4})(\d{2})(\d{2})-(\d{2})(\d{2})(\d{2})\/(.+)\.json$/);
+   if(m) itens.push({path:t.path,slug:m[7],quando:new Date(Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5],+m[6]))});
+  }
+  itens.sort((a,b)=>b.quando-a.quando);
+  const hoje=diaFmt.format(new Date());
+  const deHoje=itens.filter(i=>diaFmt.format(i.quando)===hoje);
+  const alvo=[...new Map([...deHoje,...itens.slice(0,10)].map(i=>[i.path,i])).values()];
+  await Promise.all(alvo.map(async i=>{
+   try{const j=await (await fetch(RAW+i.path,{cache:"no-store"})).json(); i.materia=j.materia||"—"; i.titulo=(j.titulo||i.slug).replace(/\s*\|\s*Matemático 10$/,""); i.slug=j.slug||i.slug;}
+   catch(e){i.materia="—"; i.titulo=i.slug;}
+  }));
+  const grupos={};
+  for(const i of deHoje){const g=grupos[i.materia]||(grupos[i.materia]={n:0,min:i.quando,max:i.quando}); g.n++; if(i.quando<g.min)g.min=i.quando; if(i.quando>g.max)g.max=i.quando;}
+  const linhas=Object.entries(grupos).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],"pt-BR"));
+  document.getElementById("placar").innerHTML=linhas.length?linhas.map(([d,g])=>"<tr><td>"+esc(d)+"</td><td class='n'>"+g.n+"</td><td>"+fmt.format(g.min)+"–"+fmt.format(g.max)+"</td></tr>").join(""):"<tr><td colspan='3'>Nenhuma postagem hoje ainda.</td></tr>";
+  document.getElementById("total").textContent="Total de hoje: "+deHoje.length+" postagens ("+(deHoje.length*10)+" questões).";
+  document.getElementById("ultimas").innerHTML=itens.slice(0,10).map(i=>"<li><a href='./"+esc(i.slug)+"'>"+esc(i.titulo)+"</a> <span class='hora'>· "+esc(i.materia)+" · "+fmt.format(i.quando)+"</span></li>").join("");
+  document.getElementById("status").textContent="Atualizado às "+fmt.format(new Date())+" (horário de São Paulo). Fonte: repositório andradepsa/MATEMATICO10.";
+ }catch(e){document.getElementById("status").textContent="Não consegui atualizar agora ("+e.message+"). Tentando de novo em 2 minutos.";}
+}
+carregar(); setInterval(carregar,120000);
+</script></body></html>
