@@ -107,3 +107,14 @@ PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese
 
 | predio-antigo-demolido-para-virar-estacionamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:20 -03, expira 17:20 | EM13CHS501 | RESERVADO |
 | filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:20 -03, expira 17:20 | EM13CHS501 | RESERVADO |
+
+| poeira-do-deserto-que-leva-ferro-e-fertiliza-o-plancton-do-oceano-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CNT105 | RESERVADO |
+| barulho-constante-da-avenida-e-sono-dos-moradores-dos-predios-proximos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CNT206 | RESERVADO |
+| corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CNT201 | RESERVADO |
+| cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CNT201 | RESERVADO |
+| doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EF09CI09 | RESERVADO |
+| jornalista-ameacado-de-morte-por-investigar-milicia-que-controla-bairro-da-cidade-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS605 | RESERVADO |
+| medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-pacientes-em-estado-grave-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS501 | RESERVADO |
+| teste-de-medicamento-novo-feito-em-populacao-pobre-de-pais-sem-acesso-ao-remedio-depois-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS504 | RESERVADO |
+| clonagem-de-animal-de-estimacao-morto-cobrada-a-preco-de-apartamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS504 | RESERVADO |
+| filtro-de-foto-que-padroniza-rostos-e-nocao-de-beleza-nas-redes-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS601 | RESERVADO |
