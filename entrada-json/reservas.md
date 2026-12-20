@@ -40,3 +40,8 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | cor-dos-olhos-dos-filhos-de-pais-de-olhos-castanhos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CNT302 | RESERVADO |
 | mentira-piedosa-para-proteger-um-amigo-de-noticia-ruim-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CHS101 | RESERVADO |
 | furar-a-fila-do-posto-de-saude-por-conhecer-o-atendente-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:48 -03, expira 14:48 | EM13CHS301 | RESERVADO |
+| chacara-de-fim-de-semana-ocupando-terra-que-plantava-alimento-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
+| cooperativa-de-leite-coletando-producao-de-sitios-pequenos-toda-manha-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
+| feira-do-produtor-na-cidade-grande-com-preco-direto-sem-atravessador-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
+| galpao-logistico-na-beira-da-rodovia-empregando-moradores-do-entorno-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
+| juramento-em-formatura-e-alunos-que-se-recusam-a-repetir-o-texto-no-enem | Sociologia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS503 | RESERVADO |
