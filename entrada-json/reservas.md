@@ -271,3 +271,13 @@ PUBLICADO | grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem 
 
 | semente-levada-pelo-vento-que-coloniza-terreno-baldio-da-cidade-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:20 -03, expira 21:20 | EM13CNT201 | RESERVADO |
 | lagartos-de-ilha-que-mudam-o-tamanho-da-pata-em-poucas-geracoes-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:20 -03, expira 21:20 | EM13CNT201 | RESERVADO |
+PUBLICADO | anagnorise-no-enem | https://www.matematico10.com.br/projetos/B/anagnorise-no-enem | andradepsageral@gmail.com | 2026-12-20 19:29 -03
+PUBLICADO | epigrafe-no-enem | https://www.matematico10.com.br/projetos/B/epigrafe-no-enem | andradepsageral@gmail.com | 2026-12-20 19:29 -03
+PUBLICADO | hamartia-no-enem | https://www.matematico10.com.br/projetos/B/hamartia-no-enem | andradepsageral@gmail.com | 2026-12-20 19:29 -03
+PUBLICADO | metalepse-no-enem | https://www.matematico10.com.br/projetos/B/metalepse-no-enem | andradepsageral@gmail.com | 2026-12-20 19:29 -03
+PUBLICADO | peripecia-no-enem | https://www.matematico10.com.br/projetos/B/peripecia-no-enem | andradepsageral@gmail.com | 2026-12-20 19:29 -03
+
+
+
+
+
