@@ -63,3 +63,6 @@ RESERVADO | morfema-no-enem | Português | andradepsageral@gmail.com | 2026-12-2
 | tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CNT302 | RESERVADO |
 | liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CHS101 | RESERVADO |
 | boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CHS102 | RESERVADO |
+
+| planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:10 -03, expira 16:10 | EM13CNT105 | RESERVADO |
+| mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:10 -03, expira 16:10 | EM13CNT201 | RESERVADO |
