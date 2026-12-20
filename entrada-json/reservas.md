@@ -58,3 +58,8 @@ RESERVADO | fonema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20
 RESERVADO | implicatura-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
 RESERVADO | lexema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
 RESERVADO | morfema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
+| bacteria-que-resiste-ao-antibiotico-usado-errado-por-anos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CNT105 | RESERVADO |
+| cachorro-de-raca-selecionado-por-seculos-ate-mudar-o-focinho-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CNT201 | RESERVADO |
+| tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CNT302 | RESERVADO |
+| liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CHS101 | RESERVADO |
+| boato-repetido-no-grupo-que-vira-verdade-para-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 13:50 -03, expira 15:50 | EM13CHS102 | RESERVADO |
