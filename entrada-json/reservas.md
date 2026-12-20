@@ -149,3 +149,6 @@ RESERVADO | prolepse-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-
 RESERVADO | narratario-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP46
 RESERVADO | eufonia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP01
 RESERVADO | hermeneutica-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 16:10 -03 | expira 18:10 -03 | EM13LP01
+
+| progresso-tecnico-de-barragem-que-gera-energia-e-afoga-cemiterio-de-comunidade-ribeirinha-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:26 -03, expira 18:26 | EM13CHS102 | RESERVADO |
+
