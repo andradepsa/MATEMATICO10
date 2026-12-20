@@ -207,3 +207,7 @@ RESERVADO | semiotica-no-enem | Português | andradepsageral@gmail.com | 2026-12
 | boato-repetido-no-grupo-da-familia-ate-parecer-fato-confirmado-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS406 | RESERVADO |
 | declaracao-de-1948-proclamada-por-paises-que-ainda-mantinham-colonias-na-africa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS605 | RESERVADO |
 | cooperativismo-de-assentamento-rural-comparado-ao-individualismo-do-agronegocio-exportador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 17:40 -03, expira 19:40 | EM13CHS102 | RESERVADO |
+PUBLICADO | grafema-no-enem | https://www.matematico10.com.br/projetos/B/grafema-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
+PUBLICADO | mimese-no-enem | https://www.matematico10.com.br/projetos/B/mimese-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
+PUBLICADO | morfologia-no-enem | https://www.matematico10.com.br/projetos/B/morfologia-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
+PUBLICADO | semiotica-no-enem | https://www.matematico10.com.br/projetos/B/semiotica-no-enem | andradepsageral@gmail.com | 2026-12-20 17:40 -03
