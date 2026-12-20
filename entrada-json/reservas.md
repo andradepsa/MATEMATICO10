@@ -298,3 +298,9 @@ PUBLICADO | filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | https:/
 PUBLICADO | cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | https://www.matematico10.com.br/projetos/B/cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
 PUBLICADO | corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | https://www.matematico10.com.br/projetos/B/corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
 PUBLICADO | doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | https://www.matematico10.com.br/projetos/B/doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03
+
+| capim-exotico-plantado-para-pasto-que-invade-e-sufoca-o-cerrado-nativo-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CNT203 | RESERVADO |
+| plancton-oceanico-que-produz-boa-parte-do-oxigenio-da-atmosfera-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CNT202 | RESERVADO |
+| estudante-que-cola-na-prova-alegando-que-todos-colam-e-o-sistema-e-injusto-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS501 | RESERVADO |
+| vigilancia-por-cameras-com-reconhecimento-facial-em-escola-publica-de-ensino-medio-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS504 | RESERVADO |
+| familia-que-expulsa-filha-lesbica-de-casa-invocando-valores-religiosos-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 20:00 -03, expira 22:00 | EM13CHS502 | RESERVADO |
