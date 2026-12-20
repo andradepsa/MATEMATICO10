@@ -118,3 +118,8 @@ PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese
 | teste-de-medicamento-novo-feito-em-populacao-pobre-de-pais-sem-acesso-ao-remedio-depois-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS504 | RESERVADO |
 | clonagem-de-animal-de-estimacao-morto-cobrada-a-preco-de-apartamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS504 | RESERVADO |
 | filtro-de-foto-que-padroniza-rostos-e-nocao-de-beleza-nas-redes-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:22 -03, expira 17:22 | EM13CHS601 | RESERVADO |
+| manguezal-bercario-da-vida-marinha-e-protecao-da-costa-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CNT105 | RESERVADO |
+| panpsiquismo-consciencia-em-toda-a-materia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CHS101 | RESERVADO |
+| perspectivismo-amerindio-mundos-e-pontos-de-vista-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CHS201 | RESERVADO |
+| tipo-sanguineo-do-bebe-diferente-do-da-mae-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CNT302 | RESERVADO |
+| liberdade-de-escolher-a-profissao-contra-a-vontade-da-familia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:40 -03, expira 17:40 | EM13CHS101 | RESERVADO |
