@@ -86,3 +86,9 @@ PUBLICADO | morfema-no-enem | https://www.matematico10.com.br/projetos/B/morfema
 
 | barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:53 -03, expira 16:53 | EM13CNT303 | RESERVADO |
 
+
+| voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:56 -03, expira 16:56 | EM13CHS301 | RESERVADO |
+| denuncia-anonima-de-irregularidade-na-prefeitura-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:56 -03, expira 16:56 | EM13CHS301 | RESERVADO |
+| regra-da-escola-que-pune-todos-por-erro-de-um-aluno-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:56 -03, expira 16:56 | EM13CHS301 | RESERVADO |
+| grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:56 -03, expira 16:56 | EM13CHS501 | RESERVADO |
+| musica-considerada-barulho-por-quem-nao-conhece-o-ritmo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:56 -03, expira 16:56 | EM13CHS501 | RESERVADO |
