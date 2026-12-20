@@ -73,3 +73,6 @@ RESERVADO | media-geometrica-e-taxas-de-crescimento-no-enem | Matemática | andr
 
 | planta-do-cerrado-que-rebrota-mais-forte-depois-da-queimada-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT105 | RESERVADO |
 | mosquito-que-passa-a-picar-de-dia-depois-de-anos-no-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:20 -03, expira 16:20 | EM13CNT201 | RESERVADO |
+| doenca-rara-na-familia-que-pula-uma-geracao-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CNT302 | RESERVADO |
+| fumaca-de-queimada-que-piora-a-asma-das-criancas-do-bairro-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CNT303 | RESERVADO |
+| felicidade-prometida-pela-compra-do-celular-novo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:42 -03, expira 16:42 | EM13CHS101 | RESERVADO |
