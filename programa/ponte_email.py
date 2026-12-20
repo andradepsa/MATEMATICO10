@@ -8,7 +8,7 @@ Uso: ponte_email.py
 - Saída: imprime NADA (sem novidade) ou NOVO + resumo JSON.
   Quem chama só faz o push das páginas aprovadas + sitemap e confere ao vivo.
 Zip não vai para o GitHub (binário); só HTML aprovado, sitemap e relatório."""
-import json, shutil, subprocess, sys
+import fcntl, json, shutil, subprocess, sys
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
@@ -29,7 +29,7 @@ def main():
     feitos = set(estado['processados'])
     out = run(GMAIL, 'gmail', '+triage', '--query',
               'has:attachment (filename:zip OR filename:json) after:2026/12/19',
-              '--max', '20', '--format', 'json')
+              '--max', '50', '--format', 'json')
     msgs = [m for m in json.loads(out)['messages']
             if m['id'] not in feitos and m['from'].split('<')[-1].strip('> ') in EQUIPE]
     if not msgs:
@@ -49,9 +49,9 @@ def main():
         for a in msg0.get('attachments', []):
             if a['filename'].lower().endswith(('.zip', '.json')):
                 refs.append(a['download_reference'])
-    if refs:
+    for i in range(0, len(refs), 20):  # gmail aceita no max. 20 refs/chamada
         run(GMAIL, 'gmail', '+save-attachment', '--dir', str(REPO / 'entrada-json'),
-            *[x for r in refs for x in ('--ref', r)])
+            *[x for r in refs[i:i+20] for x in ('--ref', r)])
     r = subprocess.run([sys.executable, str(REPO / 'programa' / 'automatico.py'),
                         '--repo', str(REPO)], capture_output=True, text=True)
     print(r.stdout, end=''); print(r.stderr, end='', file=sys.stderr)
@@ -68,4 +68,8 @@ def main():
     return 0
 
 if __name__ == '__main__':
+    # trava: hook (30s) + cron de seguranca nunca rodam juntos nem apagam a fila um do outro;
+    # quem chega depois espera a vez e drena o que tiver chegado entretanto.
+    _lock = open(BASE / 'ponte.lock', 'w')
+    fcntl.flock(_lock, fcntl.LOCK_EX)
     sys.exit(main())
