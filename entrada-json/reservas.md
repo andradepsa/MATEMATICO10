@@ -285,3 +285,8 @@ PUBLICADO | peripecia-no-enem | https://www.matematico10.com.br/projetos/B/perip
 | aluno-que-testa-se-violencia-no-bairro-caiu-por-causa-de-iluminacao-nova-ou-de-mudanca-no-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS103 | RESERVADO |
 | filosofo-que-distingue-correlacao-de-causa-ao-analisar-aumento-de-depressao-e-uso-de-celul-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS103 | RESERVADO |
 | grafite-autorizado-no-muro-da-escola-e-pichacao-apagada-no-dia-seguinte-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:35 -03, expira 21:35 | EM13CHS601 | RESERVADO |
+| predio-antigo-demolido-para-virar-estacionamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CHS501 | RESERVADO |
+| filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CHS501 | RESERVADO |
+| cachorro-de-raca-selecionado-por-criadores-e-problemas-de-saude-herdados-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CNT201 | RESERVADO |
+| corujas-brancas-que-cacam-melhor-onde-a-neve-cobre-o-chao-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EM13CNT201 | RESERVADO |
+| doenca-rara-na-familia-e-aconselhamento-antes-da-gravidez-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:40 -03, expira 21:40 | EF09CI09 | RESERVADO |
