@@ -83,3 +83,6 @@ PUBLICADO | morfema-no-enem | https://www.matematico10.com.br/projetos/B/morfema
 
 | horta-comunitaria-no-terreno-que-antes-juntava-lixo-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:48 -03, expira 16:48 | EM13CNT303 | RESERVADO |
 | certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 14:48 -03, expira 16:48 | EM13CHS102 | RESERVADO |
+
+| barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 14:53 -03, expira 16:53 | EM13CNT303 | RESERVADO |
+
