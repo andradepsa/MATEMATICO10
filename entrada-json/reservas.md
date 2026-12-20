@@ -45,3 +45,8 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | feira-do-produtor-na-cidade-grande-com-preco-direto-sem-atravessador-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
 | galpao-logistico-na-beira-da-rodovia-empregando-moradores-do-entorno-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS205 | RESERVADO |
 | juramento-em-formatura-e-alunos-que-se-recusam-a-repetir-o-texto-no-enem | Sociologia | a78247431@gmail.com | 2026-12-20 12:50 -03, expira 14:50 | EM13CHS503 | RESERVADO |
+| abelha-sem-ferrao-polinizacao-e-meliponicultura-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CNT107 | RESERVADO |
+| absurdismo-sentido-da-vida-sem-ilusao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CHS104 | RESERVADO |
+| agua-viva-imortal-turritopsis-e-o-ciclo-que-recomeca-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CNT107 | RESERVADO |
+| equidna-mamifero-que-poe-ovos-e-amamenta-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CNT107 | RESERVADO |
+| existencialismo-liberdade-e-responsabilidade-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CHS101 | RESERVADO |
