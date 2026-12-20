@@ -216,3 +216,6 @@ RESERVADO | arcaismo-no-enem | Português | andradepsageral@gmail.com | 2026-12-
 RESERVADO | deitico-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP01
 RESERVADO | ecfrase-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP46
 RESERVADO | isotopia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 18:10 -03 | expira 20:10 -03 | EM13LP01
+
+| vizinhos-que-assinam-abaixo-assinado-contra-casa-de-acolhimento-de-pessoas-trans-no-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:15 -03, expira 20:15 | EM13CHS502 | RESERVADO |
+
