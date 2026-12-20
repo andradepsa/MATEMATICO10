@@ -5,9 +5,38 @@ Aprovado vira projetos/B/<slug>.html + sitemap.xml; entrada arquivada em
 entrada-json/processados/. Reprovado/duplicado/tema semelhante: não publica,
 arquivado em entrada-json/reprovados/ com o motivo no relatório.
 Uso: automatico.py [--repo RAIZ] (padrão: pasta acima de programa/)"""
-import argparse, json, shutil, subprocess, sys, tempfile
+import argparse, html, json, re, shutil, subprocess, sys, tempfile, unicodedata
 from datetime import datetime, timezone
 from pathlib import Path
+
+def _slug_materia(materia):
+    s = unicodedata.normalize('NFD', str(materia)).encode('ascii', 'ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
+
+def ligar_no_indice(repo, aprovados):
+    """Liga cada página aprovada no índice trilhas-<matéria>.html (sem duplicar)
+    e atualiza a contagem 'N temas'. Página sem índice presente: só sitemap."""
+    ligados = []
+    por_materia = {}
+    for ap in aprovados:
+        por_materia.setdefault(_slug_materia(ap.get('materia', '')), []).append(ap)
+    for materia, aps in por_materia.items():
+        indice = repo / 'projetos' / 'B' / f'trilhas-{materia}.html'
+        if not indice.exists():
+            continue
+        h = indice.read_text(encoding='utf-8')
+        novos = [ap for ap in aps if f'href="{ap["slug"]}"' not in h]
+        if not novos or '</ol></section>' not in h:
+            continue
+        lis = ''.join(
+            f'<li><a href="{ap["slug"]}">{html.escape(ap["titulo"].split(" | ")[0])}</a>'
+            for ap in novos)
+        h = h.replace('</ol></section>', lis + '</ol></section>', 1)
+        h = re.sub(r'(\d+) temas',
+                   lambda m: f'{int(m.group(1)) + len(novos)} temas', h)
+        indice.write_text(h, encoding='utf-8')
+        ligados.extend(ap['slug'] for ap in novos)
+    return ligados
 
 def main():
     a = argparse.ArgumentParser(); a.add_argument('--repo', default=None); x = a.parse_args()
@@ -34,6 +63,7 @@ def main():
             for ap in aprovados:
                 shutil.copy2(out / 'projetos' / 'B' / f"{ap['slug']}.html", destino / f"{ap['slug']}.html")
             shutil.copy2(out / 'sitemap.xml', repo / 'sitemap.xml')
+            rel['ligados_no_indice'] = ligar_no_indice(repo, aprovados)
         rel['quando_utc'] = carimbo
         rel['entradas'] = [f.name for f in arquivos]
         (entrada / 'ultimo-relatorio.json').write_text(
