@@ -221,3 +221,14 @@ RESERVADO | isotopia-no-enem | Português | andradepsageral@gmail.com | 2026-12-
 
 PUBLICADO | anacronismo-no-enem | https://www.matematico10.com.br/projetos/B/anacronismo-no-enem | andradepsageral@gmail.com | 2026-12-20 18:19 -03
 PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase-no-enem | andradepsageral@gmail.com | 2026-12-20 18:19 -03
+
+| peixe-que-vive-meses-fora-da-agua-enterrado-na-lama-seca-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CNT101 | RESERVADO |
+| conchas-de-ostras-acumulando-calcio-no-fundo-da-baia-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CNT105 | RESERVADO |
+| manguezal-que-serve-de-bercario-para-filhotes-de-peixe-e-caranguejo-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CNT202 | RESERVADO |
+| caldo-fervido-em-frasco-de-pescoco-de-cisne-que-nao-apodrece-e-a-queda-da-geracao-espontan-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CNT101 | RESERVADO |
+| levedura-unicelular-que-fermenta-a-massa-do-pao-e-a-faz-crescer-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CNT202 | RESERVADO |
+| idosa-sem-documento-conseguindo-beneficio-so-apos-mutirao-de-defensoria-publica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS605 | RESERVADO |
+| darwinismo-social-usado-para-justificar-hierarquia-entre-racas-no-brasil-pos-abolicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS102 | RESERVADO |
+| conceito-de-evolucao-aplicado-a-linguas-como-se-uma-fosse-mais-evoluida-que-outra-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS102 | RESERVADO |
+| turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS103 | RESERVADO |
+| campanha-de-alunos-que-mapeia-locais-acessiveis-para-cadeirantes-no-entorno-da-escola-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:25 -03, expira 20:25 | EM13CHS502 | RESERVADO |
