@@ -152,3 +152,8 @@ RESERVADO | hermeneutica-no-enem | Português | andradepsageral@gmail.com | 2026
 
 | progresso-tecnico-de-barragem-que-gera-energia-e-afoga-cemiterio-de-comunidade-ribeirinha-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:26 -03, expira 18:26 | EM13CHS102 | RESERVADO |
 
+PUBLICADO | analepse-no-enem | https://www.matematico10.com.br/projetos/B/analepse-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
+PUBLICADO | prolepse-no-enem | https://www.matematico10.com.br/projetos/B/prolepse-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
+PUBLICADO | narratario-no-enem | https://www.matematico10.com.br/projetos/B/narratario-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
+PUBLICADO | eufonia-no-enem | https://www.matematico10.com.br/projetos/B/eufonia-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
+PUBLICADO | hermeneutica-no-enem | https://www.matematico10.com.br/projetos/B/hermeneutica-no-enem | andradepsageral@gmail.com | 2026-12-20 16:30 -03
