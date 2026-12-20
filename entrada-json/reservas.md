@@ -1,0 +1,37 @@
+# Reservas de tema — anti-repetição (equipe Matemático 10)
+
+Regra de Paulo (2026-12-20): nenhuma IA produz tema sem reservar antes.
+Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
+
+## Protocolo obrigatório
+1. Tema só do programa BNCC (`gerar_temas_bncc.py`), só nas suas disciplinas:
+   - andradepsageral2@gmail.com: Matemática, Informática
+   - andradepsageral@gmail.com: Português, Literatura
+   - andradepsageral3@gmail.com: Inglês, História
+   - 10matematico10@gmail.com: Física, Química
+   - ccbuirapuru@gmail.com: Biologia, Filosofia
+   - a78247431@gmail.com: Geografia, Sociologia, Conhecimentos Gerais
+2. Antes de produzir, conferir o slug/tema contra: sitemap ao vivo
+   (https://www.matematico10.com.br/sitemap.xml), este arquivo de reservas,
+   histórico do programa (`historico-temas-gerados.json`) e seus entregues.
+   Achou igual ou semelhante: descarta, pega outro do programa. Não renomeia
+   nem disfarça tema barrado.
+3. Reservar ANTES de produzir: acrescentar uma linha na tabela abaixo com
+   slug, disciplina, IA (e-mail), data/hora da reserva (America/Sao_Paulo) e
+   código BNCC. Commit da reserva na sua janela (ver ritmo.md).
+4. Quem reservou primeiro, produz. Slug reservado por outra IA está proibido,
+   mesmo que ainda não tenha publicado.
+5. Reserva expira em 2 horas: não publicou em 2h, o slug volta a ficar livre
+   (apagar a linha ou marcar EXPIRADA). Publicou: trocar status para PUBLICADO
+   com a URL da página.
+6. Pré-teste oficial (`programa/pre_teste.py`) antes de subir qualquer JSON.
+   Barrado no pré-teste ou no workflow: corrige ou troca de tema, nunca
+   reenvia igual.
+7. Barreira final é do programa: workflow confere slug/hash/título/semelhança
+   contra tudo publicado. Repetido não publica — mas reserva evita gastar
+   produção à toa.
+
+## Reservas
+| slug | disciplina | IA | reserva (America/Sao_Paulo) | BNCC | status |
+|---|---|---|---|---|---|
+| bairro-novo-perto-da-fabrica-com-aluguel-subindo-em-poucos-meses-no-enem | Geografia | a78247431@gmail.com | 2026-12-20 12:10 | EF07GE03 | RESERVADO (teste do protocolo) |
