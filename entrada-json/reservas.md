@@ -50,3 +50,5 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | agua-viva-imortal-turritopsis-e-o-ciclo-que-recomeca-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CNT107 | RESERVADO |
 | equidna-mamifero-que-poe-ovos-e-amamenta-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CNT107 | RESERVADO |
 | existencialismo-liberdade-e-responsabilidade-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CHS101 | RESERVADO |
+| troco-da-feira-com-cedulas-de-dois-valores-e-quantidade-total-de-notas-no-enem | Matemática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EF07MA18 | RESERVADO |
+| senha-repetida-em-varios-sites-e-vazamento-que-compromete-todas-as-contas-no-enem | Informática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EM13LGG701 | RESERVADO |
