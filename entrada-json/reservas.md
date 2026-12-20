@@ -235,3 +235,9 @@ PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase
 
 | serpente-com-esporoes-onde-antes-havia-patas-traseiras-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:35 -03, expira 20:35 | EM13CNT201 | RESERVADO |
 
+
+| felicidade-prometida-pela-compra-do-celular-novo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS101 | RESERVADO |
+| certeza-dos-sentidos-enganada-por-ilusao-de-otica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS102 | RESERVADO |
+| barulho-constante-da-avenida-que-espanta-passaros-do-parque-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CNT303 | RESERVADO |
+| voto-vendido-por-cesta-basica-em-cidade-pequena-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS301 | RESERVADO |
+| grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:40 -03, expira 20:40 | EM13CHS501 | RESERVADO |
