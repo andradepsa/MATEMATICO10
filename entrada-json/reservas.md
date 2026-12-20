@@ -98,3 +98,9 @@ RESERVADO | pressuposicao-no-enem | Português | andradepsageral@gmail.com | 202
 RESERVADO | prosodia-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 15:15 -03 | expira 2026-12-20 17:15 -03 | EM13LP01
 RESERVADO | simile-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 15:15 -03 | expira 2026-12-20 17:15 -03 | EM13LP01
 RESERVADO | diegese-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 15:15 -03 | expira 2026-12-20 17:15 -03 | EM13LP46
+
+PUBLICADO | polifonia-no-enem | https://www.matematico10.com.br/projetos/B/polifonia-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
+PUBLICADO | pressuposicao-no-enem | https://www.matematico10.com.br/projetos/B/pressuposicao-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
+PUBLICADO | prosodia-no-enem | https://www.matematico10.com.br/projetos/B/prosodia-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
+PUBLICADO | simile-no-enem | https://www.matematico10.com.br/projetos/B/simile-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
+PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
