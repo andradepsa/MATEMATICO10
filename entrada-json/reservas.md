@@ -52,3 +52,9 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | existencialismo-liberdade-e-responsabilidade-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 12:56 -03, expira 14:56 | EM13CHS101 | RESERVADO |
 | troco-da-feira-com-cedulas-de-dois-valores-e-quantidade-total-de-notas-no-enem | Matemática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EF07MA18 | RESERVADO |
 | senha-repetida-em-varios-sites-e-vazamento-que-compromete-todas-as-contas-no-enem | Informática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EM13LGG701 | RESERVADO |
+
+RESERVADO | regencia-verbal-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP08
+RESERVADO | fonema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
+RESERVADO | implicatura-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
+RESERVADO | lexema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
+RESERVADO | morfema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
