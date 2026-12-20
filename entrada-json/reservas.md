@@ -268,3 +268,6 @@ PUBLICADO | grafite-autorizado-no-muro-que-vira-cartao-postal-do-bairro-no-enem 
 
 
 
+
+| semente-levada-pelo-vento-que-coloniza-terreno-baldio-da-cidade-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:20 -03, expira 21:20 | EM13CNT201 | RESERVADO |
+| lagartos-de-ilha-que-mudam-o-tamanho-da-pata-em-poucas-geracoes-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 19:20 -03, expira 21:20 | EM13CNT201 | RESERVADO |
