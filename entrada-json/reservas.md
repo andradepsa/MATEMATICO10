@@ -219,3 +219,5 @@ RESERVADO | isotopia-no-enem | Português | andradepsageral@gmail.com | 2026-12-
 
 | vizinhos-que-assinam-abaixo-assinado-contra-casa-de-acolhimento-de-pessoas-trans-no-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 18:15 -03, expira 20:15 | EM13CHS502 | RESERVADO |
 
+PUBLICADO | anacronismo-no-enem | https://www.matematico10.com.br/projetos/B/anacronismo-no-enem | andradepsageral@gmail.com | 2026-12-20 18:19 -03
+PUBLICADO | ecfrase-no-enem | https://www.matematico10.com.br/projetos/B/ecfrase-no-enem | andradepsageral@gmail.com | 2026-12-20 18:19 -03
