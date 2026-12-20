@@ -126,3 +126,14 @@ PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese
 
 | madeira-certificada-de-manejo-que-custa-mais-que-a-de-desmatamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 15:50 -03, expira 17:50 | EM13CNT309 | RESERVADO |
 
+
+| coracao-de-polvo-que-bombeia-sangue-azul-com-cobre-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CNT202 | RESERVADO |
+| estrada-asfaltada-que-corta-a-mata-e-isola-grupos-de-macacos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CNT203 | RESERVADO |
+| inseto-preso-em-ambar-ha-milhoes-de-anos-igual-ao-atual-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CNT201 | RESERVADO |
+| peixes-cegos-de-caverna-escura-com-olhos-atrofiados-sob-a-pele-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CNT201 | RESERVADO |
+| raiz-de-feijao-com-bolinhas-de-bacterias-que-fixam-nitrogenio-do-ar-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CNT105 | RESERVADO |
+| aristoteles-e-o-habito-carater-formado-repetindo-atos-justos-ate-virarem-disposicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
+| comerciante-que-devolve-troco-a-mais-recebido-de-cliente-idoso-que-nao-percebeu-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
+| regra-da-escola-que-pune-todos-pela-falta-de-um-aluno-so-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
+| empresario-que-recusa-suborno-para-vencer-licitacao-mesmo-perdendo-contrato-grande-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS501 | RESERVADO |
+| cartaz-de-emprego-pedindo-boa-aparencia-como-codigo-para-excluir-candidatos-negros-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 16:02 -03, expira 18:02 | EM13CHS502 | RESERVADO |
