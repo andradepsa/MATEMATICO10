@@ -104,3 +104,6 @@ PUBLICADO | pressuposicao-no-enem | https://www.matematico10.com.br/projetos/B/p
 PUBLICADO | prosodia-no-enem | https://www.matematico10.com.br/projetos/B/prosodia-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
 PUBLICADO | simile-no-enem | https://www.matematico10.com.br/projetos/B/simile-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
 PUBLICADO | diegese-no-enem | https://www.matematico10.com.br/projetos/B/diegese-no-enem | andradepsageral@gmail.com | 2026-12-20 15:20 -03
+
+| predio-antigo-demolido-para-virar-estacionamento-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:20 -03, expira 17:20 | EM13CHS501 | RESERVADO |
+| filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 15:20 -03, expira 17:20 | EM13CHS501 | RESERVADO |
