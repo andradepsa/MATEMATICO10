@@ -414,3 +414,8 @@ RESERVADO | romance-nordestino-em-que-a-seca-convive-com-celular-e-cisterna-no-e
 RESERVADO | linguagem-arcaica-de-um-testamento-ficticio-imitada-em-conto-de-humor-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP48
 RESERVADO | carta-antiga-reescrita-como-troca-de-e-mails-entre-os-mesmos-personagens-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP54
 RESERVADO | microrroteiro-de-video-a-partir-de-poema-sobre-o-trem-da-manha-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP54
+| ubuntu-africano-eu-sou-porque-nos-somos-confrontado-com-individualismo-liberal-ocidental-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CHS501 | RESERVADO |
+| animal-microscopico-que-sobrevive-congelado-e-volta-a-se-mover-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT101 | RESERVADO |
+| cardume-pescado-alem-da-reposicao-que-some-da-costa-em-poucos-anos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT309 | RESERVADO |
+| lencol-freatico-que-demora-decadas-para-se-recarregar-apos-o-bombeamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT105 | RESERVADO |
+| pesca-de-arrasto-que-revolve-o-fundo-e-captura-filhotes-sem-valor-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT203 | RESERVADO |
