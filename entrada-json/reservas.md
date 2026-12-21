@@ -567,3 +567,14 @@ PUBLICADO | peca-teatral-que-adapta-um-mito-ligado-ao-rio-da-regiao-no-enem | ht
 PUBLICADO | poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem | https://www.matematico10.com.br/projetos/B/poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem
 PUBLICADO | carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem | https://www.matematico10.com.br/projetos/B/carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem
 PUBLICADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem | https://www.matematico10.com.br/projetos/B/anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem
+
+RESERVADO | slogan-de-padaria-com-inversao-para-destacar-o-pao-que-sai-do-forno-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 07:14 -03 | expira 09:14 -03 | EM13LP08
+RESERVADO | manual-de-uma-maquina-de-costura-antiga-herdada-da-avo-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 07:14 -03 | expira 09:14 -03 | EM13LP01
+RESERVADO | relato-de-viagem-de-onibus-costurado-por-marcadores-de-tempo-e-lugar-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 07:14 -03 | expira 09:14 -03 | EM13LP02
+RESERVADO | conselho-de-amiga-que-comeca-com-talvez-voce-devesse-descansar-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 07:14 -03 | expira 09:14 -03 | EM13LP07
+RESERVADO | e-mail-de-reclamacao-sobre-um-liquidificador-que-quebrou-na-primeira-semana-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 07:14 -03 | expira 09:14 -03 | EM13LP02
+
+
+
+
+
