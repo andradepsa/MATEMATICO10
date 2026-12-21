@@ -348,3 +348,7 @@ PUBLICADO | coracao-de-polvo-que-bombeia-sangue-azul-com-cobre-no-enem | https:/
 PUBLICADO | estrada-asfaltada-que-corta-a-mata-e-isola-grupos-de-macacos-no-enem | https://www.matematico10.com.br/projetos/B/estrada-asfaltada-que-corta-a-mata-e-isola-grupos-de-macacos-no-enem | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03
 PUBLICADO | inseto-preso-em-ambar-ha-milhoes-de-anos-igual-ao-atual-no-enem | https://www.matematico10.com.br/projetos/B/inseto-preso-em-ambar-ha-milhoes-de-anos-igual-ao-atual-no-enem | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03
 PUBLICADO | peixes-cegos-de-caverna-escura-com-olhos-atrofiados-sob-a-pele-no-enem | https://www.matematico10.com.br/projetos/B/peixes-cegos-de-caverna-escura-com-olhos-atrofiados-sob-a-pele-no-enem | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03
+
+PUBLICADO | postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | https://www.matematico10.com.br/projetos/B/postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
+PUBLICADO | tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | https://www.matematico10.com.br/projetos/B/tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
+PUBLICADO | reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | https://www.matematico10.com.br/projetos/B/reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
