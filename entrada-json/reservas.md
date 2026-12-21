@@ -604,3 +604,8 @@ RESERVADO | recado-na-geladeira-da-republica-sobre-a-limpeza-no-enem | Portuguê
 RESERVADO | apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP09
 RESERVADO | metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP06
 RESERVADO | narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP52
+PUBLICADO | defesa-da-abertura-da-biblioteca-aos-sabados-no-enem | https://www.matematico10.com.br/projetos/B/defesa-da-abertura-da-biblioteca-aos-sabados-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
+PUBLICADO | recado-na-geladeira-da-republica-sobre-a-limpeza-no-enem | https://www.matematico10.com.br/projetos/B/recado-na-geladeira-da-republica-sobre-a-limpeza-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
+PUBLICADO | apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | https://www.matematico10.com.br/projetos/B/apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
+PUBLICADO | metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | https://www.matematico10.com.br/projetos/B/metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
+PUBLICADO | narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | https://www.matematico10.com.br/projetos/B/narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
