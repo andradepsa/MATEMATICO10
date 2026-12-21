@@ -624,3 +624,13 @@ RESERVADO | cartaz-de-promocao-com-concordancia-trocada-no-enem | Português | a
 RESERVADO | noticia-do-buraco-na-rua-causa-e-prazo-de-conserto-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP02
 RESERVADO | debate-na-escola-sobre-o-uniforme-completo-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP05
 RESERVADO | cronica-do-proverbio-dito-pela-avo-do-narrador-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP50
+RESERVADO | convite-festa-junina-de-escola-rural-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 16:10 -03 | expira 2026-12-21 18:10 -03 | EM13LP01
+RESERVADO | anuncio-de-feira-antigo-e-cartaz-atual-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 16:10 -03 | expira 2026-12-21 18:10 -03 | EM13LP01
+RESERVADO | carta-de-leitor-por-ciclovia-na-avenida-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 16:10 -03 | expira 2026-12-21 18:10 -03 | EM13LP05
+RESERVADO | clube-do-livro-e-romance-de-cartas-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 16:10 -03 | expira 2026-12-21 18:10 -03 | EM13LP46
+RESERVADO | debate-sobre-poema-da-cidade-de-madrugada-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 16:10 -03 | expira 2026-12-21 18:10 -03 | EM13LP46
+PUBLICADO | cartaz-de-promocao-com-concordancia-trocada-no-enem | https://www.matematico10.com.br/projetos/B/cartaz-de-promocao-com-concordancia-trocada-no-enem | andradepsageral@gmail.com | 2026-12-21 16:10 -03
+PUBLICADO | noticia-do-buraco-na-rua-causa-e-prazo-de-conserto-no-enem | https://www.matematico10.com.br/projetos/B/noticia-do-buraco-na-rua-causa-e-prazo-de-conserto-no-enem | andradepsageral@gmail.com | 2026-12-21 16:10 -03
+PUBLICADO | cronica-do-proverbio-dito-pela-avo-do-narrador-no-enem | https://www.matematico10.com.br/projetos/B/cronica-do-proverbio-dito-pela-avo-do-narrador-no-enem | andradepsageral@gmail.com | 2026-12-21 16:10 -03
+BARRADO | campanha-de-doacao-de-sangue-que-responde-a-medos-no-enem | reprovado no relatorio da fila 20261221-161911, nao reenviar | andradepsageral@gmail.com | 2026-12-21 16:10 -03
+BARRADO | debate-na-escola-sobre-o-uniforme-completo-no-enem | reprovado no relatorio da fila 20261221-161911, nao reenviar | andradepsageral@gmail.com | 2026-12-21 16:10 -03
