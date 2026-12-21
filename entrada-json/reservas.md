@@ -332,3 +332,7 @@ PUBLICADO | medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-paciente
 
 PUBLICADO | conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | https://www.matematico10.com.br/projetos/B/conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | andradepsageral@gmail.com | 2026-12-20 21:20 -03
 PUBLICADO | personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | https://www.matematico10.com.br/projetos/B/personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | andradepsageral@gmail.com | 2026-12-20 21:20 -03
+
+| postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP01 | RESERVADO |
+| tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP02 | RESERVADO |
+| reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP05 | RESERVADO |
