@@ -561,3 +561,9 @@ RESERVADO | avenida-que-trava-no-horario-de-saida-das-escolas-no-enem | Conhecim
 
 
 
+
+PUBLICADO | poema-antigo-que-exalta-a-mata-diante-de-poema-atual-sobre-queimada-no-enem | https://www.matematico10.com.br/projetos/B/poema-antigo-que-exalta-a-mata-diante-de-poema-atual-sobre-queimada-no-enem
+PUBLICADO | peca-teatral-que-adapta-um-mito-ligado-ao-rio-da-regiao-no-enem | https://www.matematico10.com.br/projetos/B/peca-teatral-que-adapta-um-mito-ligado-ao-rio-da-regiao-no-enem
+PUBLICADO | poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem | https://www.matematico10.com.br/projetos/B/poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem
+PUBLICADO | carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem | https://www.matematico10.com.br/projetos/B/carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem
+PUBLICADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem | https://www.matematico10.com.br/projetos/B/anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem
