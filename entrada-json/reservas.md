@@ -857,3 +857,64 @@ RESERVADO | foto-antiga-da-rua-principal-comparada-a-mesma-esquina-hoje-no-enem 
 RESERVADO | foto-de-comida-postada-antes-de-comer-e-comentarios-da-familia-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:29 -03 | expira 2026-12-21 19:29 -03 | EM13CHS202
 RESERVADO | foto-orbital-mostrando-cicatriz-de-queimada-em-area-de-cerrado-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:29 -03 | expira 2026-12-21 19:29 -03 | EM13CHS106
 RESERVADO | fotografia-lambe-lambe-na-praca-com-camera-de-caixote-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:29 -03 | expira 2026-12-21 19:29 -03 | EM13LGG101
+
+RESERVADO | fpso-pre-sal-navio-plataforma-petroleo-mar-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | franquias-fast-food-cardapios-locais-padronizacao-consumo-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS303
+RESERVADO | fumaca-presas-perto-do-chao-numa-manha-fria-e-sem-vento-de-inverno-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS206
+RESERVADO | funcionario-antigo-ensinando-oficio-a-aprendiz-recem-chegado-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS403
+RESERVADO | funk-de-bairro-que-ganha-versao-limpa-para-tocar-na-radio-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS501
+RESERVADO | fusivel-interrompendo-circuito-de-tomada-sobrecarregada-por-muitos-aparelhos-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT106
+RESERVADO | futsal-rotacao-de-posicoes-em-quadra-pequena-e-passe-curto-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13LGG502
+RESERVADO | gado-pastando-entre-fileiras-de-eucalipto-e-lavoura-na-mesma-fazenda-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | garantia-estendida-oferecida-no-caixa-para-eletrodomestico-novo-da-cozinha-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | garcom-remunerado-so-por-gorjeta-em-restaurante-de-praia-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | garganta-estreita-e-profunda-escavada-por-rio-em-rocha-dura-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS206
+RESERVADO | garrafa-pet-descartada-no-parque-levada-pela-chuva-ate-o-bueiro-entupido-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | gas-mediterraneo-oriental-israel-egito-chipre-turquia-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS204
+RESERVADO | geladeira-retardando-estrago-do-leite-ao-diminuir-velocidade-das-reacoes-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT101
+RESERVADO | geotermica-quenia-vale-rift-vapor-eletricidade-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | ginastica-ritmica-fita-arco-e-macas-em-coreografia-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13LGG502
+RESERVADO | golpe-do-pix-com-mensagem-falsa-pedindo-dinheiro-em-nome-de-parente-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | gotejamento-em-parreiral-de-vale-seco-com-irrigacao-localizada-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | grafite-apagado-pela-prefeitura-e-repintado-pelos-moradores-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS501
+RESERVADO | grande-barragem-renascimento-etiopia-nilo-azul-egito-sudao-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS204
+RESERVADO | gremio-estudantil-negociando-merenda-e-horario-da-biblioteca-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS501
+RESERVADO | groenlandia-parecendo-do-tamanho-da-africa-num-planisferio-de-parede-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS106
+RESERVADO | grupo-de-estudos-online-com-alunos-de-estados-diferentes-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | herdeiro-que-recebe-imoveis-e-colega-que-herda-dividas-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | homem-que-evita-procurar-medico-para-nao-parecer-fraco-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS401
+RESERVADO | idoso-que-mora-sozinho-e-recebe-visita-so-no-feriado-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS401
+RESERVADO | idoso-sem-aposentadoria-vendendo-doces-na-esquina-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | idosos-cuidando-de-netos-na-roca-enquanto-filhos-trabalham-na-cidade-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS201
+RESERVADO | igreja-de-garagem-que-vira-rede-de-apoio-para-recem-chegados-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS401
+RESERVADO | ilhas-kurilas-russia-japao-pesca-pacifico-norte-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS204
+RESERVADO | iluminacao-publica-de-led-melhorando-seguranca-de-quem-volta-do-trabalho-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | influenciadora-de-beleza-que-testa-produto-sem-dizer-que-e-publicidade-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS303
+RESERVADO | inibidor-em-conserva-retardando-oxidacao-de-fruta-cortada-na-geladeira-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT101
+RESERVADO | internet-lenta-na-escola-publica-durante-prova-online-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | isolamento-de-cano-externo-com-espuma-e-perda-de-calor-da-agua-quente-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT102
+RESERVADO | jardins-chuva-pavimento-permeavel-enchentes-bairros-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS301
+RESERVADO | jogadora-de-futebol-com-salario-menor-que-o-do-time-masculino-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | jogadores-sul-americanos-transferidos-clubes-arabia-saudita-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS303
+RESERVADO | jogos-olimpicos-antigos-tregua-sagrada-e-atletas-das-cidades-gregas-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS101
+RESERVADO | jogos-paralimpicos-classificacao-funcional-e-equidade-na-disputa-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13LGG503
+RESERVADO | jornal-da-escola-feito-por-alunos-sobre-problemas-do-bairro-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS202
+RESERVADO | jovem-aprendiz-dispensado-ao-completar-a-idade-limite-do-programa-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | jovem-negro-abordado-na-porta-do-shopping-com-mochila-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS401
+RESERVADO | jovem-que-mora-com-os-pais-sem-condicao-de-alugar-imovel-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | jovem-sem-experiencia-recusado-em-vagas-que-exigem-experiencia-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS402
+RESERVADO | jovens-de-cidade-pequena-do-piaui-que-migram-para-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS201
+RESERVADO | juventude-que-tira-titulo-aos-dezesseis-anos-para-votar-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS501
+RESERVADO | kaliningrado-enclave-russo-entre-polonia-lituania-baltico-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS204
+RESERVADO | kpop-fas-brasileiros-streaming-shows-turnes-globais-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS303
+RESERVADO | lagoa-pampulha-nutrientes-mortandade-peixes-saneamento-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS301
+RESERVADO | laminas-turbinas-eolicas-transporte-rodovias-serras-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | leite-azedando-e-coalhando-quando-bacterias-produzem-acido-latico-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT107
+RESERVADO | leito-raso-e-bancos-de-areia-depois-do-desmatamento-das-margens-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | lente-divergente-miopia-quadro-borrado-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CNT103
+RESERVADO | levantamento-de-peso-arranco-arremesso-e-tecnica-com-barra-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13LGG501
+RESERVADO | lignita-alemanha-minas-ceu-aberto-regioes-industriais-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | linha-de-cumeada-separando-aguas-que-correm-para-vales-vizinhos-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS302
+RESERVADO | linhas-juntas-e-afastadas-mostrando-encosta-ingreme-e-terreno-suave-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS106
+RESERVADO | linhas-ligando-lugares-de-mesma-pressao-num-boletim-de-previsao-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS106
+RESERVADO | lista-de-compras-planejada-evitando-desperdicio-e-gasto-extra-no-supermercado-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 17:46 -03 | expira 2026-12-21 19:46 -03 | EM13CHS103
