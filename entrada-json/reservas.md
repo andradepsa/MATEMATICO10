@@ -493,3 +493,8 @@ RESERVADO | ironia-da-manchete-que-so-aparece-para-quem-le-o-texto-inteiro-no-en
 | declaracao-de-1948-proclamada-por-paises-que-ainda-mantinham-colonias-na-africa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS605 | RESERVADO |
 | mutirao-de-bairro-reconstruindo-casa-de-vizinha-apos-incendio-sem-esperar-o-poder-publico-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS501 | RESERVADO |
 | vizinhos-que-assinam-abaixo-assinado-contra-casa-de-acolhimento-de-pessoas-trans-no-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS502 | RESERVADO |
+RESERVADO | perfil-topografico-de-trilha-de-serra-usado-para-decidir-onde-construir-mirante-acessivel-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 04:50 -03 | expira 06:50 -03 | EM13CHS106
+RESERVADO | feirantes-paraguaios-que-cruzam-a-ponte-da-amizade-de-madrugada-para-vender-em-foz-do-iguacu-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 04:50 -03 | expira 06:50 -03 | EM13CHS201
+RESERVADO | ocupacao-de-predio-abandonado-no-centro-por-familias-sem-teto-que-instalam-cozinha-coletiva-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 04:50 -03 | expira 06:50 -03 | EM13CHS204
+RESERVADO | localizacao-de-aterro-sanitario-longe-de-bairros-ricos-e-perto-de-comunidade-pobre-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 04:50 -03 | expira 06:50 -03 | EM13CHS206
+RESERVADO | areia-retirada-ilegalmente-de-leito-de-rio-para-construcao-civil-derrubando-ponte-vicinal-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 04:50 -03 | expira 06:50 -03 | EM13CHS302
