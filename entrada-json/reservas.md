@@ -326,3 +326,6 @@ PUBLICADO | poeira-do-deserto-que-leva-ferro-e-fertiliza-o-plancton-do-oceano-no
 PUBLICADO | clonagem-de-animal-de-estimacao-morto-cobrada-a-preco-de-apartamento-no-enem | https://www.matematico10.com.br/projetos/B/clonagem-de-animal-de-estimacao-morto-cobrada-a-preco-de-apartamento-no-enem | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03
 PUBLICADO | jornalista-ameacado-de-morte-por-investigar-milicia-que-controla-bairro-da-cidade-no-enem | https://www.matematico10.com.br/projetos/B/jornalista-ameacado-de-morte-por-investigar-milicia-que-controla-bairro-da-cidade-no-enem | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03
 PUBLICADO | medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-pacientes-em-estado-grave-no-enem | https://www.matematico10.com.br/projetos/B/medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-pacientes-em-estado-grave-no-enem | ccbuirapuru@gmail.com | 2026-12-20 20:40 -03
+
+| conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 21:10 -03, expira 23:10 | EM13LGG601 | RESERVADO |
+| personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 21:10 -03, expira 23:10 | EM13LP48 | RESERVADO |
