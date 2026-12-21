@@ -1100,3 +1100,43 @@ RESERVADO | teatro-de-bonecos-mamulengo-na-feira-com-personagens-de-madeira-no-e
 RESERVADO | teatro-grego-antigo-coro-mascaras-e-arquibancada-ao-ar-livre-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:19 -03 | expira 2026-12-21 20:19 -03 | EM13LGG602
 RESERVADO | telegrafo-e-cabos-submarinos-mensagens-em-minutos-entre-continentes-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:19 -03 | expira 2026-12-21 20:19 -03 | EM13CHS202
 RESERVADO | tenis-de-marca-parcelado-em-dez-vezes-para-acompanhar-o-grupo-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:19 -03 | expira 2026-12-21 20:19 -03 | EM13CHS303
+RESERVADO | terminal-rodoviario-transferido-para-a-borda-e-lojas-antigas-esvaziadas-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS206
+RESERVADO | time-de-varzea-com-camisa-patrocinada-pela-padaria-do-bairro-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS501
+RESERVADO | tiro-com-arco-alvo-concentracao-e-postura-do-arqueiro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13LGG501
+RESERVADO | titanio-protese-quadril-idoso-implantada-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CNT307
+RESERVADO | topo-plano-de-chapada-com-bordas-ingremes-sobre-o-cerrado-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS206
+RESERVADO | torcedor-negro-com-mochila-esvaziada-na-revista-do-estadio-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS401
+RESERVADO | torcida-organizada-que-coreografa-bandeirao-e-disputa-espaco-na-arquibancada-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS501
+RESERVADO | torcida-que-assiste-ao-jogo-pelo-celular-no-bar-sem-televisao-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS202
+RESERVADO | trabalhador-de-posto-dispensado-apos-instalacao-de-bombas-automaticas-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS403
+RESERVADO | trabalhador-mais-velho-descartado-em-selecao-por-idade-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS402
+RESERVADO | trabalhador-negro-promovido-mais-tarde-que-colegas-brancos-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS402
+RESERVADO | trabalhador-que-dorme-num-municipio-e-se-emprega-noutro-todos-os-dias-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS201
+RESERVADO | trabalhador-que-pega-tres-onibus-para-chegar-ao-emprego-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS606
+RESERVADO | trabalhadora-domestica-exigindo-carteira-assinada-e-ferias-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS403
+RESERVADO | trabalhadores-resgatados-de-carvoaria-sem-registro-e-com-divida-na-venda-da-fazenda-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS302
+RESERVADO | transnistria-moldavia-deposito-municoes-rio-dniester-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS205
+RESERVADO | transporte-escolar-rural-buscando-aluno-em-estrada-de-terra-distante-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS202
+RESERVADO | travessia-elevada-em-frente-ao-hospital-reduzindo-velocidade-dos-carros-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS202
+RESERVADO | tribunal-de-contas-reprovando-obra-inaugurada-sem-licenca-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS502
+RESERVADO | troca-de-produto-com-defeito-na-loja-com-nota-fiscal-guardada-na-gaveta-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS202
+RESERVADO | tropicalia-guitarra-eletrica-misturada-a-tradicao-popular-brasileira-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13LGG602
+RESERVADO | turma-de-colhedores-de-laranja-viajando-de-madrugada-em-onibus-da-empreiteira-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS302
+RESERVADO | turma-de-escola-particular-e-turma-de-escola-publica-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS401
+RESERVADO | unboxing-de-brinquedo-feito-por-crianca-influenciadora-assistido-por-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS303
+RESERVADO | universidade-publica-prestando-contas-do-orcamento-em-audiencia-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS502
+RESERVADO | urna-eletronica-auditada-por-partidos-e-universidades-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS502
+RESERVADO | varzea-alagavel-ao-lado-do-rio-recebendo-sedimentos-a-cada-cheia-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS206
+RESERVADO | vazamento-silencioso-na-descarga-aumentando-a-conta-de-agua-da-familia-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS103
+RESERVADO | venda-de-roupas-pelo-grupo-de-mensagens-entre-vizinhas-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS303
+RESERVADO | ventilador-de-teto-circulando-ar-e-adiando-ligar-aparelho-refrigerador-no-quarto-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CNT303
+RESERVADO | vento-fresco-do-mar-chegando-a-praia-no-meio-da-tarde-de-sol-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS206
+RESERVADO | vento-que-muda-de-direcao-com-a-estacao-e-traz-a-chuvada-para-a-india-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS206
+RESERVADO | vereador-que-troca-emprego-publico-por-apoio-na-eleicao-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS501
+RESERVADO | video-curto-de-danca-repetido-por-criancas-de-escolas-diferentes-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS202
+RESERVADO | vigia-noturno-que-dorme-de-dia-e-perde-convivio-com-filhos-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS402
+RESERVADO | vitamina-c-escurecimento-maca-cortada-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CNT104
+RESERVADO | volei-de-praia-dupla-areia-vento-e-leitura-do-bloqueio-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13LGG502
+RESERVADO | voo-que-sai-de-sao-paulo-a-noite-e-chega-a-lisboa-com-relogio-adiantado-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS106
+RESERVADO | xadrez-relogio-de-partida-abertura-e-calculo-de-variantes-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13LGG501
+RESERVADO | xarope-concentrado-diluido-em-copo-de-agua-antes-de-dar-a-crianca-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CNT101
