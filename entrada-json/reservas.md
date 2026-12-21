@@ -386,3 +386,9 @@ PUBLICADO | barragem-nova-que-impede-o-peixe-de-subir-o-rio-para-desovar-no-enem
 PUBLICADO | osso-do-quadril-da-baleia-sem-pernas-para-sustentar-no-enem | https://www.matematico10.com.br/projetos/B/osso-do-quadril-da-baleia-sem-pernas-para-sustentar-no-enem | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03
 PUBLICADO | planta-de-ervilha-alta-cruzada-com-baixa-e-altura-da-geracao-seguinte-no-enem | https://www.matematico10.com.br/projetos/B/planta-de-ervilha-alta-cruzada-com-baixa-e-altura-da-geracao-seguinte-no-enem | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03
 PUBLICADO | varzea-drenada-para-plantio-que-deixa-de-amortecer-as-cheias-no-enem | https://www.matematico10.com.br/projetos/B/varzea-drenada-para-plantio-que-deixa-de-amortecer-as-cheias-no-enem | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03
+
+RESERVADO | audiencia-sobre-food-trucks-ocupando-a-praca-nos-fins-de-semana-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 00:10 -03 | expira 02:10 -03 | EM13LP05
+RESERVADO | bilhete-do-chefe-pedindo-o-relatorio-quando-puder-sem-prazo-escrito-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 00:10 -03 | expira 02:10 -03 | EM13LP07
+RESERVADO | receita-que-manda-a-massa-descansar-antes-de-abrir-com-o-rolo-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 00:10 -03 | expira 02:10 -03 | EM13LP07
+RESERVADO | propaganda-de-perfume-construida-so-com-adjetivos-de-leveza-e-brilho-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 00:10 -03 | expira 02:10 -03 | EM13LP06
+RESERVADO | regra-da-biblioteca-afirmando-que-e-preciso-silenciar-o-celular-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 00:10 -03 | expira 02:10 -03 | EM13LP07
