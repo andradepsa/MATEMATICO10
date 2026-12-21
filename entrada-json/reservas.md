@@ -520,3 +520,9 @@ RESERVADO | soneto-de-amor-com-palavras-antigas-traduzido-para-a-fala-de-hoje-no
 RESERVADO | fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP49
 RESERVADO | conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP52
 RESERVADO | satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP48
+
+| caldo-fervido-em-frasco-de-pescoco-de-cisne-que-nao-apodrece-e-a-queda-da-geracao-espontan-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT101 | RESERVADO |
+| conchas-de-ostras-acumulando-calcio-no-fundo-da-baia-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT105 | RESERVADO |
+| levedura-unicelular-que-fermenta-a-massa-do-pao-e-a-faz-crescer-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT202 | RESERVADO |
+| peixe-que-vive-meses-fora-da-agua-enterrado-na-lama-seca-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT101 | RESERVADO |
+| serpente-com-esporoes-onde-antes-havia-patas-traseiras-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT201 | RESERVADO |
