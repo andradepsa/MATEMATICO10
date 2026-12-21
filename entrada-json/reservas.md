@@ -375,3 +375,9 @@ RESERVADO | cronica-de-jornal-sobre-o-bonde-e-costumes-da-cidade-da-epoca-no-ene
 | osso-do-quadril-da-baleia-sem-pernas-para-sustentar-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03, expira 2026-12-21 01:40 | EM13CNT201 | RESERVADO |
 | planta-de-ervilha-alta-cruzada-com-baixa-e-altura-da-geracao-seguinte-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03, expira 2026-12-21 01:40 | EF09CI09 | RESERVADO |
 | varzea-drenada-para-plantio-que-deixa-de-amortecer-as-cheias-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 23:40 -03, expira 2026-12-21 01:40 | EM13CNT203 | RESERVADO |
+
+PUBLICADO | propaganda-de-radio-dos-anos-cinquenta-e-o-publico-que-ela-queria-atingir-no-enem | https://www.matematico10.com.br/projetos/B/propaganda-de-radio-dos-anos-cinquenta-e-o-publico-que-ela-queria-atingir-no-enem
+PUBLICADO | conectivo-trocado-que-inverte-a-relacao-de-causa-numa-explicacao-escolar-no-enem | https://www.matematico10.com.br/projetos/B/conectivo-trocado-que-inverte-a-relacao-de-causa-numa-explicacao-escolar-no-enem
+PUBLICADO | giria-de-grupo-de-mensagens-levada-para-a-redacao-do-vestibular-no-enem | https://www.matematico10.com.br/projetos/B/giria-de-grupo-de-mensagens-levada-para-a-redacao-do-vestibular-no-enem
+PUBLICADO | poema-decorado-na-infancia-que-ganha-outro-sentido-na-vida-adulta-no-enem | https://www.matematico10.com.br/projetos/B/poema-decorado-na-infancia-que-ganha-outro-sentido-na-vida-adulta-no-enem
+PUBLICADO | cronica-de-jornal-sobre-o-bonde-e-costumes-da-cidade-da-epoca-no-enem | https://www.matematico10.com.br/projetos/B/cronica-de-jornal-sobre-o-bonde-e-costumes-da-cidade-da-epoca-no-enem
