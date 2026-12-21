@@ -488,3 +488,8 @@ RESERVADO | conectivo-de-oposicao-que-vira-o-argumento-no-editorial-do-jornal-no
 RESERVADO | idosa-que-depende-do-filho-para-qualquer-servico-no-banco-digital-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13CHS401
 RESERVADO | legenda-de-foto-que-muda-o-sentido-da-imagem-na-reportagem-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13LGG102
 RESERVADO | ironia-da-manchete-que-so-aparece-para-quem-le-o-texto-inteiro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13LGG102
+| cooperativismo-de-assentamento-rural-comparado-ao-individualismo-do-agronegocio-exportador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS102 | RESERVADO |
+| crianca-apatrida-nascida-em-campo-de-refugiados-sem-nacionalidade-reconhecida-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS605 | RESERVADO |
+| declaracao-de-1948-proclamada-por-paises-que-ainda-mantinham-colonias-na-africa-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS605 | RESERVADO |
+| mutirao-de-bairro-reconstruindo-casa-de-vizinha-apos-incendio-sem-esperar-o-poder-publico-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS501 | RESERVADO |
+| vizinhos-que-assinam-abaixo-assinado-contra-casa-de-acolhimento-de-pessoas-trans-no-bairro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 04:40 -03, expira 06:40 | EM13CHS502 | RESERVADO |
