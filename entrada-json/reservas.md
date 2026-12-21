@@ -352,3 +352,9 @@ PUBLICADO | peixes-cegos-de-caverna-escura-com-olhos-atrofiados-sob-a-pele-no-en
 PUBLICADO | postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | https://www.matematico10.com.br/projetos/B/postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
 PUBLICADO | tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | https://www.matematico10.com.br/projetos/B/tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
 PUBLICADO | reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | https://www.matematico10.com.br/projetos/B/reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | andradepsageral@gmail.com | 2026-12-20 22:14 -03
+
+| raiz-de-feijao-com-bolinhas-de-bacterias-que-fixam-nitrogenio-do-ar-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03, expira 2026-12-21 00:40 | EM13CNT105 | RESERVADO |
+| aristoteles-e-o-habito-carater-formado-repetindo-atos-justos-ate-virarem-disposicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03, expira 2026-12-21 00:40 | EM13CHS501 | RESERVADO |
+| cartaz-de-emprego-pedindo-boa-aparencia-como-codigo-para-excluir-candidatos-negros-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03, expira 2026-12-21 00:40 | EM13CHS502 | RESERVADO |
+| comerciante-que-devolve-troco-a-mais-recebido-de-cliente-idoso-que-nao-percebeu-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03, expira 2026-12-21 00:40 | EM13CHS501 | RESERVADO |
+| empresario-que-recusa-suborno-para-vencer-licitacao-mesmo-perdendo-contrato-grande-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03, expira 2026-12-21 00:40 | EM13CHS501 | RESERVADO |
