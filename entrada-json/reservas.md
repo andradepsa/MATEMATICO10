@@ -609,3 +609,8 @@ PUBLICADO | recado-na-geladeira-da-republica-sobre-a-limpeza-no-enem | https://w
 PUBLICADO | apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | https://www.matematico10.com.br/projetos/B/apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
 PUBLICADO | metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | https://www.matematico10.com.br/projetos/B/metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
 PUBLICADO | narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | https://www.matematico10.com.br/projetos/B/narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | andradepsageral@gmail.com | 2026-12-21 11:38 -03
+RESERVADO | instrucoes-para-montar-estante-sem-ambiguidade-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LP02
+RESERVADO | nomes-de-pratos-simples-no-cardapio-popular-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LP06
+RESERVADO | diario-de-personagem-secundario-do-romance-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LGG602
+RESERVADO | cordel-na-feira-rima-que-guarda-a-historia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LGG601
+RESERVADO | poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LP49
