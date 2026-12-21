@@ -336,3 +336,10 @@ PUBLICADO | personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-
 | postagem-da-prefeitura-avisando-a-mudanca-do-dia-da-coleta-de-lixo-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP01 | RESERVADO |
 | tutorial-para-trocar-a-camara-de-ar-da-bicicleta-passo-a-passo-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP02 | RESERVADO |
 | reuniao-de-condominio-sobre-animais-de-estimacao-nas-areas-comuns-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 21:23 -03, expira 23:23 | EM13LP05 | RESERVADO |
+
+| teste-de-medicamento-novo-feito-em-populacao-pobre-de-pais-sem-acesso-ao-remedio-depois-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03, expira 23:40 | EM13CHS504 | RESERVADO |
+| coracao-de-polvo-que-bombeia-sangue-azul-com-cobre-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03, expira 23:40 | EM13CNT202 | RESERVADO |
+| estrada-asfaltada-que-corta-a-mata-e-isola-grupos-de-macacos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03, expira 23:40 | EM13CNT203 | RESERVADO |
+| inseto-preso-em-ambar-ha-milhoes-de-anos-igual-ao-atual-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03, expira 23:40 | EM13CNT201 | RESERVADO |
+| peixes-cegos-de-caverna-escura-com-olhos-atrofiados-sob-a-pele-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03, expira 23:40 | EM13CNT201 | RESERVADO |
+BARRADO | filtro-de-foto-que-padroniza-rostos-e-nocao-de-beleza-nas-redes-no-enem | tema semelhante a filtro-de-foto-que-padroniza-o-rosto-de-todo-mundo-no-enem (contenção 0.67) | ccbuirapuru@gmail.com | 2026-12-20 21:40 -03
