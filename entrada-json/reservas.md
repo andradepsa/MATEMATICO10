@@ -482,3 +482,9 @@ PUBLICADO | fosfato-importado-para-fertilizante-que-encarece-o-alimento-no-enem 
 PUBLICADO | larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | https://www.matematico10.com.br/projetos/B/larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
 PUBLICADO | metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | https://www.matematico10.com.br/projetos/B/metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
 PUBLICADO | recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | https://www.matematico10.com.br/projetos/B/recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+
+RESERVADO | manchete-que-transforma-estudo-sobre-cafe-em-promessa-de-cura-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13CNT303
+RESERVADO | conectivo-de-oposicao-que-vira-o-argumento-no-editorial-do-jornal-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13LGG102
+RESERVADO | idosa-que-depende-do-filho-para-qualquer-servico-no-banco-digital-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13CHS401
+RESERVADO | legenda-de-foto-que-muda-o-sentido-da-imagem-na-reportagem-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13LGG102
+RESERVADO | ironia-da-manchete-que-so-aparece-para-quem-le-o-texto-inteiro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 04:15 -03 | expira 06:15 -03 | EM13LGG102
