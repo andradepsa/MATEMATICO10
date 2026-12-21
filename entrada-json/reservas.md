@@ -578,3 +578,8 @@ RESERVADO | e-mail-de-reclamacao-sobre-um-liquidificador-que-quebrou-na-primeira
 
 
 
+RESERVADO | slogan-de-padaria-com-inversao-para-destacar-o-pao-que-sai-do-forno-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 09:19 -03 | expira 11:19 -03 | EM13LP08
+RESERVADO | manual-de-uma-maquina-de-costura-antiga-herdada-da-avo-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 09:19 -03 | expira 11:19 -03 | EM13LP01
+RESERVADO | relato-de-viagem-de-onibus-costurado-por-marcadores-de-tempo-e-lugar-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 09:19 -03 | expira 11:19 -03 | EM13LP02
+RESERVADO | conselho-de-amiga-que-comeca-com-talvez-voce-devesse-descansar-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 09:19 -03 | expira 11:19 -03 | EM13LP07
+RESERVADO | e-mail-de-reclamacao-sobre-um-liquidificador-que-quebrou-na-primeira-semana-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 09:19 -03 | expira 11:19 -03 | EM13LP02
