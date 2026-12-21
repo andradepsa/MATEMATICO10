@@ -1585,3 +1585,24 @@ RESERVADO | turbina-eolica-girando-no-litoral-ventoso-do-nordeste-no-enem | Conh
 RESERVADO | turista-lendo-simbolos-da-legenda-em-mapa-de-parque-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:24 -03 | expira 22:24 | EM13CHS104
 RESERVADO | uniforme-escolar-calca-saia-escolha-alunas-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 20:24 -03 | expira 22:24 | EM13CHS505
 RESERVADO | universidade-publica-atraindo-estudantes-de-toda-a-microrregiao-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:24 -03 | expira 22:24 | EM13CHS206
+
+RESERVADO | vacina-contra-hpv-oferecida-aos-adolescentes-do-bairro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CNT104
+RESERVADO | vaga-de-estacionamento-virando-mesa-de-cafe-na-rua-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS603
+RESERVADO | vaga-reservada-para-idoso-com-credencial-no-parabrisa-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS201
+RESERVADO | vaquinha-online-remedio-crianca-redes-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS202
+RESERVADO | vaso-de-planta-com-agua-parada-na-varanda-ensolarada-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CNT207
+RESERVADO | vazamento-na-rede-perdendo-metade-da-agua-tratada-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS304
+RESERVADO | velocidade-reduzida-perto-da-escola-na-hora-da-saida-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS206
+RESERVADO | vendedor-de-marketplace-paga-para-aparecer-na-busca-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS403
+RESERVADO | venus-brilhando-no-ceu-do-entardecer-antes-das-outras-estrelas-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CNT204
+RESERVADO | veranico-janeiro-soja-cerrado-goiano-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS206
+RESERVADO | vertissolo-massape-rachaduras-reconcavo-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS302
+RESERVADO | vestiario-futebol-amador-homem-chora-lesao-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS401
+RESERVADO | veto-de-potencia-travando-resolucao-do-conselho-de-seguranca-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS103
+RESERVADO | viola-caipira-acompanhando-moda-de-viola-em-roda-de-amigos-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13LGG605
+RESERVADO | violencia-policial-filmada-por-morador-com-celular-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS503
+RESERVADO | vocoroca-ravina-erosao-acelerada-goias-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS302
+RESERVADO | xilogravura-impressa-de-matriz-de-madeira-entintada-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13LGG602
+RESERVADO | zcas-corredor-umidade-janeiro-sudeste-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS206
+RESERVADO | zona-afotica-oceano-profundo-sem-luz-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS302
+RESERVADO | zona-reservada-para-moradia-de-familia-pobre-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 20:38 -03 | expira 22:38 | EM13CHS603
