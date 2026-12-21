@@ -614,3 +614,8 @@ RESERVADO | nomes-de-pratos-simples-no-cardapio-popular-no-enem | Português | a
 RESERVADO | diario-de-personagem-secundario-do-romance-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LGG602
 RESERVADO | cordel-na-feira-rima-que-guarda-a-historia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LGG601
 RESERVADO | poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 12:18 -03 | expira 14:18 -03 | EM13LP49
+PUBLICADO | instrucoes-para-montar-estante-sem-ambiguidade-no-enem | https://www.matematico10.com.br/projetos/B/instrucoes-para-montar-estante-sem-ambiguidade-no-enem | andradepsageral@gmail.com | 2026-12-21 12:44 -03
+PUBLICADO | nomes-de-pratos-simples-no-cardapio-popular-no-enem | https://www.matematico10.com.br/projetos/B/nomes-de-pratos-simples-no-cardapio-popular-no-enem | andradepsageral@gmail.com | 2026-12-21 12:44 -03
+PUBLICADO | poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | https://www.matematico10.com.br/projetos/B/poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | andradepsageral@gmail.com | 2026-12-21 12:44 -03
+BARRADO | cordel-na-feira-rima-que-guarda-a-historia-no-enem | tema semelhante a trilha existente trilha-conhecimentos-gerais-literatura-de-cordel-rimas-xilogravura-e-feiras-nordestinas (contenção 0.50, jaccard 0.22, razão 0.55) | andradepsageral@gmail.com | 2026-12-21 12:44 -03
+BARRADO | diario-de-personagem-secundario-do-romance-no-enem | tema semelhante a trilha existente trilha-portugues-spin-off-personagem-secundario-que-ganha-universo-proprio (contenção 0.50, jaccard 0.22, razão 0.61) | andradepsageral@gmail.com | 2026-12-21 12:44 -03
