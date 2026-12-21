@@ -545,11 +545,11 @@ RESERVADO | poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-
 RESERVADO | carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP01
 RESERVADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP07
 
-| campanha-de-alunos-que-mapeia-locais-acessiveis-para-cadeirantes-no-entorno-da-escola-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS502 | RESERVADO |
-| conceito-de-evolucao-aplicado-a-linguas-como-se-uma-fosse-mais-evoluida-que-outra-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | RESERVADO |
-| darwinismo-social-usado-para-justificar-hierarquia-entre-racas-no-brasil-pos-abolicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | RESERVADO |
-| idosa-sem-documento-conseguindo-beneficio-so-apos-mutirao-de-defensoria-publica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS605 | RESERVADO |
-| turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS103 | RESERVADO |
+| campanha-de-alunos-que-mapeia-locais-acessiveis-para-cadeirantes-no-entorno-da-escola-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS502 | PUBLICADO |
+| conceito-de-evolucao-aplicado-a-linguas-como-se-uma-fosse-mais-evoluida-que-outra-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | PUBLICADO |
+| darwinismo-social-usado-para-justificar-hierarquia-entre-racas-no-brasil-pos-abolicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | PUBLICADO |
+| idosa-sem-documento-conseguindo-beneficio-so-apos-mutirao-de-defensoria-publica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS605 | PUBLICADO |
+| turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS103 | PUBLICADO |
 
 RESERVADO | foto-de-microscopio-colorida-artificialmente-sem-aviso-na-legenda-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CNT303
 RESERVADO | preco-do-tomate-que-cai-na-feira-depois-da-colheita-farta-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CHS103
