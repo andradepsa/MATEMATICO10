@@ -476,3 +476,9 @@ RESERVADO | pesquisa-citada-sem-fonte-num-texto-de-opiniao-sobre-celular-na-esco
 | metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT309 | RESERVADO |
 | recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT202 | RESERVADO |
 BARRADO | musica-considerada-barulho-pelos-pais-e-identidade-pelos-adolescentes-no-enem | tema semelhante a musica-e-identidade-cultural-no-enem (contencao 0.67) | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+
+PUBLICADO | bacteria-que-resiste-ao-antibiotico-depois-de-tratamento-interrompido-no-enem | https://www.matematico10.com.br/projetos/B/bacteria-que-resiste-ao-antibiotico-depois-de-tratamento-interrompido-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+PUBLICADO | fosfato-importado-para-fertilizante-que-encarece-o-alimento-no-enem | https://www.matematico10.com.br/projetos/B/fosfato-importado-para-fertilizante-que-encarece-o-alimento-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+PUBLICADO | larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | https://www.matematico10.com.br/projetos/B/larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+PUBLICADO | metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | https://www.matematico10.com.br/projetos/B/metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
+PUBLICADO | recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | https://www.matematico10.com.br/projetos/B/recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
