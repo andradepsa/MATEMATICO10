@@ -435,3 +435,8 @@ PUBLICADO | romance-nordestino-em-que-a-seca-convive-com-celular-e-cisterna-no-e
 PUBLICADO | linguagem-arcaica-de-um-testamento-ficticio-imitada-em-conto-de-humor-no-enem | https://www.matematico10.com.br/projetos/B/linguagem-arcaica-de-um-testamento-ficticio-imitada-em-conto-de-humor-no-enem | andradepsageral@gmail.com | 2026-12-21 02:21 -03
 PUBLICADO | carta-antiga-reescrita-como-troca-de-e-mails-entre-os-mesmos-personagens-no-enem | https://www.matematico10.com.br/projetos/B/carta-antiga-reescrita-como-troca-de-e-mails-entre-os-mesmos-personagens-no-enem | andradepsageral@gmail.com | 2026-12-21 02:21 -03
 PUBLICADO | microrroteiro-de-video-a-partir-de-poema-sobre-o-trem-da-manha-no-enem | https://www.matematico10.com.br/projetos/B/microrroteiro-de-video-a-partir-de-poema-sobre-o-trem-da-manha-no-enem | andradepsageral@gmail.com | 2026-12-21 02:21 -03
+RESERVADO | poema-concreto-desenhado-com-palavras-no-formato-do-objeto-descrito-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LGG602
+RESERVADO | peca-curta-sobre-reuniao-de-condominio-que-vira-disputa-de-poder-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP49
+RESERVADO | playlist-comentada-ligando-cancoes-sobre-a-cidade-a-poemas-urbanos-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP54
+RESERVADO | batalha-de-rima-de-literatura-marginal-na-praca-da-periferia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP49
+RESERVADO | fanfic-que-dialoga-com-um-romance-epistolar-trocando-cartas-por-mensagens-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP50
