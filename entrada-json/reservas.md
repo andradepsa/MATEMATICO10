@@ -329,3 +329,6 @@ PUBLICADO | medico-que-decide-quem-recebe-unico-leito-de-uti-entre-dois-paciente
 
 | conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 21:10 -03, expira 23:10 | EM13LGG601 | RESERVADO |
 | personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 21:10 -03, expira 23:10 | EM13LP48 | RESERVADO |
+
+PUBLICADO | conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | https://www.matematico10.com.br/projetos/B/conto-curto-lido-em-voz-alta-e-silencio-da-turma-no-final-inesperado-no-enem | andradepsageral@gmail.com | 2026-12-20 21:20 -03
+PUBLICADO | personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | https://www.matematico10.com.br/projetos/B/personagem-retirante-em-romance-e-seca-real-que-inspirou-o-autor-no-enem | andradepsageral@gmail.com | 2026-12-20 21:20 -03
