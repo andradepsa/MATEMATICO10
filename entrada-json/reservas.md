@@ -550,3 +550,14 @@ RESERVADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-en
 | darwinismo-social-usado-para-justificar-hierarquia-entre-racas-no-brasil-pos-abolicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | RESERVADO |
 | idosa-sem-documento-conseguindo-beneficio-so-apos-mutirao-de-defensoria-publica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS605 | RESERVADO |
 | turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS103 | RESERVADO |
+
+RESERVADO | foto-de-microscopio-colorida-artificialmente-sem-aviso-na-legenda-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CNT303
+RESERVADO | preco-do-tomate-que-cai-na-feira-depois-da-colheita-farta-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CHS103
+RESERVADO | aula-remota-que-mantem-a-turma-estudando-com-a-escola-fechada-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CHS202
+RESERVADO | monumento-da-praca-que-homenageia-so-um-lado-da-historia-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CHS101
+RESERVADO | avenida-que-trava-no-horario-de-saida-das-escolas-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 06:50 -03 | expira 08:50 | EM13CHS103
+
+
+
+
+
