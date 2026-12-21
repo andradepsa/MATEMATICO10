@@ -532,3 +532,9 @@ RESERVADO | professor-gravando-aulas-em-casa-e-respondendo-mensagens-de-alunos-a
 RESERVADO | desemprego-juvenil-dobrando-apos-fechamento-da-unica-fabrica-de-cidade-do-interior-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS402
 RESERVADO | catadores-usando-aplicativo-para-vender-material-reciclavel-direto-a-industria-sem-atravessa-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS403
 RESERVADO | mulheres-ganhando-menos-que-homens-no-mesmo-cargo-em-empresa-que-divulga-selo-de-diversidade-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS402
+
+PUBLICADO | romance-latino-americano-sobre-memoria-de-uma-ditadura-contada-pelos-netos-no-enem | https://www.matematico10.com.br/projetos/B/romance-latino-americano-sobre-memoria-de-uma-ditadura-contada-pelos-netos-no-enem
+PUBLICADO | soneto-de-amor-com-palavras-antigas-traduzido-para-a-fala-de-hoje-no-enem | https://www.matematico10.com.br/projetos/B/soneto-de-amor-com-palavras-antigas-traduzido-para-a-fala-de-hoje-no-enem
+PUBLICADO | fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem | https://www.matematico10.com.br/projetos/B/fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem
+PUBLICADO | conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem | https://www.matematico10.com.br/projetos/B/conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem
+PUBLICADO | satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem | https://www.matematico10.com.br/projetos/B/satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem
