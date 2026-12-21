@@ -1460,7 +1460,6 @@ RESERVADO | meninas-robotica-feira-ciencias-premio-professor-no-enem | Sociologi
 RESERVADO | mensagem-falsa-imitando-banco-para-roubar-acesso-a-conta-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 19:36 -03 | expira 21:36 | EM13CHS106
 RESERVADO | mercado-publico-reformado-mantendo-boxes-de-comerciantes-antigos-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:36 -03 | expira 21:36 | EM13CHS205
 RESERVADO | mesario-convocado-para-trabalhar-no-domingo-de-votacao-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 19:36 -03 | expira 21:36 | EM13CHS602
-
 RESERVADO | mestre-de-obras-sem-diploma-comandando-equipe-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 19:49 -03 | expira 21:49 | EM13CHS402
 RESERVADO | metropole-atraindo-pacientes-e-estudantes-de-cidades-vizinhas-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:49 -03 | expira 21:49 | EM13CHS103
 RESERVADO | microexplosao-vento-descendente-campinas-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:49 -03 | expira 21:49 | EM13CHS206
