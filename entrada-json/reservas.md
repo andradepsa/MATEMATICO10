@@ -452,3 +452,9 @@ RESERVADO | fanfic-que-dialoga-com-um-romance-epistolar-trocando-cartas-por-mens
 | eleitor-que-compara-promessa-de-candidato-com-orcamento-real-da-prefeitura-antes-de-votar-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS103 | RESERVADO |
 | jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS103 | RESERVADO |
 | transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS504 | RESERVADO |
+
+RESERVADO | serie-estrangeira-dublada-que-muda-girias-usadas-por-adolescentes-brasileiros-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 02:50 -03 | expira 04:50 -03 | EM13CHS303
+RESERVADO | telemedicina-levando-consulta-de-especialista-a-aldeia-a-400-km-do-hospital-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 02:50 -03 | expira 04:50 -03 | EM13CHS202
+RESERVADO | faxineira-que-trabalha-ha-dez-anos-na-casa-da-patroa-e-nao-pode-usar-o-elevador-social-do-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 02:50 -03 | expira 04:50 -03 | EM13CHS401
+RESERVADO | jovem-de-periferia-aprovado-em-universidade-publica-estranhando-codigos-de-vestimenta-e-fa-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 02:50 -03 | expira 04:50 -03 | EM13CHS401
+RESERVADO | mapa-de-renda-media-por-bairro-mostrando-centro-ganhando-cinco-vezes-a-periferia-da-mesma-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 02:50 -03 | expira 04:50 -03 | EM13CHS402
