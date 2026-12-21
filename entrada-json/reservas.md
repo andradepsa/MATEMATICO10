@@ -538,3 +538,9 @@ PUBLICADO | soneto-de-amor-com-palavras-antigas-traduzido-para-a-fala-de-hoje-no
 PUBLICADO | fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem | https://www.matematico10.com.br/projetos/B/fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem
 PUBLICADO | conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem | https://www.matematico10.com.br/projetos/B/conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem
 PUBLICADO | satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem | https://www.matematico10.com.br/projetos/B/satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem
+
+RESERVADO | poema-antigo-que-exalta-a-mata-diante-de-poema-atual-sobre-queimada-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP48
+RESERVADO | peca-teatral-que-adapta-um-mito-ligado-ao-rio-da-regiao-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP50
+RESERVADO | poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP52
+RESERVADO | carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP01
+RESERVADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP07
