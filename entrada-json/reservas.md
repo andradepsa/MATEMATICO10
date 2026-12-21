@@ -1333,3 +1333,8 @@ RESERVADO | estudante-angolano-universidade-sotaque-preconceito-no-enem | Sociol
 RESERVADO | estudante-atravessando-a-fronteira-todos-os-dias-para-ir-a-escola-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13CHS201
 RESERVADO | etiqueta-de-promocao-com-preco-antigo-riscado-na-loja-de-roupas-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13CHS101
 RESERVADO | evaporito-sal-pre-sal-abertura-atlantico-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13CHS206
+BARRADO | discussao-familias-celular-guardado-na-aula-no-enem | tema semelhante a trilha existente celular-na-mesa-durante-o-almoco-de-domingo-em-familia-no-enem | andradepsageral@gmail.com
+PUBLICADO | conto-amazonico-na-cheia-que-isola-ribeirinhos-no-enem | https://www.matematico10.com.br/projetos/B/conto-amazonico-na-cheia-que-isola-ribeirinhos-no-enem | andradepsageral@gmail.com
+PUBLICADO | rap-que-cita-verso-classico-na-batalha-no-enem | https://www.matematico10.com.br/projetos/B/rap-que-cita-verso-classico-na-batalha-no-enem | andradepsageral@gmail.com
+BARRADO | cronica-do-time-de-varzea-lida-em-grupo-no-enem | tema semelhante a trilha existente time-de-varzea-com-camisa-patrocinada-pela-padaria-do-bairro-no-enem | andradepsageral@gmail.com
+BARRADO | heroi-romantico-e-entregador-de-aplicativo-no-enem | tema semelhante a trilha existente trilha-geografia-trabalho-por-aplicativos-entregadores-motoristas-e-a-uberizacao-do-territorio | andradepsageral@gmail.com
