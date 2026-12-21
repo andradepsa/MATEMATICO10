@@ -440,3 +440,9 @@ RESERVADO | peca-curta-sobre-reuniao-de-condominio-que-vira-disputa-de-poder-no-
 RESERVADO | playlist-comentada-ligando-cancoes-sobre-a-cidade-a-poemas-urbanos-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP54
 RESERVADO | batalha-de-rima-de-literatura-marginal-na-praca-da-periferia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP49
 RESERVADO | fanfic-que-dialoga-com-um-romance-epistolar-trocando-cartas-por-mensagens-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 02:33 -03 | expira 04:33 -03 | EM13LP50
+
+| tilapia-solta-em-lagoa-que-passa-a-comer-os-peixes-nativos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CNT203 | RESERVADO |
+| aluno-com-deficiencia-auditiva-sem-interprete-assistindo-aula-so-pelo-movimento-dos-labios-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS502 | RESERVADO |
+| eleitor-que-compara-promessa-de-candidato-com-orcamento-real-da-prefeitura-antes-de-votar-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS103 | RESERVADO |
+| jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS103 | RESERVADO |
+| transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03, expira 04:40 | EM13CHS504 | RESERVADO |
