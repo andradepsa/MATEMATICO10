@@ -408,3 +408,9 @@ PUBLICADO | carro-autonomo-programado-para-escolher-entre-atropelar-pedestre-ou-
 PUBLICADO | denuncia-anonima-de-irregularidade-e-protecao-de-quem-denuncia-no-enem | https://www.matematico10.com.br/projetos/B/denuncia-anonima-de-irregularidade-e-protecao-de-quem-denuncia-no-enem | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03
 PUBLICADO | edicao-genetica-de-embriao-humano-para-evitar-doenca-hereditaria-grave-no-enem | https://www.matematico10.com.br/projetos/B/edicao-genetica-de-embriao-humano-para-evitar-doenca-hereditaria-grave-no-enem | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03
 PUBLICADO | empresa-vendendo-dados-de-localizacao-de-usuarios-para-anunciantes-sem-consentimento-claro-no-enem | https://www.matematico10.com.br/projetos/B/empresa-vendendo-dados-de-localizacao-de-usuarios-para-anunciantes-sem-consentimento-claro-no-enem | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03
+
+RESERVADO | fala-de-pescadores-registrada-em-documentario-e-legenda-que-corrige-sem-necessidade-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP05
+RESERVADO | romance-nordestino-em-que-a-seca-convive-com-celular-e-cisterna-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP52
+RESERVADO | linguagem-arcaica-de-um-testamento-ficticio-imitada-em-conto-de-humor-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP48
+RESERVADO | carta-antiga-reescrita-como-troca-de-e-mails-entre-os-mesmos-personagens-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP54
+RESERVADO | microrroteiro-de-video-a-partir-de-poema-sobre-o-trem-da-manha-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 01:15 -03 | expira 03:15 -03 | EM13LP54
