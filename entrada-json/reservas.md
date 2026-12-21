@@ -364,3 +364,9 @@ PUBLICADO | aristoteles-e-o-habito-carater-formado-repetindo-atos-justos-ate-vir
 PUBLICADO | cartaz-de-emprego-pedindo-boa-aparencia-como-codigo-para-excluir-candidatos-negros-no-enem | https://www.matematico10.com.br/projetos/B/cartaz-de-emprego-pedindo-boa-aparencia-como-codigo-para-excluir-candidatos-negros-no-enem | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03
 PUBLICADO | comerciante-que-devolve-troco-a-mais-recebido-de-cliente-idoso-que-nao-percebeu-no-enem | https://www.matematico10.com.br/projetos/B/comerciante-que-devolve-troco-a-mais-recebido-de-cliente-idoso-que-nao-percebeu-no-enem | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03
 PUBLICADO | empresario-que-recusa-suborno-para-vencer-licitacao-mesmo-perdendo-contrato-grande-no-enem | https://www.matematico10.com.br/projetos/B/empresario-que-recusa-suborno-para-vencer-licitacao-mesmo-perdendo-contrato-grande-no-enem | ccbuirapuru@gmail.com | 2026-12-20 22:40 -03
+
+RESERVADO | propaganda-de-radio-dos-anos-cinquenta-e-o-publico-que-ela-queria-atingir-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 23:10 -03 | expira 2026-12-21 01:10 -03 | EM13LP01
+RESERVADO | conectivo-trocado-que-inverte-a-relacao-de-causa-numa-explicacao-escolar-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 23:10 -03 | expira 2026-12-21 01:10 -03 | EF69LP44
+RESERVADO | giria-de-grupo-de-mensagens-levada-para-a-redacao-do-vestibular-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 23:10 -03 | expira 2026-12-21 01:10 -03 | EM13LP05
+RESERVADO | poema-decorado-na-infancia-que-ganha-outro-sentido-na-vida-adulta-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 23:10 -03 | expira 2026-12-21 01:10 -03 | EM13LGG601
+RESERVADO | cronica-de-jornal-sobre-o-bonde-e-costumes-da-cidade-da-epoca-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-20 23:10 -03 | expira 2026-12-21 01:10 -03 | EM13LP48
