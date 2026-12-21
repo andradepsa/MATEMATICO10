@@ -544,3 +544,9 @@ RESERVADO | peca-teatral-que-adapta-um-mito-ligado-ao-rio-da-regiao-no-enem | Li
 RESERVADO | poema-portugues-sobre-emigrante-que-escreve-para-a-familia-distante-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP52
 RESERVADO | carta-de-leitor-publicada-e-editada-e-o-que-a-edicao-muda-no-sentido-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP01
 RESERVADO | anuncio-que-promete-que-voce-merece-um-fim-de-semana-sem-louca-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 06:38 -03 | expira 08:38 -03 | EM13LP07
+
+| campanha-de-alunos-que-mapeia-locais-acessiveis-para-cadeirantes-no-entorno-da-escola-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS502 | RESERVADO |
+| conceito-de-evolucao-aplicado-a-linguas-como-se-uma-fosse-mais-evoluida-que-outra-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | RESERVADO |
+| darwinismo-social-usado-para-justificar-hierarquia-entre-racas-no-brasil-pos-abolicao-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS102 | RESERVADO |
+| idosa-sem-documento-conseguindo-beneficio-so-apos-mutirao-de-defensoria-publica-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS605 | RESERVADO |
+| turma-que-monta-argumento-sobre-cotas-usando-dados-de-desempenho-de-cotistas-formados-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 06:40 -03, expira 08:40 | EM13CHS103 | RESERVADO |
