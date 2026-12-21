@@ -107,13 +107,22 @@ NAV='<nav id="k10bar" aria-label="Menus do Matemático 10"><a class="kb" href=".
 RODAPE='<footer>Central de Estudos — Matemático 10 · Trilhas guiadas nas 13 disciplinas. Conteúdo original do Prof. Paulo Sérgio de Andrade, com apoio de IA na organização e conferência.</footer>'
 SCRIPT_PROGRESSO='\n(function(){\n  var KEY=\'central-trilha-numeros-fracoes-e-razao-v1\';\n  var state={}; try{state=JSON.parse(localStorage.getItem(KEY)||\'{}\')}catch(e){}\n  var quizzes=[].slice.call(document.querySelectorAll(\'.quiz\'));\n  function update(){\n    var done=quizzes.filter(function(q){return state[q.dataset.q]}).length;\n    var pct=Math.round(done/quizzes.length*100);\n    document.getElementById(\'pct\').textContent=pct+\'% (\'+done+\' de \'+quizzes.length+\')\';\n    document.getElementById(\'fill\').style.width=pct+\'%\';var pb=document.getElementById(\'progressbar\');if(pb)pb.setAttribute(\'aria-valuenow\',pct);\n    document.getElementById(\'msg\').innerHTML = pct===100 ? \'<span class="done">Trilha concluída. Parabéns! Veja todas as trilhas no índice.</span>\' : \'\';\n  }\n  quizzes.forEach(function(q){\n    var fb=q.querySelector(\'.fb\');\n    q.querySelectorAll(\'button\').forEach(function(b){\n      if(state[q.dataset.q] && b.textContent===q.dataset.answer){b.classList.add(\'ok\');fb.className=\'fb show good\';fb.textContent=\'Certo! \'+q.dataset.why;}\n      b.addEventListener(\'click\',function(){\n        if(b.textContent===q.dataset.answer){\n          b.classList.add(\'ok\');fb.className=\'fb show good\';fb.textContent=\'Certo! \'+q.dataset.why;\n          state[q.dataset.q]=1;try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}\n        }else{\n          b.classList.add(\'no\');fb.className=\'fb show bad\';\n          fb.textContent=\'Ainda não. Releia a etapa e tente de novo — errar aqui faz parte do estudo.\';\n        }\n        update();\n      });\n    });\n  });\n  update();\n})();\n'
 
+import hashlib
+def _codigo_dragonfly(url):
+    A="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
+    n=int.from_bytes(hashlib.sha256(url.encode()).digest()[:8],"big"); s=""
+    for _ in range(12): s=A[n%62]+s; n//=62
+    return "Dragonfly-"+s
+
 def gerar(d):
     e=lambda s: html.escape(str(s))
     canonical=f"https://www.matematico10.com.br/projetos/B/{d['slug']}"
     titulo_curto=d['titulo'].split('|')[0].strip()
     tema=titulo_curto.split(':')[0].replace(' no ENEM','').strip()
     bncc=", ".join(d["bncc"])
-    corpo=[f'<p class="tag" style="color:var(--k10-gold);font-weight:700">CENTRAL DE ESTUDOS · {e(d["materia"].upper())} · BNCC: {e(bncc)}</p>',
+    _cod=_codigo_dragonfly(canonical)
+    corpo=[f'<p class="tag">Identificador desta atividade: <a href="https://d-fly.pages.dev/r/{_cod}">{_cod}</a></p>',
+      f'<p class="tag" style="color:var(--k10-gold);font-weight:700">CENTRAL DE ESTUDOS · {e(d["materia"].upper())} · BNCC: {e(bncc)}</p>',
       f'<h1>{e(tema)} passo a passo</h1>',f'<p class="lead">{e(d["descricao"])}</p>',
       '<p><a class="start" href="#e1">Começar a etapa 1 ↓</a></p>',
       '<div class="progress-wrap"><strong>Seu progresso: <span id="pct">0%</span></strong> <span id="msg"></span>'
