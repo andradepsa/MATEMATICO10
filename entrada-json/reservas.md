@@ -1267,3 +1267,8 @@ RESERVADO | congada-coroacao-reis-congo-minas-gerais-no-enem | Sociologia | a782
 RESERVADO | conselho-municipal-de-saude-fiscaliza-fila-de-exames-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 19:00 -03 | expira 21:00 | EM13CHS605
 RESERVADO | consorcio-de-municipios-gerindo-o-onibus-da-regiao-metropolitana-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 19:00 -03 | expira 21:00 | EM13CHS204
 RESERVADO | conta-de-luz-atrasada-e-vela-na-mesa-do-jantar-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 19:00 -03 | expira 21:00 | EM13CHS606
+RESERVADO | discussao-familias-celular-guardado-na-aula-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13LP05
+RESERVADO | conto-amazonico-na-cheia-que-isola-ribeirinhos-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13LP52
+RESERVADO | rap-que-cita-verso-classico-na-batalha-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13LP50
+RESERVADO | cronica-do-time-de-varzea-lida-em-grupo-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13LP46
+RESERVADO | heroi-romantico-e-entregador-de-aplicativo-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 19:10 -03 | expira 21:10 | EM13LP48
