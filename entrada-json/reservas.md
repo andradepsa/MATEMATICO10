@@ -588,3 +588,9 @@ PUBLICADO | manual-de-uma-maquina-de-costura-antiga-herdada-da-avo-no-enem | htt
 PUBLICADO | relato-de-viagem-de-onibus-costurado-por-marcadores-de-tempo-e-lugar-no-enem | https://www.matematico10.com.br/projetos/B/relato-de-viagem-de-onibus-costurado-por-marcadores-de-tempo-e-lugar-no-enem | andradepsageral@gmail.com | 2026-12-21 09:35 -03
 PUBLICADO | conselho-de-amiga-que-comeca-com-talvez-voce-devesse-descansar-no-enem | https://www.matematico10.com.br/projetos/B/conselho-de-amiga-que-comeca-com-talvez-voce-devesse-descansar-no-enem | andradepsageral@gmail.com | 2026-12-21 09:35 -03
 PUBLICADO | e-mail-de-reclamacao-sobre-um-liquidificador-que-quebrou-na-primeira-semana-no-enem | https://www.matematico10.com.br/projetos/B/e-mail-de-reclamacao-sobre-um-liquidificador-que-quebrou-na-primeira-semana-no-enem | andradepsageral@gmail.com | 2026-12-21 09:35 -03
+
+RESERVADO | placa-de-transito-cuja-ordem-das-palavras-gera-dupla-leitura-para-motoristas-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 10:15 -03 | expira 12:15 -03 | EM13LP08
+RESERVADO | laudo-de-vistoria-que-sugere-infiltracao-antiga-na-parede-do-banheiro-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 10:15 -03 | expira 12:15 -03 | EM13LP07
+RESERVADO | bilhete-do-sindico-no-elevador-sobre-o-conserto-da-bomba-d-agua-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 10:15 -03 | expira 12:15 -03 | EM13LP01
+RESERVADO | noticia-que-escreve-que-o-suspeito-teria-fugido-pela-mata-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 10:15 -03 | expira 12:15 -03 | EM13LP07
+RESERVADO | roda-de-leitura-na-biblioteca-do-bairro-sobre-um-conto-de-final-aberto-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 10:15 -03 | expira 12:15 -03 | EM13LP46
