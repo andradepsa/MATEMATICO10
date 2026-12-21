@@ -469,3 +469,10 @@ RESERVADO | aviso-de-exame-medico-que-suaviza-palavras-para-nao-assustar-o-pacie
 RESERVADO | anuncio-de-casa-a-venda-que-chama-um-comodo-pequeno-de-aconchegante-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EM13LP06
 RESERVADO | previsao-do-tempo-que-afirma-que-pode-chover-no-fim-da-tarde-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EM13LP07
 RESERVADO | pesquisa-citada-sem-fonte-num-texto-de-opiniao-sobre-celular-na-escola-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EF89LP03
+
+| bacteria-que-resiste-ao-antibiotico-depois-de-tratamento-interrompido-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT105 | RESERVADO |
+| fosfato-importado-para-fertilizante-que-encarece-o-alimento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT309 | RESERVADO |
+| larvas-que-surgem-na-carne-exposta-e-o-experimento-com-gaze-de-redi-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT101 | RESERVADO |
+| metais-de-terras-raras-dentro-do-ima-do-fone-de-ouvido-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT309 | RESERVADO |
+| recife-onde-peixes-corais-e-ouricos-dependem-uns-dos-outros-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03, expira 05:40 | EM13CNT202 | RESERVADO |
+BARRADO | musica-considerada-barulho-pelos-pais-e-identidade-pelos-adolescentes-no-enem | tema semelhante a musica-e-identidade-cultural-no-enem (contencao 0.67) | ccbuirapuru@gmail.com | 2026-12-21 03:40 -03
