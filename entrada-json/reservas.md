@@ -599,3 +599,8 @@ PUBLICADO | laudo-de-vistoria-que-sugere-infiltracao-antiga-na-parede-do-banheir
 PUBLICADO | bilhete-do-sindico-no-elevador-sobre-o-conserto-da-bomba-d-agua-no-enem | https://www.matematico10.com.br/projetos/B/bilhete-do-sindico-no-elevador-sobre-o-conserto-da-bomba-d-agua-no-enem | andradepsageral@gmail.com | 2026-12-21 10:25 -03
 PUBLICADO | noticia-que-escreve-que-o-suspeito-teria-fugido-pela-mata-no-enem | https://www.matematico10.com.br/projetos/B/noticia-que-escreve-que-o-suspeito-teria-fugido-pela-mata-no-enem | andradepsageral@gmail.com | 2026-12-21 10:25 -03
 BARRADO | roda-de-leitura-na-biblioteca-do-bairro-sobre-um-conto-de-final-aberto-no-enem | tema semelhante a trilha-literatura-contos-de-anton-tchekhov-subtexto-cotidiano-e-final-aberto | andradepsageral@gmail.com | 2026-12-21 10:25 -03
+RESERVADO | defesa-da-abertura-da-biblioteca-aos-sabados-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP05
+RESERVADO | recado-na-geladeira-da-republica-sobre-a-limpeza-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP01
+RESERVADO | apelido-carinhoso-que-vira-ofensa-na-boca-de-estranho-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP09
+RESERVADO | metaforas-da-torcida-para-o-goleiro-inspirado-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP06
+RESERVADO | narrativa-indigena-sobre-o-rio-ameacado-por-garimpo-e-seca-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 11:19 -03 | expira 13:19 -03 | EM13LP52
