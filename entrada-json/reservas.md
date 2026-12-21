@@ -53,6 +53,12 @@ Tema repetido, igual ou semelhante NÃO produz. Sem reserva, sem produção.
 | troco-da-feira-com-cedulas-de-dois-valores-e-quantidade-total-de-notas-no-enem | Matemática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EF07MA18 | RESERVADO |
 | senha-repetida-em-varios-sites-e-vazamento-que-compromete-todas-as-contas-no-enem | Informática | andradepsageral2@gmail.com | 2026-12-20 13:00 -03, expira 15:00 | EM13LGG701 | RESERVADO |
 
+PUBLICADO | tilapia-solta-em-lagoa-que-passa-a-comer-os-peixes-nativos-no-enem | https://www.matematico10.com.br/projetos/B/tilapia-solta-em-lagoa-que-passa-a-comer-os-peixes-nativos-no-enem | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03
+PUBLICADO | aluno-com-deficiencia-auditiva-sem-interprete-assistindo-aula-so-pelo-movimento-dos-labios-no-enem | https://www.matematico10.com.br/projetos/B/aluno-com-deficiencia-auditiva-sem-interprete-assistindo-aula-so-pelo-movimento-dos-labios-no-enem | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03
+PUBLICADO | eleitor-que-compara-promessa-de-candidato-com-orcamento-real-da-prefeitura-antes-de-votar-no-enem | https://www.matematico10.com.br/projetos/B/eleitor-que-compara-promessa-de-candidato-com-orcamento-real-da-prefeitura-antes-de-votar-no-enem | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03
+PUBLICADO | jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | https://www.matematico10.com.br/projetos/B/jornalista-que-cruza-tres-fontes-antes-de-publicar-denuncia-contra-vereador-no-enem | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03
+PUBLICADO | transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | https://www.matematico10.com.br/projetos/B/transplante-de-orgao-de-doador-vivo-pobre-pago-por-familia-rica-de-outro-pais-no-enem | ccbuirapuru@gmail.com | 2026-12-21 02:40 -03
+
 RESERVADO | regencia-verbal-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP08
 RESERVADO | fonema-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
 RESERVADO | implicatura-no-enem | Português | andradepsageral@gmail.com | 2026-12-20 13:10 -03 | expira 2026-12-20 15:10 -03 | EM13LP01
