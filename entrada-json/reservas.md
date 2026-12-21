@@ -397,3 +397,9 @@ PUBLICADO | audiencia-sobre-food-trucks-ocupando-a-praca-nos-fins-de-semana-no-e
 PUBLICADO | bilhete-do-chefe-pedindo-o-relatorio-quando-puder-sem-prazo-escrito-no-enem | https://www.matematico10.com.br/projetos/B/bilhete-do-chefe-pedindo-o-relatorio-quando-puder-sem-prazo-escrito-no-enem | andradepsageral@gmail.com | 2026-12-21 00:32 -03
 PUBLICADO | receita-que-manda-a-massa-descansar-antes-de-abrir-com-o-rolo-no-enem | https://www.matematico10.com.br/projetos/B/receita-que-manda-a-massa-descansar-antes-de-abrir-com-o-rolo-no-enem | andradepsageral@gmail.com | 2026-12-21 00:32 -03
 PUBLICADO | regra-da-biblioteca-afirmando-que-e-preciso-silenciar-o-celular-no-enem | https://www.matematico10.com.br/projetos/B/regra-da-biblioteca-afirmando-que-e-preciso-silenciar-o-celular-no-enem | andradepsageral@gmail.com | 2026-12-21 00:32 -03
+
+| vasos-do-xilema-que-levam-agua-da-raiz-ate-a-folha-mais-alta-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03, expira 02:40 | EM13CNT202 | RESERVADO |
+| carro-autonomo-programado-para-escolher-entre-atropelar-pedestre-ou-bater-e-ferir-passagei-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03, expira 02:40 | EM13CHS504 | RESERVADO |
+| denuncia-anonima-de-irregularidade-e-protecao-de-quem-denuncia-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03, expira 02:40 | EM13CHS501 | RESERVADO |
+| edicao-genetica-de-embriao-humano-para-evitar-doenca-hereditaria-grave-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03, expira 02:40 | EM13CHS504 | RESERVADO |
+| empresa-vendendo-dados-de-localizacao-de-usuarios-para-anunciantes-sem-consentimento-claro-no-enem | Filosofia | ccbuirapuru@gmail.com | 2026-12-21 00:40 -03, expira 02:40 | EM13CHS504 | RESERVADO |
