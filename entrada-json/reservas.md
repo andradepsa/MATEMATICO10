@@ -419,3 +419,8 @@ RESERVADO | microrroteiro-de-video-a-partir-de-poema-sobre-o-trem-da-manha-no-en
 | cardume-pescado-alem-da-reposicao-que-some-da-costa-em-poucos-anos-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT309 | RESERVADO |
 | lencol-freatico-que-demora-decadas-para-se-recarregar-apos-o-bombeamento-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT105 | RESERVADO |
 | pesca-de-arrasto-que-revolve-o-fundo-e-captura-filhotes-sem-valor-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 01:40 -03, expira 03:40 | EM13CNT203 | RESERVADO |
+RESERVADO | peregrinos-que-caminham-300-km-ate-aparecida-e-movimentam-pousadas-de-vilas-do-caminho-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 01:50 -03 | expira 03:50 -03 | EM13CHS201
+RESERVADO | disputa-por-ilha-fluvial-entre-dois-municipios-que-muda-de-margem-a-cada-cheia-do-rio-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 01:50 -03 | expira 03:50 -03 | EM13CHS204
+RESERVADO | oleo-de-palma-plantado-sobre-turfeira-na-indonesia-entrando-em-cosmetico-vendido-no-brasil-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 01:50 -03 | expira 03:50 -03 | EM13CHS302
+RESERVADO | extensao-da-mancha-urbana-que-engole-cidade-vizinha-e-funde-dois-centros-antes-separados-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 01:50 -03 | expira 03:50 -03 | EM13CHS206
+RESERVADO | bairro-planejado-de-brasilia-e-cidade-satelite-surgida-sem-plano-a-30-km-do-plano-piloto-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 01:50 -03 | expira 03:50 -03 | EM13CHS204
