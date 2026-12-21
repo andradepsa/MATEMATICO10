@@ -1140,3 +1140,8 @@ RESERVADO | volei-de-praia-dupla-areia-vento-e-leitura-do-bloqueio-no-enem | Con
 RESERVADO | voo-que-sai-de-sao-paulo-a-noite-e-chega-a-lisboa-com-relogio-adiantado-no-enem | Geografia | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CHS106
 RESERVADO | xadrez-relogio-de-partida-abertura-e-calculo-de-variantes-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13LGG501
 RESERVADO | xarope-concentrado-diluido-em-copo-de-agua-antes-de-dar-a-crianca-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 18:31 -03 | expira 2026-12-21 20:31 -03 | EM13CNT101
+PUBLICADO | convite-festa-junina-de-escola-rural-no-enem | https://www.matematico10.com.br/projetos/B/convite-festa-junina-de-escola-rural-no-enem | andradepsageral@gmail.com | 2026-12-21 18:45 -03
+PUBLICADO | anuncio-de-feira-antigo-e-cartaz-atual-no-enem | https://www.matematico10.com.br/projetos/B/anuncio-de-feira-antigo-e-cartaz-atual-no-enem | andradepsageral@gmail.com | 2026-12-21 18:45 -03
+PUBLICADO | clube-do-livro-e-romance-de-cartas-no-enem | https://www.matematico10.com.br/projetos/B/clube-do-livro-e-romance-de-cartas-no-enem | andradepsageral@gmail.com | 2026-12-21 18:45 -03
+BARRADO | carta-de-leitor-por-ciclovia-na-avenida-no-enem | nao publicado na fila apos upload 2b99db1 (reprovado/semelhante), nao reenviar | andradepsageral@gmail.com | 2026-12-21 18:45 -03
+BARRADO | debate-sobre-poema-da-cidade-de-madrugada-no-enem | nao publicado na fila apos upload 2b99db1 (reprovado/semelhante), nao reenviar | andradepsageral@gmail.com | 2026-12-21 18:45 -03
