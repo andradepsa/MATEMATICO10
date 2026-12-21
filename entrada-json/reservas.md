@@ -619,3 +619,8 @@ PUBLICADO | nomes-de-pratos-simples-no-cardapio-popular-no-enem | https://www.ma
 PUBLICADO | poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | https://www.matematico10.com.br/projetos/B/poema-da-janela-do-onibus-voltando-do-trabalho-no-enem | andradepsageral@gmail.com | 2026-12-21 12:44 -03
 BARRADO | cordel-na-feira-rima-que-guarda-a-historia-no-enem | tema semelhante a trilha existente trilha-conhecimentos-gerais-literatura-de-cordel-rimas-xilogravura-e-feiras-nordestinas (contenção 0.50, jaccard 0.22, razão 0.55) | andradepsageral@gmail.com | 2026-12-21 12:44 -03
 BARRADO | diario-de-personagem-secundario-do-romance-no-enem | tema semelhante a trilha existente trilha-portugues-spin-off-personagem-secundario-que-ganha-universo-proprio (contenção 0.50, jaccard 0.22, razão 0.61) | andradepsageral@gmail.com | 2026-12-21 12:44 -03
+RESERVADO | campanha-de-doacao-de-sangue-que-responde-a-medos-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP05
+RESERVADO | cartaz-de-promocao-com-concordancia-trocada-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP08
+RESERVADO | noticia-do-buraco-na-rua-causa-e-prazo-de-conserto-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP02
+RESERVADO | debate-na-escola-sobre-o-uniforme-completo-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP05
+RESERVADO | cronica-do-proverbio-dito-pela-avo-do-narrador-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 13:10 -03 | expira 2026-12-21 15:10 -03 | EM13LP50
