@@ -526,3 +526,9 @@ RESERVADO | satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-d
 | levedura-unicelular-que-fermenta-a-massa-do-pao-e-a-faz-crescer-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT202 | PUBLICADO |
 | peixe-que-vive-meses-fora-da-agua-enterrado-na-lama-seca-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT101 | PUBLICADO |
 | serpente-com-esporoes-onde-antes-havia-patas-traseiras-no-enem | Biologia | ccbuirapuru@gmail.com | 2026-12-21 05:40 -03, expira 07:40 | EM13CNT201 | PUBLICADO |
+
+RESERVADO | tabela-de-anos-de-estudo-por-cor-raca-revelando-diferenca-que-persiste-entre-geracoes-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS606
+RESERVADO | professor-gravando-aulas-em-casa-e-respondendo-mensagens-de-alunos-ate-meia-noite-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS403
+RESERVADO | desemprego-juvenil-dobrando-apos-fechamento-da-unica-fabrica-de-cidade-do-interior-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS402
+RESERVADO | catadores-usando-aplicativo-para-vender-material-reciclavel-direto-a-industria-sem-atravessa-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS403
+RESERVADO | mulheres-ganhando-menos-que-homens-no-mesmo-cargo-em-empresa-que-divulga-selo-de-diversidade-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 05:50 -03 | expira 07:50 | EM13CHS402
