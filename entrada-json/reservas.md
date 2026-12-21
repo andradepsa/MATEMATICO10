@@ -514,3 +514,9 @@ PUBLICADO | bilhete-pedindo-para-assistir-o-filme-da-sessao-da-tarde-no-enem | h
 PUBLICADO | mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem | https://www.matematico10.com.br/projetos/B/mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem
 PUBLICADO | comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem | https://www.matematico10.com.br/projetos/B/comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem
 PUBLICADO | forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem | https://www.matematico10.com.br/projetos/B/forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem
+
+RESERVADO | romance-latino-americano-sobre-memoria-de-uma-ditadura-contada-pelos-netos-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP52
+RESERVADO | soneto-de-amor-com-palavras-antigas-traduzido-para-a-fala-de-hoje-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EF69LP49
+RESERVADO | fabula-contemporanea-de-uma-formiga-entregadora-de-encomendas-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP49
+RESERVADO | conto-africano-ambientado-num-mercado-de-tecidos-e-especiarias-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP52
+RESERVADO | satira-a-cidade-colonial-relida-ao-lado-de-meme-sobre-a-prefeitura-de-hoje-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:41 -03 | expira 07:41 -03 | EM13LP48
