@@ -509,3 +509,8 @@ RESERVADO | bilhete-pedindo-para-assistir-o-filme-da-sessao-da-tarde-no-enem | P
 RESERVADO | mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP08
 RESERVADO | comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EF89LP03
 RESERVADO | forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP46
+PUBLICADO | cronica-da-fila-do-banco-avancando-de-um-personagem-a-outro-no-enem | https://www.matematico10.com.br/projetos/B/cronica-da-fila-do-banco-avancando-de-um-personagem-a-outro-no-enem
+PUBLICADO | bilhete-pedindo-para-assistir-o-filme-da-sessao-da-tarde-no-enem | https://www.matematico10.com.br/projetos/B/bilhete-pedindo-para-assistir-o-filme-da-sessao-da-tarde-no-enem
+PUBLICADO | mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem | https://www.matematico10.com.br/projetos/B/mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem
+PUBLICADO | comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem | https://www.matematico10.com.br/projetos/B/comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem
+PUBLICADO | forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem | https://www.matematico10.com.br/projetos/B/forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem
