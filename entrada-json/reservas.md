@@ -504,3 +504,8 @@ PUBLICADO | aviso-de-exame-medico-que-suaviza-palavras-para-nao-assustar-o-pacie
 PUBLICADO | anuncio-de-casa-a-venda-que-chama-um-comodo-pequeno-de-aconchegante-no-enem | https://www.matematico10.com.br/projetos/B/anuncio-de-casa-a-venda-que-chama-um-comodo-pequeno-de-aconchegante-no-enem | andradepsageral@gmail.com | 2026-12-21 05:00 -03
 PUBLICADO | previsao-do-tempo-que-afirma-que-pode-chover-no-fim-da-tarde-no-enem | https://www.matematico10.com.br/projetos/B/previsao-do-tempo-que-afirma-que-pode-chover-no-fim-da-tarde-no-enem | andradepsageral@gmail.com | 2026-12-21 05:00 -03
 PUBLICADO | pesquisa-citada-sem-fonte-num-texto-de-opiniao-sobre-celular-na-escola-no-enem | https://www.matematico10.com.br/projetos/B/pesquisa-citada-sem-fonte-num-texto-de-opiniao-sobre-celular-na-escola-no-enem | andradepsageral@gmail.com | 2026-12-21 05:00 -03
+RESERVADO | cronica-da-fila-do-banco-avancando-de-um-personagem-a-outro-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP02
+RESERVADO | bilhete-pedindo-para-assistir-o-filme-da-sessao-da-tarde-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP08
+RESERVADO | mensagem-de-trabalho-sem-sujeito-explicito-sobre-a-entrega-das-chaves-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP08
+RESERVADO | comentario-de-leitor-que-ataca-a-pessoa-em-vez-de-responder-ao-argumento-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EF89LP03
+RESERVADO | forum-de-leitores-comparando-interpretacoes-de-uma-fanfic-longa-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 05:05 -03 | expira 07:05 -03 | EM13LP46
