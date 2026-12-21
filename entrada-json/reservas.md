@@ -463,3 +463,9 @@ PUBLICADO | peca-curta-sobre-reuniao-de-condominio-que-vira-disputa-de-poder-no-
 PUBLICADO | playlist-comentada-ligando-cancoes-sobre-a-cidade-a-poemas-urbanos-no-enem | https://www.matematico10.com.br/projetos/B/playlist-comentada-ligando-cancoes-sobre-a-cidade-a-poemas-urbanos-no-enem | andradepsageral@gmail.com | 2026-12-21 03:18 -03
 PUBLICADO | batalha-de-rima-de-literatura-marginal-na-praca-da-periferia-no-enem | https://www.matematico10.com.br/projetos/B/batalha-de-rima-de-literatura-marginal-na-praca-da-periferia-no-enem | andradepsageral@gmail.com | 2026-12-21 03:18 -03
 PUBLICADO | fanfic-que-dialoga-com-um-romance-epistolar-trocando-cartas-por-mensagens-no-enem | https://www.matematico10.com.br/projetos/B/fanfic-que-dialoga-com-um-romance-epistolar-trocando-cartas-por-mensagens-no-enem | andradepsageral@gmail.com | 2026-12-21 03:18 -03
+
+RESERVADO | fabula-com-animais-falantes-e-moral-que-nem-sempre-combina-com-a-historia-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EF69LP49
+RESERVADO | aviso-de-exame-medico-que-suaviza-palavras-para-nao-assustar-o-paciente-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EM13LP06
+RESERVADO | anuncio-de-casa-a-venda-que-chama-um-comodo-pequeno-de-aconchegante-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EM13LP06
+RESERVADO | previsao-do-tempo-que-afirma-que-pode-chover-no-fim-da-tarde-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EM13LP07
+RESERVADO | pesquisa-citada-sem-fonte-num-texto-de-opiniao-sobre-celular-na-escola-no-enem | Português | andradepsageral@gmail.com | 2026-12-21 03:26 -03 | expira 05:26 -03 | EF89LP03
