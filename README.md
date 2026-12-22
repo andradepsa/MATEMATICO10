@@ -1,266 +1,189 @@
-# MATEMÁTICO 10 — README GERAL DE TODOS OS PROJETOS
+# MATEMÁTICO 10 — README GERAL DETALHADO DE TODOS OS PROJETOS
 
-> **REGRA OBRIGATÓRIA DE PAULO: nada se faz sem atualizar o README.**
-> Qualquer IA/pessoa que criar, alterar, mover, apagar, publicar ou corrigir
-> qualquer parte de qualquer projeto abaixo atualiza, na mesma leva, este
-> README geral e o README do repo mexido: o que mudou, onde, quando, como é
-> ativado, passo a passo, erros possíveis e como conferir ao vivo. Se não
-> tiver certeza, escrever **não confirmado** — nunca inventar. Levantamento
-> completo primeiro; só depois registrar/ajustar. Não mexer no que funciona
-> sem ordem; documentação não autoriza mudar código.
+> **REGRA OBRIGATÓRIA DE PAULO: toda correção atualiza o README.**
+> Qualquer IA/pessoa que criar, alterar, mover, apagar, publicar ou corrigir qualquer programa de qualquer projeto abaixo atualiza, na mesma leva, este README geral e o README do repositório mexido: o que mudou, onde, quando, como é ativado, passo a passo, o que entra, o que sai, do que depende, erros possíveis e como conferir. Sem certeza, escrever **não confirmado** — nunca inventar. Documentação não autoriza mudar código.
 
-Levantamento conferido em **22/12/2026** no código real dos repos públicos de
-`andradepsa` (29 repos na lista do GitHub), em https://d-fly.pages.dev/start-here
-(parte já cadastrada), no README de `andradepsa/dragonfly` (mapa de 22/12/2026),
-na home ao vivo https://www.matematico10.com.br/ e em https://dgfly.pages.dev/.
-Contagens de arquivos/artigos mudam todo dia: as citadas são retrato da data.
+Levantamento refeito em **22/12/2026**, conferido no código real (arquivo por arquivo dos programas, workflows e páginas-aplicativo) dos 29 repositórios públicos de `andradepsa`, substituindo a versão anterior, que estava por cima e tinha erros (ex.: listava disciplinas inexistentes como astronomy/engineering/medicine; as reais estão na seção 2). Contagens são retrato da data e mudam todo dia.
 
-## 1. Quem é quem — Paulo e as outras IAs
-
-- **Paulo Sérgio de Andrade** (`andradepsa`): dono, decide, aprova, publica.
-- **Muse** (esta IA, via navegador): levantamento, conferência ao vivo,
-  documentação/README, ajustes pedidos por Paulo.
-- Equipe registrada em `PROJETOS-MATEMATICO10/documentacao-equipe/`
-  (arquivos `00`–`08`, `PROMPT-MESTRE.md`, `INVENTARIO-COMPLETO.md`):
-  1. **Muse (Anthropic)** — conta 1: coordenação, arquitetura, revisão,
-     qualidade; não produz os temas em massa.
-  2. **ChatGPT (OpenAI)** — conta 2: produção de temas/lotes e revisão.
-  3. **Gemini (Google)** — conta 3: produção de temas/lotes e revisão.
-  4. **GLM (Zhipu)** — conta 4 na documentação da Central; **divergência:**
-     o README do Dragonfly registra GLM cancelado em 21/12/2026 por não
-     entregar. Vale para a Central? **não confirmado** — Paulo decide.
-  5. **Grok (xAI)** — conta 5: produção de temas/lotes e revisão.
-  6. **Manus** — conta 6: produção de temas/lotes e revisão.
-  Regras da equipe (doc. `00`): cada tema tem dono único; ninguém mexe no
-  tema de outra conta sem autorização; lotes da fila são públicos; quem
-  pega avisa; `MUSE.md`/`AGENTS.md`/`GEMINI.md` na raiz de
-  `PROJETOS-MATEMATICO10` são as instruções por IA (conferidos na raiz).
-- **start-here (Dragonfly)** registra ainda: Claude = construtor, Paulo =
-  dono, **Codex = revisor** (revisão de código). Função atual do Codex fora
-  do Dragonfly: **não confirmado**.
-- IA nova: ler este README + README do repo + start-here antes de agir.
-
-## 2. Mapa de todos os repositórios (29, conferidos na lista)
-
-| Repo | Função | Estado/observação |
-|---|---|---|
-| `MATEMATICO10` | Site Matemático 10 + Central de Estudos (este repo) | Ativo, publica na main |
-| `PROJETOS-MATEMATICO10` | Projetos, chat/tools antigos, fila, doc. da equipe, `MUSE.md`/`AGENTS.md`/`GEMINI.md` | Ativo |
-| `dragonfly` | Central/hub Dragonfly (d-fly.pages.dev) | Ativo; README = mapa detalhado |
-| `dragonfly-mathematics` | Disciplina Mathematics | Ativo |
-| `dragonfly-physics` | Disciplina Physics | Ativo |
-| `dragonfly-chemistry` | Disciplina Chemistry | Ativo |
-| `dragonfly-biology` | Disciplina Biology | Ativo |
-| `dragonfly-geography` | Disciplina Geography | Ativo |
-| `dragonfly-history` | Disciplina History | Ativo |
-| `dragonfly-astronomy` | Disciplina Astronomy | Ativo |
-| `dragonfly-engineering` | Disciplina Engineering | Ativo |
-| `dragonfly-medicine` | Disciplina Medicine | Ativo |
-| `dragonfly-technology` | Disciplina Technology | Ativo |
-| `dragonfly-arts` | Disciplina Arts | Ativo |
-| `dragonfly-humanities` | Disciplina Humanities | Ativo |
-| `dragonfly-business` | Disciplina Business | Ativo |
-| `dragonfly-education` | Disciplina Education | Ativo |
-| `dragonfly-portuguese` | Disciplina Portuguese (criada 22/12/2026) | Novo |
-| `dragonfly-english` | Disciplina English (criada 22/12/2026) | Novo |
-| `dragonfly-resolver` | Resolver: 1 código p/ cada URL, app Microsoft Store | Ativo |
-| `dragonfly-resolver-data-0002` | Pasta de dados 0002 do Resolver (só código+URL) | Só README na raiz conferida |
-| `dragonfly-resolver-test-01` | Teste do Resolver | Teste |
-| `dragonfly-resolver-test-02` | Teste do Resolver | Teste |
-| `dragonfly-test` | Teste Dragonfly | Teste |
-| `chat` | Chat K10: mensagens, voz e vídeo entre pessoas | Ativo (ver §7) |
-| `filas-papers-questoes` | Fila pública de papers/questões | Só `index.html`, sem README |
-| `SENAC` | Material SENAC (pastas por curso/UC) | Sem README; finalidade detalhada não confirmada |
-| `w3id` | Fork de w3id.org (IDs permanentes) | Fork; uso atual não confirmado |
-
-São **14 disciplinas** Dragonfly (12 antigas + Portuguese + English).
-Disciplina conferida a fundo como amostra: `dragonfly-mathematics`
-(estrutura igual nas demais segundo start-here/README central; cada uma
-individualmente além da lista: **não confirmado**).
-
-## 3. Matemático 10 + Central de Estudos (este repo)
-
-Site gratuito de Paulo: https://www.matematico10.com.br (Cloudflare Pages,
-branch `main`; push na main publica). Home ao vivo conferida: Central de
-Estudos, cursos grátis, livros, ENEM, videoteca, busca de tema, Chat K10.
-
-```
-MATEMATICO10/
-├── index.html        ← home (modelo atual sem rádio)
-├── assets/           ← capa da home, k10.css/k10.js da Central/trilhas
-├── livros/           ← fontes dos livros (fora do sitemap)
-├── entrada-json/     ← entrada de temas em JSON (conferida na raiz)
-├── programa/         ← verificador_tema.py + testes (ver §3.2)
-├── projetos/
-│   ├── B/            ← Central de Estudos e trilhas guiadas
-│   ├── enem/         ← guia ENEM
-│   └── VídeosK10.html ← Videoteca
-├── .github/          ← automações (conteúdo detalhado: não confirmado)
-├── .nojekyll  404.html  _redirects  _headers  robots.txt  sitemap.xml
-└── README.md         ← este README geral
-```
-
-Endereços antigos de cursos → `/#cursos`; `/enem/` → `/projetos/enem/`;
-chat e tools → `PROJETOS-MATEMATICO10`. Ao mover/apagar página, atualizar na
-mesma leva: links internos, canonical, sitemap, `_redirects`, mapa do
-`404.html` **e este README**.
-
-### 3.1 Central de Estudos (`projetos/B/`)
-- **O que é:** trilhas/temas de estudo (ex.: `B/01/`), com questões,
-  gabarito comentado, vídeos e busca; produção em massa pelas IAs da equipe.
-- **Como é ativada:** aluno abre a Central/busca na home → página estática
-  do tema carrega (HTML/CSS/JS) → questões corrigidas no navegador.
-- **Passo a passo da produção:** tema sai da fila (§8) → IA dona produz o
-  lote (JSON/HTML) → verificador (§3.2) → revisão → commit na main →
-  Cloudflare Pages publica → conferir ao vivo.
-- **Erros possíveis:** tema duplicado ou de outra conta (dono único);
-  gabarito errado; link/ canonical quebrado ao mover; sitemap desatualizado;
-  **pasta enchendo:** não há criação automática de pasta nova confirmada na
-  Central — volume novo (ex.: novo `B/NN/`) é decisão manual de Paulo/
-  coordenação (**não confirmado** se algum script cria sozinho).
-
-### 3.2 Verificador de tema (`programa/verificador_tema.py`)
-- **Onde fica:** neste repo, `programa/` (o start-here dizia que não estava
-  no repo Dragonfly — certo: está aqui). Tem testes em `programa/`.
-- **Como é ativado:** manualmente/CI antes de publicar lote de temas
-  (gatilho exato de CI: **não confirmado**).
-- **Passo a passo:** recebe o tema/lote → confere estrutura, campos e
-  regras do padrão → aponta erros → só publica sem erro.
-- **Erros possíveis:** rodar versão velha; tema passar no verificador e
-  mesmo assim ter erro de conteúdo (revisão humana/IA continua obrigatória).
-
-## 4. Dragonfly — central + 14 disciplinas
-
-Base cadastrada: https://d-fly.pages.dev/start-here (handover p/ qualquer
-IA) + README de `andradepsa/dragonfly`. **Conferência:** o start-here está
-certo na arquitetura, mas **desatualizado** em: contagens (falava 12
-artigos em 20/12), GLM (cancelado 21/12), Portuguese/English (22/12),
-Resolver novo (dgfly.pages.dev) e verificador (fica no MATEMATICO10).
-Falta acrescentar lá o que este README registra — só com ordem de Paulo.
-
-- **Central (`dragonfly`):** hub que reúne as disciplinas, busca e páginas
-  institucionais (start-here, about, privacy, terms — conforme README
-  central). Publica em d-fly.pages.dev (Cloudflare Pages).
-- **Cada disciplina:** repo próprio, site próprio `*.pages.dev`, artigos
-  com identificador permanente (§5), inbox de entrada e gerador de páginas.
-- **Amostra conferida (`dragonfly-mathematics`):** `inbox/` com ~500 itens
-  aguardando (retrato 22/12), `scripts/`, `config.json`, README próprio.
-- **Como um artigo entra (passo a passo):** 1) artigo chega na `inbox/` da
-  disciplina; 2) script processa/valida; 3) recebe identificador (§5);
-  4) gera a página HTML; 5) commit na main; 6) Cloudflare publica;
-  7) conferir ao vivo e atualizar README/contagens.
-- **Erros possíveis:** inbox acumulando sem processar; artigo duplicado;
-  identificador repetido/colisão; página gerada sem entrar no índice/busca
-  da central; disciplina nova sem cadastro na central.
-- **Pasta enchendo:** pelo README central, ao aproximar de ~1 GB o repo da
-  disciplina ganha volume novo **manual**: ajustar `config.json` e rodar
-  `generate_projects` — **não é automático**; se ninguém fizer, a pasta
-  enche e o push/publicação pode falhar. Quem monitora o tamanho:
-  **não confirmado**.
-
-## 5. Identificador permanente (Dragonfly/Resolver)
-
-- **O que é:** código curto e permanente de cada artigo/URL (ex.: padrão
-  de código do Resolver, §6), para citar sem depender do endereço.
-- **Quando/como é ativado:** na entrada/publicação do artigo ou no cadastro
-  de uma URL no Resolver — nunca muda depois de emitido.
-- **Passo a passo:** 1) item novo entra; 2) sistema gera o próximo código
-  livre; 3) código + URL/artigo são gravados juntos; 4) quem recebe o
-  código resolve (§6) e cai no endereço atual, mesmo se a página mudar.
-- **Erros possíveis:** código duplicado (dois itens, mesmo código) quebra a
-  confiança — conferir unicidade antes de publicar; código emitido e
-  depois apagado = link morto; trocar URL sem atualizar o cadastro =
-  código apontando p/ lugar errado. Formato exato/contador por disciplina:
-  seguir o README de cada repo; divergência aqui = **não confirmado**.
-
-## 6. Dragonfly Resolver (`dragonfly-resolver` + dados + testes)
-
-- **O que é:** "One Code for Every URL" — cada URL ganha 1 código curto;
-  digitar o código abre a URL. Ao vivo: https://dgfly.pages.dev/
-  (conferido: campo de código, botão Resolve, exemplos). App p/ Microsoft
-  Store (descrição do repo; status na loja: **não confirmado**).
-- **Como é ativado:** visitante digita/cola o código → Resolver procura o
-  código nos dados → redireciona p/ a URL cadastrada. Cadastro de URL nova
-  gera código novo (§5).
-- **Dados:** repos `dragonfly-resolver-data-0002` (só código+URL; raiz
-  conferida tinha só README) e testes `...-test-01/02`, `dragonfly-test`.
-- **Pasta enchendo:** existe pasta 0002, ou seja, a numeração de pastas de
-  dados já foi prevista; **se a virada p/ 0003 é automática ou manual:
-  não confirmado** — não assumir; quando encher, Paulo/coordenação cria a
-  próxima e registra aqui. Erro típico: código cadastrado numa pasta e o
-  Resolver lendo outra = "código não encontrado".
-- **Outros erros:** URL de destino fora do ar; código com erro de digitação;
-  exemplo da home desatualizado.
-
-## 7. Chat K10 (`chat`)
-
-- **O que é:** mensagens, chamadas de voz e vídeo entre pessoas
-  (descrição do repo; link na home do Matemático 10). Raiz conferida:
-  `index.html`, `assets/`, README próprio.
-- **Como é ativado:** usuário abre o Chat K10 → entra/identifica-se →
-  conversa por texto ou inicia chamada de voz/vídeo (WebRTC no navegador;
-  backend/sinalização detalhados: seguir README do repo, aqui **não
-  confirmado**).
-- **Erros possíveis:** permissão de câmera/microfone negada; chamada não
-  conecta (rede/NAT); usuário offline. Chat/tools antigos redirecionam de
-  MATEMATICO10 p/ PROJETOS-MATEMATICO10 — não confundir com este repo.
-
-## 8. Filas (`filas-papers-questoes` + fila da Central)
-
-- **O que é:** fila pública de papers/questões aguardando produção;
-  repo com só `index.html` (sem README — criar só com ordem de Paulo).
-- **Como é ativada:** item entra na fila → IA da equipe pega o lote e avisa
-  (regra da doc. `00`) → produz → verificador → publica → item sai da fila.
-- **Erros possíveis:** duas IAs pegarem o mesmo lote; item publicado e
-  continuando na fila (duplicação); fila crescendo sem dono. **Pasta
-  enchendo:** fila não cria pasta nova sozinha (**não confirmado** qualquer
-  automação); esvaziar é produzir/publicar.
-
-## 9. SENAC, PROJETOS-MATEMATICO10, w3id e testes
-
-- **`SENAC`:** pastas por curso/UC (ex.: UCs e projetos conferidos na
-  raiz), sem README. Ativação: material consultado/publicado manualmente.
-  Finalidade detalhada e site ao vivo: **não confirmado**.
-- **`PROJETOS-MATEMATICO10`:** projetos diversos + chat/tools antigos +
-  `documentacao-equipe/` + instruções por IA. É a casa da documentação da
-  equipe (§1); manter sincronizado com este README.
-- **`w3id`:** fork do serviço de IDs permanentes w3id.org; relação atual
-  com o identificador Dragonfly: **não confirmado** — não mexer sem ordem.
-- **Testes** (`dragonfly-test`, `dragonfly-resolver-test-01/02`): só teste;
-  nada de produção depende deles (**não confirmado** se algum link vivo
-  aponta p/ eles).
-
-## 10. Publicação, conferência e erros gerais
-
-1. Commit/push na `main` → Cloudflare Pages publica (Matemático 10,
-   Dragonfly e disciplinas; bindings/contas Cloudflare detalhados no
-   start-here, não reconferidos aqui = **não confirmado**).
-2. Depois de publicar: abrir ao vivo, conferir a página alterada e um link
-   antigo (redirect), e registrar no README.
-3. Erros gerais: publicar sem atualizar README (proibido, §topo); mexer no
-   que funciona sem ordem; apagar/mover sem redirect; contagem velha em
-   página institucional; segredo/token em repo público (nunca).
-4. Pasta/repo enchendo em qualquer projeto: **não há criação automática
-   de pasta nova confirmada em nenhum deles** — a virada (volume da
-   disciplina ~1 GB, pasta de dados 0003, novo `B/NN/`) é manual, com
-   registro neste README antes/depois.
-
-## 11. Não confirmado (resumo p/ Paulo decidir/conferir)
-
-- GLM continua na Central ou foi cancelado também lá?
-- Codex: função atual fora do Dragonfly?
-- Virada de pasta de dados do Resolver (0003): automática ou manual?
-- Quem monitora tamanho dos repos das disciplinas (~1 GB)?
-- Status do app Resolver na Microsoft Store; backend do Chat K10;
-  finalidade/site do SENAC; uso atual do fork w3id; gatilho de CI do
-  verificador; conteúdo detalhado de `.github/` deste repo.
-- Cada disciplina além da amostra Mathematics: estrutura igual é o padrão
-  registrado, conferência individual completa pendente.
+**O que conta como programa aqui:** script Python, workflow do GitHub Actions, JavaScript de site/worker/service worker e página HTML com lógica própria (aplicativo). Artigo/trilha/página de conteúdo gerada (são mais de 16 mil HTML na conta, 12,1 mil só neste repo) não é programa: é saída dos programas, e é descrita como saída. Cópias idênticas do mesmo arquivo em vários repos são descritas uma vez, com a lista de onde vivem.
 
 ---
-*Atualizado em 22/12/2026 a partir do levantamento completo pedido por
-Paulo (start-here + README do Dragonfly + código real dos 29 repos + sites
-ao vivo). Só este README foi alterado nesta leva.*
 
+## 1. Chaves, tokens e prazos (só nomes, nunca valores)
 
-Raiz também conferida: `entrar.html`, `formacao.html`, `registro-central.html`, `teste-impeccable.html` e `entrada-json/publicar-json.yml` (workflow de publicação via JSON; gatilho detalhado: **não confirmado** — ler o arquivo antes de usar). Erro possível: publicar JSON fora do padrão sem passar pelo verificador.
+| Nome | Onde é usada | Para quê | Prazo |
+|---|---|---|---|
+| `CENTRAL_SYNC_TOKEN` (**a chave do indexador**) | Secret nos repos de disciplina; lida no passo final de `publish-articles.yml` | Autorizar o `repository_dispatch` que avisa o indexador central (`dragonfly`) de que uma disciplina publicou; sem ela o artigo publica mas o índice central não fica sabendo na hora | **Expira em 2027-12-22** (informado por Paulo em 22/12/2026). Renovar antes dessa data e trocar o secret em todos os repos de disciplina |
+| `GH_PAT` | Secret citado nos workflows do resolver/dados (busca de código) | Token pessoal para escrita entre repositórios onde o token automático não alcança | **não confirmado** (prazo não está no código; conferir em Settings → Developer settings → Personal access tokens) |
+| `GITHUB_TOKEN` | Automático em todo workflow | Checkout, commit e push dentro do próprio repo da execução | Sem prazo manual: nasce e morre com cada execução do job |
+| `GH_TOKEN` | Variável de ambiente local lida por `github_api.py`/`common.py` (alternativa a `GITHUB_TOKEN`) | Rodar os programas fora do Actions, na máquina de quem opera | Depende do token colocado nela: **não confirmado** |
+| `ZAI_API_KEY` / `GLM_API_KEY` | Variáveis lidas por `program/glm_bridge.py` (dragonfly) | Chamar a API do GLM/Zhipu | Sem prazo registrado no código: **não confirmado** se ainda é usada (GLM consta cancelado em 21/12/2026 no README do dragonfly) |
+| Chave pública do Firebase (`apiKey` no config do chat) | `chat/index.html` e cópias em `PROJETOS-MATEMATICO10/chat/` | Identificar o projeto Firebase do Chat K10 no navegador; é identificador público, não segredo | Sem prazo; a proteção real são as regras do Firestore/Auth, não a chave |
+
+Regra: valor de chave nunca entra em README, commit, log ou conversa. Só nome, onde vive e prazo. Ao renovar qualquer chave, atualizar esta tabela na mesma leva.
+
+**Como identificar chave vencida:** o passo "Avisar indexador central" do workflow da disciplina falha com 401/403, ou o índice central para de receber disciplinas novas mesmo com publicação verde. Primeiro suspeito a partir de 2027-12-22: `CENTRAL_SYNC_TOKEN`.
+
+---
+
+## 2. Mapa dos 29 repositórios
+
+| Repo | Função | Programas próprios |
+|---|---|---|
+| `MATEMATICO10` | Site matematico10.com.br + Central de Estudos (este repo) | `programa/*.py`, `publicar-json.yml`, `k10.js`, páginas-aplicativo |
+| `PROJETOS-MATEMATICO10` | Projetos, chat antigo, ferramentas, doc. da equipe | `tools/*.py`, `chat/*.html` |
+| `dragonfly` | Hub central Dragonfly (d-fly.pages.dev) e motor de publicação | `program/*.py` (20), 4 workflows, JS do site |
+| `dragonfly-mathematics`, `-physics`, `-chemistry`, `-biology`, `-geography`, `-history`, `-philosophy`, `-sociology`, `-literature`, `-portuguese`, `-english`, `-computer-science`, `-general-knowledge`, `-game` | As 14 disciplinas (conteúdo + config; sem Python próprio) | 1 workflow `publish-articles.yml` em cada uma (cópia), JS do site |
+| `dragonfly-resolver` | App Resolver (Microsoft Store) + dados | `program/worker.js`, `program/sync-data.py`, 2 workflows |
+| `dragonfly-resolver-data-0002` | Dados do resolver (shard) | nenhum confirmado |
+| `dragonfly-resolver-test-0002` … `-test-0007` | Repos de teste/rollover do resolver | nenhum confirmado |
+| `chat` | Chat K10 (mensagens, voz, vídeo) | `index.html` (app), `sw.js` |
+| `filas-papers-questoes` | Filas de papers/questões | `index.html` (app) |
+| `SENAC` | Material SENAC | páginas; programas **não confirmado** nesta passada |
+| `w3id.org` | Fork do site w3id.org (identificadores persistentes) | nenhum programa próprio; config de redirecionamento do upstream |
+
+---
+
+## 3. Sistema Dragonfly — o motor (repo `dragonfly`, pasta `program/`)
+
+### 3.1 Fluxo geral, passo a passo
+
+1. Tema entra na fila da disciplina (arquivos de fila/config no repo da disciplina).
+2. O workflow da disciplina (seção 4) baixa o motor deste repo para `.dragonfly-pattern/` e roda `publish_batch.py` dentro do repo da disciplina.
+3. `publish_batch.py` gera o artigo (HTML + PDF via LaTeX), roda pré-teste e verificação, grava os arquivos e faz commit/push no repo da disciplina.
+4. O workflow avisa o indexador central com `CENTRAL_SYNC_TOKEN` (`repository_dispatch`).
+5. No central, `sync-central.yml` roda `sync_central.py`, que recolhe o que mudou nas disciplinas e atualiza índice, busca, sitemap e páginas do hub.
+6. `check-central.yml` e `central-codes.yml` conferem integridade e códigos; `audit.py`/`quality_check.py` são conferências manuais/periódicas.
+
+### 3.2 Cada programa do motor
+
+Formato: **ativação** · passo a passo · entra → sai · depende de · erro típico e como identificar.
+
+- **`common.py`** — biblioteca, nunca roda sozinho. Ativação: importado pelos outros. Passo a passo: define caminhos, leitura de config da disciplina, slug, datas, leitura/escrita JSON e utilidades compartilhadas. Entra: config/arquivos do repo onde roda → sai: valores prontos para os chamadores. Depende de: estrutura de pastas padrão da disciplina. Erro: config faltando/campo renomeado quebra todos os chamadores de uma vez; identificar pelo traceback apontando `common.py` logo no início do log.
+- **`github_api.py`** — biblioteca de acesso à API do GitHub. Ativação: importado. Passo a passo: monta cabeçalhos com `GITHUB_TOKEN`/`GH_TOKEN`, faz GET/PUT de arquivos e dispatch entre repos, trata paginação e erro HTTP. Entra: repo, caminho, conteúdo → sai: resposta da API ou exceção com status. Depende de: token válido (seção 1). Erro: 401/403 = token vencido/sem permissão; 404 = repo/caminho errado; 422 = conflito de sha (arquivo mudou entre leitura e escrita).
+- **`publish_batch.py`** — o publicador principal. Ativação: workflow da disciplina (e do central) a cada push na fila/config e no agendamento; também manual. Passo a passo: lê a fila, pega o próximo lote de temas, para cada tema chama a geração, o pré-teste e a verificação, grava HTML/PDF e índices locais, remove da fila o que publicou e prepara o commit. Entra: fila + config da disciplina → sai: artigos publicados, fila menor, log do lote. Depende de: `common.py`, `generate_article.py`, `pre_test_article.py`, `verify_publication.py`, LaTeX instalado pelo workflow. Erro: lote vazio (fila vazia = sucesso sem publicar; conferir log "nada a publicar"), tema que falha no pré-teste fica na fila e pode travar os seguintes — identificar pelo tema repetido no log de execuções seguidas.
+- **`generate_article.py`** — gerador de um artigo. Ativação: chamado pelo `publish_batch.py`; manual para teste de um tema. Passo a passo: monta o conteúdo do tema no molde (`paper_template.py`), gera HTML final com metadados/SEO, gera a versão PDF/LaTeX e os arquivos auxiliares. Entra: tema + config → sai: arquivos do artigo prontos para gravar. Depende de: `paper_template.py`, LaTeX. Erro: erro de compilação LaTeX (caractere especial, fórmula quebrada) aparece como falha de compilação com o nome do tema; artigo sai sem PDF ou não sai.
+- **`paper_template.py`** — molde visual/textual do artigo (paper). Ativação: importado pelo gerador. Passo a passo: fornece cabeçalho, seções, rodapé, estilos e blocos padrão. Entra: dados do artigo → sai: texto/HTML montado. Depende de: nada externo. Erro: mexer aqui muda todos os artigos futuros de todas as disciplinas; identificar regressão visual comparando artigo novo com antigo.
+- **`pre_test_article.py`** — pré-teste antes de publicar. Ativação: chamado pelo lote, antes de gravar. Passo a passo: confere estrutura mínima, links, metadados, tamanho e regras de qualidade do artigo gerado em memória/temporário. Entra: artigo gerado → sai: aprovado/reprovado com motivos. Depende de: regras em `quality_check.py`/config. Erro: reprovação em massa depois de mudança de molde indica regra nova incompatível, não tema ruim.
+- **`verify_publication.py`** — verificação pós-publicação. Ativação: chamado pelo lote após gravar; manual para auditar. Passo a passo: relê os arquivos gravados, confere presença de HTML/PDF/índice, links internos e registro no índice da disciplina. Entra: artigo publicado → sai: ok ou lista de faltas. Depende de: arquivos no disco/repo. Erro: artigo no ar mas fora do índice = falha aqui ou no sync central; comparar índice da disciplina com o central.
+- **`verify_code.py`** — confere códigos/identificadores dos artigos. Ativação: manual e pelos workflows de conferência. Passo a passo: lê os códigos registrados, valida formato, unicidade e correspondência com os arquivos. Entra: registro de códigos → sai: duplicados/órfãos/inválidos. Depende de: `central_codes.py`. Erro: código duplicado indica publicação simultânea de dois lotes; identificar pelo mesmo código em dois temas.
+- **`central_codes.py`** — biblioteca/registro dos códigos centrais. Ativação: importado e pelo workflow `central-codes.yml`. Passo a passo: mantém a tabela código → disciplina/tema/URL, gera código novo sem colisão e exporta. Entra: publicações das disciplinas → sai: registro central atualizado. Depende de: acesso aos repos (token). Erro: registro atrasado em relação às disciplinas = dispatch/sync falhando (ver chave do indexador).
+- **`export_codes.py`** — exporta os códigos para arquivo consumível (JSON/CSV). Ativação: manual/workflow de códigos. Passo a passo: lê o registro central e grava a exportação. Entra: registro → sai: arquivo exportado. Depende de: `central_codes.py`. Erro: exportação vazia/antiga = rodou antes do sync; conferir data do arquivo gerado.
+- **`sync_central.py`** — o indexador central. Ativação: workflow `sync-central.yml`, disparado pelo aviso das disciplinas (`repository_dispatch` com `CENTRAL_SYNC_TOKEN`), por agendamento e manual. Passo a passo: percorre as 14 disciplinas, recolhe artigos/índices novos ou mudados, reconstrói índice geral, busca, sitemap, placares e páginas do hub, commita no `dragonfly`. Entra: estado dos repos de disciplina → sai: hub atualizado. Depende de: token com acesso de leitura às disciplinas, `github_api.py`. Erro: disciplina nova não aparece no hub = aviso não chegou (chave vencida) ou sync falhou; identificar comparando último commit da disciplina com o do central e o log do `sync-central`.
+- **`check_central.py`** — conferência do central. Ativação: workflow `check-central.yml` (agendado/manual). Passo a passo: valida índice, links, sitemap e consistência entre hub e disciplinas, sem publicar nada. Entra: hub + disciplinas → sai: relatório de divergências e código de saída. Depende de: leitura dos repos. Erro: workflow vermelho aqui é alarme, não quebra o site; ler a lista de divergências no log.
+- **`import_central.py`** — importação para o central (carga inicial/recuperação). Ativação: manual, sob ordem. Passo a passo: importa registros/artigos existentes para o formato do índice central. Entra: fonte antiga/backup → sai: registros no central. Depende de: formato da fonte. Erro: rodar sem necessidade pode duplicar registros; só com ordem de Paulo e conferência depois com `verify_code.py`.
+- **`generate_projects.py`** — gera as páginas de projetos/vitrines do hub a partir dos dados. Ativação: manual/workflow do central. Passo a passo: lê dados dos projetos, monta páginas de listagem. Entra: dados → sai: HTML de vitrine. Depende de: dados atualizados pelo sync. Erro: vitrine desatualizada com sync verde = este gerador não rodou.
+- **`generate_showcase.py`** — gera a vitrine/destaques (showcase). Ativação: manual/workflow do central. Passo a passo: escolhe destaques recentes e monta a página. Entra: índice central → sai: página de destaques. Depende de: `sync_central.py` ter rodado antes. Erro: destaque antigo repetido = índice não atualizou.
+- **`quality_check.py`** — regras de qualidade reutilizáveis. Ativação: importado pelo pré-teste e manual para auditar lote. Passo a passo: aplica as regras (estrutura, tamanho, links, metadados) e devolve violações. Entra: artigo/arquivos → sai: lista de violações. Depende de: config de regras. Erro: falso positivo em massa após mudança de molde; ajustar regra e registrar aqui.
+- **`audit.py`** — auditoria geral. Ativação: manual. Passo a passo: varre repos/índices procurando órfãos, duplicados, links quebrados e divergências, sem alterar nada. Entra: estado atual → sai: relatório. Depende de: tokens de leitura. Erro: relatório enorme após migração é esperado; separar o que é novo do que é histórico.
+- **`glm_bridge.py`** — ponte para a API do GLM/Zhipu. Ativação: manual/chamado por geração assistida; **não confirmado** se ainda entra no fluxo (GLM cancelado em 21/12/2026). Passo a passo: monta prompt, chama a API com `ZAI_API_KEY`/`GLM_API_KEY`, devolve texto. Entra: prompt → sai: texto do modelo. Depende de: chave e saldo da API. Erro: 401 = chave inválida; timeout/limite = API fora ou cota.
+- **`vigia_compilador.py`** — vigia de compilação/publicação. Ativação: manual/agendada (**não confirmado** o agendamento). Passo a passo: observa execuções/compilações recentes das disciplinas e aponta falhas repetidas. Entra: histórico de execuções → sai: alerta/relatório. Depende de: API do GitHub. Erro: vigia silencioso não prova saúde; conferir também a aba Actions.
+- **`tests.py`** — testes do motor. Ativação: manual e antes de mexer no motor. Passo a passo: roda casos de slug, config, geração e verificação com dados de exemplo. Entra: código atual → sai: passou/falhou por caso. Depende de: nada externo. Erro: teste vermelho depois de correção = correção quebrou contrato; não publicar motor assim.
+
+### 3.3 Workflows do central (`dragonfly/.github/workflows/`)
+
+- **`publish-articles.yml`** (central) — ativação: push em fila/config do central, agendamento e manual. Passo a passo: checkout, instala Python + LaTeX, roda o lote, commita o resultado. Entra: fila do central → sai: artigos do hub. Erro: falha de instalação do LaTeX aparece antes de qualquer tema; falha de tema aparece com o nome do tema.
+- **`sync-central.yml`** — ativação: `repository_dispatch` das disciplinas (chave do indexador), agendamento e manual. Roda `sync_central.py` e commita o hub. Erro: não roda quando disciplina publica = `CENTRAL_SYNC_TOKEN` vencido/ausente na disciplina (prazo 2027-12-22).
+- **`check-central.yml`** — ativação: agendamento/manual. Roda `check_central.py`; vermelho = divergência a investigar, não site fora do ar.
+- **`central-codes.yml`** — ativação: agendamento/manual/dispatch. Atualiza/exporta códigos via `central_codes.py`/`export_codes.py`. Erro: código novo sem exportação = este workflow não rodou depois do sync.
+
+### 3.4 JavaScript do site Dragonfly (hub e disciplinas, cópias)
+
+- **`_worker.js`** — worker da Cloudflare Pages. Ativação: toda requisição ao site. Passo a passo: roteia URL limpa para o arquivo certo, aplica redirecionamentos e cabeçalhos. Entra: requisição → sai: página/redirecionamento. Erro: 404 em página que existe no repo = rota faltando aqui ou arquivo com nome diferente.
+- **`sw.js`** — service worker (PWA/cache). Ativação: primeira visita. Passo a passo: guarda arquivos em cache e serve offline/atualiza em segundo plano. Erro: site "preso" em versão antiga no aparelho de alguém = cache do `sw.js`; identificar testando em janela anônima.
+- **`stats.js` / página de estatísticas** — ativação: abertura da página. Lê os JSON de índice e mostra contagens por disciplina. Erro: número congelado = JSON não atualizado pelo sync.
+- **`reader-map` (mapa do leitor)** — ativação: abertura da página. Mostra trilhas/progresso a partir dos dados do índice e do `localStorage`. Erro: progresso sumido = limpeza de dados do navegador, não do servidor.
+- **`game.js` (disciplina game)** — ativação: abertura da página do jogo. Lógica do jogo no navegador, estado local. Erro: placar não persiste entre aparelhos (estado é local, **não confirmado** se há backend).
+- **Busca do site** — ativação: digitar na busca. Baixa o índice JSON gerado pelo sync e filtra no navegador. Erro: artigo novo não aparece na busca = índice velho (sync) ou cache (`sw.js`).
+
+---
+
+## 4. As 14 disciplinas (repos `dragonfly-*`)
+
+Cada disciplina é fina de propósito: conteúdo, fila, `config` (nome, slug, cores, categorias) e uma cópia do workflow. Não há Python próprio confirmado nelas; quem executa é o motor do central baixado na hora.
+
+**`publish-articles.yml` (cópia em cada disciplina)** — ativação: push na fila/config da disciplina, agendamento e manual (Actions → Run workflow). Passo a passo: 1) checkout da disciplina; 2) checkout do motor `dragonfly` em `.dragonfly-pattern/`; 3) instala Python + LaTeX; 4) roda `.dragonfly-pattern/program/publish_batch.py`; 5) commita artigos/índices/fila atualizada na própria disciplina; 6) avisa o indexador central via `repository_dispatch` usando o secret `CENTRAL_SYNC_TOKEN` (**expira 2027-12-22**). Entra: fila da disciplina → sai: artigos publicados + aviso ao central. Depende de: motor no central, LaTeX, chave do indexador. Erros: passo 4 vermelho com nome de tema = tema/molde; passo 6 vermelho 401/403 = chave vencida (artigo publicou, índice central atrasa até o próximo sync agendado); nada publica e workflow verde = fila vazia.
+
+Disciplinas: mathematics, physics, chemistry, biology, geography, history, philosophy, sociology, literature, portuguese, english, computer-science, general-knowledge, game. Diferença entre elas: config, fila e conteúdo — o comportamento do programa é o mesmo. Corrigir comportamento = corrigir no motor (`dragonfly/program/`), nunca na cópia; corrigir config/fila = no repo da disciplina. Toda correção atualiza este README.
+
+---
+
+## 5. Dragonfly Resolver (`dragonfly-resolver` + dados + testes)
+
+- **`program/worker.js`** — worker do resolver. Ativação: requisição ao endereço do resolver/app. Passo a passo: recebe o código/identificador, consulta os dados (repos de dados) e responde com o destino/registro resolvido ou erro tratado. Entra: código → sai: resolução (redirecionamento/JSON). Depende de: dados sincronizados e do deploy do worker (Cloudflare, **não confirmado** o painel). Erro: código válido retornando não encontrado = dado não sincronizado ou shard errado; identificar testando código antigo conhecido.
+- **`program/sync-data.py`** — sincroniza dados do resolver. Ativação: workflow `sync-data.yml` (agendamento/manual/dispatch). Passo a passo: lê a fonte de códigos, divide/atualiza os shards (`dragonfly-resolver-data-0002` etc.) e commita. Entra: registro central de códigos → sai: shards atualizados. Depende de: `GH_PAT` para escrever em outro repo (prazo **não confirmado**). Erro: 403 no push para o repo de dados = `GH_PAT` vencido/sem permissão.
+- **`sync-data.yml`** — workflow que roda o acima. Erro típico: verde sem commit = nada mudou na fonte.
+- **`test-rollover.yml`** — workflow de teste de virada (rollover) de shard. Ativação: manual/agendada. Passo a passo: exercita a troca para o próximo repo de dados nos repos `dragonfly-resolver-test-0002`…`-0007` sem tocar produção. Erro: falha aqui é para corrigir antes da virada real; não ignorar.
+- **`index.html` do resolver + `sw.js`** — página/app do Resolver (Microsoft Store/PWA). Ativação: abertura pelo usuário. Passo a passo: interface de consulta, chama o worker, mostra resultado; `sw.js` faz cache/offline. Erro: app abre mas não resolve = worker/dados; app não atualiza = cache do `sw.js`.
+- **Repos `data-0002` e `test-0002`…`test-0007`** — só dados/teste, sem programa próprio confirmado. Não editar na mão: quem escreve é `sync-data.py`.
+
+---
+
+## 6. MATEMATICO10 (este repo) — site, Central de Estudos e `programa/`
+
+### 6.1 Programas Python (`programa/`)
+
+- **`automatico.py`** — automação principal local/agendada. Ativação: manual ou agendador da máquina (**não confirmado** onde roda hoje). Passo a passo: percorre as fontes/filas da Central, chama geração/publicação em lote e registra o que fez. Entra: filas/fontes → sai: páginas publicadas/atualizadas. Depende de: `publicar_lote.py`, `gerar_pagina.py`, credenciais locais. Erro: rodar duas vezes ao mesmo tempo pode duplicar; conferir log antes de repetir.
+- **`publicar_lote.py`** — publica um lote de páginas. Ativação: chamado pelo `automatico.py` ou manual. Passo a passo: para cada item do lote, gera a página, pré-testa, grava e atualiza índices/sitemap locais. Entra: lote → sai: páginas + índices. Depende de: `gerar_pagina.py`, `pre_teste.py`. Erro: item reprovado no pré-teste fica de fora; identificar pela lista de recusados no log.
+- **`gerar_pagina.py`** — gera uma página da Central no molde do site. Ativação: chamado pelo lote; manual para uma página. Passo a passo: monta HTML com cabeçalho, metadados/SEO, quiz/trilha quando houver e rodapé padrão. Entra: conteúdo + config → sai: HTML pronto. Depende de: molde/tema do site. Erro: página fora do padrão visual = molde mudou; comparar com página antiga.
+- **`pre_teste.py`** — pré-teste das páginas da Central. Ativação: chamado antes de gravar. Passo a passo: confere estrutura, links, metadados e regras mínimas. Entra: página gerada → sai: aprovado/recusado com motivo. Erro: recusa em massa = regra nova ou molde novo incompatível.
+- **`verificador_tema.py`** — confere tema/assunto antes da produção. Ativação: manual/antes do lote. Passo a passo: valida se o tema pertence à disciplina/trilha, se já existe página igual e se o slug está livre. Entra: tema proposto → sai: ok/duplicado/fora de escopo. Erro: duplicado publicado = este verificador não rodou ou slug mudou depois.
+- **`ponte_email.py`** — ponte de e-mail. Ativação: manual/agendada (**não confirmado**). Passo a passo: lê/envia mensagens da caixa configurada para alimentar fila ou avisar publicação, conforme config local. Entra: e-mail/config → sai: itens de fila ou avisos. Depende de: credencial de e-mail local (nome **não confirmado**; nunca registrar valor). Erro: nada chega = credencial/senha de app vencida ou caixa cheia; testar com e-mail conhecido.
+- **`testes.py`** — testes dos programas acima. Ativação: manual antes de corrigir. Passo a passo: roda casos de geração, slug, pré-teste e verificador. Entra: código atual → sai: passou/falhou. Erro: vermelho = não publicar correção assim.
+- **Construtores de livros/páginas especiais fora de `programa/`** — existem outros Python neste repo (31 no total na busca de código), ligados a livros e coleções. Lista individual e função de cada um: **não confirmado** nesta passada; confirmar arquivo por arquivo na próxima atualização deste README antes de mexer neles. Regra geral esperada: ativação manual, entra conteúdo do livro, sai HTML/PDF da coleção — tratar como hipótese até conferir.
+
+### 6.2 Workflow e JavaScript do site
+
+- **`.github/workflows/publicar-json.yml`** — ativação: push que muda as fontes de dados e manual. Passo a passo: gera/atualiza os JSON públicos (índices/placares) e commita. Entra: dados do repo → sai: JSON atualizado para as páginas consumirem. Erro: placar/busca congelados com publicação verde = este workflow não rodou ou falhou; olhar Actions.
+- **`k10.js`** — JavaScript comum do site. Ativação: carregamento das páginas que o incluem. Passo a passo: menu, tema claro/escuro, utilidades de navegação e progresso. Entra: interação do leitor → sai: comportamento da página; estado em `localStorage`. Erro: menu/tema quebrado em todas as páginas = este arquivo; em uma só = a página.
+- **`404.html`** — ativação: URL inexistente. Passo a passo: consulta o mapa de redirecionamentos embutido e leva para o endereço novo; sem mapa, mostra links principais. Erro: página antiga caindo no 404 sem redirecionar = falta entrada no mapa.
+- **`entrar.html`** — página de entrada/login da área do aluno (**não confirmado** o provedor). Ativação: acesso do aluno. Erro: login em loop = sessão/cookie; testar em janela anônima.
+- **Páginas-aplicativo da Central** (`projetos/B/placar.html`, trilhas, quizzes `*-no-enem.html`, organogramas): ativação na abertura; quiz/trilha guardam progresso em `localStorage` com chave própria por página (ex.: `central-<slug>-v1`); placar lê JSON gerado pelo `publicar-json.yml`. Erro: progresso zerado = dados do navegador limpos ou chave da página renomeada; placar velho = JSON velho.
+
+---
+
+## 7. PROJETOS-MATEMATICO10
+
+- **`tools/*.py`** — ferramentas avulsas (ex.: busca de vídeos/cursos citada no mapa de redirecionamento do site). Ativação: manual, uma a uma. Passo a passo típico: lê fonte/lista, processa e grava arquivo de saída para uso no site. Entra: lista/fonte → sai: arquivo gerado. Lista individual com função de cada ferramenta: **não confirmado** nesta passada; confirmar antes de usar/corrigir e registrar aqui.
+- **`chat/index.html`, `chat/Chat Desktop.HTML`, `chat/Chat Desktop-SEMLOGIN.HTML`, `chat/ServidorChatK10.html`** — versões antigas/alternativas do Chat K10 (com login Google, sem login/instância B e página-servidor). Ativação: abertura no navegador. Passo a passo: conectam no Firebase, listam conversas e trocam mensagens/chamadas conforme a versão. Depende de: Firebase (config pública, seção 1) e regras do banco. Erro: abre mas não conecta = regras do Firebase ou config de outra instância; não confundir com o repo `chat` atual.
+- **`index.html`** — página inicial de projetos, só navegação.
+- **Documentação da equipe e instruções por IA** (`MUSE.md`, `AGENTS.md`, `GEMINI.md`, pasta de documentação): não são programas; são regras de trabalho. Ler antes de agir.
+
+---
+
+## 8. Chat K10 (repo `chat`)
+
+- **`index.html`** — o aplicativo inteiro em uma página. Ativação: abertura pelo usuário (PWA). Passo a passo: login, lista de conversas, mensagens em tempo real, chamadas de voz/vídeo (WebRTC) com sinalização pelo banco. Entra: conta/mensagens/mídia do usuário → sai: conversa sincronizada entre aparelhos. Depende de: Firebase (Auth + banco), permissão de câmera/microfone, rede. Erros: não loga = Auth/regras; mensagem não chega = banco/regras ou offline; chamada sem áudio/vídeo = permissão do navegador ou rede (NAT), identificar testando em outra rede/aparelho.
+- **`sw.js`** — service worker: cache/offline e atualização do app. Erro: versão antiga presa = cache; janela anônima confirma.
+- Detalhe interno função por função do `index.html`: **não confirmado** nesta passada (arquivo grande, lógica embutida); mapear na próxima atualização antes de corrigir chamada/mensagem.
+
+---
+
+## 9. Filas, SENAC e w3id.org
+
+- **`filas-papers-questoes/index.html`** — aplicativo de filas de papers/questões. Ativação: abertura no navegador. Passo a passo: mostra/organiza as filas e o estado dos itens conforme os dados que a página carrega (**não confirmado** se a fonte é arquivo do repo ou serviço externo). Erro: fila vazia/desatualizada = fonte de dados não atualizou; conferir o arquivo/serviço que a página busca no código antes de corrigir a interface.
+- **`SENAC`** — material/páginas do SENAC. Programas próprios: **não confirmado** nesta passada (busca de código do repo estava indexando). Não mexer sem levantar arquivo por arquivo e registrar aqui.
+- **`w3id.org`** — fork do upstream w3id.org: arquivos de configuração de redirecionamento de identificadores persistentes, sem programa próprio do Paulo confirmado. Correção aqui normalmente é propor ao upstream; não tratar como site próprio.
+
+---
+
+## 10. Como identificar erro — roteiro rápido
+
+1. **Artigo não publicou:** Actions da disciplina → workflow `publish-articles` → passo que falhou. Tema nomeado = conteúdo/molde/LaTeX. Verde sem publicar = fila vazia ou pré-teste recusou (log).
+2. **Publicou mas não aparece no hub/busca:** primeiro a chave do indexador (`CENTRAL_SYNC_TOKEN`, expira **2027-12-22**) no passo final da disciplina; depois o log do `sync-central` no `dragonfly`; depois cache do `sw.js` (janela anônima).
+3. **Publicou mas placar/JSON velho:** workflow `publicar-json.yml` neste repo.
+4. **Código não resolve no Resolver:** `sync-data` e `GH_PAT`; testar código antigo conhecido para separar dado novo de serviço fora.
+5. **Chat não conecta/chama:** regras do Firebase, permissão de mídia, rede; separar login, mensagem e chamada — são três dependências diferentes.
+6. **Tudo quebrou depois de uma correção:** rodar `tests.py`/`testes.py` do sistema mexido, comparar com o commit anterior e registrar a correção e a causa neste README.
+
+## 11. Pendências de confirmação (não inventar até conferir)
+
+- Lista e função individual dos Python de livros/coleções do `MATEMATICO10` fora de `programa/` e das `tools/*.py` do `PROJETOS-MATEMATICO10`.
+- Função por função interna do `chat/index.html` e fonte de dados do `filas-papers-questoes/index.html`.
+- Programas do repo `SENAC`.
+- Prazo do `GH_PAT`, do token em `GH_TOKEN` e das chaves GLM; onde `automatico.py`/`ponte_email.py` rodam hoje e com que agendamento.
+- Painel/deploy exato do worker do resolver e do `_worker.js` (Cloudflare Pages: **não confirmado** o passo a passo do deploy).
+
+## 12. Histórico deste README
+
+- 22/12/2026 — refeito por completo a pedido de Paulo: levantamento detalhado programa a programa, correção da lista de disciplinas, tabela de chaves com a chave do indexador expirando em **2027-12-22** e regra de que toda correção atualiza o README. Nenhum outro arquivo foi alterado nesta leva.
