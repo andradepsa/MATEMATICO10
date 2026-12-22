@@ -24,3 +24,6 @@ Seção 14 em relatorios/index.html (commit 3187741, 2026-12-22 19:41 -03), 42 f
 
 ## Prova
 Link ao vivo com ?v= novo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-1941 — abrir e buscar '14. Todos os programas', 'PROGRAMA DE INDEXAÇÃO' e 'VERIFICADOR DE IDENTIFICADOR'.
+
+## Correção 2026-12-22 19:43 America/Sao_Paulo
+Grupo A corrigido com os nomes reais de MATEMATICO10/programa/ conferidos no README-COMPLETO: automatico.py, cronometro_github.py, gerar_pagina.py, ponte_email.py, pre_teste.py, publicar_lote.py, verificador_tema.py + workflow único publicar-json.yml (commit 723491c). Vale esta lista; a lista do grupo A acima fica substituída. Prova final: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-1943
