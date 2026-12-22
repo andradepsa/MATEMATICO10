@@ -1534,3 +1534,24 @@ RESERVADO | lenda-urbana-acampamento-medo-geracoes-no-enem | Literatura | andrad
 RESERVADO | poema-atual-responde-poema-mar-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 22:10 -03 | expira 2026-12-22 00:10 | EM13LP50
 RESERVADO | carta-viajante-antigo-cronica-onibus-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 22:10 -03 | expira 2026-12-22 00:10 | EM13LP48
 RESERVADO | parodia-poema-famoso-vida-escolar-no-enem | Literatura | andradepsageral@gmail.com | 2026-12-21 22:10 -03 | expira 2026-12-22 00:10 | EM13LGG602
+
+RESERVADO | serie-de-tv-com-bairro-periferico-so-como-cenario-de-crime-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS303
+RESERVADO | sete-de-setembro-feriado-desfile-margens-ipiranga-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS101
+RESERVADO | sisu-nota-corte-escolha-curso-universidade-publica-enem-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS503
+RESERVADO | sitio-burle-marx-jardins-paisagismo-rio-unesco-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13LGG201
+RESERVADO | solicitacao-dados-orgao-publico-transparencia-passiva-resposta-prazo-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS505
+RESERVADO | sombra-da-arvore-na-calcada-refrescando-a-fila-do-onibus-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT202
+RESERVADO | sono-fragmentado-pelo-ronco-do-parceiro-no-quarto-pequeno-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT202
+RESERVADO | suplemento-de-proteina-sem-orientacao-na-academia-do-bairro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT303
+RESERVADO | suplente-assume-cadeira-deputado-licenca-afastamento-mandato-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS603
+RESERVADO | tela-na-janela-do-quarto-contra-pernilongo-da-noite-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT203
+RESERVADO | termometro-de-mercurio-antigo-guardado-na-gaveta-da-avo-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT306
+RESERVADO | terreiro-de-candomble-com-portao-pichado-e-ameacas-vizinhos-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS502
+RESERVADO | territorio-indigena-identificacao-delimitacao-funai-habitacao-tradicional-permanente-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS402
+RESERVADO | teste-rapido-de-dengue-no-pronto-atendimento-do-bairro-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT303
+RESERVADO | texto-provisorio-presidente-congresso-converte-lei-sessenta-dias-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS604
+RESERVADO | toquio-2020-jogos-adiados-pandemia-rayssa-italo-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS401
+RESERVADO | torcida-organizada-cantando-hino-criado-na-arquibancada-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS103
+RESERVADO | torneio-de-futebol-de-rua-organizado-por-adolescentes-do-bairro-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS103
+RESERVADO | torneira-pingando-a-noite-e-balde-embaixo-da-pia-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CNT309
+RESERVADO | trabalhador-cinquenta-cinco-anos-demissao-preconceito-idade-no-enem | Sociologia | a78247431@gmail.com | 2026-12-21 22:46 -03 | expira 2026-12-22 00:46 | EM13CHS402
