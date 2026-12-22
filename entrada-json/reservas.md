@@ -1687,3 +1687,23 @@ RESERVADO | torre-alta-sombreando-casas-baixas-vizinhas-verticalizacao-no-enem |
 RESERVADO | torre-paga-prefeitura-area-construida-acima-limite-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:19 -03 | expira 02:19 | EM13CHS204
 RESERVADO | trabalhador-idoso-entregador-bicicleta-complementa-aposentadoria-baixa-no-enem | Sociologia | a78247431@gmail.com | 2026-12-22 00:19 -03 | expira 02:19 | EM13CHS402
 RESERVADO | trabalhador-temporario-safra-laranja-alojamento-fazenda-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:19 -03 | expira 02:19 | EM13CHS201
+RESERVADO | traducao-automatica-viagem-cardapio-estrangeiro-celular-camera-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CNT104
+RESERVADO | transferencia-titulo-eleitor-mudanca-cidade-novo-domicilio-no-enem | Sociologia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS605
+RESERVADO | transferencia-urgente-pedido-falso-parente-apuros-conferencia-telefonica-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CNT104
+RESERVADO | trem-intercidades-sao-paulo-campinas-desapropriacao-via-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS102
+RESERVADO | tres-poderes-executivo-legislativo-judiciario-freios-contrapesos-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS401
+RESERVADO | tribunal-penal-internacional-lideres-atrocidades-conflitos-armados-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS204
+RESERVADO | turfeiras-escocesas-estoque-de-carbono-drenado-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS304
+RESERVADO | ultraprocessado-pacote-colorido-ingrediente-desconhecido-prateleira-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CNT207
+RESERVADO | uniao-economica-euroasiatica-russia-cazaquistao-alfandega-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS204
+RESERVADO | uranio-caetite-centrifugas-resende-combustivel-angra-rejeito-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS302
+RESERVADO | uranio-cazaquistao-minas-exportacao-combustivel-nuclear-mundial-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS302
+RESERVADO | usmca-regra-origem-automoveis-america-norte-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS201
+RESERVADO | vale-da-lua-de-sao-jorge-rochas-metamorficas-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS101
+RESERVADO | video-falso-rosto-voz-imitados-deepfake-alerta-noticia-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CNT104
+RESERVADO | viuva-idosa-administra-pensao-ajuda-netos-desempregados-no-enem | Sociologia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS402
+RESERVADO | vizinhos-batendo-laje-sabado-casa-autoconstruida-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS403
+RESERVADO | vizinhos-vacinados-escudo-coletivo-quem-nao-pode-tomar-dose-no-enem | Conhecimentos Gerais | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CNT207
+RESERVADO | voo-fretado-deportados-chega-sem-pertences-documentos-no-enem | Geografia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS403
+RESERVADO | voto-nulo-protesto-eleitor-urna-insatisfacao-candidatos-no-enem | Sociologia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS502
+RESERVADO | voto-transito-eleitor-viajando-capital-dia-eleicao-no-enem | Sociologia | a78247431@gmail.com | 2026-12-22 00:31 -03 | expira 02:31 | EM13CHS604
