@@ -210,6 +210,13 @@ Disciplinas: mathematics, physics, chemistry, biology, geography, history, philo
 - Estado: **V5, 276 páginas, aguardando revisão** (índice de 2026-12-19; prazo ali registrado já vencido em 22/12/2026 — reconfirmar, não inventar novo prazo).
 - Arquivos: `README.md`, `capa/capa-frente.png`, `capa/capa-frente-300dpi.jpg`, `fonte/codigo_matematico_v1.tex` a `v5.tex` (sem PDF no repo) e `fonte/build.py` (único Python do livro: monta o `.tex` final a partir dos módulos de capítulos/preâmbulo/capa — conferir os imports no cabeçalho antes de rodar).
 
+
+## 📚🎬 Livros e vídeos que faltam publicar (2026-12-22)
+
+- Organograma padrão: https://andradepsa.github.io/MATEMATICO10/relatorios/ (seção 11 detalha item por item para outra IA).
+- Livros: pasta https://github.com/andradepsa/MATEMATICO10/tree/main/livros · não publicados dentro de https://github.com/andradepsa/MATEMATICO10/tree/main/livros/nao-publicados (Riddles at the Hotel of Infinity e The Hidden Mathematics of the Universe, cada um na sua pasta) · procedimento: `livros/PROCEDIMENTO-DE-PUBLICACAO.md` · livros no site (Amazon, página do autor): https://www.amazon.com/stores/PAULO-S%C3%89RGIO-DE-ANDRADE/author/B0CD1CF3V7?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=b86a49e1-fe7f-4394-9860-6c4dbc24ac05
+- Vídeos: pasta https://github.com/andradepsa/MATEMATICO10/tree/main/videos-nao-publicados · procedimento: `videos-nao-publicados/PROCEDIMENTO-DE-PUBLICACAO.md` · saídas TikTok @anime_mathy, YouTube @MATEMATICO1O e podcast Spotify. Paulo confirmou vídeos criados pela equipe para subir; falta a IA que criou entregar título/arquivo (busca no GitHub não achou registro).
+
 ### 13.3 `livros/the-hidden-mathematics-of-the-universe/` (EN)
 - Estado: **V14, 258 páginas, pronto p/ KDP**. Arquivos: `README.md`, `capa/` (frente PNG/JPG 300dpi + `capa-completa-kdp.pdf`), `fonte/hidden_mathematics_v7.tex` a `v14.tex`, `fonte/capa.tex`, `fonte/gerar_capa.py` e os geradores de figuras `fonte/figuras_v8.py`, `figuras_v9.py`, `figuras_v10_v11.py`, `figuras_v12.py`, `figuras_v13.py` (sem PDF do miolo no repo).
 
