@@ -321,3 +321,36 @@ Publicar = push na `main` (workflow de conteúdo commita sozinho). Sem build de 
 - Livros: https://github.com/andradepsa/MATEMATICO10/tree/main/livros · Registro central: https://github.com/andradepsa/MATEMATICO10/blob/main/registro-central.json
 - Sitemap: https://www.matematico10.com.br/sitemap.xml · Robots: https://www.matematico10.com.br/robots.txt
 - Dragonfly: https://d-fly.pages.dev/ · demais repos: seção 2 (mapa dos 29).
+
+---
+
+## 18. Pasta `compilador` — cache do compilador LaTeX no `publish-articles.yml` do dragonfly (22/12/2026)
+
+Conferido no código em 22/12/2026: `.github/workflows/publish-articles.yml` do repo `dragonfly` (o padrão único central; as disciplinas chamam este workflow via `workflow_call`, seção 4). Nada foi apagado das seções anteriores; esta seção só acrescenta.
+
+### 18.1 O que foi feito
+
+Antes, cada rodada do GitHub Actions começava numa máquina limpa e instalava o compilador LaTeX do zero (baixando da internet), mesmo já tendo instalado na rodada anterior. Agora existe a **pasta `compilador`** (`~/compilador`, ou seja, `$HOME/compilador` na máquina da rodada), guardada entre rodadas pelo cache do GitHub (`actions/cache@v4`), com a **instalação pronta** do compilador (TinyTeX e/ou tectonic) dentro dela.
+
+### 18.2 Como funciona, passo a passo (como está no código)
+
+1. **Cada rodada chama a pasta automaticamente.** Logo depois dos checkouts (repo da disciplina/central e padrão central em `.dragonfly-pattern/`), o workflow roda o passo **`Chamar a pasta compilador (cache do compilador LaTeX)`** (`id: cache-compilador`, `uses: actions/cache@v4`), com `path: '~/compilador'` e chave `compilador-${{ runner.os }}-v1-${{ hashFiles('.dragonfly-pattern/.github/workflows/publish-articles.yml') }}`. A chave amarra sistema operacional + versão `v1` + conteúdo do próprio workflow; se o workflow mudar, a chave muda e uma pasta nova é guardada.
+2. **O GitHub copia a pasta guardada para a máquina da rodada** (restaura o cache em `~/compilador`). É uma cópia de trabalho: o que vale entre rodadas é o cache guardado pelo GitHub, não a máquina.
+3. **Usa sem baixar, se estiver pronta.** O passo `Install LaTeX (three paths - apt, TinyTeX, tectonic)` registra o instante (`inicio=$(date +%s)`), cria a pasta se faltar (`mkdir -p "$HOME/compilador"`), escreve no log `pasta compilador chamada do cache: cache-hit=...` e testa, nesta ordem:
+   - **TinyTeX guardado:** se existir `$HOME/compilador/.pronto` **e** `$HOME/compilador/.TinyTeX/bin/x86_64-linux/pdflatex` for executável e responder `--version`, ele entra no `PATH` (`$GITHUB_PATH`), `DRAGONFLY_LATEX` aponta para esse `pdflatex`, instala `poppler-utils` via apt só se `pdftotext` faltar, loga `LaTeX path in use: 0 cache compilador (TinyTeX guardado) - pdflatex OK` e sai do passo **sem baixar o compilador da internet**.
+   - **tectonic guardado:** senão, se existir `$HOME/compilador/.pronto-tectonic` **e** `$HOME/compilador/tectonic` for executável e responder `--version`, `~/compilador` entra no `PATH`, `DRAGONFLY_LATEX=$HOME/compilador/tectonic`, loga `LaTeX path in use: 0 cache compilador (tectonic guardado) - tectonic OK` e sai, também sem baixar.
+4. **Os três caminhos de instalação continuam mantidos** como reserva, na mesma ordem, para quando a pasta vem vazia/incompleta (primeira rodada, chave nova ou cache expirado):
+   - **Caminho 1/3 — apt:** `apt-get install` de `texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended fonts-texgyre lmodern poppler-utils`. Se der certo, é o compilador **desta** rodada e, ainda no mesmo passo, o workflow **guarda o TinyTeX na pasta compilador para as próximas**: baixa o instalador (`https://yihui.org/tinytex/install-bin-unix.sh`) com `TINYTEX_DIR="$HOME/compilador/.TinyTeX"`, roda `tlmgr install` dos pacotes usados (tex-gyre, lm, collections latexrecommended/fontsrecommended/latexextra, l3packages, l3kernel, babel-english, babel-portuges, hyphen-english, hyphen-portuguese, geometry, hyperref, titlesec, enumitem, booktabs, xcolor, microtype, setspace, parskip, caption, fancyhdr, lastpage, needspace, ragged2e, footnotehyper, silence), confere com `kpsewhich` (geometry, hyperref, titlesec, babel) e só então marca `$HOME/compilador/.pronto` (mostra o tamanho com `du -sh`). Se guardar falhar, apaga o TinyTeX parcial e o `.pronto`, avisa no log e o apt da rodada segue valendo — guardar é otimização, não trava a publicação.
+   - **Caminho 2/3 — TinyTeX:** se o apt falhar, baixa o TinyTeX direto para dentro da pasta (`TINYTEX_DIR="$HOME/compilador/.TinyTeX"`), até 3 tentativas (espera 30s entre elas) e o mesmo `tlmgr install`; dando certo, marca `.pronto` e já fica guardado.
+   - **Caminho 3/3 — tectonic:** se o TinyTeX falhar, baixa o tectonic, instala em `$HOME/compilador/tectonic`, marca `.pronto-tectonic` e também fica guardado.
+   - Se os três falharem: `::error::All three LaTeX paths failed (apt, TinyTeX, tectonic)` e a rodada para — igual a antes, nada foi afrouxado.
+5. **O GitHub apaga a cópia no fim; o instalador guardado continua.** A máquina da rodada é descartada pelo GitHub ao terminar o job (a cópia em `~/compilador` some com ela), mas o `actions/cache` guarda a pasta ao fim da rodada quando a chave é nova, e a próxima rodada chama a pasta de novo (passo 1). Por isso a instalação pronta sobrevive entre rodadas sem baixar de novo, mesmo a máquina sendo nova toda vez. Ressalva do próprio cache: cache sem uso por muito tempo pode expirar e a chave muda quando o workflow muda — nesses casos a rodada volta aos três caminhos e guarda de novo (previsto no código, não é erro).
+6. **Tempo registrado no log.** Todo desfecho do passo escreve `tempo instalacao LaTeX: Ns (...)`, medido de `inicio` até o fim do passo, dizendo o caminho: `(cache compilador, sem baixar da internet)`, `(apt + guardar compilador)`, `(TinyTeX baixado e guardado no compilador)` ou `(tectonic baixado e guardado no compilador)`. É esse número que prova, rodada a rodada, quanto a pasta compilador economizou.
+
+### 18.3 Como conferir no log de uma rodada
+
+Actions → rodada do `Publish Dragonfly articles` → passo `Chamar a pasta compilador (cache do compilador LaTeX)` e passo `Install LaTeX...`: procurar `pasta compilador chamada do cache: cache-hit=`, `LaTeX path in use: 0 cache compilador ...` (usou guardado, sem baixar) ou `1/3`, `2/3`, `3/3` (baixou/instalou e guardou), e `tempo instalacao LaTeX: Ns`. `0 cache compilador` com tempo de poucos segundos = pasta funcionando. Sempre `1/3`/`2/3` = cache não está voltando (chave mudou, cache expirado ou `.pronto` não marcado — ver aviso `nao deu para guardar o TinyTeX` no log).
+
+### 18.4 O que não mudou
+
+Publicação, fila, pré-teste, verificação, commit, aviso ao indexador central e aviso ao Resolver continuam como nas seções 3–5; os três caminhos de instalação continuam existindo; nenhum segredo novo foi criado (cache não é segredo e não guarda chave — dentro da pasta vai só o compilador e os marcadores `.pronto`/`.pronto-tectonic`).
