@@ -535,3 +535,8 @@ Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-
 ## Atualização 2026-12-22 20:20 America/Sao_Paulo — indexador Dragonfly (sync-central)
 
 **Última atualização: 2026-12-22 20:20 America/Sao_Paulo.** Causa provada: Literatura publish #14 (19:42) aprovou 44 e rejeitou 3, mas `Verify codes are valid` falhou (`Process completed with exit code 1`); como `Notify central index` tem `if: success()`, foi pulado e nenhum HTTP saiu. A rodada #15 (20:00) aprovou 0 (44 já publicados) e imprimiu `APPROVED=0; NAO CHAMOU O INDEXADOR`. Sync-central estava ativo; última rodada era #55 (19:43). Disparo manual único #56 (20:15-20:16, sucesso) indexou: total 6390 -> 6713 (+323, inclui backlog de outras disciplinas e os 44 de Literatura), commit central `1a5b399`. Programa não foi alterado. Relatório: `relatorios/2026-12-22-2020-indexador-dragonfly-literatura-44.md`.
+
+
+## Atualização 2026-12-22 20:28 America/Sao_Paulo — correção do aviso ao indexador Dragonfly
+
+**Última atualização: 2026-12-22 20:28 America/Sao_Paulo.** Ordem de Paulo: não indexar manualmente, não disparar sync-central, não publicar lote para testar. Correção pontual de 1 linha em `andradepsa/dragonfly/.github/workflows/publish-articles.yml` (passo Notify central indexer, linha 124): `if: success()` -> `if: ${{ !cancelled() }}` com comentário de dia/horário. Assim o aviso sai quando approved != 0 mesmo se Verify codes falhar depois; o script já não chama quando approved=0. Commit central `5a095af`. Sync-central seguiu com 56 rodadas, sem disparo novo. Relatório: `relatorios/2026-12-22-2028-correcao-aviso-indexador-dragonfly.md`. Próximo documento que cair testa sozinho.
