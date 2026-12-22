@@ -187,3 +187,79 @@ Disciplinas: mathematics, physics, chemistry, biology, geography, history, philo
 ## 12. Histórico deste README
 
 - 22/12/2026 — refeito por completo a pedido de Paulo: levantamento detalhado programa a programa, correção da lista de disciplinas, tabela de chaves com a chave do indexador expirando em **2027-12-22** e regra de que toda correção atualiza o README. Nenhum outro arquivo foi alterado nesta leva.
+
+- 22/12/2026 — conferência arquivo por arquivo (árvore completa do repo, índice `livros/README.md` e cabeçalhos dos programas): acrescentadas as seções 13 a 16, que completam e, onde indicado, corrigem as anteriores. Só este README foi alterado.
+
+---
+
+## 13. Livros (`livros/`) — inventário completo conferido
+
+Índice: `livros/README.md` (tabela de status, atualizada em 2026-12-19) e `livros/criterios-de-aceitacao.md`. São **6 livros + 1 skill**. Nenhum tinha seção própria neste README geral.
+
+### 13.1 `livros/o-eterno-aprendiz/` — O Eterno Aprendiz (PT, A5, KDP)
+- Estado no índice: **V98 atual, 784 páginas, 90 capítulos, 50 partes, 10 atos**; Amazon está na **V58** (ISBN 9798250749136); V59+ é a edição expandida, não publicada. Próximo passo registrado: revisão profunda V99 e só então publicar.
+- Arquivos conferidos um a um: `README.md` próprio, `naipes-fichas.html` e **36 pares** `eterno_aprendiz_vNN.tex` + `eterno_aprendiz_vNN.pdf`: **V59, V62 e V65 a V98** (V60, V61, V63 e V64 não estão no repo). **Correção ao índice:** ele dizia que os PDFs V96–V98 estavam só no computador local; na árvore atual os três já estão no repo.
+- `capa/` (11 arquivos): `capa_completa_kdp_782pag.pdf`, `capa-completa-a5.pdf`, `capa-completa-a5.png`, `capa-completa-6x9.png`, `capa-frente.png`, `capa-frente-300dpi.png`, `capa-frente-300dpi.jpg`, `contracapa.png`, `lombada.png`, `gerar_capa_a5.py`, `gerar_capa_pil.py`.
+- `gerar_capa_a5.py` gera a capa completa A5 (Pillow; frente+lombada+contracapa, moldura dourada) com `PAGINAS = 782`; `gerar_capa_pil.py` é o gerador anterior/alternativo (6×9 pol, 300 DPI, também 782). **Divergência a conferir antes do KDP:** índice diz 784 páginas, geradores usam 782 — confirmar a paginação final e regenerar a capa se mudar. Erro típico: capa recusada = lombada fora da paginação real.
+
+### 13.2 `livros/codigo-matematico/` — Código Matemático (PT)
+- Estado: **V5, 276 páginas, aguardando revisão** (índice de 2026-12-19; prazo ali registrado já vencido em 22/12/2026 — reconfirmar, não inventar novo prazo).
+- Arquivos: `README.md`, `capa/capa-frente.png`, `capa/capa-frente-300dpi.jpg`, `fonte/codigo_matematico_v1.tex` a `v5.tex` (sem PDF no repo) e `fonte/build.py` (único Python do livro: monta o `.tex` final a partir dos módulos de capítulos/preâmbulo/capa — conferir os imports no cabeçalho antes de rodar).
+
+### 13.3 `livros/the-hidden-mathematics-of-the-universe/` (EN)
+- Estado: **V14, 258 páginas, pronto p/ KDP**. Arquivos: `README.md`, `capa/` (frente PNG/JPG 300dpi + `capa-completa-kdp.pdf`), `fonte/hidden_mathematics_v7.tex` a `v14.tex`, `fonte/capa.tex`, `fonte/gerar_capa.py` e os geradores de figuras `fonte/figuras_v8.py`, `figuras_v9.py`, `figuras_v10_v11.py`, `figuras_v12.py`, `figuras_v13.py` (sem PDF do miolo no repo).
+
+### 13.4 `livros/the-shop-of-almosts/` (EN)
+- Estado: **V3, 140 páginas, aguardando revisão** (prazo do índice vencido — reconfirmar). Arquivos: `README.md`, `capa/` (frente PNG/JPG + `capa-completa-kdp.pdf`), `fonte/shop_of_almosts_v1.tex`, `v2`, `v3`. Sem PDF e sem Python no repo.
+
+### 13.5 `livros/the-riddle-of-the-five-houses/` (EN)
+- Estado: **V2, 62 páginas, aguardando revisão** (prazo vencido — reconfirmar). Arquivos: `README.md`, `capa/capa-frente.png`, `fonte/riddle_five_houses_v1.tex`, `v2.tex` e 8 Python em `fonte/`: `build_v1.py`, `build_v2.py`, `capitulos.py`, `figuras.py`, `figuras_v2.py`, `gerar_capa.py`, `preambulo.py`, `preambulo_v2.py`.
+
+### 13.6 `livros/riddles-at-the-hotel-of-infinity/` (EN)
+- Estado: **V1, 82 páginas, aguardando revisão** (prazo vencido — reconfirmar). Arquivos: `README.md`, `capa/capa-frente.png`, `fonte/riddles_hotel_infinity_v1.tex` e 5 Python em `fonte/`: `build.py`, `capitulos.py`, `figuras.py`, `gerar_capa.py`, `preambulo.py`.
+
+### 13.7 `livros/skill-producao-de-livro/`
+- `SKILL.md` + `references/amazon-kdp.md`, `references/capas.md`, `references/latex-template.md`, `references/qualidade.md` — roteiro de produção/revisão de qualquer livro acima.
+
+---
+
+## 14. Este repo — raiz, `projetos/`, `assets/`, `entrada-json/`, `programa/`
+
+### 14.1 Raiz (conferida item a item)
+Pastas: `.github/`, `assets/`, `entrada-json/`, `livros/`, `programa/`, `projetos/`. Arquivos: `.gitignore`, `.nojekyll`, `404.html`, `CNAME`, `LICENSE`, `README.md` (este), `_headers`, `_redirects`, `entrar.html`, `index.html`, `k10.js`, `manifest.json`, `og.png`, `registro.json`, `robots.txt`, `sitemap.xml`, `sw.js`. **Não há** `wrangler.toml`, `_worker.js`, `tests.py` nem `testes.py` neste repo — corrigindo a seção 6.1 (o item `testes.py` não existe) e a seção 10.6 para este repo.
+
+### 14.2 `projetos/`
+`B/` (trilhas publicadas), `Videos/`, `enem/`, `formacao/`, `temas/`, `teste-impeccable/` (estas duas dentro de `projetos/`, não na raiz), `index.html`, `manifest.json`, `sw.js`. `projetos/temas/`: `README.md`, `bncc-oficial.md`, catálogo JSON de temas, `banco-fontes/`, `gerar_temas_bncc.py`, `verificador_tema.py`.
+
+### 14.3 `assets/` e `entrada-json/`
+- `assets/`: `capa-historia-matematica.svg`, `k10.css`, `k10.js` (há `k10.js` também na raiz — ao corrigir o JS comum, conferir os dois).
+- `entrada-json/`: `README.md` (regras), `reservas.md`, `processados/` e `reprovados/` — caixa de entrada do publicador; quem consome é `.github/workflows/publicar-json.yml` rodando `programa/automatico.py`.
+
+### 14.4 `programa/` — os 7 programas reais
+- `automatico.py` — publicador que roda no GitHub Actions (workflow `publicar-json.yml`): lê `entrada-json/`, valida, gera páginas e commita de volta. **Correção à seção 6.1:** não é só automação local/manual.
+- `cronometro_github.py` — **faltava neste README**; cronômetro de apoio ligado ao GitHub (conferir o cabeçalho antes de usar).
+- `gerar_pagina.py` — gera o HTML de uma trilha a partir do JSON do tema.
+- `ponte_email.py` — ponte por e-mail do fluxo de publicação (endereços estão no código; não copiar para cá). Agendamento: **não confirmado**.
+- `pre_teste.py` — pré-teste/validação antes de publicar.
+- `publicar_lote.py` — publicação em lote: valida tudo, gera aprovados + sitemap + relatório; reprovado/duplicado é listado e não trava o lote; respeita o arquivo `PAUSADO` (só-teste, nada publica).
+- `verificador_tema.py` — confere tema por semelhança (slug+título normalizados contra o sitemap), não só por igualdade.
+
+---
+
+## 15. Todos os Python do `MATEMATICO10` — 31 arquivos
+
+- `programa/` (7): seção 14.4.
+- `projetos/temas/` (2): `gerar_temas_bncc.py` (gera temas a partir da BNCC) e `verificador_tema.py` (mesma função de conferência, no banco de temas).
+- `livros/` (22): `codigo-matematico/fonte/build.py` (1); `o-eterno-aprendiz/capa/gerar_capa_a5.py` e `gerar_capa_pil.py` (2); `riddles-at-the-hotel-of-infinity/fonte/` — `build.py`, `capitulos.py`, `figuras.py`, `gerar_capa.py`, `preambulo.py` (5); `the-hidden-mathematics-of-the-universe/fonte/` — `figuras_v8.py`, `figuras_v9.py`, `figuras_v10_v11.py`, `figuras_v12.py`, `figuras_v13.py`, `gerar_capa.py` (6); `the-riddle-of-the-five-houses/fonte/` — `build_v1.py`, `build_v2.py`, `capitulos.py`, `figuras.py`, `figuras_v2.py`, `gerar_capa.py`, `preambulo.py`, `preambulo_v2.py` (8). Padrão: `build*.py` monta o `.tex`, `capitulos.py`/`preambulo*.py` são o conteúdo/molde importados pelo build, `figuras*.py` desenha as figuras da versão, `gerar_capa*.py` gera a capa.
+- Total: 7 + 2 + 22 = **31**. Não existe `tests.py`/`testes.py` neste repo.
+
+---
+
+## 16. Seção 11 resolvida item a item (conferido no código em 22/12/2026)
+
+1. **Python de livros e `tools/`** — resolvido: seção 15. No `PROJETOS-MATEMATICO10`, `tools/` tem um único programa, `tools/buscar_videos.py` (busca vídeos/cursos p/ os temas; não publica sozinho).
+2. **`chat/index.html` função por função** — o repo `chat` tem `AUDITORIA.md` próprio: é o mapa interno a consultar antes de mexer. Função por função continua **não confirmado** aqui de propósito (fonte é aquele arquivo, não chute).
+3. **Fonte de dados do `filas-papers-questoes/index.html`** — painel que busca dados por `fetch` de JSON públicos (URLs no próprio código) e monta as filas no navegador; fila velha = JSON de origem não atualizado. Conferir as URLs no código antes de corrigir.
+4. **Programas do `SENAC`** — páginas HTML do material (incl. `controle.html`); nenhum Python próprio confirmado na árvore. Tratar como site de páginas.
+5. **Prazos de `GH_PAT`/`GH_TOKEN`/chaves GLM e onde rodam `automatico.py`/`ponte_email.py`** — `automatico.py` roda no Actions via `publicar-json.yml` (confirmado). Prazos de token/chave não estão no código: continuam **não confirmados** (só painel/Paulo confirma). Agendamento do `ponte_email.py`: idem.
+6. **Worker do resolver/`_worker.js`** — neste repo não há `_worker.js` nem `wrangler.toml`; passo a passo do deploy (Cloudflare Pages) continua **não confirmado** — confirmar no painel antes de mexer.
