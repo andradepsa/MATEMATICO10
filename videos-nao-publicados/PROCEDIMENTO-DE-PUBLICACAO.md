@@ -27,3 +27,6 @@ Publicar pelo Chrome logado do Paulo, sem senha, nada pago. Sem sessão, verific
 Registrar link e estado de cada saída na pasta do vídeo. Atualizar o organograma e o README.
 
 _Atualizado em 2026-12-22 (America/Sao_Paulo)._
+
+
+> **Última atualização: 2026-12-22 19:33 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário. Documento sem data/hora ou com data velha não vale como estado atual. Skill integral: `SKILL-PRODUCAO-DE-VIDEOS.md` nesta pasta.
