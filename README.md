@@ -456,3 +456,15 @@ Criada em 22/12/2026 a pasta [`relatorios/`](relatorios/) na raiz deste reposit�
 - **Cada parte e cada área** tem o seu **relatório da IA** na própria página (função, entrada, saída, prova e próximo passo), incluindo as áreas internas do MATEMATICO10 (`admin/`, `apresentacao/`, `biologia/`, `chat/`, `data/`, `dragonfly/`, `fisica/`, `matematica/`, `projetos/`, `quimica/`, `relatorios/`, `resolver/`, `scripts/`, `tools/`).
 - **Ao vivo:** https://andradepsa.github.io/MATEMATICO10/relatorios/
 - **Regra mantida:** nada foi apagado deste README; esta seção foi apenas acrescentada ao final. Relatórios novos seguem o padrão `relatorios/AAAA-MM-DD-HHMM-projeto-ia-assunto.md`, sem apagar os anteriores.
+
+
+## 23. Correção e lista real do organograma (22/12/2026)
+
+Sem apagar a seção 22, fica registrada a correção: os nomes foram conferidos na lista pública de repositórios de `andradepsa` (29) e a página [`relatorios/index.html`](relatorios/index.html) foi corrigida no commit `fa23482`.
+
+- **Central Dragonfly (5):** `MATEMATICO10`, `PROJETOS-MATEMATICO10`, `matematico10-central-ia`, `entrada-dragonfly`, `dragonfly`.
+- **Resolver, Solvers e Filas (8):** `dragonfly-resolver`, `dragonfly-resolvers`, `dragonfly-solvers`, `fila-matematico10`, `fila2-matematico10`, `fila3-matematico10`, `fila4-matematico10`, `fila5-matematico10`.
+- **Disciplinas Dragonfly (14):** `dragonfly-art`, `dragonfly-biology`, `dragonfly-chemistry`, `dragonfly-geography`, `dragonfly-history`, `dragonfly-languages`, `dragonfly-literature`, `dragonfly-mathematics`, `dragonfly-philosophy`, `dragonfly-physics`, `dragonfly-portuguese`, `dragonfly-research`, `dragonfly-sociology`, `dragonfly-spanish`.
+- **Educação e site pessoal (2):** `SENAC`, `andradepsa.github.io`.
+- **Áreas internas do MATEMATICO10:** `assets/`, `entrada-json/`, `livros/`, `programa/`, `projetos/`, `relatorios/`, `index.html`, `entrar.html`, `formacao.html`, `404.html`, `README.md`, `registro-central.json`, `robots.txt`, `sitemap.xml`, `_headers`, `_redirects`, `.nojekyll`, `teste-impeccable.html`, `.github/` — cada uma com relatório da IA na página do organograma.
+- **Prova ao vivo:** https://andradepsa.github.io/MATEMATICO10/relatorios/ (aguardar a publicação do GitHub Pages após o commit; o arquivo já está em `main`).
