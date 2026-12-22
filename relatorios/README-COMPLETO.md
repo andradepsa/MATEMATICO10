@@ -510,3 +510,18 @@ Sem apagar nada das seções anteriores, fica registrado o fechamento da ordem d
 
 
 > **🔒 REGRA DURA DE FECHAMENTO: alterou qualquer coisa no projeto, antes de terminar atualizar o organograma (`relatorios/index.html`) e este README geral completo (`relatorios/README-COMPLETO.md`), com dia e horário novos, e registrar relatório na pasta `relatorios/` com entrada, saída e prova dos dois atualizados. Sem organograma e README atualizados, o trabalho NÃO está concluído.** Texto sozinho não garante: a prova no relatório e a conferência da IA central são o portão. **Última atualização: 2026-12-22 19:40 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário.
+
+
+---
+
+## Atualização 2026-12-22 19:56 America/Sao_Paulo — cursos Udemy do Paulo
+
+**Última atualização: 2026-12-22 19:56 America/Sao_Paulo.** Regra dura de fechamento: só fecha com dia/horário, entrada, saída e prova ao vivo com ?v= novo. Entrada: Paulo mandou https://www.udemy.com/user/paulo-sergio-de-andrade-7/ e perguntou se os cursos dessa página e o link estavam colocados. Conferido em 2026-12-22 19:55 America/Sao_Paulo: NÃO estavam, nem no organograma padrão nem neste README completo. Saída: seção 15 no organograma (commit edff2bd) e esta seção, com a lista fiel dos 4 cursos da página do instrutor (121 alunos, nota 4,5, 11 avaliações), sem inventar curso:
+
+- **Página do instrutor:** https://www.udemy.com/user/paulo-sergio-de-andrade-7/
+- **Matemática para Inteligência Artificial** — https://www.udemy.com/course/matematicoia/ (nota 5,0, 2 avaliações)
+- **O Mundo da Matemática** — https://www.udemy.com/course/mundodamatematica/ (nota 4,3, 9 avaliações)
+- **Introdução à História da Matemática** — https://www.udemy.com/course/mathhistoria/ (novo)
+- **Educação Matemática: planejar, ensinar e avaliar** — https://www.udemy.com/course/educacao-matematica-planejar-ensinar-e-avaliar/ (novo)
+
+Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-1956 (seção 15). Relatório: `relatorios/2026-12-22-1956-udemy-cursos.md`.
