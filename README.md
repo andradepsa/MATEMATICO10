@@ -10,6 +10,8 @@ Levantamento refeito em **22/12/2026**, conferido no código real (arquivo por a
 **O que conta como programa aqui:** script Python, workflow do GitHub Actions, JavaScript de site/worker/service worker e página HTML com lógica própria (aplicativo). Artigo/trilha/página de conteúdo gerada (são mais de 16 mil HTML na conta, 12,1 mil só neste repo) não é programa: é saída dos programas, e é descrita como saída. Cópias idênticas do mesmo arquivo em vários repos são descritas uma vez, com a lista de onde vivem.
 
 ---
+> **🤖 IA que chegou nesta pasta: procure a pasta do organograma `relatorios/` e abra o organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ para assumir o projeto.** Este README completo fica onde está, não mover. **Última atualização: 2026-12-22 19:31 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário. Documento sem data/hora ou com data velha não vale como estado atual.
+
 
 ## 1. Chaves, tokens e prazos (só nomes, nunca valores)
 
