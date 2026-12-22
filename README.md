@@ -382,3 +382,54 @@ Nada foi apagado das seções anteriores; esta seção só acrescenta a regra.
 ### 19.3 Por que a regra existe
 
 Token é custo da equipe. IA em espera paralela gasta token sem produzir nada; aviso dentro da pasta custa praticamente zero e chama na hora certa. O desenho certo é: **pasta com aviso → caiu trabalho → aviso chama → IA acorda, faz, desliga**. Registrar esta regra aqui para toda IA nova da equipe já entrar sabendo: ninguém fica ligado gastando token à toa.
+
+## 20. Prova do compilador (rodadas 17 e 18) — 22/12/2026
+
+- **Matemática guardou 250MB na rodada 17.**
+- **Na rodada 18, reusou o guardado: Install em 9s.**
+- **Sem o arquivinho `Cópia1`.**
+- **5 disciplinas com cópia.**
+
+
+
+
+
+### 20.1 Resumo da prova
+
+| Rodada | O que aconteceu | Prova registrada |
+|---|---|---|
+| 17 | Matemática guardou o material compilado | **250MB guardados** |
+| 18 | O material guardado foi reusado | **Install em 9s** |
+
+### 20.2 Rodada 17 — Matemática guardou 250MB
+
+- Na rodada 17, a disciplina **Matemática** guardou **250MB**.
+- Esse guardado é a base da prova: o compilador não partiu do zero na rodada seguinte, porque já havia material guardado para reusar.
+- O tamanho registrado é **250MB** — é esse número que deve ser conferido ao comparar as rodadas 17 e 18.
+
+### 20.3 Rodada 18 — reuso, com Install em 9s
+
+- Na rodada 18, o guardado da rodada 17 foi **reusado**.
+- O **Install levou 9s**.
+- O tempo curto do Install na rodada 18 é o sinal do reuso: em vez de refazer tudo, a rodada 18 aproveitou os **250MB** que Matemática já tinha guardado na rodada 17.
+
+### 20.4 Sem o arquivinho `Cópia1`
+
+- A prova foi feita **sem o arquivinho `Cópia1`**.
+- Ou seja: o reuso registrado nas rodadas 17 e 18 **não dependeu** desse arquivinho.
+- Guardar (rodada 17, 250MB) e reusar (rodada 18, Install em 9s) aconteceram sem precisar do `Cópia1`.
+
+### 20.5 Cinco disciplinas com cópia
+
+- São **5 disciplinas com cópia**.
+- A cópia, portanto, não ficou só em Matemática: ela está presente nas **5 disciplinas**.
+- Matemática é a disciplina da prova detalhada acima (250MB na rodada 17, reuso com Install em 9s na rodada 18), e o total registrado é de **5 disciplinas com cópia**.
+
+### 20.6 Conclusão da prova
+
+1. **Guardou:** Matemática, rodada 17, **250MB**.
+2. **Reusou:** rodada 18, **Install em 9s**.
+3. **Sem dependência do arquivinho:** nada de `Cópia1`.
+4. **Alcance:** **5 disciplinas com cópia**.
+
+Registro acrescentado em 22/12/2026, sem apagar nada do que já estava neste README.
