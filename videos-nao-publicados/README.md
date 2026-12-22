@@ -27,3 +27,9 @@ Pasta dos vídeos do Matemático 10 que ainda **não foram postados**.
 - Quando postar, registrar o link publicado e atualizar o organograma.
 
 Organograma: https://www.matematico10.com.br/relatorios/organograma.html
+
+
+## 📌 Observação (2026-12-22)
+
+- **VídeosK10** (`projetos/VídeosK10.html`) é a **videoteca fixa/publicada**.
+- **`videos-nao-publicados/`** é o material que **está sendo postado / falta publicar** — só vídeos reais que faltam publicar, sem inventar título. Em 2026-12-22 nenhum vídeo real pendente foi encontrado no repositório; a fila acima fica _a informar_ até o Paulo indicar os títulos reais.
