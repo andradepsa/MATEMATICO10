@@ -261,3 +261,6 @@ Falta acrescentar lá o que este README registra — só com ordem de Paulo.
 *Atualizado em 22/12/2026 a partir do levantamento completo pedido por
 Paulo (start-here + README do Dragonfly + código real dos 29 repos + sites
 ao vivo). Só este README foi alterado nesta leva.*
+
+
+Raiz também conferida: `entrar.html`, `formacao.html`, `registro-central.html`, `teste-impeccable.html` e `entrada-json/publicar-json.yml` (workflow de publicação via JSON; gatilho detalhado: **não confirmado** — ler o arquivo antes de usar). Erro possível: publicar JSON fora do padrão sem passar pelo verificador.
