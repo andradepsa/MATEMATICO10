@@ -354,3 +354,31 @@ Actions → rodada do `Publish Dragonfly articles` → passo `Chamar a pasta com
 ### 18.4 O que não mudou
 
 Publicação, fila, pré-teste, verificação, commit, aviso ao indexador central e aviso ao Resolver continuam como nas seções 3–5; os três caminhos de instalação continuam existindo; nenhum segredo novo foi criado (cache não é segredo e não guarda chave — dentro da pasta vai só o compilador e os marcadores `.pronto`/`.pronto-tectonic`).
+
+---
+
+## 19. Regra nova de Paulo — aviso dentro da pasta chama a IA só quando precisa (economia de token da equipe, 22/12/2026)
+
+> **REGRA DE ECONOMIA DE TOKEN DA EQUIPE (Paulo, 22/12/2026): IA não fica ligada em paralelo gastando token. Quem vigia é o aviso dentro da pasta; a IA só acorda na necessidade, faz o trabalho e desliga.**
+
+Nada foi apagado das seções anteriores; esta seção só acrescenta a regra.
+
+### 19.1 A regra, com detalhes
+
+1. **O aviso fica dentro da pasta.** Em cada pasta/fila de trabalho (ex.: pasta de entrada de papers/trabalhos, `entrada-json/`, fila da disciplina), quem fica de plantão é um **aviso** — mecanismo barato e sem IA: arquivo-sinal, gatilho do GitHub (push/`workflow_dispatch`/`repository_dispatch`), vigia/programa comum ou equivalente. O aviso não pensa, não lê conteúdo e não gasta token: só percebe que **caiu trabalho** (chegou paper, arquivo, tema ou tarefa nova na pasta) e, aí sim, chama.
+2. **Igual ao aviso que chama programa.** É o mesmo desenho dos avisos que já chamam programa neste sistema: o push em `entrada-json/**` chama o `publicar-json.yml` (seções 6.2 e 17.3), o `repository_dispatch` com a chave do indexador chama o `sync-central.yml` (seções 1, 3.3 e 4), o aviso ao Resolver chama a sincronização (seção 5). Programa nenhum fica rodando em paralelo esperando; ele é chamado pelo aviso quando há o que fazer. **Com a IA é igual:** o aviso chama a IA, e não o contrário.
+3. **IA desligada por padrão.** Nenhuma IA da equipe fica ligada em paralelo, em espera ativa, relendo pasta, sondando fila ou "acompanhando" trabalho que ainda não caiu. IA ligada sem trabalho é token queimado à toa e está proibido por esta regra.
+4. **Só acorda na necessidade.** A IA acorda quando o aviso chama — caiu paper/trabalho na pasta — ou quando Paulo chama diretamente. Acordou, recebe só o necessário para aquela tarefa (o que caiu, onde, e a regra do trabalho), sem carregar contexto à toa.
+5. **Faz e desliga.** Terminado o trabalho (publicou, corrigiu, registrou no README conforme a regra do topo e reportou a prova), a IA **desliga/encerra** e volta a esperar o próximo aviso. Não fica em paralelo "de prontidão", não abre frentes novas por conta própria e não mantém sessão gastando token entre um trabalho e outro.
+6. **Sem trabalho, sem chamada; sem chamada, sem gasto.** Se nada caiu na pasta, nada acorda e nada se gasta. Se o aviso chamar e não houver trabalho de verdade (aviso falso, arquivo repetido, tema já reservado/publicado), a IA confere rápido, registra se for o caso e desliga do mesmo jeito — não inventa trabalho para justificar estar ligada.
+
+### 19.2 Como aplicar na prática
+
+- **Quem monta o fluxo:** ao criar pasta/fila nova, já deixar o aviso dentro dela (gatilho/sinal que chama programa ou IA) em vez de deixar uma IA vigiando a pasta.
+- **Quem é a IA chamada:** entrar, fazer só o que caiu, atualizar o README na mesma leva (regra do topo), reportar a prova e encerrar. Não sondar outras pastas, não reler o sistema inteiro e não ficar em espera ativa pelo próximo item — o próximo aviso chama de novo.
+- **Quem coordena a equipe:** distribuir trabalho por aviso/chamada pontual, não mantendo várias IAs ligadas em paralelo esperando; uma IA por necessidade, pelo tempo da necessidade.
+- **Exceção:** só fica ligada a IA que Paulo mandar ficar ligada, pelo tempo que ele mandar; acabou a ordem, volta a regra.
+
+### 19.3 Por que a regra existe
+
+Token é custo da equipe. IA em espera paralela gasta token sem produzir nada; aviso dentro da pasta custa praticamente zero e chama na hora certa. O desenho certo é: **pasta com aviso → caiu trabalho → aviso chama → IA acorda, faz, desliga**. Registrar esta regra aqui para toda IA nova da equipe já entrar sabendo: ninguém fica ligado gastando token à toa.
