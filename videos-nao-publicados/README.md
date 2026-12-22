@@ -15,3 +15,9 @@ Paulo confirmou que há vídeos criados pela equipe para subir. Busca nos repos/
 - Podcast Matemático 10 no Spotify, em vídeo: https://open.spotify.com/show/47yphW84FE9cjrDUS09cVu
 
 _Atualizado em 2026-12-22 (America/Sao_Paulo)._
+
+
+## 🛠️ Skill e procedimento
+
+- Skill de produção de vídeos (integral, sem resumir): [SKILL-PRODUCAO-DE-VIDEOS.md](SKILL-PRODUCAO-DE-VIDEOS.md)
+- Procedimento de publicação (YouTube, TikTok e podcast Spotify): [PROCEDIMENTO-DE-PUBLICACAO.md](PROCEDIMENTO-DE-PUBLICACAO.md)
