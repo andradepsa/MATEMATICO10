@@ -530,3 +530,8 @@ Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-
 ## Atualização 2026-12-22 20:09 America/Sao_Paulo — links dentro dos cards
 
 **Última atualização: 2026-12-22 20:09 America/Sao_Paulo.** Regra: sempre que mexer, atualizar dia/horário. Só os dois links longos que vazavam foram arrumados quebrando dentro do card, sem trocar endereços: VídeosK10 seção 10 e cursos Udemy seção 15. Outros links normais, sem mexer. Organograma: https://andradepsa.github.io/MATEMATICO10/relatorios/
+
+
+## Atualização 2026-12-22 20:20 America/Sao_Paulo — indexador Dragonfly (sync-central)
+
+**Última atualização: 2026-12-22 20:20 America/Sao_Paulo.** Causa provada: Literatura publish #14 (19:42) aprovou 44 e rejeitou 3, mas `Verify codes are valid` falhou (`Process completed with exit code 1`); como `Notify central index` tem `if: success()`, foi pulado e nenhum HTTP saiu. A rodada #15 (20:00) aprovou 0 (44 já publicados) e imprimiu `APPROVED=0; NAO CHAMOU O INDEXADOR`. Sync-central estava ativo; última rodada era #55 (19:43). Disparo manual único #56 (20:15-20:16, sucesso) indexou: total 6390 -> 6713 (+323, inclui backlog de outras disciplinas e os 44 de Literatura), commit central `1a5b399`. Programa não foi alterado. Relatório: `relatorios/2026-12-22-2020-indexador-dragonfly-literatura-44.md`.
