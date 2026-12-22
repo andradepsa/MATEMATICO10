@@ -433,3 +433,18 @@ Token é custo da equipe. IA em espera paralela gasta token sem produzir nada; a
 4. **Alcance:** **5 disciplinas com cópia**.
 
 Registro acrescentado em 22/12/2026, sem apagar nada do que já estava neste README.
+
+
+---
+
+## 21. Pasta `relatorios/` — relatórios das IAs (22/12/2026)
+
+Criada em 22/12/2026 a pasta [`relatorios/`](relatorios/) na raiz deste repositório, com o arquivo [`relatorios/README.md`](relatorios/README.md) contendo a regra oficial dos relatórios das IAs. Nada foi apagado: esta seção é um acréscimo ao fim deste README, e todo o conteúdo anterior permanece.
+
+**Organização:** impecável, metódica e escalável — um trabalho, um relatório; nada se apaga nem se sobrescreve; a ordem cronológica vem do próprio nome do arquivo; o padrão funciona para qualquer quantidade de IAs, projetos e relatórios.
+
+**Padrão de nome do arquivo:** `AAAA-MM-DD-HHMM-projeto-ia-assunto.md` (data e hora no fuso `America/Sao_Paulo`; projeto, IA e assunto em minúsculas, sem acentos, com hífens no lugar de espaços; arquivo `.md` direto em `relatorios/`, sem subpastas).
+
+**Estrutura obrigatória de cada relatório, nesta ordem:** título; data e hora; projeto; IA responsável; **entrada** (pedido recebido e dados de partida); **saída** (o que foi feito e entregue, com caminhos); **prova** (link, commit, teste ou verificação, com o resultado — sem prova, não é dado como concluído); **próximo** (próximo passo e pendências, ou `Nada pendente.`). O modelo pronto para copiar está em [`relatorios/README.md`](relatorios/README.md).
+
+**Regra:** toda IA que fizer uma alteração, uma análise ou uma entrega relevante neste repositório deve deixar o relatório correspondente em `relatorios/`, seguindo o padrão acima, sem senhas, tokens, chaves ou dados pessoais sensíveis.
