@@ -525,3 +525,8 @@ Sem apagar nada das seções anteriores, fica registrado o fechamento da ordem d
 - **Educação Matemática: planejar, ensinar e avaliar** — https://www.udemy.com/course/educacao-matematica-planejar-ensinar-e-avaliar/ (novo)
 
 Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-1956 (seção 15). Relatório: `relatorios/2026-12-22-1956-udemy-cursos.md`.
+
+
+## Atualização 2026-12-22 20:09 America/Sao_Paulo — links dentro dos cards
+
+**Última atualização: 2026-12-22 20:09 America/Sao_Paulo.** Regra: sempre que mexer, atualizar dia/horário. Só os dois links longos que vazavam foram arrumados quebrando dentro do card, sem trocar endereços: VídeosK10 seção 10 e cursos Udemy seção 15. Outros links normais, sem mexer. Organograma: https://andradepsa.github.io/MATEMATICO10/relatorios/
