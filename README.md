@@ -448,3 +448,11 @@ Criada em 22/12/2026 a pasta [`relatorios/`](relatorios/) na raiz deste reposit�
 **Estrutura obrigatória de cada relatório, nesta ordem:** título; data e hora; projeto; IA responsável; **entrada** (pedido recebido e dados de partida); **saída** (o que foi feito e entregue, com caminhos); **prova** (link, commit, teste ou verificação, com o resultado — sem prova, não é dado como concluído); **próximo** (próximo passo e pendências, ou `Nada pendente.`). O modelo pronto para copiar está em [`relatorios/README.md`](relatorios/README.md).
 
 **Regra:** toda IA que fizer uma alteração, uma análise ou uma entrega relevante neste repositório deve deixar o relatório correspondente em `relatorios/`, seguindo o padrão acima, sem senhas, tokens, chaves ou dados pessoais sensíveis.
+
+
+## 22. Organograma — árvore completa de todos os projetos (22/12/2026)
+
+- **Página:** [`relatorios/index.html`](relatorios/index.html) — organograma em árvore completa do **Matemático10 · Central Dragonfly · Resolver**, com **todos os projetos, todos (29 repositórios)** agrupados em 6 áreas: Central Dragonfly · Resolver e Solvers · IA e Chat · Ciências Dragonfly · Ciências (PT) · Educação e Escola.
+- **Cada parte e cada área** tem o seu **relatório da IA** na própria página (função, entrada, saída, prova e próximo passo), incluindo as áreas internas do MATEMATICO10 (`admin/`, `apresentacao/`, `biologia/`, `chat/`, `data/`, `dragonfly/`, `fisica/`, `matematica/`, `projetos/`, `quimica/`, `relatorios/`, `resolver/`, `scripts/`, `tools/`).
+- **Ao vivo:** https://andradepsa.github.io/MATEMATICO10/relatorios/
+- **Regra mantida:** nada foi apagado deste README; esta seção foi apenas acrescentada ao final. Relatórios novos seguem o padrão `relatorios/AAAA-MM-DD-HHMM-projeto-ia-assunto.md`, sem apagar os anteriores.
