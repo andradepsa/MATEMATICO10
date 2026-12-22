@@ -486,3 +486,15 @@ Sem apagar nada das seções anteriores, fica registrado o fechamento da ordem d
 - **Prova, disciplina `dragonfly-mathematics`, rodada 17 (guardou):** verde em 3m31s, `cache-hit=` vazio (miss), caminho apt, saída “compilador guardado”, pasta com 638M, tempo de instalação 183s, Post-cache salvou a cópia. Dentro do cache (Actions → Caches): `compilador-Linux-v1-d43b0be3…`, 250 MB, branch `main`.
 - **Prova, rodada 18 (pegou a cópia sem baixar):** verde em 37s no total (job 28s), `cache-hit=true`, cópia de 249 MB restaurada em 4s, caminho 0 cache compilador (TinyTeX guardado), Install LaTeX em 9s (contra 183s), Publish verde. Tempo de instalação menor provado: **183s → 9s**.
 - **Arquivinho efêmero “Cópia 1”:** a cada rodada o workflow cria `~/compilador/copia.txt` contendo só `Cópia 1`, mostra o conteúdo no log, confere antes que ele estava ausente na cópia guardada e o remove antes de salvar o cache; ou seja, o arquivinho vive só na máquina efêmera que o GitHub apaga e **não vai na cópia guardada**.
+
+
+## 🗂️ Atualização vigente — 2026-12-22 19:30 America/Sao_Paulo
+
+> **Última atualização: 2026-12-22 19:30 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário. Documento sem data/hora ou com data velha não vale como estado atual.
+
+- **Organograma padrão (dentro de `relatorios/`):** https://andradepsa.github.io/MATEMATICO10/relatorios/ — este README detalhado está ligado dentro do organograma e as informações deste README também estão no organograma; link direto dos dois lados (README → organograma e organograma → README). Não trocar o endereço do organograma.
+- **Central de Estudos:** https://www.matematico10.com.br/projetos/B/ · orientação IA: `entrada-json/ORIENTACAO-IA.md` (postagem direta no GitHub, e-mail cancelado, reserva, pré-teste, janela, máx. 5 JSON/commit).
+- **Papers Dragonfly:** https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md · placar https://d-fly.pages.dev/scoreboard (3.073 papers conferidos em 2026-12-22 19:24-19:25; conferir ao vivo).
+- **Livros:** `livros/` · não publicados dentro de `livros/nao-publicados/` (Riddles at the Hotel of Infinity e The Hidden Mathematics of the Universe, cada um na sua pasta) · procedimento `livros/PROCEDIMENTO-DE-PUBLICACAO.md` · Amazon do autor https://www.amazon.com/stores/PAULO-S%C3%89RGIO-DE-ANDRADE/author/B0CD1CF3V7?ref=ap_rdr&shoppingPortalEnabled=true&ccs_id=b86a49e1-fe7f-4394-9860-6c4dbc24ac05
+- **Vídeos:** `videos-nao-publicados/` · procedimento `videos-nao-publicados/PROCEDIMENTO-DE-PUBLICACAO.md` · skill integral `videos-nao-publicados/SKILL-PRODUCAO-DE-VIDEOS.md` · YouTube https://www.youtube.com/@MATEMATICO1O · TikTok https://www.tiktok.com/@anime_mathy · Podcast https://open.spotify.com/show/47yphW84FE9cjrDUS09cVu · vídeos criados pela equipe ainda aguardando entrega de título/arquivo pela IA criadora, sem inventar.
+- **Rota 10 (só Matemática):** https://hotmart.com/pt-br/marketplace/produtos/rota-10/W111760053R
