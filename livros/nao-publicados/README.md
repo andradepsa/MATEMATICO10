@@ -1,18 +1,15 @@
 # ⏳ Livros não publicados — dentro de livros/
 
-Pasta dos livros reais ainda não publicados, dentro de `livros/`. Só livros reais do projeto (índice em `livros/README.md`); nenhum título inventado. Os arquivos completos para postar ficam nas pastas reais de cada livro, ligadas abaixo — nada é duplicado nem apagado.
+Cada livro real ainda não publicado fica **dentro desta pasta**, na sua própria pasta, com tudo para publicar (LaTeX, PDF, capa se existir, descrição/palavras-chave). Sem link para fora, sem pasta na raiz.
 
-## Aguardando publicação (Amazon KDP)
+## Livros dentro desta pasta
 
-- **Riddles at the Hotel of Infinity** — pasta completa: [`../riddles-at-the-hotel-of-infinity/`](../riddles-at-the-hotel-of-infinity/)
-- **The Hidden Mathematics of the Universe** — pasta completa: [`../the-hidden-mathematics-of-the-universe/`](../the-hidden-mathematics-of-the-universe/)
+- **Riddles at the Hotel of Infinity** — [`riddles-at-the-hotel-of-infinity/`](riddles-at-the-hotel-of-infinity/) (capa/, fonte/ com LaTeX e Python; descrição em `DESCRICAO.md` dentro da pasta do livro)
+- **The Hidden Mathematics of the Universe** — [`the-hidden-mathematics-of-the-universe/`](the-hidden-mathematics-of-the-universe/) (capa/, fonte/ com LaTeX e Python)
 
-## Em produção (pasta já existente na raiz, mantida)
+## Faltas registradas (sem fingir completo)
 
-- **O Eterno Aprendiz (em produção)** — [`../../livros-nao-publicados/o-eterno-aprendiz/`](../../livros-nao-publicados/o-eterno-aprendiz/) · índice: [`../../livros-nao-publicados/`](../../livros-nao-publicados/)
-
-## Já publicados (não ficam aqui)
-
-Código Matemático · O Eterno Aprendiz · The Shop of Almosts · The Riddle of the Five Houses — ver índice em [`../README.md`](../README.md).
+- Conferir em cada pasta o arquivo de descrição/palavras-chave para a postagem; se faltar, registrar aqui e no organograma/README.
+- O Eterno Aprendiz: a versão expandida não publicada fica em [`../o-eterno-aprendiz/`](../o-eterno-aprendiz/) (livro já publicado em versão anterior na Amazon); não há pasta de não publicados na raiz.
 
 _Atualizado em 2026-12-22 (America/Sao_Paulo)._
