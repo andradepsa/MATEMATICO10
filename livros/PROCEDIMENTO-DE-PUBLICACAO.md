@@ -30,3 +30,6 @@ Login, código, dados fiscais e bancários são só do Paulo. Nunca pedir nem re
 Registrar ASIN, ISBN, preço, royalty, estado e pendências. Atualizar a pasta do livro, o índice `livros/README.md`, o README geral e o organograma (https://andradepsa.github.io/MATEMATICO10/relatorios/).
 
 _Atualizado em 2026-12-22 (America/Sao_Paulo)._
+
+
+> **Última atualização: 2026-12-22 19:32 America/Sao_Paulo.** Regra: sempre que mexer neste documento, atualizar dia e horário. Documento sem data/hora ou com data velha não vale como estado atual.
