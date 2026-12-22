@@ -540,3 +540,8 @@ Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-
 ## Atualização 2026-12-22 20:28 America/Sao_Paulo — correção do aviso ao indexador Dragonfly
 
 **Última atualização: 2026-12-22 20:28 America/Sao_Paulo.** Ordem de Paulo: não indexar manualmente, não disparar sync-central, não publicar lote para testar. Correção pontual de 1 linha em `andradepsa/dragonfly/.github/workflows/publish-articles.yml` (passo Notify central indexer, linha 124): `if: success()` -> `if: ${{ !cancelled() }}` com comentário de dia/horário. Assim o aviso sai quando approved != 0 mesmo se Verify codes falhar depois; o script já não chama quando approved=0. Commit central `5a095af`. Sync-central seguiu com 56 rodadas, sem disparo novo. Relatório: `relatorios/2026-12-22-2028-correcao-aviso-indexador-dragonfly.md`. Próximo documento que cair testa sozinho.
+
+
+## Atualização 2026-12-22 20:48 America/Sao_Paulo — verificador v2 pausado
+
+**Última atualização: 2026-12-22 20:48 America/Sao_Paulo.** check_central v2 gera relatório estruturado em `program/check_central_relatorio.json` + `.md` (entrada, saída/resumo, prova, erro exato por página, categorias pagina/json/pdf/latex/indexador, data/hora America/Sao_Paulo). Teste local lote 10 OK; nuvem lote 10 (#18) 0/10, restantes 3878, erro página caindo na home (rota descartada, não retomada). Indexador primeiro, verificador depois; primeira rodada verifica tudo em lotes de 10, depois só novo/alterado/falho. **check-central PAUSADO 20:47** (workflow disabled manually); **sync-central ATIVO**. Relatório: `relatorios/2026-12-22-2048-verificador-v2-pausado.md`.
