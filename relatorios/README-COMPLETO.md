@@ -273,6 +273,11 @@ Pastas: `.github/`, `assets/`, `entrada-json/`, `livros/`, `programa/`, `projeto
 - `programa/` (7): seção 14.4.
 - `projetos/temas/` (2): `gerar_temas_bncc.py` (gera temas a partir da BNCC) e `verificador_tema.py` (mesma função de conferência, no banco de temas).
 - `livros/` (22): `codigo-matematico/fonte/build.py` (1); `o-eterno-aprendiz/capa/gerar_capa_a5.py` e `gerar_capa_pil.py` (2); `riddles-at-the-hotel-of-infinity/fonte/` — `build.py`, `capitulos.py`, `figuras.py`, `gerar_capa.py`, `preambulo.py` (5); `the-hidden-mathematics-of-the-universe/fonte/` — `figuras_v8.py`, `figuras_v9.py`, `figuras_v10_v11.py`, `figuras_v12.py`, `figuras_v13.py`, `gerar_capa.py` (6); `the-riddle-of-the-five-houses/fonte/` — `build_v1.py`, `build_v2.py`, `capitulos.py`, `figuras.py`, `figuras_v2.py`, `gerar_capa.py`, `preambulo.py`, `preambulo_v2.py` (8). Padrão: `build*.py` monta o `.tex`, `capitulos.py`/`preambulo*.py` são o conteúdo/molde importados pelo build, `figuras*.py` desenha as figuras da versão, `gerar_capa*.py` gera a capa.
+
+
+## Atualização 2026-12-22 23:06 America/Sao_Paulo — fila local por IA, lote de 50, MMC
+
+**Última atualização: 2026-12-22 23:06 America/Sao_Paulo.** Cada IA usa o link da página `relatorios/previa-submissao-artigo.html` (commit `e810858`) na sua máquina; aprovado entra na fila local persistente do navegador, sem chave na página, com exportação do pacote. Liberação aos pouquinhos: até 50 por disciplina a cada 5 minutos, nunca tudo de uma vez; se o GitHub avisar, parar e aumentar o intervalo. Programinha local `relatorios/liberar-lote-local.py` (commit `28eff58`) lê o pacote, confere de novo e, só com `--enviar`, grava na article-inbox pelo caminho atual. Escalonamento por MMC garante desencontro para qualquer N de IAs: janela global de 5 minutos, período N x 5, deslocamento (i-1) x 5, ciclo MMC N x 5; simulações 3, 5, 10 e 100 IAs com 0 colisões. Limite real: localStorage cerca de 5 MB por origem; exportar e limpar ao juntar lote grande. Produção não foi trocada nem anunciada como ligada. Relatório: `relatorios/2026-12-22-2306-dragonfly-fila-local-lote-50-mmc.md`.
 - Total: 7 + 2 + 22 = **31**. Não existe `tests.py`/`testes.py` neste repo.
 
 ---
