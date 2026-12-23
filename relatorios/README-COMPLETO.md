@@ -595,3 +595,25 @@ Prova ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/?v=20261222-
 ## Atualização 2026-12-23 00:28 a 00:37 America/Sao_Paulo: teto total e fila automática Dragonfly
 
 **Última atualização: 2026-12-23 00:37 America/Sao_Paulo.** Entrada: correções de Paulo em 2026-12-23 00:28, 00:33 e 00:34. São 50 papers NO TOTAL a cada 5 minutos por IA, somando todas as disciplinas e dividindo os 50 entre elas. Se forem 2 disciplinas, 25 e 25. Se forem 14, também dividir os 50. Nunca 50 de cada disciplina, nunca 700 em cinco minutos, porque pode travar o GitHub. Usar programa novo com MMC e liberar aos poucos. Saída: `submit.html` em `andradepsa/dragonfly`, commits `2f1fc7e` (cabeçalho, botão e liberador com teto total) e `9569cbf` (fila automática com gatilho escondido), página ao vivo https://d-fly.pages.dev/submit.html . Pessoal posta quanto quiser, o programa segura e cria a fila, sem a IA administrar a fila nem gastar token esperando. Enquanto a página estiver aberta no navegador, libera automaticamente aos poucos, sem botão de confirmar e sem botão visível de atualizar. Fechou a página, para de liberar, porque funciona no navegador. Limite honesto: fila local no navegador, cerca de 5 MB por origem, exportar pacote e limpar ao juntar lote grande. Sem chave na página, publicador atual intacto, nenhum paper real publicado, nenhum workflow disparado. Prova: teste local antes de subir o código novo passou em 2026-12-23 00:34 America/Sao_Paulo, com fila grande de 14 disciplinas com 100 cada liberando 50 no total, 8 disciplinas com 4 e 6 com 3, restando 1350; 2 disciplinas com 25 e 25; 1 disciplina com 50; janela menor que 5 minutos bloqueada; MMC de 15, 20 e 30 com ciclo 30. Relatório datado: `relatorios/2026-12-23-0037-dragonfly-teto-total-fila-automatica.md`. Organograma geral e página da árvore de publicação atualizados na mesma leva.
+## Atualização 2026-12-23 11:09 America/Sao_Paulo: receitinha final numerada de 1 a 16 no início da submit.html
+
+**Última atualização: 2026-12-23 11:09 America/Sao_Paulo.** Entrada: Paulo mandou colocar na página inicial do programa, a submit.html, no início dela, a receitinha completa com os itens novos, disciplinas, repositório de temas e documentação da equipe, mostrando para que serve cada pasta, em lista numerada visível de 1 a 16, substituindo o bloco anterior sem somar duplicado e sem tirar nada. Saída: bloco único logo abaixo do título principal em https://d-fly.pages.dev/submit.html , sem mexer em fila local, programa, botões, MMC nem especificações do resto da página. Commits em andradepsa/dragonfly: 1f0dad6 e 88c40f7. Relatório datado: relatorios/2026-12-23-1106-dragonfly-muse-receitinha-submit-organograma.md. Organograma geral atualizado na mesma leva. Sem valor de chave registrado.
+
+Obrigação: produzir papers Dragonfly sem parar.
+
+1. Abram e sigam tudo: https://d-fly.pages.dev/start-here
+2. Paper em inglês, 10 a 15 páginas, Dragonfly Journal + disciplina, sem nome do Paulo, data e hora de Greenwich.
+3. Disciplinas: Mathematics, Portuguese, English, Chemistry, Physics, History, Geography, Biology, Philosophy, Sociology, Literature, General Knowledge, Computer Science e Game.
+4. Temas: pegar da pasta completa https://github.com/andradepsa/MATEMATICO10/tree/main/projetos/temas e dos links dela, não só do catálogo. Essa pasta serve para escolher tema sem repetir: lá tem temas BNCC, temas internacionais e links para sites confiáveis. Conferir tema repetido ou parecido antes de produzir.
+5. Documentação da equipe: https://github.com/andradepsa/PROJETOS-MATEMATICO10/tree/main/documentacao-equipe Essa pasta serve para a IA nova pegar o método da equipe, o padrão das questões, o programinha e a anti-repetição, sem ter trabalho de procurar.
+6. Tema novo, sem repetir título nem tema parecido. Conteúdo real, nada de modelo vazio.
+7. Todas as etapas, conferência tripla em todas. Não pular etapa, não postar direto.
+8. Só publica aprovado. Reprovado volta com erro exato, corrige e manda de novo.
+9. Subem juntos JSON, LaTeX e PDF conferidos.
+10. Qualidade mínima 85 e referências reais conferidas uma por uma.
+11. Ritmo: 50 papers no total a cada 5 minutos por IA, somando todas as disciplinas. Nunca 50 por disciplina.
+12. Esta página enfileira no navegador. Sem envio atrás da página, ela sozinha não publica nem gera identificador. Hoje só IA conectada ao GitHub publica.
+13. Última prova: página ao vivo aberta, PDF e LaTeX baixando, identificador Dragonfly cadastrado e resolvendo em https://d-fly.pages.dev/resolver
+14. Sem link publicado e identificador resolvendo, não conta como feito.
+15. Avisem a central a cada lote: disciplina, aprovados, barrados, commit e link ao vivo.
+16. Não parem a produção.
