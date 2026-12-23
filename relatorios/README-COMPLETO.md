@@ -617,3 +617,8 @@ Obrigação: produzir papers Dragonfly sem parar.
 14. Sem link publicado e identificador resolvendo, não conta como feito.
 15. Avisem a central a cada lote: disciplina, aprovados, barrados, commit e link ao vivo.
 16. Não parem a produção.
+
+
+## 2026-12-23 15:00 America/Sao_Paulo — envio Netlify, instalador, fila 10000
+
+Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fila-10000.md. So Cloudflare e Netlify; expansao futura anotada. Netlify configured:true, seco invalido 422, valido 200 quality 87.5, paper pronto HTTP 201 slug netlify-real-test-20261223, instalador IndexedDB 10000/10000 apos reabrir, liberacao 50/5min, branch limpa linha-envio-20261223 PR #2 sem tocar worker/rotas/publicador.
