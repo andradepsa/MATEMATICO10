@@ -734,3 +734,13 @@ Falta: Cloudflare d-fly ainda serve estatistica velha com 3073, deploy nao pegou
 Ordem de Paulo: passar total a equipe Muse Network e equilibrar disciplinas. Total geral 15097, hoje 1767. Biology 2735, Philosophy 1769, Physics 1355, History 1047, Chemistry 1043, General Knowledge 1039, Portuguese 996, Sociology 979, Computer Science 938, Mathematics 861, Geography 811, English 762, Literature 663, Game 99. Game muito pouco, priorizar menores sem parar guardados. Mensagem as 5 conexoes.
 ## Equipe equilibrar disciplinas 2026-12-24 09:43 America/Sao_Paulo, andradepsageral2@gmail.com
 Ordem direta de Paulo: pagina https://andradepsa.github.io/fly/stats.html passada as 5 conexoes da equipe. Todas responsaveis por produzir todas as disciplinas, olhar stats e equilibrar total por disciplina sempre, priorizando menores, Game 99, sem parar guardados.
+
+## Segundas pastas volume 2 concluidas e virada do active provada (2026-12-24 10:12 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo retomada: provar a virada das feitas, criar as 5 faltantes devagar, auditoria seria com teste e log, sem parar producao, site fora.
+
+- Faltantes criadas devagar, com entrada, workflow de publicacao e pagina: dragonfly-literature-2, dragonfly-general-knowledge-2, dragonfly-computer-science-2, dragonfly-game-2 e central dragonfly-2. Total agora: 15 segundas pastas (14 disciplinas + central), antiga ativa e chamada, volume 2 e a proxima, aberto para 3, 4 em diante.
+- Furo achado na auditoria: volumes.json declarava, mas nada lia nem virava o active, e projects.json/config so tinham volume 1 (central nao chamaria o volume 2). Corrigido no commit cf29631825281f3d639523a27c78ba1476aaa401 da central andradepsa/dragonfly: program/volume_flip.py (le volumes.json, mede o active, so vira ao chegar a 1 GB, antiga continua em volumes, nada movido/apagado), workflow volume-check corrigido (gatilho real Sync central site with discipline papers), config/projects com 28 projetos (14 volume 1 + 14 volume 2).
+- Prova com teste e log: teste simulado fora de producao, 15/15 viradas (central + 14), abaixo de 1 GB nenhuma vira; rodada real verde https://github.com/andradepsa/dragonfly/actions/runs/51591508317 medindo os 15 ativos reais, nenhum chegou a 1 GB, nenhuma virada indevida, producao nao parou. Maior ativo: Biology 505.209.856 bytes.
+- Auditoria 15/15: segunda pasta existe com README, config, volumes, articles.json, index, workflow e reservations; pagina built; active abaixo de 1 GB.
+- Falta, honesto: criar a terceira pasta de cada uma depois da primeira virada (ha tempo, como Paulo disse) e a validade da credencial do segredo DRAGONFLY_VOLUME_TOKEN segue nao provada sem expiracao. Quem fez: andradepsageral2@gmail.com.
