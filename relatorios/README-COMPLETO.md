@@ -695,3 +695,7 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 - **Estado:** automático ligado usando programa existente `program/generate_projects.py` (antes só disciplinas; central não coberta, agora `central_volumes` no mesmo programa), workflow `volume-check.yml` mede a cada publicação. Prova: PR #5 andradepsa/dragonfly, teste run #3 gerou mathematics-2/dragonfly-2, produção run #4 verde.
 - **Segredo:** `DRAGONFLY_VOLUME_TOKEN` falta; chave NÃO criada por esta IA, Paulo não mandou criar agora; valor nunca registrado.
 - **Organograma:** seções README Dragonfly (39 README, descrição/link), README geral, automático 1GB/programas/workflows/segredos, repos atuais, páginas/publicação, pastas/programas MATEMATICO10, estado/prova. Conferido ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/
+
+
+## Segredos 1GB — 2026-12-24 08:52 America/Sao_Paulo, andradepsageral2@gmail.com
+Token exposto apagado. Central andradepsa/dragonfly: nenhum segredo Actions. Disciplinas: CENTRAL_SYNC_TOKEN (só nas disciplinas, p/ disparar central; não disponível na central). Resolver: GH_PAT (só no resolver; não disponível na central). Nenhum serve p/ volume-check na central sem novo segredo DRAGONFLY_VOLUME_TOKEN. Sem valor registrado.
