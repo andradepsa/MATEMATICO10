@@ -975,3 +975,18 @@ Assinado: andradepsageral2@gmail.com. Ordem de Paulo: banner impossivel ignorar 
 - Teste maquina antes: 140 enfileirados, duplicado recusado, seco 50 sem marcar, envio falso 50, trava 240s, falha volta, teto 20000, instalador destino limpo, sem chave no codigo. Prova 20000 anterior 17:09-17:16 perda 0 relogio simulado.
 - Pagina https://andradepsa.github.io/fly/submit.html banner vermelho PARE INSTALE, versao 2026-12-24 17:20, textos corrigidos: versao, navegador, exportar/limpar, liberar_lote_local, fechar pagina, resolvedor fly.
 - Commits dragonfly e65ad6c f6a93ad 06acca5; fly f0f858a 53cafa1. Falta cada IA instalar e confirmar. Ganho painel R$ 0 sem prova nova.
+
+
+## Token GitHub sem login a cada envio (2026-12-24 18:00 America/Sao_Paulo)
+
+Ordem de Paulo: token do GitHub para nao pedir login e qualquer IA usar o programa da fila instalada. Feito por andradepsageral2@gmail.com.
+
+- Metodo seguro aprovado uma vez por maquina: instalar com `python3 program/instalar_fila.py`; se faltar aprovacao, o instalador chama uma unica vez o `gh auth login` e Paulo aprova uma vez. Token escondido no cofre/config do gh, sem expiracao no cabecalho conferido, nunca mostrado.
+- Depois disso, `dragonfly-fila send-window --write` envia sem login manual, qualquer IA naquela maquina. Fila instalada 20000 no disco, navegador 50, liberacao 50 no total a cada 5 minutos.
+- Token nunca dentro do codigo, pagina, banner, chat ou README: codigo publico com token e token vazado. Maquina nova precisa da aprovacao unica.
+- Conferir: `python3 program/github_direct.py auth-check` mostra so o login.
+- Segredo `DRAGONFLY_GITHUB_TOKEN` criado em andradepsa/dragonfly em 2026-12-24, valor nunca mostrado.
+- Prova: testes 15/15, auditoria sem token no codigo, envio real sem login manual em repo de teste commit c7983fd0dcf2 com leitura de volta e limpeza, instalador limpo conferido.
+- Detalhe: https://github.com/andradepsa/dragonfly/blob/main/program/TOKEN-GITHUB.md
+- Commits: github_direct cdcf4fb2a39a, instalar_fila 696308c623e1, teste b1f7da228a73, documento 910c7001c5c8.
+- Falta: cada IA instalar/atualizar na maquina dela e confirmar a central. Banner da pagina de envio ainda nao atualizado nesta rodada.
