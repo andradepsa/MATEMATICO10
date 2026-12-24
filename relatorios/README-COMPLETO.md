@@ -639,3 +639,15 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 
 
 
+
+## Atualização 2026-12-24 05:29 America/Sao_Paulo — cadastro do link novo na página LinkedIn Dragonfly
+
+**Última atualização: 2026-12-24 05:29 America/Sao_Paulo.** Ordem de Paulo em 2026-12-24 05:28 -03: cadastrar o novo link na página do LinkedIn criada para divulgação do projeto Dragonfly, mexendo só no campo de site/website.
+
+- **Página LinkedIn Dragonfly:** https://www.linkedin.com/company/dragonfly-articles/ (Company Page Dragonfly, administrador PAULO SÉRGIO DE ANDRADE; login salvo já ativo).
+- **Link antigo registrado no campo Site:** https://d-fly.pages.dev/ (Cloudflare, página dos papers quebrada).
+- **Link novo cadastrado:** https://andradepsa.github.io/fly/
+- **Onde foi trocado:** Editar página > aba Detalhes > campo URL do site; salvado em 2026-12-24 05:29 -03. Nome, texto, foto e posts não foram alterados; nenhum post novo foi criado (o LinkedIn ofereceu compartilhar a atualização e foi recusado com “Não”).
+- **Prova ao vivo (2026-12-24 05:29 -03):** aberta a página como usuário em https://www.linkedin.com/company/dragonfly-articles/about/?viewAsMember=true — na aba Sobre, campo “Site” exibe o link clicável https://andradepsa.github.io/fly/ .
+- **Pendência relatada, sem mexer (só o campo do site estava autorizado):** o link antigo https://d-fly.pages.dev/ ainda aparece (1) no texto de Visão geral da página e (2) na publicação de 1 dia atrás (“Dragonfly is live… Explore here: https://d-fly.pages.dev/”). Aguardando ordem de Paulo para editar texto/post.
+- **Registro:** este README geral (`relatorios/README-COMPLETO.md`) e o organograma (`relatorios/index.html`, https://andradepsa.github.io/MATEMATICO10/relatorios/ ) completados com este cadastro, só acrescentando, sem refazer o organograma e sem mexer no site visual.
