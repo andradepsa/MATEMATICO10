@@ -915,3 +915,9 @@ Teste na maquina antes de subir: contagem real, chegou 16.844, na fila 0, public
 Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
 
 O que e: link Diagnostico da fila, com texticulo curto (fila, aprovados, reprovados e publicados), dentro de https://andradepsa.github.io/fly/stats.html apontando para https://andradepsa.github.io/fly/diagnostico.html . So esse link e esse texto, sem mudar o modelo nem os tres dados da stats (total do dia, total geral e total por disciplina), sem parar a producao. Arquivo stats.html em andradepsa/dragonfly, commits df2b757, 8e6ccc6 e 62cb7a3. Prova ao vivo: stats 200, diagnostico 200, link presente no arquivo carregado.
+
+## Link Dragonfly no dgfly junto ao Lattes - 2026-12-24 15:45 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
+
+O que e: link discreto Dragonfly para https://andradepsa.github.io/fly/ no rodape de https://dgfly.pages.dev/ , junto e depois do link do Lattes. So esse link, sem mudar a interface aprovada alem disso, sem parar nada. Arquivo index.html em andradepsa/dragonfly-resolver, commit 9f38ad0cb69916db078567a5c3e607e3a23ad8e6. Teste na maquina antes de subir e prova ao vivo: pagina 200 com Lattes e Dragonfly lado a lado no rodape.
