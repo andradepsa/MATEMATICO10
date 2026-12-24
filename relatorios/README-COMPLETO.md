@@ -669,3 +669,13 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 - **Conteúdo dentro do pacote:** README central e Conversas IA; pasta Código; identificador no Drive.
 - **Quem fez:** central andradepsageral2@gmail.com.
 - **Registro:** este README geral (`relatorios/README-COMPLETO.md`) e o organograma (`relatorios/index.html`, https://andradepsa.github.io/MATEMATICO10/relatorios/) completados com este cadastro, só acrescentando o registro, sem mudar o formato. Organograma conferido ao vivo em 2026-12-24 07:29 -03.
+
+
+## Atualização 2026-12-24 08:03 America/Sao_Paulo — Automático de 1 GB nas pastas das disciplinas e da central (ordem de Paulo)
+
+- **Última atualização:** 2026-12-24 08:03 America/Sao_Paulo. **Quem registrou:** andradepsageral2@gmail.com.
+- **O que conversamos:** Paulo ordenou o automático de 1 GB, sendo feito pela IA andradepsageral@gmail.com, nas pastas das disciplinas e na pasta da central. Disciplinas: Matemática, Português, Inglês, Química, Física, História, Geografia, Biologia, Filosofia, Sociologia, Literatura, Conhecimentos Gerais, Computação e Game. A central é separada. O site fica fora.
+- **Regra pedida:** verificar o tamanho a cada publicação; só criar pasta nova ao chegar a 1 GB; a pasta nova é daquela disciplina ou da central; a antiga continua sendo chamada; a nova entra no projeto e passa a ser usada; repetir infinitamente.
+- **Limites:** não parar a produção, não mudar a interface, não alterar o que não é do projeto dela; testar antes, provar e registrar no README e no organograma. Não alterar mais nada.
+- **O que é para verificar quando ela responder:** tamanho verificado a cada publicação; só cria ao chegar a 1 GB; pasta nova da disciplina ou da central; antiga continua sendo chamada; nova entra no projeto e passa a ser usada; repete infinitamente; site fora; produção não parou; interface intacta; nada fora do projeto dela alterado; teste antes; prova ao vivo; registro no README e no organograma.
+- **Está pronto? Não.** Estado: só pedido registrado e mensagem final entregue às 08:02, ainda sem prova. Verificar tudo quando ela responder. Só fica pronto depois da prova.
