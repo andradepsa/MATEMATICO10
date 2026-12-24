@@ -688,3 +688,10 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 - **Expansão manual atual:** hoje a expansão é manual, por `projects_per_discipline` no `config.json` central e `program/generate_projects.py`.
 - **O que verificar:** o automático de 1 GB da seção de 08:03 acima, já com os nomes detalhados deste complemento.
 - **Estado:** ainda não está pronto, sem prova.
+
+
+## Atualização 2026-12-24 08:28 America/Sao_Paulo — automático 1GB e seções organograma
+- **Quem fez:** andradepsageral2@gmail.com.
+- **Estado:** automático ligado usando programa existente `program/generate_projects.py` (antes só disciplinas; central não coberta, agora `central_volumes` no mesmo programa), workflow `volume-check.yml` mede a cada publicação. Prova: PR #5 andradepsa/dragonfly, teste run #3 gerou mathematics-2/dragonfly-2, produção run #4 verde.
+- **Segredo:** `DRAGONFLY_VOLUME_TOKEN` falta; chave NÃO criada por esta IA, Paulo não mandou criar agora; valor nunca registrado.
+- **Organograma:** seções README Dragonfly (39 README, descrição/link), README geral, automático 1GB/programas/workflows/segredos, repos atuais, páginas/publicação, pastas/programas MATEMATICO10, estado/prova. Conferido ao vivo: https://andradepsa.github.io/MATEMATICO10/relatorios/
