@@ -1097,3 +1097,15 @@ Registrado em 2026-12-24 19:29 America/Sao_Paulo por andradepsageral2@gmail.com,
 - Prova ao vivo: HTTP 200, 15.548 bytes, versão 2026-12-24 19:29 America/Sao_Paulo, título NÃO PRECISA DE LOGIN.
 - Conteúdo: todos arquivos e links, lista 1 a 16, instalação, fila 20.000 no disco, navegador 50, liberação 50 no total a cada 5 minutos em lote único, validar, enfileirar, teste seco, envio, IA sem máquina, formato padrão intacto com autor texto, sections text e títulos exatos por tipo incluindo Method, teste de 20.000 sem publicar sintético, conferência final com página, PDF, LaTeX e identificador, erros 422, 409, invalid, sem token, wait_seconds, over_capacity, duplicates, página central 404 e resumo parecido.
 - Estado honesto registrado na página: falta prova igual para todas e fechamento ponta a ponta em todo caminho. Devolutiva com waiting, sent, invalid e erro exato continua obrigatória.
+
+## Limite sem login baixado para 40 (2026-12-24 20:11 America/Sao_Paulo)
+
+Ordem de Paulo: "BAIXA PRA QUARENTA PAPER O LIMITE", reforçada às 20:13: fazer no sem login e não mexer ainda no com login. Motivo: lote de 50 sem compactar estourou 2 MB no envio, erro 413.
+
+- Só caminho sem login mudou: programa da fila instalada em andradepsa/dragonfly, program/fila_instalada.py LIMIT_PER_WINDOW 50 para 40, instalar_fila.py e test_fila_instalada.py acompanhando. Commits a76bd8768db1, fd1cbc332da8, 08270cb17b3d.
+- Páginas em andradepsa/fly: submit.html, sem-login.html e orientacao-sem-login.html, banner vermelho lote de 40, MMC gerencia a fila, versão 2026-12-24 20:12 America/Sao_Paulo. Commit 099275a. Conferido ao vivo nas três com ?v=20261224-2012.
+- Limite novo: 40 papers no total a cada 5 minutos por IA, somando as 14 disciplinas, nunca 40 por disciplina.
+- Não mudou: padrão do paper, MMC, fila guardada de 20.000, navegador guardar 50, caminho com login.
+- Teste na máquina: item válido entra, item inválido barrado local, teste seco libera 40, envio libera 40 em 1 chamada, trava de janela, MMC nunca passa de 40 nem com fila grande.
+- Quem fez: andradepsageral2@gmail.com.
+- Falta: cada IA atualizar o programa instalado por cima, sem recolocar papers, e confirmar sent subindo ou erro exato.
