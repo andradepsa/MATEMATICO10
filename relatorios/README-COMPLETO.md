@@ -1019,3 +1019,10 @@ Feito por andradepsageral2@gmail.com, ordem de Paulo em 2026-12-24 18:16-18:23.
 - Falta honesto: relay ao vivo ainda responde versao antiga e rejeita formato real. Deploy novo nao entrou so pelo GitHub. Publicar no Netlify pode pedir login ou verificacao em duas etapas. Celular de Paulo quebrou em 2026-12-24, autenticador nele, sem uso. Nao disparar login, nao pedir codigo. Parar essa parte ate sessao ja existente ou Paulo liberar outro caminho.
 - Tela de envio ainda nao atualizada nesta rodada com texto sem aprovacao e fila sozinha.
 - Producao atual nao parou. Leitura dos papers nao usa relay.
+
+## Fila instalada sem login e sem aprovacao GitHub, texto da tela atualizado (2026-12-24 18:30 America/Sao_Paulo, andradepsageral2@gmail.com)
+- Ordem de Paulo: atualizar texto da pagina de envio, README geral e organograma. Paulo autorizou editar submit.html em 2026-12-24 18:08.
+- Pagina: https://andradepsa.github.io/fly/submit.html?v=20261224-1830 versao 2026-12-24 18:30 America/Sao_Paulo, commit fly 3db06b2aa6a41f83a283d5e19ab2cbb02ec51d82, prova ao vivo HTTP 200 com texto novo e sem versao 18:08.
+- Texto: instalar programa da fila com python3 program/instalar_fila.py, sem login e sem aprovacao do GitHub, chave escondida no servidor, nunca na pagina, no codigo nem no aplicativo. Fila instalada 20.000 no disco, navegador 50. Liberacao 50 no total a cada 5 minutos, lote unico, somando disciplinas. Continua sem creditos, computador ligado, segundo plano. Erro limpo pelo programa do servidor.
+- Confirmacao recebida: 10matematico10@gmail.com testou e instalou fila nova sem login e sem aprovacao, waiting 0, max 20000, limite 50, segundo plano ligado.
+- Falta honesto: relay novo testado na maquina, publicacao do relay ainda pendente, envio real ao vivo sem aprovacao ainda nao provado. Nao disparar login nem codigo: celular de Paulo quebrou, autenticador nele. Falta cada IA atualizar e confirmar. Producao nao parou. Ganho painel R$ 0 sem prova nova.
