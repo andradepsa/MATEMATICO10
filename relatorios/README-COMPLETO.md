@@ -834,3 +834,11 @@ Quem fez: andradepsageral2@gmail.com. Corrigido só o que faltava, sem parar pro
 - O que: na página do programa https://andradepsa.github.io/fly/submit.html, o item 1 da receita apontava para o endereço velho da Cloudflare. Trocado na origem, arquivo submit.html do repo andradepsa/dragonfly, pelo endereço novo no GitHub: https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md
 - Commit da correção: 18dbcedf8d4128b5867b16944972c122fb490912.
 - Prova: teste na máquina antes de subir, 2 ocorrências trocadas e resto do arquivo igual; ao vivo, arquivo carregado pela página com 0 ocorrência do link velho e 2 do novo, página respondendo 200. Produção sem parar, padrão e interface sem mudança.
+
+## Estenotipia Dragonfly: acorde curto vira frase inteira (teste)
+- O que e: igual ao aparelho do tribunal. A IA escreve so o acorde curto, poucas letras juntas, e o programa expande para a palavra ou frase inteira do paper. Palavra nova vai literal com = na frente. Acorde desconhecido da erro, nunca chuta.
+- Estado: testado na maquina em 2026-12-24, fora de producao, nada subiu para o programa que publica. Producao nao parou. Padrao do paper nao muda.
+- Prova: paper de exemplo no padrao (titulo, journal, abstract, keywords, 5 secoes, declarations, references), texto expandido identico ao original, diff vazio.
+- Numeros: acordes 302 caracteres, cerca de 76 tokens; inteiro 1806 caracteres, cerca de 452 tokens; economia de 83,2% neste exemplo de frases padrao. Dicionario de 32 acordes, cerca de 467 tokens uma vez so, paga em 2 papers deste tamanho se a IA ja souber os acordes. Conteudo novo vai literal e economiza menos.
+- Como usa: escrever so acordes e rodar python3 esteno.py acordes.txt expandido.txt --medir.
+- Feito por andradepsageral2@gmail.com em 2026-12-24 13:10 America/Sao_Paulo.
