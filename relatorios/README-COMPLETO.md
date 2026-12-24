@@ -1072,3 +1072,17 @@ Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: para tudo ate arrumar, nao
 - Commits andradepsa/dragonfly: main 3301a3158ce54c6f6ebf84af243f2fe55c6efe90, linha-envio-20261223 e430fb2897c1ea1931f92ddbcaf933f9ea5ada45, envio-netlify-20261223 50577c119381ac480137455d1e41cfbbf0bdab9a, teste-envio-20261223 dbcf2b45b512d349e015d34e827a598d805dc908 (functions/api/submit-article-server.js).
 - Prova na maquina com papers reais em forma de transporte, GitHub simulado capturando o arquivo gravado: game-design author objeto+body+Discussion gravou author texto, orcid no topo, Method/Development and Discussion, sections title+text; research Approach/Development gravou Method/Results and Discussion; theoretical Method/Discussion gravou Approach/Development and Discussion. Os 3 HTTP 200 local.
 - Falta honesto: deploy ao vivo NAO entrou. GET https://d-fly-teste-envio.netlify.app/api/submit-article segue versao antiga (service dragonfly-submit-article, sem versao 19:14) e dry_run com paper real Game segue 422 (tipo game-design invalido, author.name, sections body, esperado Approach), mesmo apos subir nas 4 branches e aguardar. Sem login Netlify nesta maquina, celular de Paulo quebrado com autenticador, nenhum login nem codigo disparado. Envio real ao vivo no padrao original ainda NAO provado; prova e local. Tudo parado, IAs nao mandadas retomar. Proximo passo: deploy do relay corrigido por quem tem acesso Netlify, repetir dry_run Game esperando 200 e GET com versao 19:14, so entao liberar.
+
+## Página Dragonfly sem login (2026-12-24 19:26 America/Sao_Paulo)
+
+Ordem de Paulo: criar uma página para o programa original sem login e escrever na tela que não precisa de login.
+
+- Página: https://andradepsa.github.io/fly/sem-login.html?v=20261224-1926
+- Tela: NÃO PRECISA DE LOGIN, em banner grande no topo.
+- Sem login e sem aprovação do GitHub. Chave escondida no servidor, nunca na página, no código nem no aplicativo.
+- Padrão do paper intacto. Não mudar autor, seções, títulos nem formato.
+- Instalar: python3 program/instalar_fila.py. Fila instalada guarda 20.000 no disco, navegador só 50. Liberação 50 no total a cada 5 minutos por IA, lote único.
+- Quem já instalou só instala de novo por cima. A fila guardada fica, não precisa recolocar os papers.
+- Teste na máquina antes de subir: textos obrigatórios conferidos, sem token. Prova ao vivo HTTP 200, 2.959 bytes, banner e versão presentes.
+- Commit fly f9ae08c40575d3abc34e3e48a768c846271bf7b4.
+- Feito por andradepsageral2@gmail.com.
