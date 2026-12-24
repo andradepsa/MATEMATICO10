@@ -965,3 +965,13 @@ Estatisticas conferidas em 2026-12-24 as 16:19 America/Sao_Paulo (analise de dad
 - Videos recentes em destaque na aba Conteudo: "Se 1=5, 2=25, 3=125, 4=625, entao 5=?" com 1,4 mil visualizacoes e "Eu tenho 6 ovos. Quebrei 2, fritei 2, comi 2" com 1,1 mil visualizacoes.
 
 Para outra IA: nao confundir com a pasta videos-nao-publicados, que continua sem titulo nem arquivo registrado; estes 22 ja estao dentro do TikTok agendados. Para conferir de novo, abrir o TikTok Studio logado em @anime_mathy; sem login nao da para ver agendados. Nao alterar, apagar nem reagendar sem ordem de Paulo. Ganho comprovado em painel segue R$ 0; recompensas estimadas no TikTok US$ 0 nesta conferencia.
+
+## Fila instalada 20000 e banner na pagina de envio - 2026-12-24 17:20 America/Sao_Paulo
+
+Assinado: andradepsageral2@gmail.com. Ordem de Paulo: banner impossivel ignorar mandando instalar, textos desatualizados atualizados junto.
+- Navegador fila 50 e trava. Instalado na maquina da IA, fila no disco guarda 20000 aguardando. Liberacao 50 no total a cada 5 minutos por IA, somando 14 disciplinas, MMC. Nunca 50 por disciplina.
+- Programa program/fila_instalada.py, instalador program/instalar_fila.py (python3 program/instalar_fila.py cria dragonfly-fila), teste program/test_fila_instalada.py, em andradepsa/dragonfly.
+- Saida no envio atual: dragonfly-fila send-window --write envia pelo program/github_direct.py submit artigo.json --write para article-inbox, sem Cloudflare. Sem --write teste seco. Falha devolve para aguardando. Publicador nao mudou, producao nao parou.
+- Teste maquina antes: 140 enfileirados, duplicado recusado, seco 50 sem marcar, envio falso 50, trava 240s, falha volta, teto 20000, instalador destino limpo, sem chave no codigo. Prova 20000 anterior 17:09-17:16 perda 0 relogio simulado.
+- Pagina https://andradepsa.github.io/fly/submit.html banner vermelho PARE INSTALE, versao 2026-12-24 17:20, textos corrigidos: versao, navegador, exportar/limpar, liberar_lote_local, fechar pagina, resolvedor fly.
+- Commits dragonfly e65ad6c f6a93ad 06acca5; fly f0f858a 53cafa1. Falta cada IA instalar e confirmar. Ganho painel R$ 0 sem prova nova.
