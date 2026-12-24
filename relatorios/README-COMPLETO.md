@@ -990,3 +990,11 @@ Ordem de Paulo: token do GitHub para nao pedir login e qualquer IA usar o progra
 - Detalhe: https://github.com/andradepsa/dragonfly/blob/main/program/TOKEN-GITHUB.md
 - Commits: github_direct cdcf4fb2a39a, instalar_fila 696308c623e1, teste b1f7da228a73, documento 910c7001c5c8.
 - Falta: cada IA instalar/atualizar na maquina dela e confirmar a central. Banner da pagina de envio ainda nao atualizado nesta rodada.
+
+## Tela de envio Dragonfly: token GitHub aprovação uma vez (2026-12-24 18:08 America/Sao_Paulo)
+
+- Quem fez: andradepsageral2@gmail.com, ordem de Paulo, com autorização dele para editar o submit.html.
+- Feito: banner e textos da página https://andradepsa.github.io/fly/submit.html?v=20261224-1808 atualizados. Token GitHub: aprovar uma vez na instalação (python3 program/instalar_fila.py), depois qualquer IA naquela máquina envia sem login manual (dragonfly-fila send-window --write). Token escondido na máquina, nunca na página, no código, no chat ou neste registro. Conferir com python3 program/github_direct.py auth-check.
+- Fila instalada guarda 20.000 no disco. Navegador continua 50. Liberação 50 no total a cada 5 minutos por IA.
+- Prova: teste na máquina antes de subir (banner, versão 18:08, sem login, auth-check, sem valor de token), commit 6f92576 em andradepsa/fly, página ao vivo HTTP 200 com versão 2026-12-24 18:08 e texto sem login manual.
+- Falta: cada IA atualizar na máquina dela e confirmar à central.
