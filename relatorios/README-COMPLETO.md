@@ -1086,3 +1086,14 @@ Ordem de Paulo: criar uma página para o programa original sem login e escrever 
 - Teste na máquina antes de subir: textos obrigatórios conferidos, sem token. Prova ao vivo HTTP 200, 2.959 bytes, banner e versão presentes.
 - Commit fly f9ae08c40575d3abc34e3e48a768c846271bf7b4.
 - Feito por andradepsageral2@gmail.com.
+
+
+## Orientação completa sem login para IA usar aplicativo original Dragonfly
+
+Registrado em 2026-12-24 19:29 America/Sao_Paulo por andradepsageral2@gmail.com, ordem de Paulo: fazer material completo de orientação para a IA não ficar perdida.
+
+- Página nova: https://andradepsa.github.io/fly/orientacao-sem-login.html?v=20261224-1929
+- Commit fly: 6491b1bcbc877994f64c9e5bbb3e4e5d602f28a3
+- Prova ao vivo: HTTP 200, 15.548 bytes, versão 2026-12-24 19:29 America/Sao_Paulo, título NÃO PRECISA DE LOGIN.
+- Conteúdo: todos arquivos e links, lista 1 a 16, instalação, fila 20.000 no disco, navegador 50, liberação 50 no total a cada 5 minutos em lote único, validar, enfileirar, teste seco, envio, IA sem máquina, formato padrão intacto com autor texto, sections text e títulos exatos por tipo incluindo Method, teste de 20.000 sem publicar sintético, conferência final com página, PDF, LaTeX e identificador, erros 422, 409, invalid, sem token, wait_seconds, over_capacity, duplicates, página central 404 e resumo parecido.
+- Estado honesto registrado na página: falta prova igual para todas e fechamento ponta a ponta em todo caminho. Devolutiva com waiting, sent, invalid e erro exato continua obrigatória.
