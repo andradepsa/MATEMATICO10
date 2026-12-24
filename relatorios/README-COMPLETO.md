@@ -921,3 +921,47 @@ O que e: link Diagnostico da fila, com texticulo curto (fila, aprovados, reprova
 Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
 
 O que e: link discreto Dragonfly para https://andradepsa.github.io/fly/ no rodape de https://dgfly.pages.dev/ , junto e depois do link do Lattes. So esse link, sem mudar a interface aprovada alem disso, sem parar nada. Arquivo index.html em andradepsa/dragonfly-resolver, commit 9f38ad0cb69916db078567a5c3e607e3a23ad8e6. Teste na maquina antes de subir e prova ao vivo: pagina 200 com Lattes e Dragonfly lado a lado no rodape.
+
+
+## TikTok @anime_mathy: 22 videos agendados - 2026-12-24 16:22 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, por ordem de Paulo, para outra IA saber sem ler a conversa.
+
+O que e: registro detalhado dos videos ja agendados no TikTok, conferido dentro da conta logada no TikTok Studio em 2026-12-24 as 16:19 America/Sao_Paulo, somente leitura, nada alterado.
+
+Conta: TikTok @anime_mathy, https://www.tiktok.com/@anime_mathy . Endereco de conferencia: https://www.tiktok.com/tiktokstudio/content e https://www.tiktok.com/tiktokstudio/analytics (so abre logado na conta).
+
+Quantidade agendada: 22 videos, um por dia, todos as 07:00, de 25/12/2026 a 15/01/2027. Rascunhos: 0. Ou seja: postando sozinho todo dia ate 15/01/2027; depois dessa data nao ha video agendado registrado nesta conferencia, e preciso agendar novos antes de acabar se Paulo quiser continuar.
+
+Lista completa, data, hora e titulo ou legenda como aparece na lista de Publicacoes do TikTok Studio (titulos truncados na tela, copiados sem inventar o resto):
+
+1. 25/12/2026 07:00 - Um farol pisca a cada 12 segundos, outro a cada 18
+2. 26/12/2026 07:00 - Por que uma volta completa tem 360 graus, e nao 100?
+3. 27/12/2026 07:00 - Por que o relogio tem 12 horas, e nao 10?
+4. 28/12/2026 07:00 - Um pastor conta 17 ovelhas e todas menos 9 fogem. Quantas ficam?
+5. 29/12/2026 07:00 - Por que todo numero elevado a zero da 1?
+6. 30/12/2026 07:00 - Um numero que so divide por 1 e por ele mesmo: 2, 3, 5, 7, 11. Euclides provou que eles nunca acabam
+7. 31/12/2026 07:00 - Qual e o proximo: 1, 11, 21, 1211, 111221?
+8. 01/01/2027 07:00 - Se voce embaralhar um baralho, e quase certo que aquela ordem nunca existiu antes
+9. 02/01/2027 07:00 - Como medir a altura de uma piramide com a sombra de uma vara? Tales
+10. 03/01/2027 07:00 - Um hotel com infinitos quartos lotados recebe mais um hospede. Hilbert resolve
+11. 04/01/2027 07:00 - Por que o xadrez tem 8x8? Um grao no primeiro quadrado, dobrando a cada casa
+12. 05/01/2027 07:00 - Somar 1+2+3+4 ate o infinito da -1/12? Ramanujan
+13. 06/01/2027 07:00 - 0,999 e igual a 1?
+14. 07/01/2027 07:00 - A raiz quadrada de 2 nao e fracao nenhuma. Os pitagoricos
+15. 08/01/2027 07:00 - Por que -1 vezes -1 da +1?
+16. 09/01/2027 07:00 - Dois quadrados perfeitos somam um quadrado perfeito? Pitagoras sim. E cubos? Fermat
+17. 10/01/2027 07:00 - A sequencia 1, 1, 2, 3, 5, 8 aparece em girassois e conchas
+18. 11/01/2027 07:00 - Quatro cores bastam para pintar qualquer mapa sem vizinhos iguais?
+19. 12/01/2027 07:00 - Uma faixa com meia torcao tem um lado so: a fita de Mobius
+20. 13/01/2027 07:00 - Dobre uma folha 42 vezes e ela chega a Lua?
+21. 14/01/2027 07:00 - Voce escolhe uma porta, o apresentador abre outra vazia: Monty Hall
+22. 15/01/2027 07:00 - Um triangulo retangulo tem lados 3 e 4. A hipotenusa e 5, certo? E se os lados forem 5 e 12?
+
+Estatisticas conferidas em 2026-12-24 as 16:19 America/Sao_Paulo (analise de dados do TikTok Studio, com aviso de atualizacao em 22/12/2026):
+- Perfil: 4 seguidores, 0 seguindo, 67 curtidas no total.
+- Ultimos 7 dias: 1,4 mil visualizacoes de video (+170, +13,5%), 4 visualizacoes de perfil, 30 curtidas, 0 compartilhamentos, seguidores liquidos 2 (total 4).
+- Ultimos 365 dias: 2,7 mil visualizacoes de video, 4 visualizacoes de perfil, 57 curtidas, 0 comentarios, 0 compartilhamentos, recompensas estimadas US$ 0.
+- Videos recentes em destaque na aba Conteudo: "Se 1=5, 2=25, 3=125, 4=625, entao 5=?" com 1,4 mil visualizacoes e "Eu tenho 6 ovos. Quebrei 2, fritei 2, comi 2" com 1,1 mil visualizacoes.
+
+Para outra IA: nao confundir com a pasta videos-nao-publicados, que continua sem titulo nem arquivo registrado; estes 22 ja estao dentro do TikTok agendados. Para conferir de novo, abrir o TikTok Studio logado em @anime_mathy; sem login nao da para ver agendados. Nao alterar, apagar nem reagendar sem ordem de Paulo. Ganho comprovado em painel segue R$ 0; recompensas estimadas no TikTok US$ 0 nesta conferencia.
