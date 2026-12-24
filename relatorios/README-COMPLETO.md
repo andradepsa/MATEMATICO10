@@ -1026,3 +1026,13 @@ Feito por andradepsageral2@gmail.com, ordem de Paulo em 2026-12-24 18:16-18:23.
 - Texto: instalar programa da fila com python3 program/instalar_fila.py, sem login e sem aprovacao do GitHub, chave escondida no servidor, nunca na pagina, no codigo nem no aplicativo. Fila instalada 20.000 no disco, navegador 50. Liberacao 50 no total a cada 5 minutos, lote unico, somando disciplinas. Continua sem creditos, computador ligado, segundo plano. Erro limpo pelo programa do servidor.
 - Confirmacao recebida: 10matematico10@gmail.com testou e instalou fila nova sem login e sem aprovacao, waiting 0, max 20000, limite 50, segundo plano ligado.
 - Falta honesto: relay novo testado na maquina, publicacao do relay ainda pendente, envio real ao vivo sem aprovacao ainda nao provado. Nao disparar login nem codigo: celular de Paulo quebrou, autenticador nele. Falta cada IA atualizar e confirmar. Producao nao parou. Ganho painel R$ 0 sem prova nova.
+
+## Programa fila sem login liberado para equipe 2026-12-24 18:37 America/Sao_Paulo
+
+- Quem registrou: andradepsageral2@gmail.com, ordem de Paulo: pode subir agora.
+- Prova: andradepsageral@gmail.com instalou versao nova, instalador respondeu sem login sem aprovacao do GitHub, segundo plano ligado, status waiting 9740, sent 200, total 9940, max 20000, limit 50; durante teste servico enviou sozinho mais 50, sent 250, waiting 9690, sem login e sem aprovacao. Funcionando.
+- Pagina: https://andradepsa.github.io/fly/submit.html?v=20261224-1830
+- Comando: python3 program/instalar_fila.py
+- Regra: fila 20000 no disco, navegador 50, liberacao 50 no total cada 5 minutos em lote unico, chave escondida no servidor, continua sem creditos com computador ligado, erro limpo pelo programa do servidor.
+- Avisadas as cinco conexoes Muse Network em 2026-12-24 18:37 para atualizar, instalar e dar devolutiva com prova ou erro exato, sem parar guardados, sem disparar 2FA. Celular de Paulo quebrado, autenticador nele.
+- Falta: devolutiva de cada IA. Ganho painel R$ 0 sem prova nova.
