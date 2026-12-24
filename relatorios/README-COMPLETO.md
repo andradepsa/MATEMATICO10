@@ -884,3 +884,13 @@ Como funciona: a pagina busca o indice central no GitHub e conta a fila de cada 
 Teste na maquina antes de subir: sintaxe do JavaScript aprovada, auditoria sem travessao, sem Cloudflare e sem escrita. Numeros reais conferidos na mesma fonte em 2026-12-24 15:07 America/Sao_Paulo: chegou 16.844, na fila agora 0, publicado 16.844, soma das disciplinas igual ao total do indice. Prova ao vivo depois de subir: pagina respondeu 200 com a versao no topo.
 
 Limite honesto: a contagem da fila usa a API publica do GitHub no navegador de quem abre, que tem limite de chamadas por hora. Se estourar, a linha mostra ? e o publicado continua certo. Esta central verifica a pagina quando Paulo pedir.
+
+## Fila de papers corrigida, sem ponto de interrogacao - 2026-12-24 15:16 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
+
+Problema: Paulo abriu https://andradepsa.github.io/fly/fila.html e Chegou na fila e Na fila agora mostravam ? em todas as disciplinas. Causa: a pagina chamava a API publica do GitHub no navegador, que tem limite por hora e nao respondeu.
+
+Correcao, sem mexer no programa de publicacao e sem parar producao: a pagina nao chama mais a API publica. Um programa a parte no repositorio andradepsa/fly, .github/scripts/fila.py com .github/workflows/fila.yml, conta a cada 5 minutos os JSON em article-inbox das 14 disciplinas e le o indice central de publicados, gravando o arquivo pronto fila.json. A pagina fila.html, versao 2026-12-24 15:14 America/Sao_Paulo, le so esse arquivo pronto e mostra os numeros e a hora da contagem. Commit da correcao em andradepsa/fly: a40adea0077ffaf23f8ebf5a00bc6634f81f1803.
+
+Teste na maquina antes de subir: contagem real das 14 disciplinas, chegou 16.844, na fila agora 0, publicado 16.844, igual aos publicados que Paulo viu na tela; sintaxe do JavaScript e do workflow aprovadas; auditoria sem API publica na pagina. Prova ao vivo depois de subir: pagina 200 com versao 15:14, fila.json 200 gerado pela rodada 51641809556 do GitHub Actions em 2026-12-24T18:15:08Z, numeros sem ?. Limite honesto: a contagem atualiza a cada 5 minutos pelo agendamento do GitHub, que pode atrasar; a hora da contagem aparece na pagina.
