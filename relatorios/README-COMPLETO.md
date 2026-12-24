@@ -1047,3 +1047,9 @@ Feito por andradepsageral2@gmail.com, ordem de Paulo de colocar tudo na página.
 - Regras na página: fila instalada 20.000 no disco, navegador 50, liberação 50 no total a cada 5 minutos por IA em 1 chamada em lote, continua sem créditos com computador ligado em segundo plano, chave escondida só no servidor.
 - Prova: teste local de textos obrigatórios e sem token passou; página ao vivo HTTP 200 com 17.704 bytes, versão 18:49, lista 1 a 16 e caminho sem máquina presentes, após build do GitHub Pages concluir.
 - Estado honesto registrado na página: andradepsageral@gmail.com relatou sent 250 sem login; 10matematico10@gmail.com e English/History ainda relataram envio travado. Não é prova de todas as máquinas. Falta cada IA atualizar, testar e confirmar com prova ou erro exato.
+
+## Correcao programa fila Dragonfly, 2026-12-24 18:55 America/Sao_Paulo, andradepsageral2@gmail.com
+- Origem: relay ao vivo espera author {name,orcid}, sections[].body, titulo Discussion e tipos antigos; pagina/exemplo usam author texto, sections[].text, Development and Discussion. Paper certo tomava 422. Copia velha pedia token/login. Invalido entrava e so falhava no relay.
+- Correcao: validacao local antes enfileirar/enviar com erro exato, comando validate-file, conversao automatica formato relay so na chamada em lote, instalador baixa versao atual publica sem login, falha relay trava janela 5 min, invalido antigo sai da frente marcado invalid.
+- Prova maquina: teste fila verde, exemplo valido entra, invalido tipo Qwen barrado local, relay real dry_run convertido HTTP 200 quality 92. Envio producao nao feito nesta rodada para nao publicar teste.
+- Commits dragonfly f1d80f8, 2fe07a2, 78913de; fly aadc7d3, pagina versao 18:55. Falta: cada IA atualizar rodando instalador e devolutiva prova ou erro exato. Ganho R$ 0.
