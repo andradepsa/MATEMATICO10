@@ -773,3 +773,31 @@ Feito por andradepsageral2@gmail.com a pedido de Paulo. Testado na máquina prim
 - Testado antes de producao: testes locais 9/9; teste seco real resolveu Dragonfly-rDHEDaxMONXo e register da mesma URL devolveu o mesmo codigo; submit seco apontou dragonfly-game/article-inbox sem gravar. Auditoria: nenhuma chave no codigo.
 - Paginas novas: https://andradepsa.github.io/fly/resolver.html e https://andradepsa.github.io/fly/submit.html sem chamar d-fly.pages.dev para cadastro/envio; cadastro novo e envio pela equipe com o programa acima.
 - Falta / nao excluir ainda: pagina antiga https://d-fly.pages.dev continua no ar; codigos ja divulgados apontam para ela e cadastro publico sem login nao grava em pagina estatica do GitHub sem expor chave. Excluir so depois de prova e troca dos destinos.
+
+
+## Exclusao dos 12 papers sem PDF/LaTeX na origem - 2026-12-24 12:15 America/Sao_Paulo, andradepsageral2@gmail.com
+
+Ordem de Paulo em 2026-12-24 11:48 America/Sao_Paulo: excluir os 12 papers sem PDF e sem LaTeX na origem achados na auditoria de 24/12.
+
+Identificacao com prova antes: 12 papers, um por disciplina (Matematica, Quimica, Fisica, Historia, Geografia, Biologia, Filosofia, Sociologia, Literatura, Conhecimentos Gerais, Computacao e Game; Portugues e Ingles sem caso), presentes em articles.json da disciplina e no indice central, sem pasta articles/<slug>/ na origem, com article.pdf e article.tex respondendo 404 nas 24 URLs conferidas ao vivo. Sao os 12 primeiros papers, de 2026-12-20, codigos legados de 10 caracteres estendidos para 12.
+
+- dragonfly-mathematics: `open-identifiers-for-science-communication` (Dragonfly-SzPM65PEGhQE)
+- dragonfly-chemistry: `green-chemistry-principles-atom-economy-and-sustainable-transformation-of-chemical-practice` (Dragonfly-PJPayrHEFAkM)
+- dragonfly-physics: `oscillators-from-harmonic-motion-to-nonlinear-and-quantum-dynamics` (Dragonfly-d1gVWBYsrXr0)
+- dragonfly-history: `oral-history-testimony-memory-ethics-archives-digital` (Dragonfly-7LkORe6eyuoh)
+- dragonfly-geography: `urban-heat-islands-and-heatwaves-geography-of-warming-cities` (Dragonfly-Z0kv2gayyqVz)
+- dragonfly-biology: `crispr-genome-editing-mechanisms-systems-editing-applications-and-ethics` (Dragonfly-SENobB6ThIQN)
+- dragonfly-philosophy: `ethics-of-artificial-intelligence-moral-status-responsibility-bias-alignment-governance` (Dragonfly-6WIEkPBGffn4)
+- dragonfly-sociology: `platformization-and-algorithmic-governance-a-sociological-review` (Dragonfly-H61UbFWhDEFd)
+- dragonfly-literature: `narration-and-narrative-voice-in-literature` (Dragonfly-PwV6uuFLJgxH)
+- dragonfly-general-knowledge: `literacy-background-knowledge-and-lifelong-learning-a-review` (Dragonfly-RFwCxvghUexE)
+- dragonfly-computer-science: `sorting-algorithms-comparative-survey` (Dragonfly-Tu5SVnyIAjTR)
+- dragonfly-game: `feedback-in-game-design-loops-juice-flow` (Dragonfly-VYi5o6yqaggS)
+
+Feito, sem parar producao, testado antes em Game (teste local de remocao com JSON valido e contagem -1, depois commit e rodada de publicacao verde regenerando listagem, total Game 418 -> 417):
+- Origem, 12 repos de disciplina: removidos de identifier-registry.json (fonte do articles.json), articles.json, resolver-map.json e resolve-map.json, um commit por repo (ex.: dragonfly-game 92a990b, dragonfly-physics bc1d7d4, dragonfly-biology e5228f3). Rodada publish-articles disparada em cada disciplina para o programa oficial regenerar indice, sitemap, OAI e listagens.
+- Central andradepsa/dragonfly, commit 303689e4ee6a59fb1c98e9d3fbb5675817781a77: apagados data/<slug>.json dos 12; removidos de code-registry.json (16095 -> 16083), code-legacy.json (12 -> 0), resolver-map.json e resolve-map.json (24 chaves, codigo atual + legado), urn-map.json (12 -> 0), indice articles-index (16095 -> 16083) e shards por disciplina, articles-index.json total 16083 e sitemap-articles-0001.xml (-12 linhas).
+
+Prova depois, auditoria: slug dos 12 com 0 ocorrencias em articles.json, identifier-registry.json, resolver-map.json e resolve-map.json das 12 origens; no central, 0 no indice (16083 linhas, total 16083, soma por disciplina 16083), 0 em code-registry, code-legacy, resolver-map, resolve-map, urn-map e sitemap, e data/<slug>.json dos 12 respondendo 404. Sincronizacao central disparada depois (run 51611005830) fechou verde e nao trouxe os 12 de volta, total seguiu 16083. Fly respondeu 200.
+
+Falta: rodada de regeneracao de Geografia (run 51609622846) ainda em andamento na instalacao do LaTeX na hora deste registro; a fonte de Geografia ja esta excluida (articles.json e registros com 0 ocorrencia), faltando so a regeneracao dos arquivos derivados dela fechar. Codigos dos 12 nao resolvem mais, por ordem de exclusao. Quem fez: andradepsageral2@gmail.com, 2026-12-24 12:15 America/Sao_Paulo.
