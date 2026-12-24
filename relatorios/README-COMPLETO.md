@@ -703,3 +703,7 @@ Token exposto apagado. Central andradepsa/dragonfly: nenhum segredo Actions. Dis
 ## Atualização 2026-12-24 08:58 America/Sao_Paulo, chave do automático de 1 GB criada pelo método novo
 
 Quem fez: andradepsageral2@gmail.com. Método criado a pedido de Paulo: ele aprova uma vez com código na página do GitHub, o programa cria a chave escondida sozinho, sem foto, sem copiar e colar, sem mostrar valor. Segredo DRAGONFLY_VOLUME_TOKEN criado no repo central andradepsa/dragonfly às 08:57 America/Sao_Paulo de 2026-12-24, valor nunca mostrado nem registrado. Serve para todas as IAs: a chave fica guardada na central e o programa trabalha sozinho. Teste ao vivo: Volume check 1GB rodada 51580130550 verde. Automático completo: mede a cada publicação, só cria pasta nova ao chegar a 1 GB, nas 14 disciplinas e na central, site fora, pasta antiga continua chamada, nova entra e passa a ser usada, sem parar produção.
+
+## Token GitHub
+
+2026-12-24 09:01 America/Sao_Paulo, quem fez: andradepsageral2@gmail.com. Método de criar chave sem dor de cabeça: Paulo aprova uma vez com código em github.com/login/device, o programa cria a chave escondida sozinho, sem foto, sem copiar e colar, sem mostrar valor. Token que aparece em foto é apagado. Segredo DRAGONFLY_VOLUME_TOKEN na central andradepsa/dragonfly, criado 2026-12-24 às 08:57, serve para todas as IAs, teste Volume check 1GB rodada 51580130550 verde. Seção Token GitHub também no organograma.
