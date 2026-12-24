@@ -998,3 +998,24 @@ Ordem de Paulo: token do GitHub para nao pedir login e qualquer IA usar o progra
 - Fila instalada guarda 20.000 no disco. Navegador continua 50. Liberação 50 no total a cada 5 minutos por IA.
 - Prova: teste na máquina antes de subir (banner, versão 18:08, sem login, auth-check, sem valor de token), commit 6f92576 em andradepsa/fly, página ao vivo HTTP 200 com versão 2026-12-24 18:08 e texto sem login manual.
 - Falta: cada IA atualizar na máquina dela e confirmar à central.
+
+## Relay sem aprovacao e fila sozinha sem IA (2026-12-24 18:23 America/Sao_Paulo)
+
+Feito por andradepsageral2@gmail.com, ordem de Paulo em 2026-12-24 18:16-18:23.
+
+- Aplicativo instalado roda sem login e sem aprovacao do GitHub em cada maquina.
+- Chave escondida so no servidor do relay. Token nunca no aplicativo, codigo publico, pagina, chat ou README.
+- Fila instalada guarda 20.000 no disco. Navegador continua 50.
+- Liberacao 50 no total a cada 5 minutos por IA, somando disciplinas.
+- Envio em 1 chamada em lote por janela de ate 50. Nada paper por paper, nada codigo por codigo, nada leitura repetida.
+- Relay novo aceita o formato real atual do paper, sem mudar padrao do paper.
+- Relay novo faz no maximo 2 chamadas ao GitHub por lote: 1 consulta em lote e 1 mutacao em lote.
+- Conta com 5 IAs sem parar: relay 5 chamadas a cada 5 minutos, 60 por hora, 1.440 por dia, 43.200 em 30 dias.
+- Limite antigo Netlify de 125.000 chamadas por site por mes: uso 34,6 por cento, folga 81.800. Plano atual da conta nao conferido sem login.
+- GitHub: 120 chamadas por hora com 5 IAs, limite autenticado de 5.000 por hora, uso 2,4 por cento, folga 4.880 por hora.
+- Programa instalado roda sozinho em segundo plano a cada 5 minutos, sem IA e sem creditos, computador ligado. Servico reinicia apos falha ou fechamento. Linux: servico do usuario ou segundo plano com reinicio. Windows: tarefa a cada 5 minutos.
+- Prova local: lote de 50 em 1 chamada ao relay e 2 ao GitHub; teste seco 1 consulta; formato errado barrado sem chamar GitHub; fila 120 liberou 50 em 1 chamada e travou janela; daemon falhou na primeira rodada simulada, continuou e enviou 100 nas duas seguintes; instalador limpo sem login e sem aprovacao; auditoria sem token no codigo.
+- Subido no GitHub: submit-server.js commit ef21c867908e, fila commit 3af773181851, instalador commit 750bd6e44685. Ramos existentes do relay tambem atualizados: teste a91b784e73d6 e envio 2857464bdcd9.
+- Falta honesto: relay ao vivo ainda responde versao antiga e rejeita formato real. Deploy novo nao entrou so pelo GitHub. Publicar no Netlify pode pedir login ou verificacao em duas etapas. Celular de Paulo quebrou em 2026-12-24, autenticador nele, sem uso. Nao disparar login, nao pedir codigo. Parar essa parte ate sessao ja existente ou Paulo liberar outro caminho.
+- Tela de envio ainda nao atualizada nesta rodada com texto sem aprovacao e fila sozinha.
+- Producao atual nao parou. Leitura dos papers nao usa relay.
