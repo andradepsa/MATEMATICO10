@@ -1109,3 +1109,14 @@ Ordem de Paulo: "BAIXA PRA QUARENTA PAPER O LIMITE", reforçada às 20:13: fazer
 - Teste na máquina: item válido entra, item inválido barrado local, teste seco libera 40, envio libera 40 em 1 chamada, trava de janela, MMC nunca passa de 40 nem com fila grande.
 - Quem fez: andradepsageral2@gmail.com.
 - Falta: cada IA atualizar o programa instalado por cima, sem recolocar papers, e confirmar sent subindo ou erro exato.
+
+## Porto seguro com login (2026-12-24 20:37 America/Sao_Paulo)
+
+Ordem de Paulo: pegar a versão atual com login e criar cópia chamada PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER. Autorização expressa dele às 20:37 para copiar mesmo com aviso de segurança. Sem login esquecido nesta tarefa.
+
+- Cópia fiel em andradepsa/dragonfly, pasta `PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/`, commit b93f316. Registro em `PORTO-SEGURO.md` do mesmo repositório, máximo de três portos seguros.
+- Arquivos copiados de `program/`: github_direct.py, test_github_direct.py, TOKEN-GITHUB.md sem valor de token, github_api.py.
+- Prova: os quatro arquivos da cópia conferem byte a byte com os originais, mesmo sha256 em cada par.
+- Como restaurar: copiar os quatro de volta para `program/`, sem mudar nome nem conteúdo, conferir byte a byte e só então testar.
+- Não mudou: produção, padrão do paper, MMC, limite e caminho sem login.
+- Quem fez: andradepsageral2@gmail.com.
