@@ -622,3 +622,20 @@ Obrigação: produzir papers Dragonfly sem parar.
 ## 2026-12-23 15:00 America/Sao_Paulo — envio Netlify, instalador, fila 10000
 
 Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fila-10000.md. So Cloudflare e Netlify; expansao futura anotada. Netlify configured:true, seco invalido 422, valido 200 quality 87.5, paper pronto HTTP 201 slug netlify-real-test-20261223, instalador IndexedDB 10000/10000 apos reabrir, liberacao 50/5min, branch limpa linha-envio-20261223 PR #2 sem tocar worker/rotas/publicador.
+
+## Atualização 2026-12-24 05:28 America/Sao_Paulo — cadastro do site Matemático10 e troca do link Dragonfly
+
+**Última atualização: 2026-12-24 05:28 America/Sao_Paulo.** Ordem de Paulo em 2026-12-24 05:25 -03, só a partinha combinada: trocar só o link quebrado da Cloudflare no site dele, sem alterar nada mais do site (interface, texto, card e formato intactos), sem mexer no resolvedor `dgfly.pages.dev` e sem parar produção de papers.
+
+- **Site:** https://www.matematico10.com.br/
+- **Subpágina:** https://www.matematico10.com.br/entrar (arquivo `entrar.html` neste repositório, card Dragonfly, linha 187).
+- **Onde estava:** busca por `d-fly.pages.dev` neste repositório mostrou que a home não tinha esse link e que, nas subpáginas do site, só esse card tinha `href="https://d-fly.pages.dev/"`. Os outros resultados eram de outras frentes (resolvedor/redirect, programa e relatórios), não o card do site, e não foram mexidos.
+- **Troca:** link antigo da Cloudflare `https://d-fly.pages.dev/` (quebrado) trocado só nesse card por https://andradepsa.github.io/fly/ . Decisão de Paulo: não usar mais Cloudflare para a página dos papers; usar GitHub.
+- **Prova ao vivo (2026-12-24 05:28 -03):** aberto https://www.matematico10.com.br/entrar?v=202612240531 , página inteira conferida no modo claro (a página não tem botão de tema; segue o sistema, por isso o modo escuro não foi alternado nela), o card Dragonfly agora leva para https://andradepsa.github.io/fly/ e o clique abriu a página com o nome Dragonfly (título “Dragonfly — Science Communication and Scientific Articles”). O card do resolvedor continua apontando para https://dgfly.pages.dev/ .
+- **Registro:** este README geral (`relatorios/README-COMPLETO.md`) e o organograma (`relatorios/index.html`, seção 5, https://andradepsa.github.io/MATEMATICO10/relatorios/ ) completados com este cadastro do site, só acrescentando, sem refazer o organograma e sem mexer em nenhuma outra página do site.
+
+
+
+
+
+
