@@ -651,3 +651,21 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 - **Prova ao vivo (2026-12-24 05:29 -03):** aberta a página como usuário em https://www.linkedin.com/company/dragonfly-articles/about/?viewAsMember=true — na aba Sobre, campo “Site” exibe o link clicável https://andradepsa.github.io/fly/ .
 - **Pendência relatada, sem mexer (só o campo do site estava autorizado):** o link antigo https://d-fly.pages.dev/ ainda aparece (1) no texto de Visão geral da página e (2) na publicação de 1 dia atrás (“Dragonfly is live… Explore here: https://d-fly.pages.dev/”). Aguardando ordem de Paulo para editar texto/post.
 - **Registro:** este README geral (`relatorios/README-COMPLETO.md`) e o organograma (`relatorios/index.html`, https://andradepsa.github.io/MATEMATICO10/relatorios/ ) completados com este cadastro, só acrescentando, sem refazer o organograma e sem mexer no site visual.
+## Atualização 2026-12-24 07:29 America/Sao_Paulo — pacote do projeto no Archive sem senha (8 partes)
+
+**Última atualização: 2026-12-24 07:29 America/Sao_Paulo.** Pacote do projeto publicado no Archive, sem senha, dividido em 8 partes (part-00 a part-07).
+
+- **Identificador:** Dragonfly-iNiSkA9kkAe2, resolvendo para https://archive.org/details/projeto-paulo.tar.gz.part-00
+- **Links das 8 partes:**
+  - part-00: https://archive.org/details/projeto-paulo.tar.gz.part-00
+  - part-01: https://archive.org/details/projeto-paulo.tar.gz.part-01
+  - part-02: https://archive.org/details/projeto-paulo.tar.gz.part-02
+  - part-03: https://archive.org/details/projeto-paulo.tar.gz.part-03
+  - part-04: https://archive.org/details/projeto-paulo.tar.gz.part-04
+  - part-05: https://archive.org/details/projeto-paulo.tar.gz.part-05
+  - part-06: https://archive.org/details/projeto-paulo.tar.gz.part-06
+  - part-07: https://archive.org/details/projeto-paulo.tar.gz.part-07
+- **Senha:** sem senha.
+- **Conteúdo dentro do pacote:** README central e Conversas IA; pasta Código; identificador no Drive.
+- **Quem fez:** central andradepsageral2@gmail.com.
+- **Registro:** este README geral (`relatorios/README-COMPLETO.md`) e o organograma (`relatorios/index.html`, https://andradepsa.github.io/MATEMATICO10/relatorios/) completados com este cadastro, só acrescentando o registro, sem mudar o formato. Organograma conferido ao vivo em 2026-12-24 07:29 -03.
