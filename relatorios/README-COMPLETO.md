@@ -801,3 +801,17 @@ Feito, sem parar producao, testado antes em Game (teste local de remocao com JSO
 Prova depois, auditoria: slug dos 12 com 0 ocorrencias em articles.json, identifier-registry.json, resolver-map.json e resolve-map.json das 12 origens; no central, 0 no indice (16083 linhas, total 16083, soma por disciplina 16083), 0 em code-registry, code-legacy, resolver-map, resolve-map, urn-map e sitemap, e data/<slug>.json dos 12 respondendo 404. Sincronizacao central disparada depois (run 51611005830) fechou verde e nao trouxe os 12 de volta, total seguiu 16083. Fly respondeu 200.
 
 Falta: rodada de regeneracao de Geografia (run 51609622846) ainda em andamento na instalacao do LaTeX na hora deste registro; a fonte de Geografia ja esta excluida (articles.json e registros com 0 ocorrencia), faltando so a regeneracao dos arquivos derivados dela fechar. Codigos dos 12 nao resolvem mais, por ordem de exclusao. Quem fez: andradepsageral2@gmail.com, 2026-12-24 12:15 America/Sao_Paulo.
+
+## Pagina fly por cima do endereco antigo d-fly - 2026-12-24 12:21 America/Sao_Paulo, andradepsageral2@gmail.com
+
+Ordem de Paulo: subir a pagina atual do GitHub fly por cima da pagina antiga da Cloudflare, mantendo o endereco antigo https://d-fly.pages.dev e mantendo a pagina atual do GitHub https://andradepsa.github.io/fly/, para nao perder codigo nenhum. Testar na maquina primeiro, auditar, so depois subir.
+
+Feito no repo central andradepsa/dragonfly (fonte da Cloudflare), sem parar producao e sem mostrar token:
+- 404.html novo (commit e2a0c39): a mesma pagina fly (carregador que busca paper e dados direto no GitHub), adaptada para a raiz do endereco antigo (BASE='/', canonico d-fly.pages.dev). Paper em /articles/<slug>/ e codigo em /r/Dragonfly-<codigo> abrem por ela, sem chamar o programa da Cloudflare.
+- _routes.json (commit 2df7d9d): tirados /articles/*, /r/*, /urn/* e /download do programa da Cloudflare (era ele, no limite, que entregava a home no lugar do paper); ficou so /api/*.
+- _redirects (commit ae393fd): /articles/:slug, /r/:code e /urn/:code para a pagina fly (404.html); /api/* e /download como estavam.
+- Home, listagem, resolver, submit e stats do endereco antigo nao mudaram; pagina do GitHub fly nao mudou.
+
+Teste na maquina antes de subir: pagina adaptada executada localmente, paper ferris-wheel abriu com titulo certo e codigo Dragonfly-rDHEDaxMONXo resolveu para o paper certo no mapa do GitHub.
+Prova ao vivo depois de subir: https://d-fly.pages.dev/ 200; paper https://d-fly.pages.dev/articles/ferris-wheel-cabin-height-through-one-slow-turn-above-the-fairground/ entregando a pagina fly (BASE='/', mesmo comportamento do GitHub fly, status 404 do carregador com o paper renderizado no navegador); codigo https://d-fly.pages.dev/r/Dragonfly-rDHEDaxMONXo 200 na pagina do resolvedor lendo o mapa estatico; listagem /articles/ 200; https://andradepsa.github.io/fly/ 200 intacta.
+Falta: nada para paper e codigo no endereco antigo. Cadastro publico novo continua como estava (/api/*). Quem fez: andradepsageral2@gmail.com, 2026-12-24 12:21 America/Sao_Paulo.
