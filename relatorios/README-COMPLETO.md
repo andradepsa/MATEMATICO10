@@ -864,3 +864,23 @@ Por ordem de Paulo, tirar a estenotipia do uso, deixar o projeto guardado e colo
 
 ## Backup dos identificadores da Central de Estudos no Dragonfly Resolver (2026-12-24 14:24 America/Sao_Paulo, andradepsageral2@gmail.com)
 Os identificadores da Central de Estudos estao sendo copiados em backup para a pasta de identificadores do projeto Dragonfly Resolver. Programa: https://github.com/andradepsa/dragonfly-resolver/blob/main/program/copy-dragonfly-codes.py , com BASE_CENTRAL https://www.matematico10.com.br/projetos/B/ . Ele le as atividades da Central pelo sitemap, gera o mesmo codigo deterministico de program/central_codes.py e grava codigo e URL juntos, mesmo codigo, sem duplicar e sem sobrescrever, na pasta data/ do resolver: https://github.com/andradepsa/dragonfly-resolver/tree/main/data . Exemplo conferido em data/codes-0007.json: Dragonfly-AFK34gpw50kT com a URL da atividade da Central. Frequencia: uma vez por dia, agendamento cron 17 6 UTC no workflow copy-dragonfly-codes.yml. Ultima rodada conferida: 2026-12-24 as 10:56 America/Sao_Paulo, sucesso. Antes e depois da copia, backup no repositorio privado andradepsa/dragonfly-identifiers-backup. Ressalvas conferidas em 2026-12-24: data/index.json ainda nao lista o arquivo codes-0015.json, entao a pagina nao carrega esses codigos na leitura estatica; data/stats.json diz total 11, total da pagina errado. Producao sem parar. Feito por andradepsageral2@gmail.com.
+
+## Fila de papers por etapa, pagina simples a parte - 2026-12-24 15:07 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
+
+O que e: uma pagina HTML simples para Paulo acompanhar, sem mexer no programa de publicacao Dragonfly, sem parar producao e sem mudar padrao nem interface aprovada. So leitura.
+
+Endereco: https://andradepsa.github.io/fly/fila.html
+Arquivo: fila.html no repositorio andradepsa/fly, commit e6987cb5b6dcb77e5a8d87f061500fffc90854ee. Versao no topo da pagina: 2026-12-24 15:07 America/Sao_Paulo.
+
+O que mostra, por disciplina (14) e no total, em cada etapa:
+1. Chegou na fila: saiu das IAs e chegou na fila. Conta publicado mais na fila agora.
+2. Na fila agora: arquivos JSON esperando em article-inbox de cada disciplina.
+3. Publicado: total por disciplina do indice central articles-index.json de andradepsa/dragonfly.
+
+Como funciona: a pagina busca o indice central no GitHub e conta a fila de cada disciplina na API do GitHub. Botao Atualizar. Sem busca automatica repetida, para economizar. Se uma disciplina nao responder, mostra ? naquela linha, nao inventa zero.
+
+Teste na maquina antes de subir: sintaxe do JavaScript aprovada, auditoria sem travessao, sem Cloudflare e sem escrita. Numeros reais conferidos na mesma fonte em 2026-12-24 15:07 America/Sao_Paulo: chegou 16.844, na fila agora 0, publicado 16.844, soma das disciplinas igual ao total do indice. Prova ao vivo depois de subir: pagina respondeu 200 com a versao no topo.
+
+Limite honesto: a contagem da fila usa a API publica do GitHub no navegador de quem abre, que tem limite de chamadas por hora. Se estourar, a linha mostra ? e o publicado continua certo. Esta central verifica a pagina quando Paulo pedir.
