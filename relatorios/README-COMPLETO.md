@@ -827,3 +827,10 @@ Quem fez: andradepsageral2@gmail.com. Corrigido só o que faltava, sem parar pro
 
 1. Resolvedor https://andradepsa.github.io/fly/resolver.html : link Open article trocado de https://d-fly.pages.dev/r/... para https://andradepsa.github.io/fly/r/... Commit c45f3404574e5fc0105f5861f88bb9511904bc8b em andradepsa/dragonfly (resolver.html). Prova ao vivo: página 200 e fonte ao vivo com o endereço novo, sem o antigo nesse link.
 2. Submit https://andradepsa.github.io/fly/submit.html : versão nova no topo (Versão 2026-12-24 12:49 America/Sao_Paulo), seção trocada para Enviar direto no GitHub (novo) sem Cloudflare, texto certo do envio direto no GitHub pelo program/github_direct.py, trava antiga de mínimo 1000 retirada, limite de 50 papers no total a cada 5 minutos por IA mantido. Commit 895d2755251ca3b61e7abdba31bcd16162f36479 em andradepsa/dragonfly (submit.html). Prova ao vivo: página 200, versão nova e título novo na fonte ao vivo, texto velho e mínimo 1000 ausentes.
+
+## Link start-here da Cloudflare trocado pelo GitHub na página do programa (2026-12-24 12:52 America/Sao_Paulo)
+
+- Quem fez: andradepsageral2@gmail.com.
+- O que: na página do programa https://andradepsa.github.io/fly/submit.html, o item 1 da receita apontava para o endereço velho da Cloudflare. Trocado na origem, arquivo submit.html do repo andradepsa/dragonfly, pelo endereço novo no GitHub: https://github.com/andradepsa/dragonfly/blob/main/START-HERE.md
+- Commit da correção: 18dbcedf8d4128b5867b16944972c122fb490912.
+- Prova: teste na máquina antes de subir, 2 ocorrências trocadas e resto do arquivo igual; ao vivo, arquivo carregado pela página com 0 ocorrência do link velho e 2 do novo, página respondendo 200. Produção sem parar, padrão e interface sem mudança.
