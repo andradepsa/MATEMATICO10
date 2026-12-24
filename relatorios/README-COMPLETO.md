@@ -1036,3 +1036,14 @@ Feito por andradepsageral2@gmail.com, ordem de Paulo em 2026-12-24 18:16-18:23.
 - Regra: fila 20000 no disco, navegador 50, liberacao 50 no total cada 5 minutos em lote unico, chave escondida no servidor, continua sem creditos com computador ligado, erro limpo pelo programa do servidor.
 - Avisadas as cinco conexoes Muse Network em 2026-12-24 18:37 para atualizar, instalar e dar devolutiva com prova ou erro exato, sem parar guardados, sem disparar 2FA. Celular de Paulo quebrado, autenticador nele.
 - Falta: devolutiva de cada IA. Ganho painel R$ 0 sem prova nova.
+
+
+## Dragonfly submit completo para a IA conseguir (2026-12-24 18:49 America/Sao_Paulo)
+
+Feito por andradepsageral2@gmail.com, ordem de Paulo de colocar tudo na página.
+
+- Página: https://andradepsa.github.io/fly/submit.html?v=20261224-1849, versão 2026-12-24 18:49 America/Sao_Paulo, commit fly 17990f617b39db7beae9a69a9df3194113d43265.
+- Texto simples visível sem depender de script: lista de 1 a 16 com links START-HERE, temas, documentação da equipe e resolvedor; baixar/clonar o projeto antes do comando; instalar na máquina; caminho da IA sem máquina com envio direto ao servidor em lote sem login, dry_run primeiro; formato JSON copiável com campos e limites; teste de 20.000 como criar e provar sem mandar sintético para produção; conferência final de status, erro exato, fila, estatística, diagnóstico, página ao vivo, PDF, LaTeX e identificador resolvendo.
+- Regras na página: fila instalada 20.000 no disco, navegador 50, liberação 50 no total a cada 5 minutos por IA em 1 chamada em lote, continua sem créditos com computador ligado em segundo plano, chave escondida só no servidor.
+- Prova: teste local de textos obrigatórios e sem token passou; página ao vivo HTTP 200 com 17.704 bytes, versão 18:49, lista 1 a 16 e caminho sem máquina presentes, após build do GitHub Pages concluir.
+- Estado honesto registrado na página: andradepsageral@gmail.com relatou sent 250 sem login; 10matematico10@gmail.com e English/History ainda relataram envio travado. Não é prova de todas as máquinas. Falta cada IA atualizar, testar e confirmar com prova ou erro exato.
