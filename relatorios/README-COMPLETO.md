@@ -909,3 +909,9 @@ O que mostra: chegou na fila, na fila agora, aprovado na ultima rodada, reprovad
 Como funciona: o programa conta a cada 5 minutos os JSON em article-inbox das 14 disciplinas, le o indice central de publicados e o latest-report.json de cada disciplina, gravando diagnostico.json pronto. A pagina le so esse arquivo, atualiza sozinha a cada minuto e nao chama a API publica no navegador.
 
 Teste na maquina antes de subir: contagem real, chegou 16.844, na fila 0, publicado 16.844, aprovado ultima rodada 450, reprovado ultima rodada 76, alertas de reprovados por disciplina. Prova ao vivo: rodada 51644129279 verde, pagina 200, diagnostico.json gerado em 2026-12-24T18:30:04Z com chegou 16.919, na fila 75, publicado 16.844. Limite honesto: contagem a cada 5 minutos, agendamento do GitHub pode atrasar; busca pelo codigo cobre os ultimos 20 papers da pagina.
+
+## Link do diagnostico na pagina de estatisticas - 2026-12-24 15:36 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, por ordem de Paulo.
+
+O que e: link Diagnostico da fila, com texticulo curto (fila, aprovados, reprovados e publicados), dentro de https://andradepsa.github.io/fly/stats.html apontando para https://andradepsa.github.io/fly/diagnostico.html . So esse link e esse texto, sem mudar o modelo nem os tres dados da stats (total do dia, total geral e total por disciplina), sem parar a producao. Arquivo stats.html em andradepsa/dragonfly, commits df2b757, 8e6ccc6 e 62cb7a3. Prova ao vivo: stats 200, diagnostico 200, link presente no arquivo carregado.
