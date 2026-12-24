@@ -699,3 +699,7 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 
 ## Segredos 1GB — 2026-12-24 08:52 America/Sao_Paulo, andradepsageral2@gmail.com
 Token exposto apagado. Central andradepsa/dragonfly: nenhum segredo Actions. Disciplinas: CENTRAL_SYNC_TOKEN (só nas disciplinas, p/ disparar central; não disponível na central). Resolver: GH_PAT (só no resolver; não disponível na central). Nenhum serve p/ volume-check na central sem novo segredo DRAGONFLY_VOLUME_TOKEN. Sem valor registrado.
+
+## Atualização 2026-12-24 08:58 America/Sao_Paulo, chave do automático de 1 GB criada pelo método novo
+
+Quem fez: andradepsageral2@gmail.com. Método criado a pedido de Paulo: ele aprova uma vez com código na página do GitHub, o programa cria a chave escondida sozinho, sem foto, sem copiar e colar, sem mostrar valor. Segredo DRAGONFLY_VOLUME_TOKEN criado no repo central andradepsa/dragonfly às 08:57 America/Sao_Paulo de 2026-12-24, valor nunca mostrado nem registrado. Serve para todas as IAs: a chave fica guardada na central e o programa trabalha sozinho. Teste ao vivo: Volume check 1GB rodada 51580130550 verde. Automático completo: mede a cada publicação, só cria pasta nova ao chegar a 1 GB, nas 14 disciplinas e na central, site fora, pasta antiga continua chamada, nova entra e passa a ser usada, sem parar produção.
