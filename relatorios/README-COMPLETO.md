@@ -679,3 +679,12 @@ Relatorio: relatorios/2026-12-23-1500-dragonfly-muse-envio-netlify-instalador-fi
 - **Limites:** não parar a produção, não mudar a interface, não alterar o que não é do projeto dela; testar antes, provar e registrar no README e no organograma. Não alterar mais nada.
 - **O que é para verificar quando ela responder:** tamanho verificado a cada publicação; só cria ao chegar a 1 GB; pasta nova da disciplina ou da central; antiga continua sendo chamada; nova entra no projeto e passa a ser usada; repete infinitamente; site fora; produção não parou; interface intacta; nada fora do projeto dela alterado; teste antes; prova ao vivo; registro no README e no organograma.
 - **Está pronto? Não.** Estado: só pedido registrado e mensagem final entregue às 08:02, ainda sem prova. Verificar tudo quando ela responder. Só fica pronto depois da prova.
+
+### Complemento de nomes detalhados — 2026-12-24 08:08 America/Sao_Paulo
+- **Quem registrou:** andradepsageral2@gmail.com. **Quem faz:** andradepsageral@gmail.com.
+- **Pasta central:** `andradepsa/dragonfly` — guarda a lista de todos os papers, os dados de cada paper, o mapa dos códigos, a página, a submissão e os programas. Não é disciplina.
+- **Pastas das disciplinas (14):** cada uma guarda PDF, LaTeX e JSON dos papers da disciplina — `andradepsa/dragonfly-mathematics`, `andradepsa/dragonfly-portuguese`, `andradepsa/dragonfly-english`, `andradepsa/dragonfly-chemistry`, `andradepsa/dragonfly-physics`, `andradepsa/dragonfly-history`, `andradepsa/dragonfly-geography`, `andradepsa/dragonfly-biology`, `andradepsa/dragonfly-philosophy`, `andradepsa/dragonfly-sociology`, `andradepsa/dragonfly-literature`, `andradepsa/dragonfly-general-knowledge`, `andradepsa/dragonfly-computer-science` e `andradepsa/dragonfly-game`.
+- **Site fora:** `andradepsa/MATEMATICO10` fica fora dessa estrutura.
+- **Expansão manual atual:** hoje a expansão é manual, por `projects_per_discipline` no `config.json` central e `program/generate_projects.py`.
+- **O que verificar:** o automático de 1 GB da seção de 08:03 acima, já com os nomes detalhados deste complemento.
+- **Estado:** ainda não está pronto, sem prova.
