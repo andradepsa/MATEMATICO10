@@ -1148,3 +1148,7 @@ Netlify: créditos gratuitos da equipe RevistaZen esgotados até o ciclo virar e
 Original com login: provado publicando paper real de Game, página, PDF, LaTeX e identificador resolvendo. Não mexer no original com login, no padrão nem no MMC.
 
 Falta: avisar as IAs do endereço pelo arquivo fixo, testar envio real de paper pelo servidor do computador de Paulo até publicação ponta a ponta e cada IA confirmar sent subindo ou erro exato. Servidor no ar não é prova de publicação.
+
+## Servidor Dragonfly sem login, correcao 403, 2026-12-24 22:41 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Relato as 22:40: sent 350 para 351, waiting 9.990, paper na inbox commit ddd4b49 pelo relay anterior, pagina e identificador ainda nao, dependem do publicador. Servidor novo deu 403 ate no ping: causa na borda do tunel Cloudflare rapido, Your request was blocked, antes do servidor, mais trava de origem no codigo. Versao 22:41 pasta nova: Serveo primeiro, localhost.run depois, Cloudflare so reserva, ping publico a cada 60 segundos religando com endereco novo se 403/parar 3 vezes, sem trava de origem. Padrao e limite 40 intactos. Teste: ping 200, OPTIONS 204, dry_run valido origem estrangeira 200, lote 41 barrado. Falta Paulo instalar 22:41, outra IA testar, pagina e identificador.
