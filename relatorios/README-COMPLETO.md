@@ -1120,3 +1120,13 @@ Ordem de Paulo: pegar a versão atual com login e criar cópia chamada PORTO SEG
 - Como restaurar: copiar os quatro de volta para `program/`, sem mudar nome nem conteúdo, conferir byte a byte e só então testar.
 - Não mudou: produção, padrão do paper, MMC, limite e caminho sem login.
 - Quem fez: andradepsageral2@gmail.com.
+
+## Sem login: relay limite 40, gzip e nova tentativa (2026-12-24 21:05 America/Sao_Paulo)
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo às 20:56: original com login provado publicando, trabalhar no sem login sem mexer no original com login, padrão do paper, MMC nem limite de 40.
+
+Correção só da partinha sem login em andradepsa/dragonfly: submit-server.js com limite de 40 no total a cada 5 minutos por IA, aceita lote compactado em gzip contra o erro 413 de 2 MB, grava inbox no padrão original (author texto, orcid no topo, sections text, Method e Development and Discussion para game-design). program/fila_instalada.py compacta lote grande e tenta de novo 1 vez o mesmo lote quando a resposta vem incompleta (IncompleteRead), sem duplicar. Commits main f871826, 9359e2e, 20e7372, 6f76223. Branch teste-envio-20261223, de onde o Netlify publica: fd321a2, c3d2372, b50d6df.
+
+Teste na máquina verde antes de subir: fila libera 40 em 1 chamada e não 41, IncompleteRead com nova tentativa entrega, relay dry_run Game com Method aprovado, lote de 41 barrado, gzip entregue e inbox conferida no padrão original.
+
+Falta deploy do Netlify: ao vivo https://d-fly-teste-envio.netlify.app/api/submit-article segue versão antiga com limite 50, dry_run real às 21:04 deu 422 tipo game-design inválido e títulos esperado Approach e Discussion. Sem acesso Netlify nesta máquina e celular de Paulo quebrado: não disparar login nem código. Paper de teste pronto e validado local: transparent-adaptive-difficulty-cooperative-games-shared-consent. Próximo passo: deploy por quem tem acesso Netlify, conferir GET versão 2026-12-24 21:00 e limite 40, dry_run 200, envio real e publicação ponta a ponta.
