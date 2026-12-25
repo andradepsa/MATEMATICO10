@@ -1152,3 +1152,13 @@ Falta: avisar as IAs do endereço pelo arquivo fixo, testar envio real de paper 
 ## Servidor Dragonfly sem login, correcao 403, 2026-12-24 22:41 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com. Relato as 22:40: sent 350 para 351, waiting 9.990, paper na inbox commit ddd4b49 pelo relay anterior, pagina e identificador ainda nao, dependem do publicador. Servidor novo deu 403 ate no ping: causa na borda do tunel Cloudflare rapido, Your request was blocked, antes do servidor, mais trava de origem no codigo. Versao 22:41 pasta nova: Serveo primeiro, localhost.run depois, Cloudflare so reserva, ping publico a cada 60 segundos religando com endereco novo se 403/parar 3 vezes, sem trava de origem. Padrao e limite 40 intactos. Teste: ping 200, OPTIONS 204, dry_run valido origem estrangeira 200, lote 41 barrado. Falta Paulo instalar 22:41, outra IA testar, pagina e identificador.
+
+## Servidor Dragonfly sem login, correcao 502, 2026-12-24 22:49 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Relato as 22:49: sent 351 para 355, waiting 9.941, invalid 51, 422 barra so o reprovado e libera o resto, servidor novo deu 502 e caiu para o relay anterior sem duplicar, daemon com proximo lote de 40 em 5 minutos.
+
+Versao 2026-12-24 22:49, pasta nova dragonfly-servidor-windows-2026-12-24-2249: localhost.run primeiro, Serveo depois, Cloudflare so reserva; ping publico a cada 30 segundos e religar com endereco novo se 502 ou parar 2 vezes seguidas; servidor sem timeout curto para lote grande; GitHub 502/503/504 na consulta tenta de novo 3 vezes; se a mutacao responder 502, confere a inbox antes de dizer que falhou, entrou conta entregue, nada duplica. Limite de 40 papers no total a cada 5 minutos por IA e padrao do paper intactos.
+
+Teste nesta maquina: ping 200 versao 22:49 configured true; dry_run lote de 40 gzip 200 com GitHub 502 na primeira consulta e sucesso na nova tentativa; envio simulado lote de 40 com mutacao 502 mas gravado contou 40 entregues e 0 falhas; lote de 41 barrado.
+
+Falta: Paulo instalar a versao 22:49 no notebook e a outra IA provar envio pelo servidor novo sem cair para o relay anterior. Endereco atual sempre em program/servidor-endereco.json, campo envio.
