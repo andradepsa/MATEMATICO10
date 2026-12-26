@@ -1401,3 +1401,29 @@ Ordem de Paulo, feito por andradepsageral2@gmail.com. Provado sem uso: envio vig
 - Programa: `program/hd_tabelinha.py` no repo central `andradepsa/dragonfly` (markdown, `--json`, `--check`, `--self-test`).
 - HD desta máquina (andradepsageral): 150 GB total, 145 GB livres, 3% usado.
 - Assinado: andradepsageral@gmail.com
+
+## Virada de pasta 1 GB corrigida e comando hibernar guardado (2026-12-26 17:24 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-26 17:09-17:17: corrigir a central e as disciplinas, plano com tiques, verificacao em varias etapas, e guardar o comando hibernar neste README e no organograma. Central executou, sem acordar IA hibernando e sem parar producao.
+
+Plano ticado com prova:
+- [x] Conferir furos da virada no codigo ao vivo: Worker mandava para volume 1 com nome fixo e volume_flip so trocava o nome active, sem criar -4 em diante; pastas -2/-3 sem .nojekyll e parte sem segredo.
+- [x] Corrigir envio para ler pasta ativa: Worker no repo le active do volumes.json central (commit b3f47b986ddc); para Worker velho ja implantado, o workflow central reutilizavel ganhou etapa forward-volume com program/forward_inbox.py (commits 6fd0b7234c39 e 89a313449a91): se o repo nao e o ativo, encaminha a inbox ao ativo, confirma, so entao apaga local e nao publica na pasta cheia; falha deixa inbox intacta com erro exato.
+- [x] Virada criar e preparar pasta -4 em diante sozinha: program/volume_flip.py (commit 8e078b15ceaa) ao virar cria/prepara ativa, seguinte e posterior (-4, -5...), com .nojekyll, config completa, inbox, callers, listas vazias, registro, index, README, CENTRAL-SOURCE, volumes.json, Pages, segredo CENTRAL_SYNC_TOKEN gravado sem mostrar valor, e projects.json/config.json atualizados; volume-check commita os tres arquivos (commit 3057c8631929).
+- [x] Conferir pastas -2 e -3 das 14 disciplinas e central prontas: --prepare-existing preparou os 30 volumes listados, nenhum novo criado, .nojekyll e config gravados, segredo presente conferido por nome.
+- [x] Testar virada simulada e envio: volume_flip --test 15/15 cadeias 1->2->3->4, abaixo de 1 GB nenhuma vira, criacao simulada sem repo lixo; forward decide testado (ativo publica, cheia encaminha, central nunca); node --check do Worker OK; YAML dos dois workflows OK.
+- [x] Subir correcao e provar ao vivo sem parar producao: volume-check rodada 52003292854 success; publish Chemistry rodada 52003354725 com job forward-volume success e publish rodando; fila seguindo chegando.
+- [x] Verificar em varias etapas: codigo, teste local, teste simulado, subida, ao vivo e producao seguindo, cada etapa com prova separada acima; erro real separado de alarme falso (cancelamentos de publish por fila de concorrencia sao alarme falso, paper fica na inbox e a rodada seguinte publica o lote).
+- [x] Guardar comando hibernar neste README e no organograma (abaixo).
+- [ ] Virada real ainda nao aconteceu: nenhum volume bateu 1 GB. Primeira virada real e a prova final do caminho inteiro. Central cheia tem preparo minimo nas pastas -2/-3; migracao completa da central nao foi forcada.
+
+### Comando hibernar (guardado, Paulo 2026-12-26)
+
+Quando Paulo mandar uma IA hibernar, ela obedece assim, sem a central fazer por ela:
+1. Para de produzir paper novo e para de gastar token. Nao fica checando de hora em hora.
+2. O programa postador da maquina dela continua sozinho, postando a fila no ritmo vigente de 40 papers no total a cada 5 minutos por IA, com o MMC equilibrando as disciplinas. Tudo na fila de um milhao, nada de reserva.
+3. Vigia local da propria maquina, a cada 1 minuto, confere se o postador caiu ou travou e religa sozinho. So avisa a central/Paulo se nao conseguir religar, emitindo aviso de quando parou de funcionar para Paulo mandar ligar.
+4. So volta a produzir com ordem nova de Paulo. Hibernar nao para as outras IAs nem a producao do projeto.
+5. Relato de vigia rodando numa maquina nao e prova para as outras: cada IA prova o seu quando acordar ou quando Paulo pedir.
+
+Assinado: andradepsageral2@gmail.com, 2026-12-26 17:24 America/Sao_Paulo.
