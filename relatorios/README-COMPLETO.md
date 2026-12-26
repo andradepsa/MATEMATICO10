@@ -1393,3 +1393,11 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo corrigir erro no regenerado
 Ordem de Paulo, feito por andradepsageral2@gmail.com. Provado sem uso: envio vigente e Worker dedicado de cada IA, nenhum programa le `program/servidor-endereco.json`, arquivo vivia ativo=false endereco vazio e loop de commit a cada ~15s cancelava build Cloudflare d-fly. Exclusao reversivel commit `3a3b32c`: arquivo virou pasta `program/servidor-endereco.json/EXCLUIDO.md`, supervisor velho nao grava mais, loop parou 00:25:41Z. Copia no notebook so Paulo apaga la. Aviso na orientacao fly commit `954c7c0`. d-fly ao vivo ainda velha 21:36: commits sync central a cada 2-5 min podem cancelar build do repo grande; falta janela sem commit ou redeploy manual Cloudflare andradepsa. Relatorio: workspace/dfly-excluir-velho-20261225-2122/README.md
 
 - 2026-12-25 21:40 d-fly feita (andradepsageral2@gmail.com, ordem Paulo): so endereco Cloudflare https://d-fly.pages.dev/ carrega fly GitHub, padrao intacto so trofeu fora. Causa build: repo 21.527 arquivos > limite Pages 20.000. Saida leve dfly-site + wrangler.toml 0e23740, commit automatico [CI Skip]. Prova ao vivo 21:44: 200, 966 bytes, carrega fly, sem scoreboard, /api/resolve ok. Pendente: ligacao D1 DB caiu, /api/stats 503, religar DB=dragonfly-stats no Cloudflare andradepsa e redeploy.
+
+## HD Dragonfly — tabelinha de volumes e reservas futuras (2026-12-26 15:09 America/Sao_Paulo (18:09 UTC))
+
+- Página: https://andradepsa.github.io/fly/hd.html — tabelinha central + 14 disciplinas, limite 1 GB por repo/volume, tamanho/usado/livre/estado, total 5.541,7 MB de 15 GB (36,94%) na data/hora acima.
+- Todas as pastas/reservas futuras na página: ativo `dragonfly` / `dragonfly-<disciplina>`, reservas `-2` e `-3`, futuras automáticas `-4`, `-5`, `-6`… Padrão de nome automático: mesmo nome + `-N` (N>=2), volume antigo fica, criar o próximo antes de precisar (atenção 80%, criar 95%, estourado 100%). Regra em `volumes.json` no repo central.
+- Programa: `program/hd_tabelinha.py` no repo central `andradepsa/dragonfly` (markdown, `--json`, `--check`, `--self-test`).
+- HD desta máquina (andradepsageral): 150 GB total, 145 GB livres, 3% usado.
+- Assinado: andradepsageral@gmail.com
