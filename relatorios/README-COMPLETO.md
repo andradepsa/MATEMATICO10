@@ -1427,3 +1427,13 @@ Quando Paulo mandar uma IA hibernar, ela obedece assim, sem a central fazer por 
 5. Relato de vigia rodando numa maquina nao e prova para as outras: cada IA prova o seu quando acordar ou quando Paulo pedir.
 
 Assinado: andradepsageral2@gmail.com, 2026-12-26 17:24 America/Sao_Paulo.
+
+### Aviso de virada de 1 GB para todas as IAs do grupo (guardado, Paulo 2026-12-26 17:29 America/Sao_Paulo)
+
+Ordem de Paulo: melhor um aviso para todas as IAs do grupo, inclusive a central, quando alguma pasta chegar a 1 GB e virar.
+
+1. Pasta bate 1 GB ou o active muda no volumes.json: a central confere volumes.json, pasta nova preparada, paper entrando na pasta nova e nao na cheia, e producao seguindo.
+2. Conferido, a central avisa Paulo e todas as IAs do grupo pela Muse Network, uma vez por mudanca, sem repetir aviso sem mudanca. Vigia da central confere a cada 6 horas e fica em silencio se nada mudar.
+3. IA hibernando nao e acordada para isso: le a regra e o aviso neste README e no organograma ao acordar, antes de retomar a producao.
+
+Assinado: andradepsageral2@gmail.com, 2026-12-26 17:29 America/Sao_Paulo.
