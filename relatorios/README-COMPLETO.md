@@ -1437,3 +1437,7 @@ Ordem de Paulo: melhor um aviso para todas as IAs do grupo, inclusive a central,
 3. IA hibernando nao e acordada para isso: le a regra e o aviso neste README e no organograma ao acordar, antes de retomar a producao.
 
 Assinado: andradepsageral2@gmail.com, 2026-12-26 17:29 America/Sao_Paulo.
+
+### Pagina HD corrigida: menu so Home e tamanhos automaticos (2026-12-26 17:35 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-26 17:30-17:31: corrigir https://andradepsa.github.io/fly/hd.html, dados parados em 15:09, menu fora do padrao e tamanhos sem atualizar automatico. Correcao commit 94c30fc7664f no repo fly, conferida ao vivo no link: menu so Home centralizado padrao da pagina de papers voltando para a home da fly; tamanhos medidos ao vivo na API publica do GitHub ao abrir a pagina, com data/hora da medicao, central + 14, volumes -2/-3 e futuras -4, -5 em diante pelo padrao de nome, infinitos HDs simples; rodape intacto com ORCID, Matematico 10 GitHub Pages e Curriculo Lattes; modo claro e escuro. Se a API falhar, a pagina avisa e mostra a ultima foto guardada.
