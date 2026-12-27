@@ -3343,3 +3343,11 @@ Erro: pagina do paper com link interno fly/articles/<slug>/ dando 404, TOP 3 ver
 Correcao: corretor TOP 18, lote discreto de 200 por disciplina, uma disciplina por vez. Rodada 52123285245 corrigiu 1369 paginas nas 14 disciplinas, Game restou 198. Rodada 52124654730 corrigiu as 198 de Game. Total 1567 paginas, restantes_com_erro 0 e falhas 0 nas 14 disciplinas.
 Prova: pagina ao vivo de Game sem fly/articles e canonical na disciplina. TOP 3 rodada 52125584042 verde, 25 de 25, 0 falhas. Rodada intermediaria 52124788211 ficou 21 de 25 porque o build do Pages de Game ainda nao tinha subido, build cancelado por commit novo da producao, depois subiu com sucesso.
 Sem chamar Cloudflare, producao sem parar, nada apagado, reenvio TOP 18 segue desativado.
+
+## Correcao llms home canonical redirecionamentos 2026-12-27 13:07 America/Sao_Paulo
+
+Quem fez: andradepsageral@gmail.com, ajudando a central por ordem de Paulo.
+Erro: llms.txt 404 em fly, d-fly e dragonfly; home fly (carregador) sem canonical/description no head estatico; fly e d-fly sem _redirects; d-fly sem .nojekyll e sem robots.txt.
+Correcao: llms.txt identico nos 3 repos com home canonica https://andradepsa.github.io/fly/ , paginas principais, 14 disciplinas, ORCID, Matematico 10 e Lattes; fly/index.html so ganhou head SEO (description, canonical fly, hreflang, llms.txt, sitemap, OG), script e aviso intactos; _redirects em fly e d-fly (/r/*, /urn/*, /download, /api/resolve/* para resolver; GitHub Pages ignora e usa 404.html, Cloudflare/Netlify usa o arquivo); d-fly ganhou .nojekyll e robots.txt com sitemap fly. Canonical gerado do central dragonfly segue site_base d-fly.pages.dev no gerador e e reescrito para fly na cadeia viva fly>d-fly>dragonfly; nao virei site_base para nao quebrar sitemap/robots/canonical de todas as paginas sem ordem expressa.
+Commits: fly 2fb871be931d6382000ce389a1595f816ef835a0, d-fly dd68f01a9de61378126ae7791db327369c4c1991, dragonfly 2a7af01b4cb469be90fc8cdc10bf898e8662d88a.
+Prova: arquivos relidos do GitHub (fly/llms.txt e canonical fly no index); paginas ao vivo conferidas apos propagacao do Pages. Sem produzir paper, sem chamar Cloudflare, fila segue, ganho R$ 0.
