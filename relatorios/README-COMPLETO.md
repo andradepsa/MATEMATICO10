@@ -1913,3 +1913,11 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo verifica tudo, se encontrar
 - Corrigido: netlify.toml, robots.txt e wrangler.toml sem indice padrao, erro real do Auditor 35, agora AUX 103, 104 e 105 com marca conferida; nome do workflow dos Auditores de 1 a 34 para 1 a 35; pagina HD com numero velho de reserva e nota errada de menu so Home, numeros tirados, menu completo e rodape intactos, dado automatico ao abrir; travessao tirado do gerador showcase, da stats e da HD.
 - Indice unico: indice do projeto e indice do codigo unidos no topo deste README, tabela do codigo gerada dos arquivos reais, marca buscavel continua no topo de cada programa sem atrapalhar producao.
 - Pendencia sem prova, nao escondida: travessao antigo em texto historico deste README e em pagina ja publicada gerada antes, regenerar pelo corretor; rodada vermelha antiga do TOP 3 no estado dos Auditores; quarentenas declaradas chave, tmp, cota e reserva dependente; robots.txt apontando sitemap do endereco Cloudflare, conferir troca para GitHub sem quebrar buscador.
+
+## TOP 3 verificador corrigido 2026-12-27 10:07 a 10:13 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo atualizar relatorios antigos levando para pasta central onde esta, sem apagar origem sem prova. Relatorios antigos ja estao na pasta central relatorios com AVISO-DOCUMENTACAO-CENTRALIZADA.md apontando fonte unica e organograma, origem nao apagada.
+
+- Causa TOP 3 vermelho: pagina publicada com link fly/articles/<slug>/ dando 404 e verificador contando preconnect da raiz github.io como link quebrado, alarme falso.
+- Corrigido na origem: gerador TOP 2 canonical na pagina da disciplina; corretor TOP 18 troca fly/articles pela disciplina achada no PDF da propria pagina, teste pagina real ruim corrige e boa intacta, 1 pagina provada sem fly/articles; verificador TOP 3 ignora preconnect e dns-prefetch, teste link real continua conferido.
+- Lote TOP 18 nas 14 disciplinas rodando, limite 200 por disciplina, ritmo devagar. Busca no GitHub ainda mostrava 4068 arquivos com fly/articles antes do lote, restante sai nos lotes seguintes sem parar producao. Auditor 35 verde na rodada 52113131256, estado so TOP 3 antigo ate verificador rodar de novo depois do lote.
