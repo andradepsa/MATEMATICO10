@@ -1,7 +1,7 @@
 # Indice unico de todo o projeto e do codigo, 2026-12-27 10:05 America/Sao_Paulo
 
 ## IA primeira vez, leia isto primeiro
-Programa fica em dragonfly/program/indice_comanda.py AUX 121, baixar pelo GitHub ou gh, rodar --ajuda-primeira-vez e --teste autoteste sem escrita, busca frase sinonimo vale ex horario unico, registro com seu e-mail quem fez data relogio unico.
+Programa dragonfly/program/indice_comanda.py AUX 121, baixar exato: gh api repos/andradepsa/dragonfly/contents/program/indice_comanda.py --jq .content | base64 -d > indice_comanda.py depois python3 indice_comanda.py --ajuda-primeira-vez e --teste autoteste sem escrita, busca frase sinonimo vale ex horario unico, top 1 exato sem top 10, par repo arquivo juntos conferido, parcial completar com --completar-registro sem reaplicar nem duplicar, registro com seu e-mail quem fez data relogio unico.
 Fonte unica e este arquivo. Organograma so mostra e busca aqui. Nao criar outro indice, README ou documentacao fora. Secao mais nova no fim vale sobre velha. TOP e programa responsavel pela etapa, AUX e programa auxiliar, marca INDICE-MARCA e endereco da parte do codigo, dry-run e ensaio sem gravar.
 Passos: 1 buscar aqui ou program/indice_comanda.py --buscar relógio (sem acento e sinonimo horario clock valem) 2 abrir arquivo e marca 3 conferir dono estado 4 corrigir pelo indice: --aplicar --repo dragonfly --arquivo program/relogio.py --de X --para Y --registro dia hora quem --dry-run, depois sem dry-run 5 provar relendo e ao vivo, registrar no fim dia hora quem assinando proprio e-mail, data pelo relogio unico AUX 120.
 Proibido: apagar, trocar numero, mexer PORTO SEGURO vendor home fly menu rodape certos, segredo token senha no indice, chamar Cloudflare vazio teste codigo por codigo, anunciar pronto sem prova. Codigo pronto publicado e prova de funcionamento sao separados. Arquivo fora do indice: registra primeiro fim categoria certa numero novo. Sem escrita: prepara alteracao e registro, manda dono com escrita, nao inventa commit. Erro real separado de alarme falso, propagacao Pages espera antes de declarar erro.
@@ -102,7 +102,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/refunil_publicados.py | AUX 76 | 7 | dragonfly/program/refunil_publicados.py#P01-similarity-errors |
 | dragonfly | program/relatorio_erro_repetido.py | AUX 111 | 2 | dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos |
 | dragonfly | program/relogio.py | AUX 120 | 3 | dragonfly/program/relogio.py#P01-agora |
-| dragonfly | program/indice_comanda.py | AUX 121 | 2 | dragonfly/program/indice_comanda.py#P01-buscar |
+| dragonfly | program/indice_comanda.py | AUX 121 | 5 | dragonfly/program/indice_comanda.py#P01-buscar |
 | dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
 | dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
 | dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
@@ -3415,3 +3415,6 @@ Quem fez: andradepsageral2@gmail.com central, ordem Paulo analisar todas melhora
 
 ## Indice melhoria recursiva novamente, 2026-12-27 16:38 America/Sao_Paulo
 Quem fez: andradepsageral2@gmail.com central, ordem Paulo NOVAMENTE melhoria recursiva documento antes codigo erro logica tudo possivel, documento 5 rodadas simulacao 15 de 15 lacuna conhecida nenhuma neste escopo. Codigo indice_comanda.py commit ec2272d marca P04: busca frase sinonimo ordenada limite, sinonimos projeto, validacao entrada caminho repo arquivo exato, segredo barrado sem ecoar, registro quem obrigatorio, dry-run previa, conflito 409 reler uma vez, estado parcial completar so registro, erro gh proximo passo, --teste autoteste sem escrita Cloudflare. Codigo pronto publicado separado de prova funcionamento. AUX 121 nao muda, PORTO SEGURO fora sem apagar.
+
+## Indice melhoria recursiva novamente so soma real, 2026-12-27 16:41 America/Sao_Paulo
+Quem fez: andradepsageral2@gmail.com central, ordem Paulo NOVAMENTE melhoria recursiva documento antes codigo e so soma real nada a toa. Documento 5 rodadas recursivas, corte do que nao soma, lacuna conhecida nenhuma neste escopo. Codigo indice_comanda.py commit 4061181 marca P05: par repo arquivo exato junto sem fly casar dragonfly, completar registro parcial idempotente sem reaplicar, conflito indice reler uma vez, segredo removendo permitido com previa mascarada e para registro barrados, busca top 1 exato palavra numero inteiros limite validado, caminho codificado arquivo nao texto barra limpo, prova contagem de para e registro uma vez. Codigo pronto publicado separado de prova funcionamento. AUX 121 nao muda, PORTO SEGURO fora sem apagar.
