@@ -1,3 +1,10 @@
+## Auditor 1 ate Auditor 18 e pasta TOP Relatorios, 2026-12-27 01:08 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo 01:00 a 01:08. Auditor 1 confere TOP 1, Auditor 2 confere TOP 2, assim por diante ate Auditor 18 confere TOP 18. Programa unico program/auditoria_top.py no repo central andradepsa/dragonfly, roda sozinho no GitHub a cada 6 horas, workflow Auditor 1 a 18, sem gastar token de IA e sem chamar Cloudflare.
+Pasta unica TOP Relatorios no repo central concentra os relatorios. Nome padrao AuditorX-dia-mes-ano-horario.md, exemplo Auditor3-27-12-2026-0105.md. Relatorio so quando acha erro real novo com prova; sem erro nenhum relatorio; erro repetido nao gera relatorio novo, para nao encher nem prejudicar o projeto. Cancelado, rodando, atraso de lote e rodada velha nao sao erro. Auditoria extremamente rigorosa, sem pelo em ovo e sem alarme falso.
+Prova: pre-teste dois sentidos bom passa e ruim barra; primeira auditoria achou 1 erro real, TOP 3 verificador vermelho recente, gerou Auditor3-27-12-2026-0105.md; segunda rodada mesmo erro gerou nenhum relatorio novo. Rodada GitHub 52054610272 verde. Commits central 748664d e 2285056. Pasta: https://github.com/andradepsa/dragonfly/tree/main/TOP%20Relatorios
+Funcoes: andradepsa@gmail.com vigia a maquina TOP 1 ao TOP 18 e avisa a central; central andradepsageral2@gmail.com faz manutencao. Producao nao parou, padrao de pagina, menu, rodape e home fly intactos.
+
 ## 404 paper novo Geografia, causa Pages build, 2026-12-27 00:06 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo 00:03 link 404 https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/
