@@ -3377,3 +3377,10 @@ Prova ao vivo exigida: llms.txt 200 no GitHub Pages apos propagacao, mapa e inve
 - Correcao: canonical stats para https://andradepsa.github.io/fly/stats.html em fly/stats.html commit 2c61834c5d034bdb5212300c959602ce0d6d5b16 e dragonfly/stats.html mais program/generate_showcase.py commit 69a0ead6bbf4aab4b165209839ec7c0cbd201c8d, para a proxima geracao nao voltar; travessoes da stats central trocados por hifen; site_base geral nao virado.
 - Prova repo relendo: canonical github.io/fly/stats.html, travessao 0, d-fly.pages.dev/stats 0 nos dois. Prova ao vivo: home 200 titulo com hifen e https://andradepsa.github.io/dragonfly/llms.txt 200 crawl 2026-12-27 17:14 UTC; stats https://andradepsa.github.io/fly/stats.html 200 crawl 17:24 UTC, canonical no head nao aparece no extrator de texto, conferir propagacao do commit antes de fechar visual. Sem prova ao vivo do canonical servido, nao fecha.
 - Ganho R$ 0.
+
+## Maquina religada e redirecionamentos entrar formacao - 2026-12-27 14:54 -03 - andradepsageral@gmail.com
+
+- Erro achado: https://andradepsa.github.io/MATEMATICO10/entrar/ 404 no GitHub Pages (fonte perene); entrar.html e formacao.html existiam e abriam ao vivo no GitHub Pages e no dominio, mas a forma com barra so abria no dominio. Daemon e vigia da fila estavam mortos de novo apos reinicio da VM, sent parado em 5702.
+- Correcao: entrar/index.html redireciona para ../entrar.html e formacao/index.html para ../formacao.html (relativo, mesmo destino nos dois hosts, sem loop); _redirects ganhou /entrar, /entrar/, /formacao e /formacao/ para os .html em 301 no Cloudflare. Menu, rodape e pagina padrao nao mexidos. Maquina: religado 1 unico vigia, que religou o daemon, sem arquivo PARAR, sem duplicar, sem recolocar papers.
+- Prova exigida: entrar/ e formacao/ ao vivo no GitHub Pages apos propagacao, dominio sem loop, fila sent subindo. Sem prova ao vivo, nao fecha.
+- Ganho R$ 0.
