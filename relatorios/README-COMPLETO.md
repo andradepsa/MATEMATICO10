@@ -1,6 +1,6 @@
-# Indice impecavel de todo o projeto, 2026-12-27 09:50 America/Sao_Paulo
+# Indice unico de todo o projeto e do codigo, 2026-12-27 10:05 America/Sao_Paulo
 
-Quem fez: andradepsageral2@gmail.com, ordem de Paulo criar indice impecavel de todo o projeto, tudo nele, facil de expandir, centralizando relatorios, onde encontrar a informacao.
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo criar indice impecavel de todo o projeto e, em 2026-12-27 10:05, unir os dois indices em um so, projeto e codigo, sem atrapalhar. Este e o unico indice: parte do projeto logo abaixo e parte do codigo na tabela Indice do codigo, dentro deste mesmo indice. O indice no topo de cada programa continua no codigo, com a marca buscavel, e esta tabela aponta para ele. Atualizar so aqui.
 
 Como expandir, regra fixa: item novo entra no fim da categoria certa deste indice, com numero novo se tiver numero, nunca trocar numero existente, e secao detalhada no fim deste README com dia, hora e quem fez. Nao criar documentacao fora daqui. Organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ so mostra e busca esta fonte unica, com arvore e sinonimos. Buscar aqui por nome, TOP, Auditor, AUX, disciplina, repo ou endereco.
 
@@ -12,7 +12,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
 - Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
-- Programa auxiliar: AUX 1 a AUX 102 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 103 em diante.
+- Programa auxiliar: AUX 1 a AUX 105 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 106 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -27,9 +27,111 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Pendencia sem prova e repo fora do padrao: buscar Cobertura conferida 2026-12-27 10:00 no fim deste README, lista unica do que falta provar, sem esconder.
 - Pasta velha de documentacao: documentacao-equipe, Conversas IA do pacote, documento Conversa IA no Drive e copias velhas do organograma, arquivadas sem apagar com aviso procurar esta central de relatorio e organograma.
 
+
+## Indice do codigo, dentro do indice unico (2026-12-27 10:05 America/Sao_Paulo)
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo unir dois indices em um so sem atrapalhar. Como usar: achar o programa nesta tabela pelo AUX, TOP ou arquivo, abrir o arquivo, buscar a marca INDICE-MARCA no topo dele, a mesma marca esta colada acima da parte do codigo. Linha, entrada, saida, quem chama, erro, teste, dependencia, proibicao Cloudflare e volta atras estao no indice de cada programa. Conferencia automatica program/conferir_indice_marcas.py AUX 102 pelo Auditor 35. Excecao declarada: PORTO SEGURO intocavel e vendor.
+
+Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marcadas.
+
+| Repo | Arquivo | Dono | Partes | Primeira marca |
+|---|---|---|---|---|
+| dragonfly | .github/workflows/auditoria-top.yml | AUX 24 | 1 | dragonfly/.github/workflows/auditoria-top.yml#P01-job-auditar |
+| dragonfly | .github/workflows/backup-codes.yml | AUX 25 | 1 | dragonfly/.github/workflows/backup-codes.yml#P01-job-backup |
+| dragonfly | .github/workflows/central-codes.yml | AUX 26 | 1 | dragonfly/.github/workflows/central-codes.yml#P01-job-register |
+| dragonfly | .github/workflows/check-central.yml | AUX 27 | 1 | dragonfly/.github/workflows/check-central.yml#P01-job-check |
+| dragonfly | .github/workflows/corretor-pagina-top18.yml | AUX 28 | 2 | dragonfly/.github/workflows/corretor-pagina-top18.yml#P01-job-lista |
+| dragonfly | .github/workflows/publish-articles.yml | AUX 29 | 2 | dragonfly/.github/workflows/publish-articles.yml#P01-job-forward-volume |
+| dragonfly | .github/workflows/refunil-publicados.yml | AUX 30 | 1 | dragonfly/.github/workflows/refunil-publicados.yml#P01-job-refunil |
+| dragonfly | .github/workflows/sync-central.yml | AUX 31 | 1 | dragonfly/.github/workflows/sync-central.yml#P01-job-sync |
+| dragonfly | .github/workflows/tmp-audit-article-json.yml | AUX 32 | 1 | dragonfly/.github/workflows/tmp-audit-article-json.yml#P01-job-audit |
+| dragonfly | .github/workflows/volume-check.yml | AUX 33 | 1 | dragonfly/.github/workflows/volume-check.yml#P01-job-volume-check |
+| dragonfly | _worker.js | - | 36 | dragonfly/_worker.js#P01-cors |
+| dragonfly | game.js | - | 6 | dragonfly/game.js#P01-dgstate |
+| dragonfly | netlify.toml | AUX 103 | 1 | dragonfly/netlify.toml#P01-build |
+| dragonfly | program/audit.py | AUX 44 | 6 | dragonfly/program/audit.py#P01-check |
+| dragonfly | program/auditoria_top.py | TOP 20 | 85 | dragonfly/program/auditoria_top.py#P01-http |
+| dragonfly | program/central_codes.py | AUX 46 | 8 | dragonfly/program/central_codes.py#P01-url-paper |
+| dragonfly | program/check_central.py | AUX 47 | 27 | dragonfly/program/check_central.py#P01-fetch |
+| dragonfly | program/common.py | AUX 49 | 23 | dragonfly/program/common.py#P01-norm |
+| dragonfly | program/conferir_indice_marcas.py | AUX 102 | 9 | dragonfly/program/conferir_indice_marcas.py#P01-partes-py |
+| dragonfly | program/corretor_pagina_top18.py | AUX 50 | 4 | dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links |
+| dragonfly | program/dispatch_gate.py | AUX 51 | 5 | dragonfly/program/dispatch_gate.py#P01-parse-time |
+| dragonfly | program/esteno.py | AUX 52 | 3 | dragonfly/program/esteno.py#P01-expandir |
+| dragonfly | program/estenotipia/esteno.py | AUX 54 | 3 | dragonfly/program/estenotipia/esteno.py#P01-expandir |
+| dragonfly | program/export_codes.py | AUX 55 | 3 | dragonfly/program/export_codes.py#P01-load |
+| dragonfly | program/fila_instalada.py | AUX 56 | 15 | dragonfly/program/fila_instalada.py#P01-norm-discipline |
+| dragonfly | program/forward_inbox.py | AUX 57 | 7 | dragonfly/program/forward_inbox.py#P01-out |
+| dragonfly | program/garantir_nojekyll.py | AUX 58 | 7 | dragonfly/program/garantir_nojekyll.py#P01-request |
+| dragonfly | program/generate_article.py | AUX 59 | 16 | dragonfly/program/generate_article.py#P01-esc |
+| dragonfly | program/generate_projects.py | AUX 60 | 1 | dragonfly/program/generate_projects.py#P01-arquivo |
+| dragonfly | program/generate_showcase.py | AUX 61 | 11 | dragonfly/program/generate_showcase.py#P01-long-date |
+| dragonfly | program/github_api.py | AUX 62 | 9 | dragonfly/program/github_api.py#P01-repo-for |
+| dragonfly | program/glm_bridge.py | AUX 64 | 16 | dragonfly/program/glm_bridge.py#P01-ensure-dirs |
+| dragonfly | program/hd_tabelinha.py | AUX 65 | 8 | dragonfly/program/hd_tabelinha.py#P01-status |
+| dragonfly | program/import_central.py | AUX 66 | 3 | dragonfly/program/import_central.py#P01-get |
+| dragonfly | program/instalar_fila.py | AUX 67 | 3 | dragonfly/program/instalar_fila.py#P01-ligar-servico |
+| dragonfly | program/liberar_lote_local.py | AUX 68 | 3 | dragonfly/program/liberar_lote_local.py#P01-conferir |
+| dragonfly | program/paper_template.py | AUX 69 | 4 | dragonfly/program/paper_template.py#P01-canonical-url |
+| dragonfly | program/pre_test_article.py | AUX 70 | 6 | dragonfly/program/pre_test_article.py#P01-fp-hash |
+| dragonfly | program/publish_batch.py | AUX 71 | 6 | dragonfly/program/publish_batch.py#P01-prepared |
+| dragonfly | program/quality_check.py | AUX 72 | 4 | dragonfly/program/quality_check.py#P01-quality-report |
+| dragonfly | program/queue_guard.py | AUX 73 | 11 | dragonfly/program/queue_guard.py#P01-norm |
+| dragonfly | program/refunil-workflow-central.yml.txt | AUX 74 | 1 | dragonfly/program/refunil-workflow-central.yml.txt#P01-job-refunil |
+| dragonfly | program/refunil-workflow-disciplina.yml.txt | AUX 75 | 1 | dragonfly/program/refunil-workflow-disciplina.yml.txt#P01-job-refunil |
+| dragonfly | program/refunil_publicados.py | AUX 76 | 7 | dragonfly/program/refunil_publicados.py#P01-similarity-errors |
+| dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
+| dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
+| dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
+| dragonfly | program/test_fila_instalada.py | AUX 81 | 2 | dragonfly/program/test_fila_instalada.py#P01-paper |
+| dragonfly | program/test_github_direct.py | AUX 82 | 3 | dragonfly/program/test_github_direct.py#P01-resp |
+| dragonfly | program/test_queue_guard.py | AUX 83 | 1 | dragonfly/program/test_queue_guard.py#P01-arquivo |
+| dragonfly | program/tests.py | AUX 84 | 8 | dragonfly/program/tests.py#P01-check |
+| dragonfly | program/verify_code.py | AUX 85 | 16 | dragonfly/program/verify_code.py#P01-bare |
+| dragonfly | program/verify_publication.py | AUX 86 | 3 | dragonfly/program/verify_publication.py#P01-ref-text |
+| dragonfly | program/vigia_compilador.py | AUX 87 | 6 | dragonfly/program/vigia_compilador.py#P01-get |
+| dragonfly | program/volume_flip.py | AUX 88 | 14 | dragonfly/program/volume_flip.py#P01-entries |
+| dragonfly | program/worker-cloudflare-20261224-2334/LEIA-ME.txt | AUX 89 | 1 | dragonfly/program/worker-cloudflare-20261224-2334/LEIA-ME.txt#P01-arquivo |
+| dragonfly | program/worker-cloudflare-20261224-2334/schema.sql | - | 1 | dragonfly/program/worker-cloudflare-20261224-2334/schema.sql#P01-arquivo |
+| dragonfly | program/worker-cloudflare-20261224-2334/worker.js | - | 21 | dragonfly/program/worker-cloudflare-20261224-2334/worker.js#P01-jr |
+| dragonfly | program/worker-cloudflare-20261224-2334/wrangler.toml | AUX 92 | 1 | dragonfly/program/worker-cloudflare-20261224-2334/wrangler.toml#P01-arquivo |
+| dragonfly | reader-map.js | - | 2 | dragonfly/reader-map.js#P01-xy |
+| dragonfly | robots.txt | AUX 104 | 1 | dragonfly/robots.txt#P01-robots |
+| dragonfly | stats.js | - | 6 | dragonfly/stats.js#P01-session |
+| dragonfly | submit-server.js | - | 14 | dragonfly/submit-server.js#P01-jr |
+| dragonfly | sw.js | - | 1 | dragonfly/sw.js#P01-arquivo |
+| dragonfly | wrangler.toml | AUX 105 | 1 | dragonfly/wrangler.toml#P01-config |
+| fly | .github/scripts/diagnostico.py | AUX 99 | 3 | fly/.github/scripts/diagnostico.py#P01-get |
+| fly | .github/scripts/fila.py | AUX 100 | 3 | fly/.github/scripts/fila.py#P01-get |
+| fly | .github/workflows/diagnostico.yml | AUX 97 | 1 | fly/.github/workflows/diagnostico.yml#P01-job-diagnosticar |
+| fly | .github/workflows/fila.yml | AUX 98 | 1 | fly/.github/workflows/fila.yml#P01-job-contar |
+| dragonfly-resolver | .github/workflows/copy-dragonfly-codes.yml | AUX 1 | 1 | dragonfly-resolver/.github/workflows/copy-dragonfly-codes.yml#P01-job-copy |
+| dragonfly-resolver | .github/workflows/local-mmc-test.yml | AUX 2 | 1 | dragonfly-resolver/.github/workflows/local-mmc-test.yml#P01-job-test |
+| dragonfly-resolver | .github/workflows/register-format-codes.yml | AUX 3 | 1 | dragonfly-resolver/.github/workflows/register-format-codes.yml#P01-job-register |
+| dragonfly-resolver | .github/workflows/restore-approved-page.yml | AUX 4 | 1 | dragonfly-resolver/.github/workflows/restore-approved-page.yml#P01-job-copy |
+| dragonfly-resolver | .github/workflows/sync-10mais10.yml | AUX 5 | 1 | dragonfly-resolver/.github/workflows/sync-10mais10.yml#P01-job-sync |
+| dragonfly-resolver | .github/workflows/sync-data.yml | AUX 6 | 1 | dragonfly-resolver/.github/workflows/sync-data.yml#P01-job-sync |
+| dragonfly-resolver | .github/workflows/test-rollover.yml | AUX 7 | 1 | dragonfly-resolver/.github/workflows/test-rollover.yml#P01-job-test |
+| dragonfly-resolver | .github/workflows/test-secondary.yml | AUX 8 | 1 | dragonfly-resolver/.github/workflows/test-secondary.yml#P01-job-test |
+| dragonfly-resolver | program/backup-identifiers.py | AUX 10 | 6 | dragonfly-resolver/program/backup-identifiers.py#P01-get |
+| dragonfly-resolver | program/build-secondary.py | AUX 11 | 1 | dragonfly-resolver/program/build-secondary.py#P01-arquivo |
+| dragonfly-resolver | program/copy-dragonfly-codes.py | AUX 12 | 8 | dragonfly-resolver/program/copy-dragonfly-codes.py#P01-eh-atividade |
+| dragonfly-resolver | program/resolver.py | AUX 13 | 18 | dragonfly-resolver/program/resolver.py#P01-invalidurl |
+| dragonfly-resolver | program/sync-10mais10.py | AUX 14 | 3 | dragonfly-resolver/program/sync-10mais10.py#P01-run |
+| dragonfly-resolver | program/sync-data.py | AUX 15 | 13 | dragonfly-resolver/program/sync-data.py#P01-repo-name |
+| dragonfly-resolver | program/test-attach-crypto.mjs | - | 2 | dragonfly-resolver/program/test-attach-crypto.mjs#P01-codekey |
+| dragonfly-resolver | program/test-secondary.mjs | - | 5 | dragonfly-resolver/program/test-secondary.mjs#P01-reg |
+| dragonfly-resolver | program/test_adversarial.py | AUX 18 | 2 | dragonfly-resolver/program/test_adversarial.py#P01-falhas |
+| dragonfly-resolver | program/test_copy_dragonfly_codes.py | AUX 19 | 2 | dragonfly-resolver/program/test_copy_dragonfly_codes.py#P01-load |
+| dragonfly-resolver | program/test_github_rollover.py | AUX 20 | 5 | dragonfly-resolver/program/test_github_rollover.py#P01-test-repo-name |
+| dragonfly-resolver | program/test_resolver.py | AUX 21 | 4 | dragonfly-resolver/program/test_resolver.py#P01-cadastrorecuperacao |
+| dragonfly-resolver | program/test_worker.mjs | - | 4 | dragonfly-resolver/program/test_worker.mjs#P01-kv |
+| dragonfly-resolver | program/worker.js | - | 10 | dragonfly-resolver/program/worker.js#P01-json |
+| dragonfly-resolver | sw.js | - | 1 | dragonfly-resolver/sw.js#P01-arquivo |
+
 ## Categorias do projeto
 
-1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 102.
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 105.
 2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
 3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
 4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
@@ -1802,3 +1904,12 @@ codigo; levantamento fechado 492.017 papers para postar em
 segue R$ 0 sem prova em painel, meta R$ 1.000.000 sem gastar
 dinheiro. Funcao da andradepsa atualizar para relatorios ate
 Auditor 35, so erro real com prova, sem erro silencio.
+
+## Verifica tudo e indice unico 2026-12-27 10:02 a 10:05 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo verifica tudo, se encontrar atualizar corrigir e falar o que corrigiu, e unir dois indices em um so sem atrapalhar.
+
+- Conferido ao vivo sem chamar Cloudflare: organograma fonte unica, fly, stats, HD, fila e diagnostico abrindo; README com TOP 1 a 35, Auditor 1 a 35, AUX 1 a 105 sem buraco; 75 repos da conta pelo nome exato; nenhuma rodada vermelha nova nos ultimos 15 de dragonfly, fly, dragonfly-resolver e MATEMATICO10; pasta TOP Relatorios com relatorios e aviso.
+- Corrigido: netlify.toml, robots.txt e wrangler.toml sem indice padrao, erro real do Auditor 35, agora AUX 103, 104 e 105 com marca conferida; nome do workflow dos Auditores de 1 a 34 para 1 a 35; pagina HD com numero velho de reserva e nota errada de menu so Home, numeros tirados, menu completo e rodape intactos, dado automatico ao abrir; travessao tirado do gerador showcase, da stats e da HD.
+- Indice unico: indice do projeto e indice do codigo unidos no topo deste README, tabela do codigo gerada dos arquivos reais, marca buscavel continua no topo de cada programa sem atrapalhar producao.
+- Pendencia sem prova, nao escondida: travessao antigo em texto historico deste README e em pagina ja publicada gerada antes, regenerar pelo corretor; rodada vermelha antiga do TOP 3 no estado dos Auditores; quarentenas declaradas chave, tmp, cota e reserva dependente; robots.txt apontando sitemap do endereco Cloudflare, conferir troca para GitHub sem quebrar buscador.
