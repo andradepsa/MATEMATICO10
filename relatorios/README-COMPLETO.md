@@ -12,7 +12,8 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
 - Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
-- Programa auxiliar: AUX 1 a AUX 119 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 120 em diante.
+- Relogio unico de todo o projeto: AUX 120 program/relogio.py na pasta central dragonfly, Cloudflare principal e timeapi.io reserva, buscar Relogio unico ligado em tudo neste README; todo programa, pagina e workflow com data e hora chama ele, cron do GitHub so reserva e vigia central dispara atraso maior que 10 minutos. Worker Cloudflare ja roda no relogio da propria Cloudflare, mesma fonte principal; Date.now so para quebrar cache em home e redirecionamento nao e relogio do projeto.
+- Programa auxiliar: AUX 1 a AUX 120 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 121 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -93,6 +94,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/refunil-workflow-disciplina.yml.txt | AUX 75 | 1 | dragonfly/program/refunil-workflow-disciplina.yml.txt#P01-job-refunil |
 | dragonfly | program/refunil_publicados.py | AUX 76 | 7 | dragonfly/program/refunil_publicados.py#P01-similarity-errors |
 | dragonfly | program/relatorio_erro_repetido.py | AUX 111 | 2 | dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos |
+| dragonfly | program/relogio.py | AUX 120 | 3 | dragonfly/program/relogio.py#P01-agora |
 | dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
 | dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
 | dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
@@ -147,7 +149,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 
 ## Categorias do projeto
 
-1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 119.
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 120.
 2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
 3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
 4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
