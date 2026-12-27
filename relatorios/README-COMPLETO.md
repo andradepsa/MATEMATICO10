@@ -102,7 +102,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/refunil_publicados.py | AUX 76 | 7 | dragonfly/program/refunil_publicados.py#P01-similarity-errors |
 | dragonfly | program/relatorio_erro_repetido.py | AUX 111 | 2 | dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos |
 | dragonfly | program/relogio.py | AUX 120 | 3 | dragonfly/program/relogio.py#P01-agora |
-| dragonfly | program/indice_comanda.py | AUX 121 | 5 | dragonfly/program/indice_comanda.py#P01-buscar |
+| dragonfly | program/indice_comanda.py | AUX 121 | 6 | dragonfly/program/indice_comanda.py#P01-buscar |
 | dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
 | dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
 | dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
@@ -3418,3 +3418,5 @@ Quem fez: andradepsageral2@gmail.com central, ordem Paulo NOVAMENTE melhoria rec
 
 ## Indice melhoria recursiva novamente so soma real, 2026-12-27 16:41 America/Sao_Paulo
 Quem fez: andradepsageral2@gmail.com central, ordem Paulo NOVAMENTE melhoria recursiva documento antes codigo e so soma real nada a toa. Documento 5 rodadas recursivas, corte do que nao soma, lacuna conhecida nenhuma neste escopo. Codigo indice_comanda.py commit 4061181 marca P05: par repo arquivo exato junto sem fly casar dragonfly, completar registro parcial idempotente sem reaplicar, conflito indice reler uma vez, segredo removendo permitido com previa mascarada e para registro barrados, busca top 1 exato palavra numero inteiros limite validado, caminho codificado arquivo nao texto barra limpo, prova contagem de para e registro uma vez. Codigo pronto publicado separado de prova funcionamento. AUX 121 nao muda, PORTO SEGURO fora sem apagar.
+
+- Indice melhoria recursiva novamente so soma real 2026-12-27 16:43 andradepsageral2@gmail.com: documento primeiro varias rodadas, codigo indice_comanda.py commit 68b4e4e marca P06, par arquivo fronteira exata, completar registro confere commit existe no repo, registro uma linha com data e quem, idempotencia commit palavra inteira, arquivo grande ou pasta barra limpo, segredo sk xoxb AIza barra. Codigo pronto publicado separado de prova funcionamento autoteste e barrados.
