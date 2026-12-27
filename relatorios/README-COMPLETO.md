@@ -25,6 +25,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Outros projetos 1 a 20: tabela Outros projetos 1 a 20 no indice unico logo abaixo das categorias, ficha com estado, link, dono, ferramenta pronta, pendencia e prova. Livros KDP remarcados para 2027-01-15.
 - Ganho: so comprovado em painel, meta R$ 1.000.000 sem gastar dinheiro, buscar ganho neste README.
 - Pendencia sem prova e repo fora do padrao: buscar Cobertura conferida 2026-12-27 10:00 no fim deste README, lista unica do que falta provar, sem esconder.
+- Lacunas abertas de todo o projeto: buscar Lacunas abertas registradas 2026-12-27 10:42 no fim deste README, campo padrao de lacuna aberta com dono, estado, proximo passo e prova exigida, fechando so com prova. Nenhuma lacuna pede TOP, Auditor ou ficha nova; cada uma encaixa no TOP, Auditor ou ficha existente.
 - Pasta velha de documentacao: documentacao-equipe, Conversas IA do pacote, documento Conversa IA no Drive e copias velhas do organograma, arquivadas sem apagar com aviso procurar esta central de relatorio e organograma.
 
 
@@ -1959,3 +1960,459 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo analisar um por um e inclui
 - Ferramenta pronta reaproveitada por frente: site-matematico10 e trilhas no site e Central, resolver.py e backup no dgfly, paulo_book_production e agenda nos livros, paulo_course_production na Udemy, tiktok_youtube_podcast_spotify nos videos, fila.py e diagnostico.py no painel, TOP 33 nos perfis perenes, autonomo e economia-de-tokens na equipe, ganhos e sustento no ganho, criadora-de-skills nas skills. Programa novo so se faltar, com AUX novo no fim e indice no topo do programa.
 - Sem prova nao vira fato: SENAC, w3id, ponte de audio, ganho, Lattes publico e publicacao KDP de janeiro registrados como pendencia ou falta de prova na ficha.
 - Nenhuma chamada Cloudflare, cota de 100 mil intacta, producao sem parar, ritmo devagar.
+
+## Lacunas abertas registradas 2026-12-27 10:42 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo colocar tudo que foi encontrado nas analises de lacunas no documento ja criado, registrar e depois continuar a analise recursiva. Documento ja criado e esta fonte unica, relatorios/README-COMPLETO.md, indice unico no topo e organograma so mostrando e buscando daqui. Nada apagado, nenhum numero TOP, Auditor, AUX ou ficha trocado, nenhuma chamada Cloudflare, producao sem parar, ritmo devagar.
+
+Campo padrao de lacuna aberta, vigente a partir desta secao: cada lacuna fica dentro do TOP, Auditor ou ficha dona dela, com dono, estado, proximo passo e prova exigida, e so fecha com prova registrada aqui com dia, hora e quem fez. Texto novo sem prova nao fecha lacuna. Decisao de Paulo nao e lacuna: reenvio desativado, anexo dgfly pausado, app Microsoft Store cancelado agora, escala Chat K10 deixada por enquanto, ritmo devagar e hibernacao postando sozinho.
+
+Total registrado nesta secao: analise 10:31 com 20 grupos, recursiva 10:34 com 39 grupos consolidados, recursiva 10:36 com 56 acrescimos, recursiva 10:38 com 31 grupos novos e recursiva 10:40 com 76 grupos novos, com os tres detalhes de 10:40 na integra abaixo. Nenhum grupo pede TOP novo, Auditor novo ou ficha nova. O que falta e execucao, ligacao, decisao ou prova. Zerar nao da para provar relendo registro; fechamento honesto e saturacao das fontes e dimensoes de cada rodada, com limite declarado, e lacuna fechando so com prova.
+
+
+### Analise de lacunas 10:31, 20 grupos
+
+Origem local registrada: workspace/analise-lacunas-20261227-1031/README.md
+
+# Analise lacunas 2026-12-27 10:31 America/Sao_Paulo
+Quem fez: andradepsageral2@gmail.com. Fonte: indice unico vivo (crawl 10:13), registros locais 10:00, 10:02, 10:26 e confirmacoes equipe ate 10:21. Sem Cloudflare, sem mexer producao.
+
+Fechado desde lista 10:00: causa TOP 3 achada e corrigida na origem; postador andradepsageral sent 4721 para 4880; andradepsa confirmou Auditor 35; todas IAs confirmaram aviso; outros projetos 1 a 20 incluidos.
+
+Linha papers falta: lote link velho fly/articles 4068 arquivos antes do lote, rodando devagar limite 200/disciplina, restantes lotes seguintes; virada real 1 GB nunca ocorreu, so teste; exclusao automatica barrados sem rodada real verde lote 1000; links TOP 2 sem amostra real/aprovacao; queue_guard falta cada IA chamar/declarar; garantir_nojekyll sem workflow periodico; reserva-100k contra regra verificar; dois papers andradepsa entrega pendente cota; travessao historico regenerar; robots sitemap Cloudflare conferir troca GitHub; quarentenas chave sem permissao listar segredo e tmp-audit decidir, nunca apagar sozinho; repos teste/velhos decidir um por vez; 492017 para postar reconferir, ritmo devagar; fila Git 43 as 10:18, reprovados 0.
+
+Outros falta: YAML register-format-codes dgfly quebrado; anexo dgfly pausado limite 10 MB sem prova entre aparelhos; 46 questoes Central sem codigo, central-codes nao chamado publicacao; Udemy 18 arquivos sem referralCode; KDP 2027-01-15 capas duras pre-gabarito refazer, previa real; SENAC e w3id sem prova; ponte audio nao funciona dois sentidos; Lattes publico sem prova, ORCID Descomplica/Employment faltam nao inventar; link HD stats e rodape home fly sem prova ao vivo registrada; celular quebrado autenticador; ganho R$ 0 painel, meta R$ 1000000.
+
+
+### Analise recursiva 10:34, 39 grupos consolidados
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1034/README.md
+
+# Analise recursiva de lacunas, 2026-12-27 10:34 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: analisar se tem mais lacunas, analise recursiva ate nao encontrar mais, projeto inteiro. So analise, sem corrigir, sem parar producao e sem chamar Cloudflare.
+
+Fontes: indice unico local atualizado ate outros projetos 1 a 20, analise de lacunas 10:31, cobertura 10:00, verifica tudo 10:02 a 10:13, memoria do projeto e lista local de skills e agendamentos. Estado antigo foi marcado reconferir, nao virou fato novo. Decisao de Paulo nao foi contada como lacuna: reenvio desativado, anexo pausado, app Microsoft Store cancelado agora, Chat K10 escala deixada por enquanto, ritmo devagar e hibernacao.
+
+## Como a recursao fechou
+
+Rodada 1, lista conhecida 10:31: 20 grupos.
+Rodada 2, outros projetos 1 a 20 um por um: achou CTA, canonical dgfly, Archive, camisetas, videos, equipe e skills fora da lista de 20.
+Rodada 3, TOP 1 a 35, Auditor 1 a 35, AUX 1 a 105, repos e workflows: achou fonte unica com trecho velho contradizendo estado novo, dono vazio na tabela do codigo, programas velhos alem da quarentena, d-fly stats, mapas e indice do resolvedor.
+Rodada 4, memoria e reparos abertos: achou automacoes antigas de e-mail, chaves, backup privado, identificadores de exemplo e das IAs, Lattes detalhado, LinkedIn, epubcheck e distribuicao.
+Rodada 5, caminho inverso por dono, prova, automacao, vencimento, recuperacao, seguranca, privacidade, custo e dependencia externa: achou inventario de agendamentos locais, prova de privacidade das estatisticas de leitura, regras Firebase, restauracao de backup e renovacao de dominio sem registro.
+Rodada 6, sinonimos e categorias de novo: nenhum grupo novo, so repeticao, item superado ou decisao de Paulo.
+Rodada 7, dono e prova de cada grupo: nenhum grupo novo. Saturacao nas fontes conferidas. Isso nao prova que nao exista lacuna fora das fontes nem estado ao vivo nao conferido.
+
+## Lacunas consolidadas
+
+### Linha de papers e maquina
+
+1. Lote link velho fly/articles: 4.068 arquivos antes do lote, rodando devagar, faltam lotes seguintes e TOP 3 rodar depois. Dono TOP 18, TOP 20, Auditor 3, 18 e 21.
+2. Virada real de pasta 1 GB nunca ocorreu, so teste. Dono TOP 9 e Auditor 9.
+3. Exclusao automatica de barrados sem rodada real verde em lote de 1.000. Dono TOP 7, 17 e 18.
+4. Links do TOP 2 sem amostra real e aprovacao; nucleo dentro da pagina nao implementado, vigente Auditor 21 fora. Dono TOP 2 e Auditor 2 e 21.
+5. queue_guard falta cada IA chamar ou declarar onde chama. Dono TOP 7 e 10.
+6. garantir_nojekyll sem workflow periodico provado ou declaracao manual definitiva. Dono TOP 12.
+7. Reserva 100k contra regra tudo na fila, verificar. Dono TOP 10 e 24.
+8. Dois papers para andradepsa, entrega pendente por cota, caminho link GitHub ou liberacao. Dono equipe, ficha 16, registro TOP 25.
+9. Travessao historico regenerar; robots e sitemap conferir troca Cloudflare para GitHub. Dono TOP 2, 18, 26 e 32.
+10. Quarentenas e velhos decidir um por vez sem apagar sozinho: chave sem permissao, tmp-audit, repos de teste e velhos, audit.py, glm_bridge, submit-server, regenerar_botoes, netlify, esteno, liberar_lote_local, paginas extras, clone velho e upload. Dono TOP 29 e 31.
+11. Contagem 492.017 para postar e fila atual reconferir; enviado, waiting e publicado reconciliar por IA e disciplina. Dono TOP 10, 22 e 24.
+12. check-central e import_central com estado contraditorio: tabela diz workflow pausado e import usado por ele, mas houve rodada verde posterior. Falta estado atual provado e dono do disparo. Dispatch externo repetido em sync-data e check-central tambem sem dono registrado. Dono TOP 3, 5, 14 e 31.
+13. d-fly /api/stats 503 por ligacao D1 DB caida, religar ou declarar fora de uso. Pages com build substituido por commit frequente e repo acima de 20.000 arquivos segue limite operacional; link novo pode 404 ate build fechar. Dono TOP 12, 15, 22, 26 e 30.
+14. Contador por remetente do Worker compartilhado ficou registrado como falta ligar, depois veio servidor dedicado por IA. Falta reconciliar o que ainda vale, o que foi superado e prova por IA sem chamar Cloudflare vazio. Dono TOP 10 e 11.
+15. Mapas de codigo nao unificados no registro antigo e indice do resolvedor parado sem codes-0015, stats total 11, sem prova posterior de fechamento nas fontes. Backup privado de identificadores sem acesso provado da central. Dono TOP 4, 8, 16 e 23.
+16. Identificadores: 11 de 12 codigos de exemplo sem destino, nao inventar; identificadores das IAs do pacote Archive nao cadastrados; codigo da casca vazia do Archive aponta item travado. Dono TOP 4, 16 e 23.
+
+### Documentacao, indice e operacao
+
+17. Fonte unica tem trecho velho contradizendo estado novo: fila 20.000 contra um milhao, Worker compartilhado contra dedicado, AUX 24 Auditores 1 a 34, check-central pausado. Regra secao nova vale, mas busca pode entregar o velho. Falta campo padrao de lacuna aberta e marca de superado sem apagar historico. Dono TOP 25 e Auditor 25 e 35.
+18. Tabela do codigo com dono vazio em 13 arquivos JavaScript, SQL e testes, embora parte tenha AUX na outra tabela. Falta dono unico conferido. Dono TOP 35.
+19. Oito skills locais fora do indice pelo nome: ai_team_coordination, detectar-repeticao, falhas-no-trabalho, fundamentacao-teorica, github-login, normas, procedimento-glm-equipe e publicacao_automatica_portao_gerador. Dono ficha 17.
+20. Conferencias antigas ainda sem fechamento registrado: endereco Treino ENEM e Rota 10, link instrutor Udemy, endereco publico Chat K10, links diretos de alguns READMEs, pagina de auditoria solta e backup privado. Dono TOP 25 e fichas 3, 6, 9 e 10.
+21. Agendamentos locais sem inventario unico de ligado, pausado e dono: ponte-email-entrada, conversa-ia, equipe turno, placar, respostas universidades, GLM watchdog, vigia compilador, excluir reprovados, virada 1 GB e KDP. Automacoes antigas de e-mail gastando token seguem pendentes de desativar ou ajustar. Dono ficha 16 e 20, TOP 25.
+22. Equipe: prova de todas conectadas entre si uma por uma, nao so com a central; confirmacao andradepsageral3 do pacote de meia-noite sem registro; saldo, uso e renovacao de token sem prova verificavel por IA. Dono ficha 16.
+23. Chaves e acesso: token colado no chat revogar; CENTRAL_SYNC_TOKEN vence 2027-12-22; validade DRAGONFLY_VOLUME_TOKEN sem prova; chave classica vencida aguardando decisao; GH_PAT e chaves GLM com prazo nao confirmado; chave antiga Netlify e creditos de deploy ate 2026-12-29 reconferir. Valor nunca registrar. Dono TOP 29.
+24. Recuperacao: backup existe em varios lugares, mas falta prova de restauracao completa e tempo de volta para codigos, fonte unica, filas das maquinas e pacote Archive. Conta principal e celular quebrado sao ponto unico de acesso. Renovacao do dominio pago sem data registrada, fonte perene segue GitHub Pages. Dono TOP 8, 23, 25 e ficha 20.
+25. Privacidade de leitura: stats.js, reader-map.js e game.js usados na pagina, falta prova registrada de que nao recolhem IP nem dado pessoal e do que guardam no navegador. Dono TOP 15, 21 e 22.
+
+### Outros projetos
+
+26. Site e venda: CTA fora do ar; pacote CTA com 404, formacao, trilhas, livros, links curtos rota10, treino-enem e isca, llms.txt sem prova de publicacao completa; venda Hotmart sem prova em painel. Dono fichas 1, 3 e 19.
+27. Central: 46 questoes sem codigo e central-codes nao chamado pela publicacao. Dono ficha 2.
+28. dgfly: YAML register-format-codes quebrado; anexo pausado 10 MB sem prova entre aparelhos; canonical e og ainda workers.dev trocar para dgfly. Dono ficha 4, TOP 4.
+29. Livros KDP 2027-01-15: capas duras refazer gabarito, previa real, declarar IA, conferir rascunho sem duplicar e epubcheck nao rodado nos eBooks preparados. Dono ficha 5.
+30. Udemy: 18 arquivos sem referralCode e link do instrutor conferir. Dono ficha 6.
+31. Camisetas: 50 artes da primeira leva rejeitadas e nao postadas, limite do plano gratuito conferir, venda sem prova em painel. Dono ficha 7.
+32. Videos: nada agendado depois de 2027-01-15 na conferencia antiga, videos nao publicados e procedimentos faltando entregar na pasta, decidir 143 musicas do Spotify. Dono ficha 8.
+33. Chat K10: endereco publico conferir, regras Firestore e Auth sem prova registrada, versoes antigas podem confundir, escala nao provada e nao prometida. Dono ficha 9.
+34. SENAC e w3id sem ficha detalhada e link vivo provado. Dono fichas 11 e 12.
+35. Perfis: Lattes publico sem prova, ORCID Descomplica e Employment faltam sem inventar, ORCID no campo proprio do Lattes, titulo da monografia, reconciliar 63 registros com 73 cursos, divergencia FIG e FG, URL velha apagar, publicacao LinkedIn preparada sem prova. Dono ficha 14, TOP 33.
+36. Archive: faltam partes atualizadas 01 a 07 mantendo URL e decidir casca do item travado sem apagar sozinho. Dono ficha 15.
+37. Ponte de audio nao funciona nos dois sentidos e alternativa nao aprovada. Dono ficha 18.
+38. Distribuicao e ganho: Facebook e Instagram nao conectados nesta instancia no registro antigo, Paulo nao usa Facebook, canal de audiencia e prova por frente seguem fracos; ganho R$ 0 em painel, meta R$ 1.000.000. Dono ficha 19.
+39. Celular quebrado com autenticador e duas etapas, nao disparar login nem pedir codigo. Dono ficha 20.
+
+## Conclusao
+
+Tem mais lacuna alem das 20: os grupos 12 a 25 e detalhes novos dentro dos outros projetos sao o acrescimo desta recursao. Nenhum precisa TOP novo; cada um encaixa em TOP, Auditor ou ficha existente. O que falta e execucao, ligacao, decisao ou prova, nao lugar para guardar. A unica melhoria estrutural util e campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, para trecho velho nao esconder pendencia nem fingir estado atual.
+
+
+### Analise recursiva 10:36, 56 acrescimos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1036/README.md
+
+# Analise recursiva de lacunas, segunda vez, 2026-12-27 10:36 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: analise recursiva novamente ate zerar. So analise, sem corrigir, sem parar producao e sem chamar Cloudflare.
+
+Base: 39 grupos da analise das 10:34 em workspace/analise-recursiva-lacunas-20261227-1034/README.md. Tres frentes releram em rodadas recursivas: linha de papers, outros projetos 1 a 20, documentacao equipe e operacao. Cada frente parou quando uma rodada so trouxe repeticao, item superado ou decisao de Paulo. Saturacao vale para as fontes lidas, nao prova estado ao vivo nem lacuna fora das fontes. Zerar de verdade nao da para provar so lendo registro; o que da e saturar as fontes e declarar o limite.
+
+Resultado: nao zerou. Alem dos 39 grupos, apareceram 56 pontos novos ou mal agrupados, a maioria subitem de grupo ja conhecido, nao projeto novo fora do indice. Nenhum pede TOP novo nem ficha nova. Falta execucao, ligacao, decisao ou prova.
+
+Reconciliado com o que aconteceu depois das fontes: andradepsa confirmou a funcao ate Auditor 35 as 10:17 e todas as IAs confirmaram o aviso das 10:18, entao confirmacao pendente dessas duas coisas nao e lacuna. AUX 99 a 105 existem na tabela atual, diagnostico, fila, sw.js do dgfly, conferir indice e netlify robots wrangler; trecho velho falando AUX 98 ja e o grupo 17.
+
+## Acrescimos, linha de papers
+
+1. TOP 20 sem Auditor proprio: Auditor 21 executa o TOP 20 e audita o TOP 21, falta conferencia independente da correcao.
+2. Auditor 20 mora no mesmo programa e workflow dos auditados: se parar, nenhum Auditor avisa e silencio pode ser sem erro ou sem rodada.
+3. Erro real repetido nao gera relatorio novo e nao tem prazo nem escalacao: quem olha relatorio pode achar que sumiu.
+4. Testes da linha sao manuais, sem workflow de teste: regressao depende de alguem lembrar.
+5. Callers das 14 disciplinas e volumes 2 e 3 fora da tabela AUX: copia de workflow desatualizada sem dono conferido um por um.
+6. Copias de JavaScript nas disciplinas sem sincronizacao provada com a central.
+7. Programas duplicados sem regra de qual copia manda: worker.js, github_api.py, github_direct.py e teste em dois AUX cada.
+8. Versao implantada por IA sem inventario: Worker dedicado e fila instalada podem estar velhos em cada maquina, sem volta atras provada.
+9. Central cheia e caso separado das disciplinas: preparo minimo nas pastas 2 e 3, migracao completa nao forcada.
+10. Aviso de volume com limiar desencontrado, 80, 95 e 100, dono unico e sem substituto registrado.
+11. Codigo de paper excluido some dos mapas sem registro de retirada, destino e reaproveitamento.
+12. Backup provado e de codigos, nao dos papers: PDF, LaTeX, JSON, inbox e fila das maquinas sem copia fora do GitHub provada.
+13. Qualidade do ja publicado orfa: reenvio desativado por decisao e nenhum TOP confere em amostra continua referencia e tema do estoque.
+14. Tres barreiras de repeticao sem tabela unica de limiar e dono: queue_guard, TOP 17 e TOP 27.
+15. TOP 19 nao prova que o article.tex publicado recompila e reproduz o PDF.
+16. Cache e sw.js podem servir paper corrigido ou excluido na versao velha, sem invalidacao por paper.
+17. Sitemap, feed e OAI sem plano de divisao para o crescimento da fila.
+18. Inbox sem limite de idade e sem alerta de inbox parada por disciplina.
+19. TOP 30 limite do GitHub so nomeado, sem teto de minutos e chamadas, dono do alerta e ponto de parada.
+20. Equilibrio sem regra para disciplina fraca sem paper na fila.
+21. Hibernar sem prova por maquina registrada na central e canal do aviso com maquina caida nao registrado.
+22. Pagina HD mostra ultima foto guardada se a API falhar, sem idade maxima para valer como estado.
+23. Identificador pode nascer resolvendo para 404 na janela do build, sem estado pendente distinto de erro real.
+
+## Acrescimos, outros projetos
+
+24. Site: prova periodica de que /entrar nao virou pagina inicial, com dono e volta atras.
+25. Central: trilhas, placar, temas BNCC e entrada-json sem estado, dono e prova por peca.
+26. ENEM: prova de Rota 10 so em Matematica e painel Hotmart por produto, separados.
+27. dgfly: respostas das 70 instituicoes e da Cornell sem dono, agenda e proximo passo proprios.
+28. Livros: oito titulos sem estado, link, preco e painel um por livro, alem da agenda de janeiro.
+29. Udemy: quatro cursos sem estado e prova por curso, publicado, preco, legenda e painel.
+30. Camisetas: oito publicadas sem prova de link vivo e painel por produto.
+31. Videos mal agrupados: YouTube, podcast Spotify, musica e itch.io sem estado, dono, conta, agenda e prova proprios.
+32. Chat K10: app na Microsoft Store e privacidade de mensagens, voz e video sem prova.
+33. Painel de filas sem grupo proprio: endereco, dono, frequencia e prova, fila de papers e de questoes separadas.
+34. SENAC e w3id mal agrupados juntos: natureza, dono, conta, link perene e volta atras diferentes.
+35. PROJETOS-MATEMATICO10: tools e documentacao sem inventario do ativo, do arquivo e do dono.
+36. Perfis: Gravatar e LinkedIn da empresa Dragonfly sem prova propria.
+37. Archive: teste de baixar e remontar as 8 partes, com prova de restauracao, sem registro.
+38. Equipe: Conversa IA arquivada sem prova de arquivo acessivel e sem substituto registrado se central ou andradepsa ficar sem token.
+39. Servico de sites Site Creator sem estado, cliente, preco, prova em painel e distribuicao.
+40. Ponte de audio: privacidade do audio e dono do teste real sem registro.
+41. Ganho mal agrupado: falta tabela por frente com conta, painel e data da conferencia.
+42. Operacao: Windows nunca suspender sem prova de configuracao; celular sem agenda de conserto ou troca do autenticador, esbarrando na regra de nao gastar.
+43. Link perene: prova do indice conferiu fichas existirem, nao cada link perene abrir.
+44. Dono das 20 fichas sem conferencia dono a dono, como foi feito para o codigo.
+45. Agenda unica cruzada faltando: KDP e fim dos videos caem em 2027-01-15, sem dono do lembrete.
+
+## Acrescimos, documentacao, equipe e operacao local
+
+46. Segunda fonte local concorrendo: workspace/projeto-geral/organograma.md parado em 2026-12-17, sem aviso de arquivado apontando para a central.
+47. Mapa local de skills parado em 2026-12-16 e 17, com seis pastas de skill fora dele.
+48. Copias locais de relatorios sem indice: 211 pastas em workspace, copia local pode ser lida como atual.
+49. Pacote parcial de skills arquivado com uma skill so, pode parecer pacote completo da equipe.
+50. Agendamentos ligados nesta central sem declaracao de custo: excluir reprovados, vigia do compilador, heartbeat e tres KDP.
+51. Restauracao desta maquina sem prova: skills, agenda, agendamentos e memoria locais sem exportacao e volta provadas.
+52. Privacidade do compartilhamento da equipe sem inventario do que cada conexao enxerga e revisao ao entrar IA nova.
+53. Mapa conta por conector faltando: qual conta sustenta Docs, Drive, Sheets, Gmail e GitHub aqui e o que quebra se revogar.
+54. Dominio alem da renovacao: registrador, DNS e conta dona de matematico10.com.br sem registro nas fontes.
+55. Custo de token por agendamento sem medicao, feed do sistema e heartbeat fora da conta da central.
+56. Agenda local desatualizada frente ao dia, anterior ao cancelamento do pacote e aos Auditores 1 a 35.
+
+## Conclusao
+
+Nao zerou e nao tinha como zerar so relendo: cada rodada de granularidade abre subitem. O fechamento honesto e saturacao das fontes conferidas, com limite declarado. Para nao virar lista infinita, o passo util e campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, e cada lacuna fechando so com prova, nao com texto novo. Nenhum acrescimo pede TOP novo, Auditor novo ou ficha nova.
+
+
+### Analise recursiva 10:38, 31 grupos novos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1038/README.md
+
+# Analise recursiva de lacunas, terceira vez, 2026-12-27 10:38 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: analise recursiva novamente. So analise, sem corrigir, sem parar producao e sem chamar Cloudflare.
+
+Base: 39 grupos das 10:34 e 56 acrescimos das 10:36. Tres frentes novas: papers e pagina, outros projetos e comercio, operacao e continuidade. Cada frente fez rodadas por dimensao, sinonimo e caminho inverso ate a rodada final so trazer repeticao, subitem, item superado ou decisao de Paulo. Saturacao nas fontes locais e memoria lidas. Ausencia no registro nao prova ausencia ao vivo. Nao zerou: apareceram 31 grupos novos consolidados, sem repetir os anteriores. Nenhum pede TOP, Auditor ou ficha nova.
+
+## Grupos novos consolidados
+
+1. Inventario de maquinas, rede e disco local onde mora a fila, com alerta de disco cheio. Fichas 16 e 20, TOP 10 e 22.
+2. Energia, internet, reinicio e volta sozinho do postador depois de reboot, com prova. Ficha 20, TOP 10.
+3. Sucessao humana se Paulo ficar indisponivel, sem escrever segredo. Ficha 20, TOP 25.
+4. Menor privilegio e atribuicao por IA em commit, branch e apagamento. TOP 29, ficha 16.
+5. Saida de IA: revogar acesso, recolher fila local e desligar postador dela. Ficha 16, TOP 10 e 29.
+6. Seguranca e abuso da entrada aberta: injecao em JSON, LaTeX e cadastro de URL, spam, URL maliciosa, submissao em nome alheio e politica de conteudo. TOP 4, 10, 11, 17 e 24.
+7. Dependencias e patch: versoes, vulnerabilidade conhecida, antivírus, firewall, disco cifrado e atualizacao das maquinas. TOP 29 e 31.
+8. Observabilidade: retencao de log, prazo maximo de fila parada, sinal de vida por maquina e rastro unico do paper da fila local ao publicado. TOP 22, 24 e 30.
+9. Teste de carga, celular fraco, listagem grande e exercicio de desastre. TOP 3, 15 e 21.
+10. Termos, privacidade, cookies, LGPD, retencao e exclusao de dado, publico menor e moderacao nas superficies publicas. Fichas 1, 2, 3, 4, 8, 9 e 10.
+11. Custo total e caminho do dinheiro: energia, hardware, internet, custo por paper e venda, fiscal, moeda, saque, imposto e prazo por plataforma. Ficha 19 e fichas de venda.
+12. Saida de fornecedor e plataforma: espelho fora de GitHub, Google e Muse, pacote editavel de catalogo, metadado, preco e historico com restauracao provada. TOP 8, 23 e 25, fichas de conteudo.
+13. Etica, autoria, uso de IA, modelo editorial, correcao, errata e retratacao de paper mantendo codigo resolvendo para aviso. TOP 1, 2, 17, 18, 23 e 25.
+14. Direitos, licenca por ativo e marca: paper nos quatro formatos, figura, tabela, imagem, fonte, musica, arte, questao, video, codigo, nomes comerciais e retirada por direito autoral. TOP 2, 3, 13, 17, 19 e 25, fichas 2, 7, 8, 9, 11 e 13.
+15. Relogio das maquinas e efeito na janela de 40 a cada 5 minutos e na data GMT. TOP 10 e 11.
+16. Incidente como processo: severidade, parada, aviso publico, pos-incidente e criterio de volta atras. TOP 25 e 30, ficha 16.
+17. Cotas e vencimentos de todos os fornecedores num inventario unico. TOP 25 e 30, fichas 16 e 19.
+18. Politica comercial: desconto, cupom, promocao, paridade de canal, prazo de acesso, renovacao, garantia, territorio e moeda. Fichas 3, 5, 6, 7, 17 e 19.
+19. Suporte e pos-venda: canal, dono e prazo para aluno, leitor, comprador, usuario, autor externo, avaliacao, pergunta e denuncia. Fichas 1 a 9, TOP 15, 25 e 33.
+20. Acessibilidade com padrao e prova por superficie: teclado, foco, leitor de tela, texto alternativo, equacao, tabela, PDF marcado, legenda, transcricao e descricao de produto. TOP 2, 3, 13 e 21, fichas 1, 2, 4, 5, 6, 7, 8 e 9.
+21. Metricas de funil e retencao por frente, linha de base, dono, cadencia e custo contra receita. Fichas 1, 3, 5, 6, 7, 8 e 19.
+22. Mapa de distribuicao por produto e canal, dono, cadencia e prova, alem de audiencia fraca ja listada. Fichas 3, 5, 6, 7, 8, 11 e 19, TOP 32.
+23. Qualidade pos-publicacao fora dos papers: errata, versao, aviso a aluno e comprador, retirada grave e triagem de avaliacao. Fichas 2, 3, 5, 6, 7 e 8.
+24. Regra oficial vigente por plataforma com data e plano se mudar, alem de Udemy, KDP e TikTok. Fichas 3, 7, 8, 9, 11 e 17, TOP 25.
+25. Plagio externo, autoplagio entre disciplinas e afirmacao factual amarrada a fonte, com limite do verificador declarado ao leitor. TOP 17 e 27.
+26. Compatibilidade de leitura: navegador, aparelho, JavaScript desligado, impressao, tabela e equacao largas no celular. TOP 3, 15 e 21.
+27. Descoberta academica alem de SEO: metadado de citacao, JSON-LD, BibTeX, RIS, como citar com codigo Dragonfly, JATS, colhedor e vocabulario controlado. TOP 2, 5, 14, 15 e 32.
+28. Preservacao cientifica: checksum por arquivo, conferencia periodica, formato de preservacao, snapshot por paper e mapa de redirecionamento. TOP 8, 19, 23 e 25.
+29. Desempenho com medida e teto: peso e tempo de pagina e listagem, indice de busca em escala, figura e PDF, portao contra regressao. TOP 2, 3, 15, 21 e 22.
+30. Referencia viva depois de publicar: DOI de referencia, fonte retratada ou corrigida e link morto no estoque. TOP 3, 17 e 21.
+31. Mapa de contas externas de comercio e conteudo, titular e recuperacao provada, sem senha nem valor. Fichas 3, 5, 6, 7, 8, 9, 11, 12, 14, 15 e 20, TOP 29.
+
+## Conclusao
+
+Nao zerou. A recursao por dimensao nova continua achando grupo novo porque o projeto cresceu alem da linha de papers e o registro cobre bem programa e estado, mas cobre pouco direito, suporte, acessibilidade, fiscal, sucessao e operacao fisica. Fechamento honesto: saturacao das fontes nesta rodada, com limite declarado. Passo util continua campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova. Nenhum grupo pede TOP, Auditor ou ficha nova.
+
+
+### Analise recursiva 10:40 consolidada, 76 grupos novos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1040-consolidada/README.md
+
+# Analise recursiva de lacunas, quarta vez, 2026-12-27 10:40 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Ordem de Paulo: analise recursiva novamente. So analise, sem corrigir, sem parar producao e sem chamar Cloudflare.
+
+Base nao repetida: 39 grupos das 10:34, 56 acrescimos das 10:36 e 31 grupos das 10:38, total 126. Tres frentes novas: papers e ciencia, outros projetos comercio e publico, operacao equipe continuidade e tempo. Cada frente rodou por dimensao, sinonimo e caminho inverso ate a rodada final so trazer repeticao, subitem ou decisao de Paulo.
+
+Resultado: nao zerou. Apareceram 76 grupos novos consolidados: 23 papers e ciencia, 26 comercio e publico, 27 operacao e continuidade. Nenhum pede TOP, Auditor ou ficha nova. Cada um encaixa em TOP, Auditor ou ficha existente. Falta execucao, ligacao, decisao ou prova.
+
+## Papers e ciencia, 23
+
+Validade: tipo de paper sem classe e criterio proprio; consistencia interna resumo corpo tabela conclusao; conclusao mais forte que metodo; declaracoes financiamento conflito etica consentimento; revisao de literatura sem estrategia; qualidade bibliometrica nao medida.
+Reprodutibilidade: artefato dado codigo semente parametro ambiente ausente; figura e tabela sem dado de origem; proveniencia IA modelo versao nota por criterio nao registrada no paper.
+Citacao: citacao interna Dragonfly sem marca e limite; autoria citavel e ORCID por paper indefinidos.
+Descoberta: busca sem texto inteiro relevancia sinonimo PT EN; navegacao por relacao ausente; descoberta em portugues fraca.
+Preservacao: LaTeX nao autossuficiente; esquema JSON sem versao e migracao provada.
+Qualidade estoque: nota 85 nao comparavel entre geracoes; calibracao sem conjunto ouro; inferencia sem desenho estatistico; cobertura de tema sem mapa.
+Entrada e escala: fluxo editorial externo inexistente; custo da similaridade crescendo; revisao humana sem substituto declarado por risco.
+Detalhe: workspace/analise-recursiva-lacunas-20261227-1040/README.md
+
+## Outros projetos comercio e publico, 26
+
+Ficha de produto por item; jornada de compra provada como cliente; entrega e acesso pos-compra; disputa de pagamento; preco final na mao do cliente; disponibilidade e prazo; coerencia entre canais; prova social licita; alegacao de publicidade; afiliado parceiro e revenda; suporte acessivel e no idioma do cliente; acesso economico aparelho antigo e internet fraca; cliente escola e empresa; venda para fora do pais na operacao; conta do cliente e pirataria; lista de compradores e alunos; comunicacao do ciclo do cliente; ciclo de vida do produto; validade anual do conteudo educacional; produto fisico na mao do cliente; conta de venda suspensa com cliente ativo; pesquisa de cliente; catalogacao comercial na loja; pacote entre frentes e compra para terceiro; imagem e voz de Paulo e de terceiro; revisao de idioma do produto em ingles.
+Detalhe: workspace/analise-recursiva-lacunas-comercio-20261227-1040/README.md
+
+## Operacao equipe continuidade e tempo, 27
+
+Maquinas: capacidade desgaste SSD; perfil de navegador por IA; fim de vida de sistema e hardware.
+Pessoas: carga de atencao de Paulo; pessoa ajudante; conflito entre IAs.
+Sucessao: funcao central e andradepsa; conta inativa e heranca digital; troca ou fim de modelo de IA.
+Seguranca: injecao de instrucao por conteudo; IA comprometida e movimento lateral; integridade da cadeia.
+Custo: alocacao de token por retorno; penhasco da gratuidade e reserva; custo da fila velha.
+Fornecedor: mudanca de termo preco e fim de servico; suporte do fornecedor; jurisdicao e concentracao.
+Incidente: plantao fora de horario; sequestro de conta ou ransomware; quase-incidente.
+Envelhecimento: conteudo vencido; instrucao e memoria vencidas; fim de vida de produto.
+Decisao: registro de decisao com revisao; matriz de delegacao; continuar ou matar projeto e experimento.
+Detalhe: workspace/analise-recursiva-lacunas-20261227-1040-operacao/README.md
+
+## Conclusao
+
+Nao zerou e nao da para provar zero relendo registro: cada dimensao nova abre grupo novo porque o projeto cresceu alem da linha de papers. Fechamento honesto e saturacao das fontes e dimensoes desta rodada, com limite declarado. Passo util: campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova. Sem isso, lista recursiva vira lista infinita e gasta token sem fechar nada.
+
+
+### Detalhe 10:40 papers e ciencia
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1040/README.md
+
+# Analise recursiva de lacunas, quarta vez, frente papers ciencia, 2026-12-27 10:40 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. So analise, sem corrigir e sem chamar Cloudflare.
+
+Base nao repetida: 39 grupos das 10:34, 56 acrescimos das 10:36 e 31 grupos das 10:38. Ficam fora, por ja listados: metadado de citacao e BibTeX, checksum e snapshot, referencia viva e retratada, plagio e afirmacao amarrada a fonte, etica de autoria e retratacao, seguranca da entrada aberta, amostra continua do estoque, recompilar o article.tex, divisao de sitemap e feed, barreiras de repeticao, cache de versao velha, codigo de excluido sem registro, backup dos papers e desempenho do indice em escala.
+
+Dimensoes desta rodada: validade cientifica, reprodutibilidade, citacao, descoberta, preservacao, qualidade do estoque, entrada aberta e escala. Rodadas por dimensao, sinonimo e caminho inverso ate a ultima so trazer repeticao, subitem ou decisao de Paulo. Saturacao nas fontes lidas; ausencia no registro nao prova ausencia ao vivo.
+
+## Grupos novos consolidados
+
+### Validade cientifica
+
+1. Tipo de paper sem classe nem criterio proprio: revisao, teorico, empirico e computacional passam pela mesma regua generica de 10 a 15 paginas e nota 85, sem exigencia distinta de dado, prova, fonte primaria ou codigo conforme o tipo e a disciplina. Dono TOP 1 e 17, Auditor 17.
+2. Consistencia interna nao conferida: numero do resumo contra corpo, tabela e conclusao, unidade, tamanho de amostra e resultado prometido sem aparecer no corpo. Dono TOP 17, Auditor 17.
+3. Forca da conclusao maior que o metodo: linguagem causal e generalizacao alem do desenho, da amostra e do escopo declarado, sem barreira registrada. Dono TOP 17, Auditor 17.
+4. Declaracoes de pesquisa ausentes: financiamento, conflito de interesse, etica com humano ou animal e consentimento, quando o tema pede. Dono TOP 1, 2 e 17.
+5. Revisao de literatura sem estrategia registrada: bases consultadas, data de corte, criterio de incluir e excluir e literatura atual medida, nao so afirmada. Dono TOP 1 e 17.
+6. Qualidade bibliometrica da referencia nao medida: fonte primaria contra secundaria, preprint contra revisado por pares, idade media e concentracao numa fonte so. Dono TOP 17 e 27, Auditor 17.
+
+### Reprodutibilidade
+
+7. Artefato de reproducao ausente: dado, codigo, semente, parametro e versao de ambiente de paper computacional, de Game e de simulacao nao acompanham o paper nem tem identificador proprio. Dono TOP 1, 13, 17 e 19.
+8. Figura e tabela sem dado de origem nem script que as gerou: nao da para refazer nem conferir o numero desenhado. Dono TOP 1, 13 e 17.
+9. Proveniencia cientifica do paper nao registrada nele: IA produtora, modelo e versao, data de producao, versao do TOP 17 e nota por criterio; historico H so cobre reenvio. Dono TOP 1, 17 e 25, Auditor 17.
+
+### Citacao
+
+10. Citacao interna entre papers Dragonfly sem marca nem limite: autocitacao da casa e citacao circular entre papers do estoque podem inflar aparencia de fundamento sem fonte externa. Dono TOP 17 e 27, Auditor 17.
+11. Autoria citavel por paper indefinida: paper sem nome de Paulo e so journal mais disciplina, sem campo de autor e ORCID por paper para quem cita e para o perfil academico recolher. Dono TOP 2, 5, 14 e 33.
+
+### Descoberta
+
+12. Busca so por listagem e filtro: sem busca no texto inteiro, relevancia, sinonimo e equivalencia portugues e ingles, com 10 por vez e sem ordenacao por data, qualidade ou relevancia declarada. Dono TOP 15, 16 e 21, Auditor 15.
+13. Navegacao por relacao ausente: paper relacionado, colecao por tema, quem cita quem e trilha de leitura entre disciplinas nao existem como caminho de descoberta. Dono TOP 5, 14 e 15.
+14. Descoberta em portugues fraca: paper so em ingles sem resumo, palavra-chave e titulo em portugues para o publico brasileiro achar pelo buscador. Dono TOP 2, 15 e 32.
+
+### Preservacao
+
+15. LaTeX nao autossuficiente: figura, arquivo .bib e pacote externo de que o article.tex depende nao vao empacotados nem listados com versao. Dono TOP 13 e 19, Auditor 13.
+16. Esquema do JSON sem versao registrada: mudanca futura de campo quebra regeneracao e leitura do estoque antigo sem migracao provada. Dono TOP 2, 5, 14 e 25.
+
+### Qualidade do estoque
+
+17. Nota 85 nao comparavel entre geracoes: estoque mistura versoes do TOP 17 sem marca de geracao no paper, entao aprovado antigo e aprovado novo nao sao a mesma prova. Dono TOP 17, 18 e 22, Auditor 17 e 18.
+18. Calibracao do verificador sem conjunto ouro: falso positivo e falso negativo do TOP 17 nao medidos contra amostra rotulada, so teste pontual nos dois sentidos. Dono TOP 17, Auditor 17.
+19. Inferencia do estoque sem desenho estatistico: amostra estratificada por disciplina, idade, produtora e geracao, com margem de erro, para afirmar qualidade do todo sem conferir um por um. Dono TOP 17 e 22, Auditor 17.
+20. Cobertura de tema sem mapa: tema do catalogo contra papers ja feitos, saturacao por tema e buraco tematico nao medidos; equilibrio hoje e so por disciplina. Dono TOP 1, 17 e 27.
+
+### Entrada aberta
+
+21. Fluxo editorial externo inexistente: triagem, decisao, prazo, retorno detalhado ao autor de fora e recurso contra reprovacao nao tem dono nem registro; entrada aberta hoje e so envio e barreira. Dono TOP 11, 17 e 25.
+
+### Escala
+
+22. Custo da barreira de similaridade crescendo com o estoque: comparar cada paper novo contra um milhao sem indice de similaridade, teto de tempo e medida registrada. Dono TOP 17, 27 e 30.
+23. Revisao humana nao escala e nao tem substituto declarado por risco: quais classes de paper exigiriam olho humano amostral antes de publicar em massa. Dono TOP 17 e 25, ficha 16.
+
+## Conclusao
+
+Nao zerou: 23 grupos novos consolidados, nenhum pedindo TOP, Auditor ou ficha nova. O padrao se repete: registro forte em programa, fila e pagina, fraco em validade do conteudo cientifico, proveniencia, calibracao do verificador e descoberta alem da listagem. Fechamento honesto: saturacao das fontes nesta frente e nestas dimensoes, com limite declarado.
+
+
+### Detalhe 10:40 comercio e publico
+
+Origem local registrada: workspace/analise-recursiva-lacunas-comercio-20261227-1040/README.md
+
+# Analise recursiva de lacunas, quarta vez, frente outros projetos comercio publico, 2026-12-27 10:40 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Dimensoes: produto, cliente, direito, suporte, acessibilidade, distribuicao, dinheiro, plataforma. So analise, sem corrigir, sem Cloudflare.
+
+Base nao repetida: 39 grupos 10:34, 56 acrescimos 10:36, 31 grupos 10:38. Direito, suporte, acessibilidade, fiscal, politica comercial, funil e distribuicao ja entraram no generico na terceira vez; abaixo so o cruzamento produto x cliente x plataforma que ainda nao estava la. Saturacao nas fontes lidas; ausencia no registro nao prova ausencia ao vivo. Nenhum grupo pede TOP ou ficha nova.
+
+## Novos consolidados
+
+1. Ficha de produto por item vendavel: promessa, publico, pre-requisito, o que entrega e o que nao entrega, formato, paginas, aulas ou duracao, idioma e amostra. Estado, link e preco por livro e curso ja estavam; escopo da oferta nao. Fichas 3, 5, 6, 7, 8, 17 e 19.
+2. Jornada de compra provada como cliente, sem conta do dono: descobrir, pagar, receber acesso e usar a primeira vez, por canal. Link vivo nao prova compra funcionando. Fichas 3, 5, 6, 7 e 19.
+3. Entrega e acesso pos-compra: e-mail de acesso caindo em spam, recuperacao, troca de e-mail do comprador, download, uso sem internet, limite de aparelho e trava de copia declarados antes da compra. Fichas 3, 5 e 6.
+4. Disputa de pagamento: estorno pelo banco, fraude, compra contestada e prova de entrega para responder a plataforma, com dono e prazo. Garantia ja estava; disputa nao. Fichas 3, 5, 6, 7 e 19.
+5. Preco final na mao do cliente: frete de livro e camiseta, parcelamento com juros, Pix e boleto, imposto de importacao quando houver e preco riscado verdadeiro. Moeda e desconto ja estavam; custo final nao. Fichas 5, 7 e 19.
+6. Disponibilidade: producao sob demanda, prazo real de fabricacao e entrega, item esgotado, pre-venda e o que acontece se atrasar. Fichas 5 e 7.
+7. Coerencia entre canais: mesmo produto com titulo, capa, preco e descricao divergentes entre site, plataforma e perfil, e qual copia manda. Fichas 3, 5, 6, 7, 8 e 19, TOP 25.
+8. Prova social licita: depoimento, avaliacao, numero de alunos e de vendas, selo e consentimento para usar nome e foto de aluno, sem numero inventado. Fichas 1, 3, 5, 6, 7 e 19.
+9. Alegacao de publicidade: promessa de resultado e de aprovacao, comparacao com concorrente, publicidade identificada e divulgacao de afiliado. Etica do paper ja estava; propaganda nao. Fichas 3, 6, 8 e 19.
+10. Afiliado, parceiro e revenda: quem pode anunciar usando a marca, comissao, atribuicao da venda e conflito entre link de instrutor, afiliado e venda direta. Vazamento de referral ja estava; regra do programa nao. Fichas 3, 6 e 19.
+11. Suporte acessivel e no idioma do cliente: atendimento em portugues e ingles conforme o produto, horario e fuso declarados, canal utilizavel por quem nao ouve ou nao ve, linguagem simples. Prazo de suporte e acessibilidade de pagina ja estavam; acessibilidade do atendimento nao. Fichas 1 a 9.
+12. Acesso economico ao produto entregue: aparelho antigo, internet fraca, custo de dados, arquivo pesado e alternativa leve ou sem internet para curso, livro, questao e video. Fichas 2, 3, 5, 6 e 8.
+13. Cliente escola e empresa: licenca para turma, contrato, nota para reembolso, implantacao e dado de aluno menor tratado pela escola, diferente da venda para pessoa. Fichas 2, 3, 6, 17 e 19.
+14. Venda para fora do pais na operacao: idioma do atendimento, fuso de lancamento, direito do consumidor do pais do comprador, territorio e catalogacao do livro. Territorio e moeda ja estavam; operacao internacional nao. Fichas 5, 6, 8 e 19.
+15. Conta do cliente e pirataria: compartilhamento de acesso, revenda de conta, copia nao autorizada de curso e livro, marca d'agua e o que fazer sem punir comprador honesto. Abuso da entrada de paper ja estava; conta de cliente nao. Fichas 3, 6 e 9.
+16. Lista de compradores e alunos: quem e dono da lista em cada plataforma, exportacao, consentimento para oferta, descadastro, retencao e portabilidade ao sair da plataforma. Saida de fornecedor do catalogo ja estava; lista de cliente nao. Fichas 3, 6 e 19, TOP 25.
+17. Comunicacao do ciclo do cliente separada de propaganda: confirmacao de compra, aviso de mudanca de conteudo ou preco, fim de acesso e retirada de produto, sem virar spam. Fichas 3, 5, 6, 7 e 8.
+18. Ciclo de vida do produto: lancamento, manutencao, descontinuacao, migracao de quem ja comprou e aviso previo antes de tirar do ar ou virar gratuito. Retirada grave ja estava; fim planejado nao. Fichas 3, 5, 6, 7, 8 e 17.
+19. Validade do conteudo educacional por ano: edital e matriz vigentes, gabarito contestado pelo aluno, revisao pedagogica e data da ultima revisao declarada na oferta. Estado das trilhas ja estava; validade anual nao. Fichas 2 e 3.
+20. Produto fisico na mao do cliente: tecido, alergia, lavagem, medida real por tamanho, defeito de impressao e logistica de troca e devolucao. Ficha 7.
+21. Contingencia de conta de venda suspensa com cliente ativo: avaliacao baixa, advertencia por direito autoral, bloqueio de saque e como o comprador continua acessando o que pagou. Regra da plataforma e saida do catalogo ja estavam; cliente ativo durante a suspensao nao. Fichas 3, 5, 6, 7, 8 e 19, TOP 29.
+22. Pesquisa de cliente: motivo de nao comprar, entrevista com aluno e leitor, teste de preco e de pagina com amostra e criterio de decisao registrado. Funil ja estava; voz do cliente nao. Ficha 19, fichas 3, 5 e 6.
+23. Catalogacao comercial para ser achado na loja: categoria, palavra-chave, classificacao do livro e do curso e metadado que a plataforma usa para recomendar, por item. Descoberta academica ja estava; prateleira da loja nao. Fichas 5, 6, 7 e 8.
+24. Pacote entre frentes e compra para terceiro: livro com curso ou camiseta, entrega em plataformas diferentes, presente, transferencia da licenca e reembolso parcial do pacote. Fichas 3, 5, 6, 7 e 19.
+25. Imagem e voz de Paulo e de terceiro em curso e video, inclusive voz e avatar gerados: consentimento, onde pode reusar e retirada. Licenca de ativo ja estava; semelhanca pessoal nao. Fichas 6 e 8, TOP 25.
+26. Revisao de idioma do produto em ingles por leitor nativo ou revisor, com prova por titulo, alem de declarar uso de IA. Fichas 5 e 6.
+
+## Saturacao
+
+Rodada seguinte por sinonimo e caminho inverso, cliente sem cartao, menor comprando, nota fiscal, assinatura, marca da loja, preco social e compatibilidade de aparelho, so trouxe subitem dos grupos acima ou dos 39 mais 56 mais 31 anteriores. Saturacao nesta frente e nestas fontes. Fechamento honesto continua sendo campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova.
+
+
+### Detalhe 10:40 operacao e continuidade
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1040-operacao/README.md
+
+# Analise recursiva de lacunas, quarta vez, 2026-12-27 10:40 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Frente: operacao, equipe, continuidade e tempo. Dimensoes novas: maquinas, pessoas, sucessao, seguranca, custo, fornecedor, incidente, envelhecimento e decisao. So analise, sem corrigir e sem chamar Cloudflare.
+
+Base nao repetida: 39 grupos das 10:34, 56 acrescimos das 10:36 e 31 grupos das 10:38. Rodadas por dimensao, caminho inverso dono e prova, e sinonimos, ate a rodada final so trazer repeticao, subitem dos 126 anteriores, item superado ou decisao de Paulo. Saturacao nas fontes e dimensoes desta rodada; nao prova estado ao vivo nem ausencia fora das fontes. Resultado: 27 grupos novos consolidados. Nenhum pede TOP, Auditor ou ficha nova.
+
+## Maquinas
+
+1. Capacidade e desgaste por maquina: teto de CPU, RAM e concorrencia por IA, temperatura, saude e desgaste de SSD com alerta preditivo, nao so disco cheio. Dono ficha 20, TOP 10 e 22.
+2. Perfil de navegador por IA: corrupcao de perfil, extensao instalada, atualizacao do navegador quebrando automacao e isolamento entre perfis da mesma maquina. Dono ficha 16 e 20, TOP 29.
+3. Fim de vida de sistema e hardware: versao do Windows fora de suporte, peca de reposicao, troca de maquina compativel e imagem de sistema restauravel, alem da restauracao de dados ja listada. Dono ficha 20, TOP 25.
+
+## Pessoas
+
+4. Carga de atencao de Paulo: fila unica do que so ele decide, janela de nao perturbar, resumo por excecao e fadiga de aprovacao. Dono ficha 16 e 20, TOP 25.
+5. Pessoa ajudante: entrada, treinamento, limite de acesso, assinatura do que fez e desligamento humano, separado da saida de IA ja listada. Dono ficha 16 e 20, TOP 29.
+6. Conflito entre IAs: ordem contraditoria simultanea, empate, quem arbitra sem Paulo, dissenso registrado e prazo para desempatar. Dono ficha 16, TOP 25.
+
+## Sucessao
+
+7. Sucessao permanente de funcao: ordem substituta da central e de andradepsa por perda de conta ou modelo, transferencia de agenda, agendamentos e contexto, com prova de assumir, alem da falta temporaria de token ja listada. Dono ficha 16 e 20, TOP 25.
+8. Conta inativa e heranca digital: regra de inatividade e exclusao de Google e GitHub, sucessor de dominio e repos, beneficiario da receita e destino dos direitos, sem escrever segredo. Dono ficha 19 e 20, TOP 25 e 29.
+9. Troca ou fim de modelo de IA: mudanca de comportamento entre versoes, migracao de skills e instrucoes e teste de regressao de comportamento antes de trocar a equipe de modelo. Dono ficha 16 e 17, TOP 25.
+
+## Seguranca
+
+10. Injecao de instrucao por conteudo: paper, e-mail, issue ou pagina lida tentando mandar a IA agir; separacao entre dado e instrucao, quarentena e registro da tentativa. Dono TOP 17, 24 e 29, ficha 16.
+11. IA comprometida e movimento lateral: conter uma IA sem parar as outras, propagacao e tempo de revogacao no compartilhamento total do projeto e prova de isolamento. Dono ficha 16, TOP 10 e 29.
+12. Integridade da cadeia: commit e release assinados, lista de componentes de software, extensao de navegador e dependencia comprometida, alem de versao e patch ja listados. Dono TOP 29 e 31.
+
+## Custo
+
+13. Alocacao de token por retorno: teto por frente, custo de oportunidade entre frentes e criterio de parar frente sem venda provada. Dono ficha 16 e 19, TOP 25.
+14. Penhasco da gratuidade e reserva: projecao de quando cada plano gratuito acaba pelo crescimento, fundo de reposicao de hardware e energia, sem gastar agora. Dono ficha 19 e 20, TOP 30.
+15. Custo da fila velha: papers guardados sob padrao antigo, custo de revalidar, descartar ou publicar, e custo de guardar a fila no tempo. Dono TOP 10, 17 e 24, ficha 16.
+
+## Fornecedor
+
+16. Mudanca de termo, preco e fim de servico: calendario de encerramento de API e servico, aviso previo e plano B avaliado de tempos em tempos por fornecedor critico, alem da saida com espelho ja listada. Dono TOP 25 e 30, fichas 16 e 19.
+17. Suporte do fornecedor: canal, prazo de resposta, quem e titular para abrir chamado e escalacao quando a conta trava. Dono fichas 16, 19 e 20, TOP 29.
+18. Jurisdicao e concentracao: dado fora do Brasil, lei estrangeira, bloqueio de conta por pais e exposicao a moeda, alem do fiscal ja listado. Dono ficha 19, TOP 25.
+
+## Incidente
+
+19. Plantao e escalacao fora de horario: quem acorda quem, tempo maximo de silencio antes de escalar e o que pode esperar Paulo acordar, alem do processo de incidente ja listado. Dono ficha 16 e 20, TOP 22 e 30.
+20. Sequestro de conta ou ransomware: isolar a maquina, preservar evidencia, nao pagar, voltar por copia limpa e ordem de religar a equipe. Dono ficha 20, TOP 8, 23 e 29.
+21. Quase-incidente: registro do que quase quebrou, acao corretiva com dono e prazo e conferencia de fechamento, sem culpa. Dono TOP 25 e 30, ficha 16.
+
+## Envelhecimento
+
+22. Conteudo vencido: revisao periodica de paper, questao e curso quando consenso cientifico ou curriculo muda, com marca de versao e data de revisao. Dono TOP 17, 18 e 21, fichas 2, 3 e 6.
+23. Instrucao e memoria vencidas: data de revisao de skills, ordens e registros, teste de que ainda valem e aposentadoria do que foi superado, alem do trecho velho na fonte unica ja listado. Dono ficha 17, TOP 25 e Auditor 25.
+24. Fim de vida de produto: criterio para aposentar frente, curso, livro ou video, aviso a quem comprou e manutencao do acesso ja vendido. Dono fichas 3, 5, 6, 8 e 19.
+
+## Decisao
+
+25. Registro de decisao com revisao: decisao, motivo, reversivel ou nao, dono e data de rever ou expirar, para ordem antiga nao valer para sempre. Dono TOP 25, ficha 16.
+26. Matriz de delegacao: o que a IA decide sozinha na autonomia total e o que exige Paulo, dinheiro, juridico, apagar, conta e reputacao, com limite de valor. Dono ficha 16 e 20, TOP 25.
+27. Criterio de continuar ou matar projeto e experimento: meta, prazo, prova minima, teto de token e parada automatica se nao provar. Dono ficha 19, TOP 25.
+
+## Conclusao
+
+Nao zerou. A dimensao tempo e continuidade abre grupo novo porque o registro cobre bem programa e estado de hoje, e cobre pouco desgaste, sucessao permanente, atencao humana, custo de oportunidade e decisao com prazo de revisao. Fechamento honesto: saturacao das fontes e dimensoes desta rodada, com limite declarado. Passo util continua campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova.
+
