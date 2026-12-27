@@ -1,3 +1,13 @@
+## Cache no navegador nos sites Cloudflare, 2026-12-26 23:54 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo 23:46 a 23:49: primeira vez demora, segunda tem que abrir guardado no navegador, nos papers, no codigo identificador, no Matematico 10, na Central de Estudos e no projeto inteiro onde deveria ter.
+
+Auditoria: GitHub ja tinha cache max-age=600 em fly, stats, fila, HD, submit, resolver, dragonfly-resolver, MATEMATICO10, organograma, disciplinas e dgfly-consulta. Sem cache, revalidando sempre max-age=0: matematico10.com.br, Central /projetos/B/, d-fly.pages.dev e dgfly.pages.dev.
+
+Correcao: pagina principal cache curto max-age=600 com stale-while-revalidate, para nao prender pagina nova nem questao nova; estatico forte 7 dias ou 30 dias nos assets; dado que muda cache curto 300 segundos; sw.js sem cache para atualizar. d-fly ganhou dfly-site/_headers e o carregador parou de furar o cache com ?v=Date.now, commit 454da9d3025c, e1c4840f8969, 36dbcff9f18f. dgfly ganhou _headers, commit 70323e9c6e2e. Matematico 10 e Central ganharam cache no _headers, commit ab1c2c6bc2ed.
+
+Prova ao vivo 23:54: os quatro enderecos 200 com Cache-Control public max-age=600 stale-while-revalidate=86400; icone dgfly max-age=604800; data/stats.json max-age=300; codigo Dragonfly-2UXJwQrl2jSw resolvendo e paper abrindo 200 na disciplina. Sem mudar visual, sem parar producao, home fly e PORTO SEGURO intactos.
+
 ## ORCID, Lattes e Gravatar no organograma, 2026-12-26 09:03 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-26 09:03: coloque no organograma esses três. Cartões únicos na área Mídia e redes do organograma definitivo https://andradepsa.github.io/MATEMATICO10/relatorios/ , versão 2026-12-26 09:03 no topo, sem duplicar: ORCID https://orcid.org/0009-0007-6299-2008 com 19 links, 18 GitHub Pages e Lattes, sem LinkedIn; Lattes https://busca-cv-lattes.cnpq.br/curriculo/7286865766488458 publicado em 2026-12-26, público demora horas, Cygna e geral10 fora, Dragonfly dgfly e Matemático 10 no GitHub Pages; Gravatar https://gravatar.com/pinkdelightfullya391b55904 com foto, banner igual ao LinkedIn, links GitHub Pages Lattes e ORCID, sem LinkedIn, domínio pago não criado, R$ 45 por ano após o primeiro ano. Dado perene para posteridade, rede social não é perene. Home, entrar, fly e produção não foram mexidos.
