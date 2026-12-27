@@ -12,7 +12,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
 - Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
-- Programa auxiliar: AUX 1 a AUX 117 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 118 em diante.
+- Programa auxiliar: AUX 1 a AUX 119 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 120 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -54,6 +54,8 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | game.js | - | 6 | dragonfly/game.js#P01-dgstate |
 | dragonfly | netlify.toml | AUX 103 | 1 | dragonfly/netlify.toml#P01-build |
 | dragonfly | program/alerta_inbox.py | AUX 112 | 2 | dragonfly/program/alerta_inbox.py#P01-alertas |
+| dragonfly | program/barreiras_loteB.py | AUX 118 | 2 | dragonfly/program/barreiras_loteB.py#P01-verificar |
+| dragonfly | program/testar_barreiras_loteB.py | AUX 119 | 1 | dragonfly/program/testar_barreiras_loteB.py#P01-prova |
 | dragonfly | program/barreiras_lacunas_lote2.py | AUX 114 | 54 | dragonfly/program/barreiras_lacunas_lote2.py#P01-norm |
 | dragonfly | program/barreiras_lacunas_lote3.py | AUX 116 | 72 | dragonfly/program/barreiras_lacunas_lote3.py#P01-norm |
 | dragonfly | program/audit.py | AUX 44 | 6 | dragonfly/program/audit.py#P01-check |
@@ -145,7 +147,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 
 ## Categorias do projeto
 
-1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 117.
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 119.
 2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
 3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
 4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
@@ -3324,3 +3326,12 @@ Aplicado em producao nesta rodada, sem parar producao e sem chamada Cloudflare: 
 Prova de rodada verde: testes-linha https://github.com/andradepsa/dragonfly/actions/runs/52120128090, garantir-nojekyll https://github.com/andradepsa/dragonfly/actions/runs/52120155165, sinal de vida https://github.com/andradepsa/fly/actions/runs/52120159265. Testes locais: lote 2 com 48 testes OK, lote 3 com 65 de 65 PASS, self-tests do lote 1 verdes.
 Ressalva honesta: barreiras dos lotes 2 e 3 estao no repo central e testadas a cada mudanca em program, mas cada TOP dono ainda precisa chamar a funcao do seu item no caminho de producao dele. Inventario e declaracao fecham a lacuna de registro, nao provam o fato futuro. Patch central-codes do item 27 ficou pronto e provado em YAML, nao aplicado nesta rodada para nao aumentar carga de rodada a cada publicacao, o agendamento de 5 minutos segue vigente.
 Artefatos desta rodada em relatorios/lacunas-provaveis-20261227-1057/ neste repo. Nenhum TOP, Auditor ou ficha nova, AUX novo 106 a 117 no fim da categoria, nada apagado, celular quebrado sem login nem codigo, sem gastar dinheiro, ganho so em painel.
+
+## Provar as 129 lacunas ligadas 2026-12-27 11:18 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo fazer o que tem como provar, sem prejudicar o funcionamento. Resultado honesto: 33 novas fechadas com prova, total 203 fechadas de 457. Restam 254 abertas: 96 ligadas aguardando prova que esta maquina nao faz sozinha, 96 externas ou de tempo, painel e aparelho, 62 de decisao de Paulo.
+
+Fechadas diretas, 4: 48 central separada com volumes dragonfly-2 e dragonfly-3 ao vivo e volume_flip 15 de 15; 353 referencia externa com 5 de 5 DOI reais 200 no Crossref e DOI plantado 404 detectado; 426 capacidade da fila com ritmo real 2.639 papers por dia e 186,4 dias para 492 mil; 432 relatorio publico revisado ao vivo, home, entrar e organograma sem e-mail, README-COMPLETO publico com 172 mencoes de e-mail da equipe sem noindex, esconder depende de decisao.
+Fechadas com barreira ligada no TOP 17, 29: 108, 109, 110, 111, 123, 125, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 138, 139, 140, 142, 143, 144, 145, 184, 211, 212, 229, 233, 261. Commit dragonfly 84e52a119900c0157b430c33f7db0b182ce4a1c0, AUX 118 barreiras_loteB e AUX 119 teste, quality_report do TOP 17 chama a barreira e erro vira hard_failure com item nomeado. Prova: testar_barreiras_loteB 60 itens bom passa e ruim barra, extras 17 de 17, rodada testes-linha verde https://github.com/andradepsa/dragonfly/actions/runs/52122987838. Ressalva: paper sem campo lacunas segue o caminho de hoje para nao parar producao, registro obrigatorio entra quando os produtores emitirem os campos, dono TOP 17.
+
+Continuam abertas das 129, 96, com motivo exato e prova executada nos artefatos relatorios/provar-129-20261227-1118. Achados reais novos: item 1 ainda 1.408 arquivos com link velho fly/articles e amostra 404; item 5 queue_guard 7 de 7 aqui sem chamador de IA declarado; item 15 mapas de codigo varios e diferentes, falta mapa oficial unico; item 30 referralCode busca 0; item 72 fila.json parado e diagnostico parado; item 76 Archive 8 partes MD5 certos mas remontagem falha gzip, part-00 de geracao mais nova que part-01 a 07; check-central vermelho 2 vezes em 2026-12-27. Sem chamada Cloudflare, producao sem parar, nada apagado, nenhum TOP, Auditor ou ficha nova, AUX novo 118 e 119 no fim da categoria.
