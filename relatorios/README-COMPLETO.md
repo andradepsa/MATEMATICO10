@@ -1497,3 +1497,15 @@ Relatorios de erro real novo: Auditor3, Auditor12 e Auditor19 de
 27-12-2026-0902. Auditor19 achou codigo resolvendo para
 andradepsa.github.io/fly/articles/<slug>/, que da 404, em vez da pagina da
 disciplina. Producao sem parar, TOP sem alteracao alem do TOP 19 novo.
+
+## 2026-12-27 09:04 America/Sao_Paulo - TOP 20 corretor dedicado e Auditor 21
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo. TOP 20 corretor
+dedicado executado pelo Auditor 21 no programa unico
+program/auditoria_top.py, ordem 1 a 21; Auditor 20 vigia os Auditores
+1 a 21. Recebe erro real, corrige so a parte errada na origem, prova ao
+vivo, sem trocar identificador. Primeiro erro: codigo resolvendo para
+fly/articles com 404, causa sync_central, central_codes e
+generate_showcase gravando pagina central inexistente no fly. Correcao:
+codigo, canonical, feed e sitemap para a pagina da disciplina; 23.977
+codigos dos mapas reparados, mesmo identificador, commit central 2576d75d.
