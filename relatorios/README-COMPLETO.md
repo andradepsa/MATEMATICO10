@@ -24,6 +24,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Equipe e contas: sete conexoes Muse Network compartilhando tudo do projeto, central andradepsageral2@gmail.com e andradepsa@gmail.com so administracao, hibernando postando sozinho, pacote de meia-noite cancelado, e-mail so indispensavel.
 - Livros, camisetas, TikTok e Chat K10: buscar KDP, Reserva Ink, TikTok e Chat K10 neste README, livros remarcados para 2027-01-15.
 - Ganho: so comprovado em painel, meta R$ 1.000.000 sem gastar dinheiro, buscar ganho neste README.
+- Pendencia sem prova e repo fora do padrao: buscar Cobertura conferida 2026-12-27 10:00 no fim deste README, lista unica do que falta provar, sem esconder.
 - Pasta velha de documentacao: documentacao-equipe, Conversas IA do pacote, documento Conversa IA no Drive e copias velhas do organograma, arquivadas sem apagar com aviso procurar esta central de relatorio e organograma.
 
 ## Categorias do projeto
@@ -1727,3 +1728,77 @@ sem marca ou programa sem indice reprova. Excecao declarada: PORTO
 SEGURO intocavel e vendor de terceiro. Auxiliares agora AUX 1 a AUX 102,
 novo entra no fim AUX 103 em diante, numero nunca troca.
 
+## Cobertura conferida 2026-12-27 10:00 America/Sao_Paulo, analise se ficou algo fora
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo analisar se ficou
+alguma coisa do projeto fora ou faltou, indice, documentacao
+centralizada, Auditores, TOP e AUX. Nenhuma chamada Cloudflare, cota
+de 100 mil intacta, producao sem parar.
+
+Conferido sem buraco nesta fonte unica: TOP 1 a TOP 35, Auditor 1 a
+Auditor 35, AUX 1 a AUX 102, 14 disciplinas, workflows dos repos
+dragonfly, fly, dragonfly-resolver e MATEMATICO10 pelo nome exato,
+indice impecavel no topo, indice com marca unica nos programas,
+excecao PORTO SEGURO intocavel e vendor, pastas velhas arquivadas
+com aviso, TOP Relatorios vigente so para erro real novo.
+
+Repos que faltavam pelo nome exato, agora registrados, total 75
+repos na conta andradepsa nesta conferencia: volumes de 1 GB
+dragonfly-2, dragonfly-3 e, para cada disciplina, o par -2 e -3 de
+dragonfly-mathematics, dragonfly-portuguese, dragonfly-english,
+dragonfly-chemistry, dragonfly-physics, dragonfly-history,
+dragonfly-geography, dragonfly-biology, dragonfly-philosophy,
+dragonfly-sociology, dragonfly-literature,
+dragonfly-general-knowledge, dragonfly-computer-science e
+dragonfly-game, ou seja dragonfly-mathematics-2,
+dragonfly-mathematics-3, dragonfly-portuguese-2,
+dragonfly-portuguese-3, dragonfly-english-2, dragonfly-english-3,
+dragonfly-chemistry-2, dragonfly-chemistry-3, dragonfly-physics-2,
+dragonfly-physics-3, dragonfly-history-2, dragonfly-history-3,
+dragonfly-geography-2, dragonfly-geography-3, dragonfly-biology-2,
+dragonfly-biology-3, dragonfly-philosophy-2,
+dragonfly-philosophy-3, dragonfly-sociology-2,
+dragonfly-sociology-3, dragonfly-literature-2,
+dragonfly-literature-3, dragonfly-general-knowledge-2,
+dragonfly-general-knowledge-3, dragonfly-computer-science-2,
+dragonfly-computer-science-3, dragonfly-game-2 e dragonfly-game-3,
+preparados, virada real ainda nao aconteceu, aviso aos 95 por cento.
+dgfly 10 mais 10: dgfly-consulta-01 a dgfly-consulta-10, nomes
+dgfly-consulta-02, dgfly-consulta-03, dgfly-consulta-04,
+dgfly-consulta-05, dgfly-consulta-06, dgfly-consulta-07,
+dgfly-consulta-08, dgfly-consulta-09 e dgfly-consulta-10.
+Repos de teste e velhos, sem apagar: dragonfly-resolver-data-test-0002,
+dragonfly-resolver-data-test-0003, dragonfly-resolver-data-test-0004,
+dragonfly-resolver-data-test-0005, dragonfly-resolver-data-test-0006,
+dragonfly-resolver-data-test-0007, verificador-de-pagina,
+dragonfly-history25 e dragonfly-geography25, decidir um por vez com
+prova antes de arquivar.
+
+Pendencia sem prova, nao escondida, cada uma com dono TOP ou frente:
+workflow register-format-codes.yml do dgfly com YAML quebrado antes
+da mudanca do indice, nao mexido; rodada vermelha antiga do
+verificador TOP 3 apontada pelo Auditor 3, reconciliar erro real ou
+alarme falso; quarentenas declaradas de chave sem permissao de listar
+segredo e programa velho tmp-audit-article-json.yml para decisao,
+nunca apagado sozinho; postador da andradepsageral religado sem prova
+de sent subindo; entrega dos dois papers para andradepsa pendente por
+cota do sistema dela; reserva-100k relatada contra regra tudo na fila
+nada de reserva, verificar; exclusao automatica de barrados por
+qualidade sem rodada real verde em lote de 1000 provada; parte
+especializada de links dentro do TOP 2 sem amostra real e sem
+aprovacao, nucleo dentro da pagina nao implementado, vigente e
+Auditor 21 fora da pagina; vazamento Udemy, 18 arquivos sem
+referralCode, correcao depende de painel de instrutor; 46 questoes
+da Central de Estudos sem codigo, central-codes.yml nao chamado pela
+publicacao; garantir_nojekyll.py sem workflow periodico provado;
+queue_guard.py falta cada IA chamar ou declarar onde chama; link HD
+na stats sem prova ao vivo; rodape da home da fly conferir ao vivo
+antes de afirmar; Lattes publico atualizado sem prova; ORCID faltam
+Descomplica e Employment por cidade, nao inventar; livros KDP
+remarcados para 2027-01-15, capas duras pre-gabarito a refazer;
+celular quebrado com autenticador, nao disparar login nem pedir
+codigo; levantamento fechado 492.017 papers para postar em
+2026-12-26 22:59, reconferir antes de fechar numero novo; ganho
+segue R$ 0 sem prova em painel, meta R$ 1.000.000 sem gastar
+dinheiro. Funcao da andradepsa atualizar para relatorios ate
+Auditor 35, so erro real com prova, sem erro silencio.
