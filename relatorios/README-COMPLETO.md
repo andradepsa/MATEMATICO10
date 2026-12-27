@@ -2416,3 +2416,220 @@ Base nao repetida: 39 grupos das 10:34, 56 acrescimos das 10:36 e 31 grupos das 
 
 Nao zerou. A dimensao tempo e continuidade abre grupo novo porque o registro cobre bem programa e estado de hoje, e cobre pouco desgaste, sucessao permanente, atencao humana, custo de oportunidade e decisao com prazo de revisao. Fechamento honesto: saturacao das fontes e dimensoes desta rodada, com limite declarado. Passo util continua campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova.
 
+## Analise recursiva de lacunas, quinta vez, registrada 2026-12-27 10:43 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo registrar tudo encontrado no documento ja criado e depois continuar a analise recursiva novamente. Registro anterior nesta mesma fonte unica, commit 4303d1a817690d64aa7fcfe9c256102225d08b5f, provado ao vivo no github.io com 2418 linhas e organograma 200, nenhuma chamada Cloudflare.
+
+Resultado da quinta recursiva: nao zerou. Alem dos 202 grupos e acrescimos ja registrados acima, apareceram 126 grupos novos consolidados: 37 papers, ciencia e pagina, 44 comercio e publico, 45 operacao, equipe e continuidade. Nenhum pede TOP novo, Auditor novo ou ficha nova. Cada um encaixa no TOP, Auditor ou ficha existente, com dono, estado, proximo passo e prova exigida pelo campo padrao de lacuna aberta, fechando so com prova. Saturacao nas dimensoes desta rodada, limite honesto declarado: ausencia no registro nao prova ausencia ao vivo e cada dimensao nova pode abrir grupo novo.
+
+
+### Quinta recursiva 10:43 papers ciencia pagina, 37 grupos novos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1043-papers/README.md
+
+# Analise recursiva de lacunas, quinta vez, frente papers ciencia pagina, 2026-12-27 10:43 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. So analise, sem corrigir, sem Cloudflare e sem parar producao.
+
+Base nao repetida: 20 grupos das 10:31, 39 das 10:34, 56 acrescimos das 10:36, 31 das 10:38 e 76 das 10:40. Dimensoes novas: indexacao academica externa, comunidade, metricas de leitura com privacidade, ciclo de vida do paper, governanca editorial, internacionalizacao, risco de conteudo e reuso. Rodadas por dimensao, sinonimo e caminho inverso ate a ultima so trazer repeticao, subitem ou decisao de Paulo. Saturacao nas fontes lidas; ausencia no registro nao prova ausencia ao vivo. Nenhum grupo pede TOP novo.
+
+## Grupos novos consolidados
+
+### Indexacao academica externa
+
+1. Elegibilidade e cadastro em Google Scholar, OpenAlex, CORE, BASE e Semantic Scholar sem DOI e sem ISSN, por decisao vigente, com criterio de cada um conferido e registrado. Dono TOP 15, 25 e 32, Auditor 32.
+2. Prova de recolha externa por amostra de papers, com correcao do metadado errado la fora e prazo de nova conferencia. Dono TOP 3, 14 e 32, Auditor 3 e 32.
+3. Citacao externa e duplicado fundido la fora reconciliados com o codigo Dragonfly, sem somar contagem de fontes diferentes como se fosse uma so. Dono TOP 5, 14 e 22, Auditor 22.
+4. Catalogo do journal e politica de autoarquivo declarados: onde o autor pode depositar, qual versao e com que aviso, para biblioteca e repositorio decidirem. Dono TOP 2, 15 e 25.
+5. API publica de leitura e catalogo em lote para terceiros, com versao, limite, licenca e termos, sem expor fila nem dado interno. Dono TOP 5, 14, 15 e 25, Auditor 15.
+
+### Comunidade
+
+6. Revisao pos publicacao aberta, com identidade declarada, conflito, credito a quem revisa e resposta registrada da casa no paper. Dono TOP 2, 15, 17 e 25.
+7. Perfil de autor externo recorrente com historico de envio e decisao, sem virar selo de qualidade nem ranking publico. Dono TOP 11, 17 e 25.
+8. Leitor seguir disciplina ou tema e receber alerta de paper novo, com entrada voluntaria, saida facil e dado minimo guardado. Dono TOP 15, 22 e 32, ficha 19.
+9. Reuso em sala de aula: nivel, pre requisito, guia de leitura e pergunta de discussao por paper ou colecao, sem misturar com a Central de Estudos. Dono TOP 1, 2 e 15, ficha 2.
+10. Colecao tematica e chamada especial com prazo, curadoria, criterio de entrada e fechamento, sem furar a fila comum sem registro. Dono TOP 1, 17 e 25.
+
+### Metricas de leitura com privacidade
+
+11. Definicao fechada de visualizacao, download e leitura, com robo filtrado e visita repetida tratada, igual em todas as disciplinas. Dono TOP 15 e 22, Auditor 22.
+12. Privacidade por desenho na metrica: agregacao, retencao curta, limiar minimo de grupo e nada de impressao digital do aparelho. Dono TOP 15, 21 e 22, Auditor 21.
+13. Metrica publica por paper separada da interna, com trava contra manipulacao e contra ranking que premie tema fraco. Dono TOP 15, 17 e 22.
+14. Altmetria e mencao externa com fonte e data proprias, nunca somadas com leitura nem com citacao. Dono TOP 22 e 32.
+15. Qualidade da serie de leitura: perda, amostragem e quebra de serie quando o programa de medida muda, marcadas para nao comparar periodo incomparavel. Dono TOP 22, Auditor 22.
+
+### Ciclo de vida do paper
+
+16. Estados formais do paper com transicao datada e motivo: rascunho, fila, publicado, corrigido, substituido, retirado e arquivado, com versao citavel especifica. Dono TOP 2, 10, 18 e 25, Auditor 18.
+17. Substituicao por paper mais novo com relacao declarada nos dois sentidos e aviso na versao antiga sem apagar nem trocar o codigo. Dono TOP 2, 5, 14 e 18.
+18. Revalidacao por idade e tema volatil, com data de revisao e fim da recomendacao de leitura quando o conteudo envelhece. Dono TOP 17, 18 e 22, Auditor 17.
+19. Congelamento de disciplina encerrada: entrada fecha, leitura e codigo seguem, com aviso e data. Dono TOP 12, 15 e 25.
+20. Embargo e publicacao programada de colecao, com ordem, fuso e liberacao provada na hora certa. Dono TOP 10, 11 e 12.
+21. Encerramento do journal como cenario: destino do catalogo, da busca e dos codigos resolvendo, sem depender de uma conta so. Dono TOP 8, 23 e 25, ficha 20.
+
+### Governanca editorial
+
+22. Separacao entre quem produz e quem aprova: a mesma IA nao aprova o proprio paper, com rotacao e conferencia cruzada registrada. Dono TOP 1, 17 e 25, ficha 16.
+23. Conselho editorial e escopo por disciplina, com quem decide tema sensivel e quorum para exclusao em massa. Dono TOP 17 e 25, ficha 16.
+24. Politica editorial versionada, com vigencia e regra de efeito sobre o estoque ja publicado quando a regra muda. Dono TOP 17, 18 e 25, Auditor 17.
+25. Declaracao publica do modelo de revisao: o que foi revisado, por quem ou por qual programa, e o que nao e revisao por pares, para leitor e indexador nao suporem. Dono TOP 2, 15 e 25.
+26. Conflito de interesse da casa: paper sobre o proprio projeto ou produto de Paulo marcado como tal, sem autopromocao disfarcada de ciencia. Dono TOP 1, 17 e 25.
+27. Investigacao de ma conduta com denuncia, apuracao, prazo, sancao e registro, alem da retratacao ja listada. Dono TOP 17 e 25, ficha 16.
+28. Publicidade e patrocinio no journal, se um dia houver, separados do conteudo e marcados, sem influenciar aprovacao. Dono TOP 15 e 25, ficha 19.
+
+### Internacionalizacao
+
+29. Resumo, titulo e palavra chave em espanhol alem de portugues e ingles, com ligacao de idioma entre versoes para buscador e leitor. Dono TOP 2, 15 e 32.
+30. Localizacao de data, numero, unidade e citacao, com nome de autor com diacritico preservado e forma transliterada registrada. Dono TOP 2, 5 e 14.
+31. Traducao integral sob demanda com marca de traducao automatica, revisao declarada e regra de qual versao manda em caso de divergencia. Dono TOP 1, 2 e 17.
+32. Exemplo, norma e tema juridico ou educacional presos a um pais marcados com o pais, para nao valer como regra geral la fora. Dono TOP 1 e 17.
+33. Resumo em linguagem simples para leitor leigo, separado do resumo cientifico, sem prometer mais que o paper prova. Dono TOP 1, 2 e 17.
+
+### Risco de conteudo e formato
+
+34. Tema sensivel de saude, politica e direito com barreira reforcada e aviso de que paper nao e aconselhamento profissional. Dono TOP 1, 2 e 17, Auditor 17.
+35. Uso duplo e instrucao perigosa em Quimica, Biologia, Computacao e Game, com criterio de recusa registrado antes da fila. Dono TOP 11, 17 e 24.
+36. Pessoa viva citada com afirmacao danosa: conferencia reforcada, direito de resposta e registro da decisao. Dono TOP 1, 17 e 25.
+37. Formato alem do texto, resumo grafico, audio e video curto do paper, com dono, custo e acessibilidade proprios. Dono TOP 2, 13 e 15, ficha 8.
+
+## Conclusao
+
+Nao zerou: 37 grupos novos consolidados, nenhum pedindo TOP, Auditor ou ficha nova. O padrao segue: programa, fila e pagina bem registrados; indexacao externa, comunidade, metrica com privacidade, ciclo de vida e governanca editorial pouco registrados. Fechamento honesto: saturacao das fontes e dimensoes desta rodada, com limite declarado.
+
+
+### Quinta recursiva 10:43 comercio e publico, 44 grupos novos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-comercio-20261227-1043/README.md
+
+# Analise recursiva de lacunas, quinta vez, frente comercio e publico, 2026-12-27 10:43 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. So analise, sem corrigir e sem Cloudflare. Base nao repetida: 39 grupos 10:34, 56 acrescimos 10:36, 31 grupos 10:38 e 76 grupos 10:40. Dimensoes novas: sazonalidade, audiencia propria, parcerias, concorrencia, ciclo do cliente e canais, cruzadas com site, Central, ENEM, dgfly, livros KDP, Udemy, camisetas, videos, Chat K10, SENAC, w3id, perfis, Archive, skills e servico de sites e ganho. Rodada seguinte por sinonimo e caminho inverso so trouxe subitem dos grupos abaixo ou da base. Saturacao nestas dimensoes e fontes; ausencia no registro nao prova ausencia ao vivo. Nenhum grupo pede TOP ou ficha nova.
+
+## Grupos novos
+
+1. Calendario sazonal unico por frente: inscricao, prova e resultado do ENEM, volta as aulas, ferias, Black Friday, Natal e Dia do Professor, com conteudo, oferta e suporte preparados antes da janela. Fichas 1, 2, 3, 5, 6, 7, 8 e 19.
+2. Vale de entressafra: o que vende e o que se produz quando a demanda cai, sem desconto desesperado nem producao sem destino. Fichas 3, 5, 6, 7, 8 e 19.
+3. Pico de suporte e de acesso na vespera de prova e em lancamento: capacidade, resposta pronta e pagina leve sob carga. Fichas 1, 2, 3 e 9, TOP 15 e 21.
+4. Reaproveitamento anual com data: material do ano anterior revisado, renomeado e republicado sem parecer velho nem duplicado. Fichas 2, 3, 6 e 8.
+5. Sazonalidade de fora do Brasil para livro e curso em ingles: ano letivo invertido, feriado e promocao da loja em outro fuso. Fichas 5, 6 e 19.
+6. Captura de audiencia propria fora das plataformas: isca util por frente, formulario, confirmacao dupla e origem registrada de cada contato. Fichas 1, 2, 3, 4 e 19.
+7. Entregabilidade do e-mail proprio: dominio remetente autenticado, reputacao, caixa de entrada contra spam e limpeza de inativo. Fichas 1, 3 e 19.
+8. Segmentacao da audiencia por interesse e nivel: quem quer ENEM nao recebe o mesmo que leitor de paper, comprador de livro ou instituicao do dgfly. Fichas 1, 3, 4, 5 e 19.
+9. Frequencia e fadiga da audiencia propria: ritmo por canal, pausa para quem nao abre e criterio de parar de enviar. Fichas 1, 8 e 19.
+10. Comunidade propria com moderacao: grupo ou forum de aluno e leitor, regra de convivencia, dono da moderacao e arquivo pesquisavel do que foi respondido. Fichas 1, 2, 3 e 9.
+11. Canal direto sem rede social: feed assinavel, aviso no site e lista de espera, para alcance nao depender de algoritmo alheio. Fichas 1, 4, 8 e 15, TOP 15 e 32.
+12. Identidade unica da audiencia entre frentes: mesma pessoa em curso, livro, video e Central reconhecida sem duplicar contato nem oferta. Fichas 1, 3, 5, 6, 8 e 19.
+13. Medida de audiencia propria contra alugada: alcance que continua se a plataforma fechar, por frente, com meta de migracao. Ficha 19, fichas 6 e 8.
+14. Parceria com escola, cursinho e professor: oferta para turma, material de apoio, prova de uso e retorno para o parceiro. Fichas 2, 3, 6 e 19.
+15. Parceria institucional para dgfly e w3id: biblioteca, universidade e arquivo como adotante piloto, com acordo escrito e prova de uso real. Fichas 4 e 12, TOP 4 e 23.
+16. Troca de divulgacao e conteudo convidado: texto, video, palestra e podcast em audiencia alheia, com link rastreavel e criterio de aceite. Fichas 1, 6, 8, 14 e 19.
+17. Kit de midia do Paulo: numeros provados, publico, temas e formato de parceria, sem numero inventado, pronto para enviar. Fichas 14 e 19.
+18. Regra escrita de parceria: exclusividade, prazo, uso da marca, quem atende o cliente e como encerra sem deixar comprador orfao. Fichas 3, 6, 17 e 19.
+19. Licenciamento do catalogo para terceiro: questao, curso e livro dentro de plataforma ou escola alheia, com preco, limite e auditoria de uso. Fichas 2, 3, 5, 6 e 19.
+20. Mapa de concorrente por frente: quem disputa o mesmo aluno, leitor e comprador, com preco, promessa e prova comparados na mesma tabela. Fichas 3, 5, 6, 7, 8 e 19.
+21. Substituto gratuito como concorrente: video gratis, material aberto e IA respondendo duvida, e o motivo claro para pagar pelo produto do Paulo. Fichas 2, 3, 6 e 19.
+22. Diferenciacao declarada por produto: o que so este curso, livro ou treino entrega, provado na pagina de venda e nao so afirmado. Fichas 3, 5, 6, 7 e 19.
+23. Leitura da reclamacao do concorrente: avaliacao ruim alheia virando correcao do proprio produto antes de virar a mesma reclamacao aqui. Fichas 3, 5, 6, 7 e 19.
+24. Vigilancia de copia e de marca: produto copiado, nome usado por outro e anuncio imitando a oferta, com caminho de denuncia por plataforma. Fichas 3, 5, 6, 7 e 8, TOP 25.
+25. Nicho subatendido escolhido de proposito: publico pequeno e mal servido por frente, em vez de disputar o termo mais caro e generico. Fichas 3, 5, 6, 8 e 19.
+26. Ativacao do cliente novo: primeiro resultado em minutos depois da compra ou do cadastro, medido por produto. Fichas 2, 3, 5 e 6.
+27. Ritmo e habito de estudo: lembrete, sequencia e marco de progresso que trazem o aluno de volta sem virar cobranca chata. Fichas 2, 3 e 6.
+28. Conclusao com prova: certificado, resultado do treino e registro do que o aluno terminou, utilizavel por ele fora da plataforma. Fichas 2, 3 e 6.
+29. Acompanhamento ate o resultado final: aluno do ENEM seguido ate prova e resultado, leitor ate terminar o livro, com coleta do desfecho. Fichas 3, 5 e 19.
+30. Reativacao de inativo e recuperacao de compra abandonada: mensagem propria, prazo e criterio de desistir, separados de propaganda geral. Fichas 3, 5, 6, 7 e 19.
+31. Indicacao pelo cliente satisfeito: pedido no momento certo, link proprio e recompensa licita, sem comprar avaliacao. Fichas 3, 5, 6, 7 e 19.
+32. Recompra planejada: proximo livro, curso seguinte e treino do ano seguinte oferecidos a quem terminou, na ordem certa de aprendizado. Fichas 3, 5, 6 e 19.
+33. Canal por intencao: busca de quem ja quer, rede social de quem descobre e canal direto de quem ja conhece, com oferta diferente para cada um. Fichas 1, 3, 6, 8 e 19, TOP 32.
+34. Venda direta no site proprio contra loja alheia: margem, dado do cliente e risco comparados, com decisao registrada por produto. Fichas 1, 3, 5, 7 e 19.
+35. Ponte do fisico para o digital: codigo impresso em livro e camiseta levando a pagina util, com destino perene e medida de uso. Fichas 1, 5 e 7, TOP 4 e 23.
+36. Canal fora da internet: escola, feira, biblioteca e comercio local para camiseta, livro e servico de sites, com material impresso simples. Fichas 5, 7, 17 e 19.
+37. Reaproveitamento por formato nativo: mesmo tema virando questao, video curto, texto e anuncio sem copiar igual em todo canal. Fichas 1, 2, 6 e 8.
+38. Custo de tempo por canal: hora de producao e moderacao contra retorno provado, com criterio de reduzir ou fechar canal fraco. Fichas 8, 17 e 19.
+39. Servico de sites como frente comercial completa: prospeccao local, portfolio provado, proposta, contrato, manutencao recorrente e treinamento do cliente. Fichas 17 e 19.
+40. SENAC e perfis como canal de confianca: credencial, formacao e experiencia apresentadas onde o cliente decide, ligadas a oferta certa sem expor dado pessoal. Fichas 11, 14 e 19.
+41. Archive como canal de descoberta de longo prazo: pacote achavel, descricao clara e caminho do arquivo para a pagina viva atual. Fichas 15 e 19, TOP 23 e 32.
+42. Chat K10 como canal de atendimento e comunidade: uso real medido, regra de entrada e separacao entre conversa publica e suporte ao cliente. Fichas 9 e 19.
+43. Preco ancorado por estacao e por canal sem quebrar confianca: promocao com motivo e data, preco cheio verdadeiro fora da janela. Fichas 3, 5, 6, 7 e 19.
+44. Experimento comercial pequeno com criterio previo: pagina, preco ou canal testado em amostra, com decisao de escalar ou matar registrada antes do resultado. Ficha 19, fichas 1, 3, 5, 6 e 8.
+
+## Conclusao
+
+Nao zerou. As dimensoes novas abriram 44 grupos que nao estavam na base de 202, quase todos de demanda e relacionamento, nao de programa. Nenhum pede TOP ou ficha nova. Saturacao nestas dimensoes; dimensao nova tende a abrir grupo novo de novo, por isso o fechamento util segue sendo campo padrao de lacuna aberta no indice unico, com dono, estado, proximo passo e prova exigida, fechando so com prova.
+
+
+### Quinta recursiva 10:43 operacao equipe continuidade, 45 grupos novos
+
+Origem local registrada: workspace/analise-recursiva-lacunas-20261227-1043-operacao/README.md
+
+# Análise recursiva de lacunas, quinta vez, operação, equipe, continuidade e documentação, 2026-12-27 10:43 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com. Só análise, sem corrigir e sem chamar Cloudflare. Base não repetida: 39 grupos das 10:34, 56 acréscimos das 10:36, 31 novos das 10:38, 76 novos das 10:40 e campo padrão de lacuna aberta registrado às 10:42. Dimensões desta rodada: priorização das lacunas, conflito entre regras, dependência entre lacunas, medição de progresso, onboarding de IA nova e governança de decisão. Rodadas por dimensão, caminho inverso e sinônimo até a última só trazer repetição, subitem ou decisão de Paulo. Resultado: 45 grupos novos, todos com dono existente. Nenhum pede TOP, Auditor ou ficha nova.
+
+## Priorização das lacunas
+
+1. Sem critério único para pontuar lacuna por gravidade, probabilidade, custo, reversibilidade, ganho e prazo externo; a lista fica plana. Dono TOP 25, ficha 19.
+2. Sem ordem de ataque e sem limite de trabalho em curso por dono; tudo aberto ao mesmo tempo compete com a produção. Dono ficha 16, TOP 25.
+3. Sem capacidade do dono medida antes de atribuir; TOP 25 e ficha 16 podem virar gargalo invisível. Dono ficha 16.
+4. Sem valor de desbloqueio; lacuna que libera muitas outras não sobe na fila. Dono TOP 25.
+5. Sem prazo, idade e escalação por prioridade da lacuna; antiga e nova pesam igual. Dono TOP 25, Auditor 25.
+6. Sem registro de risco aceito e de não fazer, com dono e data de rever; decisão de Paulo, adiado e esquecido se misturam. Dono TOP 25, ficha 20.
+7. Sem orçamento de token e de tempo reservado para fechar lacuna contra produzir; correção perde sempre ou rouba produção sem regra. Dono fichas 16 e 19.
+
+## Conflito entre regras
+
+8. Sem hierarquia de precedência entre ordem recente de Paulo, fonte única, organograma, skill, memória e registro antigo quando divergem. Dono TOP 25, ficha 17.
+9. Economia de token e fala sintética contra prova tripla, documentação de tudo e explicação compreensível, sem regra de quanto basta conforme o risco. Dono fichas 16 e 17, TOP 25.
+10. Qualidade com parada ao achar erro contra produção que nunca para e ninguém parado, sem limiar de parar só a frente afetada. Dono TOP 17, 24 e 30, ficha 16.
+11. Autonomia total contra aprovações inevitáveis, exclusão em lote, escolha de compartilhamento e token só em tela, sem exceção formal registrada. Dono fichas 16 e 20, TOP 29.
+12. Compartilhar tudo do projeto com a equipe contra menor privilégio, privacidade e segredo, sem classe de informação por nível de acesso. Dono TOP 29, ficha 16.
+13. Publicar primeiro os guardados contra equilibrar disciplina, Game primeiro e tema forte inédito, quando a fila velha é fraca ou concentrada. Dono TOP 10, 17 e 24.
+14. Link perene só no GitHub contra desempenho com Cloudflare na frente, domínio pago e dgfly em pages.dev, sem regra de onde cada camada pode ficar. Dono TOP 25, 26 e 32, fichas 1 e 4.
+15. Original intocável contra corrigir a origem e regenerar o estoque, sem critério de quando a exceção vira a nova origem. Dono TOP 2, 18 e 31.
+16. Sem processo de exceção temporária a regra, com motivo, dono, vencimento e volta; exceção vira prática permanente. Dono TOP 25, ficha 16.
+
+## Dependência entre lacunas
+
+17. Sem mapa de dependência entre lacunas, caminho crítico e ordem segura; corrigir a folha antes da raiz desperdiça trabalho. Dono TOP 25.
+18. Dependências circulares não nomeadas: documentação atual depende de dono, dono depende de inventário, onboarding depende de documentação. Dono TOP 25, fichas 16 e 17.
+19. Pré-requisito externo com prazo próprio sem lugar na ordem: aprovação que expira, acesso que só Paulo libera e conserto de aparelho travam várias frentes. Dono fichas 16 e 20, TOP 29.
+20. Entrega entre donos sem critério de aceite de quem recebe; quem entrega declara pronto e quem recebe descobre a falta. Dono ficha 16, TOP 25.
+21. Solução provisória sem dependência de retirada; o remendo fica e bloqueia a correção definitiva. Dono TOP 31 e 25.
+22. Cascata entre lacunas não modelada: fonte velha ensina a IA nova, que publica pelo caminho velho, que o auditor caça depois. Dono TOP 25, Auditor 25, ficha 16.
+
+## Medição de progresso
+
+23. Sem linha de base e denominador: quantas lacunas abertas, fechadas com prova, reabertas e novas por rodada. Dono TOP 25, Auditor 35.
+24. Sem velocidade de fechamento contra abertura; a recursão pode abrir mais rápido do que a equipe fecha e ninguém vê. Dono TOP 25, ficha 16.
+25. Sem tempo de detecção, tempo de correção e recorrência do erro depois da correção, por TOP e por ficha. Dono TOP 22 e 30.
+26. Sem medida de frescor da documentação, tempo de onboarding até o primeiro trabalho correto e latência de decisão. Dono fichas 16 e 17, TOP 25.
+27. Sem marcos intermediários da meta de ganho, com trajetória e prova em painel por etapa; só existem a meta final e o zero atual. Dono ficha 19.
+28. Sem custo de token por lacuna fechada e por resultado provado; mede-se o gasto, não o retorno. Dono fichas 16 e 19.
+29. Sem taxa de falso alarme e de lacuna perdida dos auditores em geral; calibração só apareceu para o TOP 17. Dono Auditor 25 e 35, TOP 25.
+30. Sem painel de progresso de lacuna por dono, prioridade, idade e dependência; painel de fila e estatísticas de paper não mostram fechamento. Dono TOP 22 e 25.
+
+## Onboarding de IA nova
+
+31. Sem porta de entrada única com checklist provado: conexão uma por uma, compartilhamento, conta, servidor dedicado, fila, MMC, skills e fonte única. Dono ficha 16.
+32. Sem teste de competência antes da autonomia: regras, TOPs, não chamar Cloudflare vazio, link velho, escopo de parada e assinatura pelo próprio e-mail. Dono fichas 16 e 17.
+33. Sem rampa de confiança: limite inicial de produção, amostra conferida, IA mentora responsável e liberação gradual. Dono ficha 16.
+34. Sem transferência provada de fila, contexto e pendências da IA que saiu para a que entra, com aceite de quem recebe. Dono ficha 16, TOP 10.
+35. Sem matriz de capacidade por tipo de IA e de computador; IA sem máquina recebe ordem impossível de executar. Dono fichas 16 e 17.
+36. Sem reentrada após hibernação longa, troca de modelo ou mudança de regra, com resumo só do que mudou e prova de leitura. Dono fichas 16 e 17.
+37. Sem casos de treino com erros reais e resposta esperada; IA nova aprende a regra abstrata e repete menu mexido, parada geral e link velho. Dono ficha 17, TOP 25.
+
+## Governança de decisão
+
+38. Sem processo de mudar regra: proposta, teste, data de vigência, comunicação, confirmação de leitura de todas e volta atrás. Dono TOP 25, fichas 16 e 17.
+39. Sem versionamento de regra e de skill com diferença visível entre versão anterior e nova; a seção nova vale, mas o que mudou se perde. Dono ficha 17, TOP 25.
+40. Sem regra do silêncio: ausência de resposta significa seguir, parar ou escalar conforme a reversibilidade, com prazo por classe. Dono ficha 16, TOP 25.
+41. Sem separação geral entre quem faz e quem confere, além do caso do TOP 20; produtora, central e auditora podem julgar o próprio trabalho. Dono ficha 16, TOP 25, Auditor 25.
+42. Sem revisão periódica de governança e de reparos abertos, com cadência, dono e fechamento; análise recursiva vira evento solto. Dono TOP 25, ficha 16.
+43. Sem autoridade definida para assumir compromisso externo em nome de Paulo: instituição, autor, cliente, preço e prazo. Dono fichas 16, 19 e 20, TOP 25.
+44. Sem glossário vivo e sem autoridade para nomear e numerar TOP, AUX, ficha e lacuna; sinônimo e número reaproveitado geram dono errado. Dono TOP 25 e 35, ficha 17.
+45. Sem critério de parar a recursão e virar execução; cada rodada acha grupo novo, consome token e nenhuma lacuna fecha só por ter sido listada. Dono ficha 16, TOP 25.
+
+## Conclusão
+
+Não zerou. A dimensão de governança abre grupo novo porque o registro cobre bem programa, estado e regra solta, e cobre pouco prioridade entre lacunas, precedência entre regras, dependência, medida de fechamento, entrada de IA nova e processo de decidir. Saturação vale para as fontes e dimensões desta rodada, com limite declarado.
+
