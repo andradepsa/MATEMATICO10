@@ -3443,3 +3443,13 @@ Comando Hibernar:
 - So volta produzir com ordem de Paulo
 
 - 2026-12-27 20:49 America/Sao_Paulo andradepsageral2@gmail.com: redundancia contra 503 baixando relogio.py (AUX 120) nos 12 workflows com relogio (fly fila diagnostico sinal-vida, dragonfly auditoria backup central-codes check-central corretor-pagina-top18 garantir-nojekyll, resolver copy sync-10mais10 sync-data): retry 3x por caminho, 3 caminhos raw, api.github raw e githack, 3 voltas, valida marca AUX 120 e sintaxe antes de aceitar, erro so se todos falharem. Codigo publicado commits fly a255c00 8b9987d 6e28860, dragonfly 734941f e demais, resolver c695eaa e demais. Prova separada: fila run 52190155646 success e TOP18 run 52190159930 success, relogio baixado via raw, divergencia 0.8s sem alerta.
+
+## Horario quebrado espalhado, cache, lote e menos chamada (2026-12-27 20:56 America/Sao_Paulo, central andradepsageral2)
+
+Ordem de Paulo: implementar tudo mantendo ritmo da postagem, sem comprimir JSON de paper.
+- Horario quebrado, mesmo intervalo de 5 minutos fora do minuto redondo: central-codes minutos 1,6,11...56; diagnostico 2,7...57; sync-data resolvedor 3,8...58; fila 4,9...59. Diarios que colidiam 17h06 UTC espalhados: backup 17, nojekyll 27, copy codigos 37. Demais ja eram quebrados (7, 8/23/38/53, 23, 37, 41) e ficaram.
+- Espalhar e menos chamada: os 4 de 5 minutos ja tinham concurrency um por vez, conferido e mantido, sem duplicar rodada. Postagem segue 40 no total a cada 5 minutos por IA, lote de ate 4 papers ou 300 KB, JSON puro sem gzip, nada mudou no ritmo.
+- Arquivo pequeno: fila.json e diagnostico.json prontos compactos sem indentacao (nao e JSON de paper): fila 1417 para 1013 bytes, diagnostico 7993 para 7033 bytes.
+- Cache: sw.js v4, estatico css/js/imagem/fonte sai do cache e atualiza atras, html e json rede primeiro para nao segurar numero vivo, activate apaga cache velho.
+- Codigo publicado: fila cron 98cd16b, diagnostico cron 32bf0f8, central-codes d11d2bc, sync-data 61057e8, nojekyll f1dd12c, copy 61b7a00, fila.py 4f3dc20, diagnostico.py 9c5b0de, sw.js 7dc5648.
+- Prova separada: rodadas fila 52191272190 e diagnostico 52191275421 verdes, fila.json compacto ao vivo generated_at 2026-12-27T23:56:25Z. sw v4 no repositorio, pagina viva ainda propagando v3 nesta conferencia.
