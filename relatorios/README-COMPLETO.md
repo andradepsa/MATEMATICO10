@@ -1,5 +1,10 @@
 # Indice unico de todo o projeto e do codigo, 2026-12-27 10:05 America/Sao_Paulo
 
+## IA primeira vez, leia isto primeiro
+Fonte unica e este arquivo. Organograma so mostra e busca aqui. Nao criar outro indice, README ou documentacao fora. Secao mais nova no fim vale sobre velha. TOP e programa responsavel pela etapa, AUX e programa auxiliar, marca INDICE-MARCA e endereco da parte do codigo, dry-run e ensaio sem gravar.
+Passos: 1 buscar aqui ou program/indice_comanda.py --buscar relógio (sem acento e sinonimo horario clock valem) 2 abrir arquivo e marca 3 conferir dono estado 4 corrigir pelo indice: --aplicar --repo dragonfly --arquivo program/relogio.py --de X --para Y --registro dia hora quem --dry-run, depois sem dry-run 5 provar relendo e ao vivo, registrar no fim dia hora quem assinando proprio e-mail, data pelo relogio unico AUX 120.
+Proibido: apagar, trocar numero, mexer PORTO SEGURO vendor home fly menu rodape certos, segredo token senha no indice, chamar Cloudflare vazio teste codigo por codigo, anunciar pronto sem prova. Codigo pronto publicado e prova de funcionamento sao separados. Arquivo fora do indice: registra primeiro fim categoria certa numero novo. Sem escrita: prepara alteracao e registro, manda dono com escrita, nao inventa commit. Erro real separado de alarme falso, propagacao Pages espera antes de declarar erro.
+
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo criar indice impecavel de todo o projeto e, em 2026-12-27 10:05, unir os dois indices em um so, projeto e codigo, sem atrapalhar. Este e o unico indice: parte do projeto logo abaixo e parte do codigo na tabela Indice do codigo, dentro deste mesmo indice. O indice no topo de cada programa continua no codigo, com a marca buscavel, e esta tabela aponta para ele. Atualizar so aqui.
 
 Como expandir, regra fixa: item novo entra no fim da categoria certa deste indice, com numero novo se tiver numero, nunca trocar numero existente, e secao detalhada no fim deste README com dia, hora e quem fez. Nao criar documentacao fora daqui. Organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ so mostra e busca esta fonte unica, com arvore e sinonimos. Buscar aqui por nome, TOP, Auditor, AUX, disciplina, repo ou endereco.
@@ -3403,3 +3408,6 @@ Prova ao vivo exigida: llms.txt 200 no GitHub Pages apos propagacao, mapa e inve
 - Prova ao vivo e repeticao sem forcar registradas na devolutiva da central; sem prova ao vivo, nao fecha.
 
 - Indice comanda 2026-12-27 15:56 America/Sao_Paulo andradepsageral2 central prova real: arquivo dragonfly/program/relogio.py commit 3d0edc1, alteracao pelo indice unico, sem apagar, PORTO SEGURO fora.
+
+## Indice primeira vez melhorado, 2026-12-27 America/Sao_Paulo
+Quem fez: andradepsageral2@gmail.com central, ordem Paulo analisar todas melhoras, documento completo e melhoria recursiva antes do codigo, simulacao IA nova 10 de 10, lacuna conhecida nenhuma neste escopo. Codigo indice_comanda.py commit 87e14ec: busca sem acento sinonimos portugues ingles, --ajuda-primeira-vez --exemplo, erro com proximo passo, marca P03. Topo README bloco primeira vez passos exemplos proibicoes. Relogio unico AUX 120, indice comanda AUX 121, sem apagar PORTO SEGURO fora.
