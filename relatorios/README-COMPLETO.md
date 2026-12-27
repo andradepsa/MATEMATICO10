@@ -3429,3 +3429,15 @@ Quem fez: andradepsageral2@gmail.com central, ordem Paulo VERIFICA. Rodada seca 
 
 ## Escrita integrada no TOP 17, 2026-12-27 17:32 America/Sao_Paulo
 Quem fez: andradepsageral2@gmail.com central, ordem Paulo falta subir integracao escrita TOP 17. Codigo pronto e publicado separado da prova: program/quality_check.py commit baf00974b5631dc4b2716214f339dc592d2a2eaa em andradepsa/dragonfly, parte nova P06 writing_score, indice do programa atualizado, AUX 72 passa a 6 partes. Nota escrita 0 a 100 separada das referencias, faixas boa 75 a 100, mista 55 a 74, ruim 0 a 54; entra no relatorio quality_report como writing e no format_report; faixa ruim em paper novo barra com motivo e penalidades para correcao, nao exclui publicado sozinha e nada foi excluido. Base: documento recursivo 6 rodadas, amostra 70 e todos 24.142 pontuados, boa 16.249, mista 7.819, ruim 74, 7 erro leitura Historia. Prova de funcionamento separada: --teste-escrita bom 93,9 boa passa, ruim 0,0 barra, igual ao programa local escrita.py; sintaxe conferida. PORTO SEGURO intocado, sem apagar, sem Cloudflare.
+
+
+## Comando Hibernar em topicos, 2026-12-27 17:41 America/Sao_Paulo
+Quem fez: andradepsageral2@gmail.com central, ordem de Paulo colocar este comando na documentacao. Secao mais nova vale sobre a versao anterior do comando hibernar neste README. Organograma so mostra e busca esta fonte unica, sem texto duplicado.
+
+Comando Hibernar:
+- Parar de produzir e gastar token
+- Postador segue sozinho 40 a cada 5 minutos
+- Fila de um milhao, nada na reserva
+- Vigia local de 1 minuto religa postador
+- Erro na postagem acorda IA para resolver
+- So volta produzir com ordem de Paulo
