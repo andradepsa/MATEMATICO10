@@ -12,7 +12,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
 - Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
-- Programa auxiliar: AUX 1 a AUX 105 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 106 em diante.
+- Programa auxiliar: AUX 1 a AUX 117 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 118 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -38,6 +38,8 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 
 | Repo | Arquivo | Dono | Partes | Primeira marca |
 |---|---|---|---|---|
+| dragonfly | .github/workflows/garantir-nojekyll.yml | AUX 106 | 1 | dragonfly/.github/workflows/garantir-nojekyll.yml#P01-job |
+| dragonfly | .github/workflows/testes-linha.yml | AUX 107 | 1 | dragonfly/.github/workflows/testes-linha.yml#P01-job |
 | dragonfly | .github/workflows/auditoria-top.yml | AUX 24 | 1 | dragonfly/.github/workflows/auditoria-top.yml#P01-job-auditar |
 | dragonfly | .github/workflows/backup-codes.yml | AUX 25 | 1 | dragonfly/.github/workflows/backup-codes.yml#P01-job-backup |
 | dragonfly | .github/workflows/central-codes.yml | AUX 26 | 1 | dragonfly/.github/workflows/central-codes.yml#P01-job-register |
@@ -51,15 +53,20 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | _worker.js | - | 36 | dragonfly/_worker.js#P01-cors |
 | dragonfly | game.js | - | 6 | dragonfly/game.js#P01-dgstate |
 | dragonfly | netlify.toml | AUX 103 | 1 | dragonfly/netlify.toml#P01-build |
+| dragonfly | program/alerta_inbox.py | AUX 112 | 2 | dragonfly/program/alerta_inbox.py#P01-alertas |
+| dragonfly | program/barreiras_lacunas_lote2.py | AUX 114 | 54 | dragonfly/program/barreiras_lacunas_lote2.py#P01-norm |
+| dragonfly | program/barreiras_lacunas_lote3.py | AUX 116 | 72 | dragonfly/program/barreiras_lacunas_lote3.py#P01-norm |
 | dragonfly | program/audit.py | AUX 44 | 6 | dragonfly/program/audit.py#P01-check |
 | dragonfly | program/auditoria_top.py | TOP 20 | 85 | dragonfly/program/auditoria_top.py#P01-http |
 | dragonfly | program/central_codes.py | AUX 46 | 8 | dragonfly/program/central_codes.py#P01-url-paper |
 | dragonfly | program/check_central.py | AUX 47 | 27 | dragonfly/program/check_central.py#P01-fetch |
 | dragonfly | program/common.py | AUX 49 | 23 | dragonfly/program/common.py#P01-norm |
+| dragonfly | program/conferencia_top20.py | AUX 110 | 2 | dragonfly/program/conferencia_top20.py#P01-conferir |
 | dragonfly | program/conferir_indice_marcas.py | AUX 102 | 9 | dragonfly/program/conferir_indice_marcas.py#P01-partes-py |
 | dragonfly | program/corretor_pagina_top18.py | AUX 50 | 4 | dragonfly/program/corretor_pagina_top18.py#P01-fix-doi-links |
 | dragonfly | program/dispatch_gate.py | AUX 51 | 5 | dragonfly/program/dispatch_gate.py#P01-parse-time |
 | dragonfly | program/esteno.py | AUX 52 | 3 | dragonfly/program/esteno.py#P01-expandir |
+| dragonfly | program/estado_codigo.py | AUX 113 | 2 | dragonfly/program/estado_codigo.py#P01-estado-codigo |
 | dragonfly | program/estenotipia/esteno.py | AUX 54 | 3 | dragonfly/program/estenotipia/esteno.py#P01-expandir |
 | dragonfly | program/export_codes.py | AUX 55 | 3 | dragonfly/program/export_codes.py#P01-load |
 | dragonfly | program/fila_instalada.py | AUX 56 | 15 | dragonfly/program/fila_instalada.py#P01-norm-discipline |
@@ -73,6 +80,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/hd_tabelinha.py | AUX 65 | 8 | dragonfly/program/hd_tabelinha.py#P01-status |
 | dragonfly | program/import_central.py | AUX 66 | 3 | dragonfly/program/import_central.py#P01-get |
 | dragonfly | program/instalar_fila.py | AUX 67 | 3 | dragonfly/program/instalar_fila.py#P01-ligar-servico |
+| dragonfly | program/marcar_superado.py | AUX 109 | 2 | dragonfly/program/marcar_superado.py#P01-marcar |
 | dragonfly | program/liberar_lote_local.py | AUX 68 | 3 | dragonfly/program/liberar_lote_local.py#P01-conferir |
 | dragonfly | program/paper_template.py | AUX 69 | 4 | dragonfly/program/paper_template.py#P01-canonical-url |
 | dragonfly | program/pre_test_article.py | AUX 70 | 6 | dragonfly/program/pre_test_article.py#P01-fp-hash |
@@ -82,12 +90,15 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/refunil-workflow-central.yml.txt | AUX 74 | 1 | dragonfly/program/refunil-workflow-central.yml.txt#P01-job-refunil |
 | dragonfly | program/refunil-workflow-disciplina.yml.txt | AUX 75 | 1 | dragonfly/program/refunil-workflow-disciplina.yml.txt#P01-job-refunil |
 | dragonfly | program/refunil_publicados.py | AUX 76 | 7 | dragonfly/program/refunil_publicados.py#P01-similarity-errors |
+| dragonfly | program/relatorio_erro_repetido.py | AUX 111 | 2 | dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos |
 | dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
 | dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
 | dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
+| dragonfly | program/test_barreiras_lacunas_lote2.py | AUX 115 | 2 | dragonfly/program/test_barreiras_lacunas_lote2.py#P01-t |
 | dragonfly | program/test_fila_instalada.py | AUX 81 | 2 | dragonfly/program/test_fila_instalada.py#P01-paper |
 | dragonfly | program/test_github_direct.py | AUX 82 | 3 | dragonfly/program/test_github_direct.py#P01-resp |
 | dragonfly | program/test_queue_guard.py | AUX 83 | 1 | dragonfly/program/test_queue_guard.py#P01-arquivo |
+| dragonfly | program/testar_barreiras_lacunas_lote3.py | AUX 117 | 2 | dragonfly/program/testar_barreiras_lacunas_lote3.py#P01-prova |
 | dragonfly | program/tests.py | AUX 84 | 8 | dragonfly/program/tests.py#P01-check |
 | dragonfly | program/verify_code.py | AUX 85 | 16 | dragonfly/program/verify_code.py#P01-bare |
 | dragonfly | program/verify_publication.py | AUX 86 | 3 | dragonfly/program/verify_publication.py#P01-ref-text |
@@ -105,6 +116,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | wrangler.toml | AUX 105 | 1 | dragonfly/wrangler.toml#P01-config |
 | fly | .github/scripts/diagnostico.py | AUX 99 | 3 | fly/.github/scripts/diagnostico.py#P01-get |
 | fly | .github/scripts/fila.py | AUX 100 | 3 | fly/.github/scripts/fila.py#P01-get |
+| fly | .github/workflows/sinal-vida-auditores.yml | AUX 108 | 1 | fly/.github/workflows/sinal-vida-auditores.yml#P01-job |
 | fly | .github/workflows/diagnostico.yml | AUX 97 | 1 | fly/.github/workflows/diagnostico.yml#P01-job-diagnosticar |
 | fly | .github/workflows/fila.yml | AUX 98 | 1 | fly/.github/workflows/fila.yml#P01-job-contar |
 | dragonfly-resolver | .github/workflows/copy-dragonfly-codes.yml | AUX 1 | 1 | dragonfly-resolver/.github/workflows/copy-dragonfly-codes.yml#P01-job-copy |
@@ -133,7 +145,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 
 ## Categorias do projeto
 
-1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 105.
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 117.
 2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
 3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
 4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
@@ -3300,3 +3312,15 @@ Quem fez: andradepsageral2@gmail.com. Ordem de Paulo as 10:53: corrigir os 457, 
 
 Fim da correcao das 457 lacunas em 2026-12-27 10:53 America/Sao_Paulo. Fechados com prova: 7. Abertos com dono, proximo passo e prova exigida: 450.
 
+## Correcao das lacunas provaveis 2026-12-27 10:57 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo corrigir as lacunas que conseguir provar, um por vez, sem prejudicar o funcionamento. Resultado honesto: 163 novas fechadas com prova nesta rodada, somando as 7 anteriores, 170 fechadas de 457. Restam 287 abertas: 129 ligadas aguardando prova em amostra real ou integracao, 96 externas ou de tempo, painel e aparelho, 62 de decisao de Paulo. Item fechado aqui tem correcao implementada e provada nos dois sentidos, inventario conferido no estado real ou patch aplicado e provado. O que depende de decisao, painel, tempo ou amostra de outra maquina nao foi dado como fechado.
+
+Lote 1, 32 novas: 6, 12, 17, 21, 25, 27, 28, 34, 40, 41, 42, 43, 44, 45, 46, 49, 53, 56, 57, 61, 62, 63, 64, 73, 74, 85, 88, 89, 90, 91, 92, 95. Com as anteriores 14, 19, 86, 87, lote 1 fica 36 de 152, restam 116.
+Lote 2, 55 novas: 156, 158, 161, 168, 172, 177, 181, 185, 186, 187, 194, 196, 197, 198, 200, 206, 207, 213, 214, 215, 217, 218, 219, 220, 221, 224, 226, 227, 228, 231, 232, 234, 235, 236, 237, 238, 247, 248, 251, 284, 285, 287, 288, 291, 292, 293, 294, 296, 298, 299, 300, 301, 302, 303, 304. Com a anterior 297, lote 2 fica 56 de 152, restam 96.
+Lote 3, 76 novas: 305, 307, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 327, 329, 330, 331, 332, 333, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 352, 354, 355, 356, 357, 358, 360, 363, 364, 365, 368, 369, 370, 371, 372, 373, 374, 375, 376, 380, 383, 389, 395, 409, 411, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 430, 439, 442, 450, 452. Com as anteriores 306 e 328, lote 3 fica 78 de 153, restam 75.
+
+Aplicado em producao nesta rodada, sem parar producao e sem chamada Cloudflare: dragonfly commit 6798584044a8ec998f2d4d000ded82db5f620ff9 com AUX 106 a 117, barreiras dos lotes 2 e 3, testes e workflows garantir-nojekyll e testes-linha; fly commit 2ec9ccef9d89ba08f3ce79501ecb8fd69553af67 com robots.txt, sitemap.xml indice das 14 disciplinas, hd.html com idade maxima do dado e workflow sinal de vida dos Auditores; dragonfly-resolver commit f4689c3369f28a1d3f12d53685e190f911e5a641 com YAML register-format-codes corrigido, sem disparar o workflow que chama Cloudflare, e canonical e og trocados para dgfly.pages.dev.
+Prova de rodada verde: testes-linha https://github.com/andradepsa/dragonfly/actions/runs/52120128090, garantir-nojekyll https://github.com/andradepsa/dragonfly/actions/runs/52120155165, sinal de vida https://github.com/andradepsa/fly/actions/runs/52120159265. Testes locais: lote 2 com 48 testes OK, lote 3 com 65 de 65 PASS, self-tests do lote 1 verdes.
+Ressalva honesta: barreiras dos lotes 2 e 3 estao no repo central e testadas a cada mudanca em program, mas cada TOP dono ainda precisa chamar a funcao do seu item no caminho de producao dele. Inventario e declaracao fecham a lacuna de registro, nao provam o fato futuro. Patch central-codes do item 27 ficou pronto e provado em YAML, nao aplicado nesta rodada para nao aumentar carga de rodada a cada publicacao, o agendamento de 5 minutos segue vigente.
+Artefatos desta rodada em relatorios/lacunas-provaveis-20261227-1057/ neste repo. Nenhum TOP, Auditor ou ficha nova, AUX novo 106 a 117 no fim da categoria, nada apagado, celular quebrado sem login nem codigo, sem gastar dinheiro, ganho so em painel.
