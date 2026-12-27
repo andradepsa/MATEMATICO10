@@ -12,7 +12,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
 - Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
-- Programa auxiliar: AUX 1 a AUX 98 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 99 em diante.
+- Programa auxiliar: AUX 1 a AUX 102 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 103 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -28,7 +28,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 
 ## Categorias do projeto
 
-1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 98.
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 102.
 2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
 3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
 4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
@@ -1676,6 +1676,10 @@ Levantamento de programas auxiliares de 2026-12-27 09:35, um por um, 98 arquivos
 | AUX 96 | dragonfly | sw.js | TOP 15 apoio | service worker instalar e cache | pedido GET | pagina guardada sem rede | navegador | usado na pagina, falta registro | FALTA | sim |
 | AUX 97 | fly | .github/workflows/diagnostico.yml | TOP 22 | gera diagnostico.json da fly | filas e rodadas | diagnostico.json | agendamento 5 min | usado | sim | sim |
 | AUX 98 | fly | .github/workflows/fila.yml | TOP 22 e 24 | gera fila.json da fly | inbox das disciplinas | fila.json | agendamento | usado | sim | sim |
+| AUX 99 | fly | .github/scripts/diagnostico.py | TOP 22 | diagnostico da fila | dados fila | diagnostico.json | workflow diagnostico | usado | sim | sim |
+| AUX 100 | fly | .github/scripts/fila.py | TOP 24 | fila papers | inbox disciplinas | fila.json | workflow fila | usado | sim | sim |
+| AUX 101 | dragonfly-resolver | sw.js | dgfly | service worker cache | pagina dgfly | cache navegador | navegador | usado | sim | sim |
+| AUX 102 | dragonfly | program/conferir_indice_marcas.py | TOP 35 | conferencia automatica indice contra codigo, marca unica | programas do repo | erros com prova ou ok | Auditor 35 e manual | usado | sim | sim |
 
 Falta fazer registrada, sem apagar nada: decidir com prova, um por vez, velho sem uso audit.py, glm_bridge.py, submit-server.js, tmp-audit-article-json.yml e regenerar_botoes.py; ligar workflow periodico do garantir_nojekyll.py ou declarar manual; cada IA chamar queue_guard.py na fila ou declarar onde ja chama. Reenvio refunil_publicados.py e refunil-publicados.yml desativados, nao religar sem ordem de Paulo. Anexo dgfly pausado junto com seus testes.
 
@@ -1708,3 +1712,18 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo ver todas as pastas de rela
 ## 2026-12-27 09:50 America/Sao_Paulo - Indice impecavel criado no topo da fonte unica
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo. Indice no topo deste README com onde encontrar cada informacao, categorias do projeto e regra de expandir no fim da categoria sem trocar numero. Organograma mostra e busca o indice daqui, sem duplicar.
+
+## Indice com marca unica em cada programa, 2026-12-27 09:53 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo. Padrao de todo o
+projeto, TOP, AUX e Auditor: no topo de cada programa indice com marca
+unica buscavel INDICE-MARCA repo/caminho#Pnn-nome, linha exata, entrada,
+saida, quem chama, erro que pega, teste, dependencia, proibicao
+Cloudflare cota 100 mil e volta atras; a mesma marca em comentario
+colado acima da parte leva do indice direto a parte e de volta.
+Conferencia automatica program/conferir_indice_marcas.py, AUX 102,
+chamada pelo Auditor 35: marca sem par, duplicada, linha errada, parte
+sem marca ou programa sem indice reprova. Excecao declarada: PORTO
+SEGURO intocavel e vendor de terceiro. Auxiliares agora AUX 1 a AUX 102,
+novo entra no fim AUX 103 em diante, numero nunca troca.
+
