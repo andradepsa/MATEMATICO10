@@ -1,3 +1,13 @@
+## TOP 3, TOP 8 e TOP 18 terminados e testados, 2026-12-27 01:17 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-27 00:46 terminar e testar ja que rodam sozinhos no GitHub. Sem parar producao, ritmo devagar, uma disciplina por vez, sem Cloudflare vazio, sem mudar padrao, menu nem rodape, sem excluir paper por erro de pagina. Reenvio/refunil segue desativado e nao foi ligado.
+
+TOP 18 corretor automatico de pagina, separado do reenvio: program/corretor_pagina_top18.py commits 324feaeb e 200519d4, workflow .github/workflows/corretor-pagina-top18.yml commits 88e376e2 e def14dcd em andradepsa/dragonfly. Corrige so link DOI cortado em pagina publicada, com trava conferindo codigo, Home, rodape, PDF e LaTeX intactos. Agenda diaria 04:23 UTC, lote 200 por disciplina, uma por vez. Teste discreto primeiro: History, 1 pagina CRISPR, rodada verde https://github.com/andradepsa/dragonfly/actions/runs/52052700062 commit dragonfly-history 2332588f, DOI inteiro ao vivo https://andradepsa.github.io/dragonfly-history/articles/crispr-cas9-genome-editing-discovery-2012-2020/ . Depois 14 disciplinas em lotes de 500, rodadas verdes 52052904372, 52053854992, 52053858184, 52054085946 e passada final 52054445463: 4.356 paginas corrigidas, restantes com erro 0 nas 14, falhas 0. DOI com dois pontos tambem corrigido na passada final, Fisica mais 2.
+
+TOP 8 backup de codigos: causa era push direto dando fetch first porque producao empurra toda hora, rodada vermelha 51951762078 em 2026-12-26. Correcao so no workflow backup-codes.yml commit 562d38f0: rebase e nova tentativa ate 5 vezes. Rodada verde https://github.com/andradepsa/dragonfly/actions/runs/52052883120 , 34.766 codigos guardados, url-registry.json commit dcc3c701, 9.868.203 bytes, antes era arquivo de 22 bytes parado em 2026-12-21.
+
+TOP 3 verificador de pagina: antes 4 de 25 passaram, 21 com DOI cortado. Depois do TOP 18, 23 de 25 e, com a passada dos dois pontos e o build do Pages fechado, rodada verde https://github.com/andradepsa/dragonfly/actions/runs/52055614295 , 25 de 25 passaram, 0 falharam, relatorio program/check_central_relatorio.md de 2026-12-27 01:17 America/Sao_Paulo.
+
 ## Auditor 1 ate Auditor 18 e pasta TOP Relatorios, 2026-12-27 01:08 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo 01:00 a 01:08. Auditor 1 confere TOP 1, Auditor 2 confere TOP 2, assim por diante ate Auditor 18 confere TOP 18. Programa unico program/auditoria_top.py no repo central andradepsa/dragonfly, roda sozinho no GitHub a cada 6 horas, workflow Auditor 1 a 18, sem gastar token de IA e sem chamar Cloudflare.
