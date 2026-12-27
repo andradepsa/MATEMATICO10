@@ -1,3 +1,10 @@
+## 404 paper novo Geografia, causa Pages build, 2026-12-27 00:06 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo 00:03 link 404 https://andradepsa.github.io/dragonfly-geography/articles/seasonal-occupancy-european-retirees-coastal-housing-clinic-load-audit-geography/
+Causa exata: arquivos existiam no repo, .nojekyll presente, home 200. GitHub Pages legacy build leva cerca de 2 a 3 minutos e commits frequentes substituem o build em andamento: nos ultimos 100 builds de Geografia, 85 errored, 14 built. Paper commit 02:59:57 UTC, build dele substituido, pagina so entrou no build ff175c0 built 03:05:20 UTC. Nao era tamanho sozinho nem falta de arquivo. Mesmo padrao nas disciplinas e central status errored entre builds, fly built.
+Prova ao vivo 00:05: link 200, titulo Present in February, Absent in August, codigo Dragonfly-g3XtH0fFwAOu.
+Correcao na origem: espera dos links Latest na stats de 60s para 600s em program/generate_showcase.py central, commit 267ddb589d5936def974c12d2c0f4acff3aa87b9, porque 1 minuto nao cobre o build. Producao nao parou, padrao e home fly intactos. Link direto colado antes do build fechar ainda pode dar 404 por alguns minutos, isso e limite do Pages.
+
 ## Cache no navegador nos sites Cloudflare, 2026-12-26 23:54 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo 23:46 a 23:49: primeira vez demora, segunda tem que abrir guardado no navegador, nos papers, no codigo identificador, no Matematico 10, na Central de Estudos e no projeto inteiro onde deveria ter.
