@@ -1479,3 +1479,21 @@ Ordem de Paulo em 2026-12-26 17:30-17:31: corrigir https://andradepsa.github.io/
 ### Pagina HD: menu que estava voltou, so os dados estavam errados (2026-12-26 17:40 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo em 2026-12-26 17:38: menu e rodape da https://andradepsa.github.io/fly/hd.html ja estavam corretos, so os dados estavam errados, voltar o menu que estava. Commit 9b02ee2ea08f no repo fly, so hd.html: voltou o menu sitenav completo em grade com Home, Start here, Sources, Statistics, Policies, Organization chart, Atom feed, OAI-PMH, Sitemap e Identifier resolver, igual antes da correcao das 17:35. Mantidos intactos: dados das pastas atualizando automatico ao abrir com data/hora da medicao, tabelinha central + 14 e volumes, rodape ORCID, Matematico 10 e Lattes. Conferido ao vivo no link depois da propagacao do Pages: menu antigo de volta, dados automaticos, rodape certo.
+
+## 2026-12-27 09:02 America/Sao_Paulo - Auditores 1 a 20 padrao NASA, TOP 19 e Auditor 20
+
+andradepsageral2@gmail.com, ordem de Paulo: Auditores numerados na ordem
+1 a 20 no programa unico `program/auditoria_top.py` do repo dragonfly,
+Auditor N confere TOP N, relatorio na mesma ordem na pasta `TOP Relatorios`.
+TOP 19 arquivos do paper (Paulo, 08:59): pasta de cada paper com
+article.json, article.pdf, article.tex e index.html juntos, nenhum vazio ou
+corrompido, JSON valido, PDF abre, LaTeX nao vazio, titulo, disciplina, slug
+e codigo batendo nos quatro, codigo resolvendo para a propria pagina, pasta
+orfa ou duplicada e erro real, espera de 10 minutos sem alarme falso.
+Auditor 20, auditor dos Auditores (Paulo, 09:01): confere se cada Auditor
+1 a 19 rodou, terminou, entregou veredito e nao ficou mudo.
+Subido e rodada verde: https://github.com/andradepsa/dragonfly/actions/runs/52105428132
+Relatorios de erro real novo: Auditor3, Auditor12 e Auditor19 de
+27-12-2026-0902. Auditor19 achou codigo resolvendo para
+andradepsa.github.io/fly/articles/<slug>/, que da 404, em vez da pagina da
+disciplina. Producao sem parar, TOP sem alteracao alem do TOP 19 novo.
