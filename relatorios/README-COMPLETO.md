@@ -3441,3 +3441,5 @@ Comando Hibernar:
 - Vigia local de 1 minuto religa postador
 - Erro na postagem acorda IA para resolver
 - So volta produzir com ordem de Paulo
+
+- 2026-12-27 20:49 America/Sao_Paulo andradepsageral2@gmail.com: redundancia contra 503 baixando relogio.py (AUX 120) nos 12 workflows com relogio (fly fila diagnostico sinal-vida, dragonfly auditoria backup central-codes check-central corretor-pagina-top18 garantir-nojekyll, resolver copy sync-10mais10 sync-data): retry 3x por caminho, 3 caminhos raw, api.github raw e githack, 3 voltas, valida marca AUX 120 e sintaxe antes de aceitar, erro so se todos falharem. Codigo publicado commits fly a255c00 8b9987d 6e28860, dragonfly 734941f e demais, resolver c695eaa e demais. Prova separada: fila run 52190155646 success e TOP18 run 52190159930 success, relogio baixado via raw, divergencia 0.8s sem alerta.
