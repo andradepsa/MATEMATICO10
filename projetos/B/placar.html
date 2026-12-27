@@ -50,6 +50,9 @@ footer{color:var(--muted);font-size:.95rem;margin-top:18px}footer ul{margin:.4em
 <footer id="rodape"></footer>
 <p><a href="./">← Central de Estudos</a> · <a href="./projeto">O programa e o método</a></p>
 </main>
+<script>/* Relogio unico pasta central program/relogio.py: fonte Cloudflare, reserva relogio navegador */
+var __relOffset=0;var __relPronto=fetch("https://www.cloudflare.com/cdn-cgi/trace",{cache:"no-store"}).then(function(r){return r.text()}).then(function(t){var m=t.match(/^ts=([0-9.]+)/m);if(m)__relOffset=parseFloat(m[1])*1000-Date.now()}).catch(function(){});
+function agoraRelogio(){return Date.now()+__relOffset}function dataRelogio(){return new Date(agoraRelogio())}</script>
 <script>
 const RAW="https://raw.githubusercontent.com/andradepsa/MATEMATICO10/main/";
 const API="https://api.github.com/repos/andradepsa/MATEMATICO10/git/trees/main:entrada-json/processados?recursive=1";
@@ -64,7 +67,7 @@ function esc(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&l
 function tsData(ts){return new Date(Date.UTC(+ts.slice(0,4),+ts.slice(4,6)-1,+ts.slice(6,8),+ts.slice(8,10),+ts.slice(10,12),+ts.slice(12,14)))}
 let itensCache=null, ultimoQuando=null;
 function proximaJanela(){
- const partes=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+ const partes=new Intl.DateTimeFormat("en-GB",{timeZone:"America/Sao_Paulo",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(dataRelogio());
  const h=+partes.find(p=>p.type==="hour").value%24, m=+partes.find(p=>p.type==="minute").value;
  for(const [min,ia] of JANELAS){ if(min>m) return {hora:String(h).padStart(2,"0")+":"+String(min).padStart(2,"0"),ia,em:min-m}; }
  return {hora:String((h+1)%24).padStart(2,"0")+":00",ia:"geral2",em:60-m};
@@ -77,7 +80,7 @@ function baseItens(){
 }
 async function buscarProcessados(mapa){
  const r=await fetch(API,{cache:"no-store"}); if(!r.ok) throw new Error("GitHub "+r.status);
- const tree=(await r.json()).tree||[], hoje=diaFmt.format(new Date()), novos=[];
+ const tree=(await r.json()).tree||[], hoje=diaFmt.format(dataRelogio()), novos=[];
  for(const t of tree){
   const m=t.path.match(/^(\d{8})-(\d{6})\/(.+)\.json$/); if(!m||mapa.has(m[3])) continue;
   const quando=tsData(m[1]+m[2]);
@@ -104,7 +107,7 @@ async function carregar(forcar){
  }
  try{
   const txt=await (await fetch(RAW+"entrada-json/reservas.md",{cache:"no-store"})).text();
-  const hoje=diaFmt.format(new Date());
+  const hoje=diaFmt.format(dataRelogio());
   for(const linha of txt.split("\n")){
    const c=linha.split("|").map(x=>x.trim()).filter(Boolean);
    if(/RESERVADO/.test(linha)&&!/PUBLICADO/.test(linha)){
@@ -121,7 +124,7 @@ async function carregar(forcar){
  try{ const s=await (await fetch("/sitemap.xml",{cache:"no-store"})).text(); sitemap=(s.match(/<loc>/g)||[]).length.toLocaleString("pt-BR"); }catch(e){}
  const itens=[...mapa.values()].sort((a,b)=>b.quando-a.quando);
  if(itens.length) itensCache=itens; // erro nunca zera: mantém último dado
- const lista=itensCache||itens, hoje=diaFmt.format(new Date());
+ const lista=itensCache||itens, hoje=diaFmt.format(dataRelogio());
  const deHoje=lista.filter(i=>diaFmt.format(i.quando)===hoje);
  const grupos={}; for(const d of DISCIPLINAS) grupos[d]={n:0,min:null,max:null};
  for(const i of deHoje){ const g=grupos[i.materia]||(grupos[i.materia]={n:0,min:null,max:null});
@@ -129,7 +132,7 @@ async function carregar(forcar){
  try{ localStorage.setItem("placar-itens",JSON.stringify(lista.slice(0,300).map(i=>({...i,quando:i.quando.toISOString()})))); }catch(e){}
  const linhas=Object.entries(grupos).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0],"pt-BR"));
  const maior=Math.max(1,...linhas.map(([,g])=>g.n));
- document.getElementById("dataLabel").textContent=dataFmt.format(new Date());
+ document.getElementById("dataLabel").textContent=dataFmt.format(dataRelogio());
  document.getElementById("totalHoje").textContent=deHoje.length;
  const pj=proximaJanela();
  document.getElementById("janela").innerHTML="Próxima janela<br><b>"+pj.hora+"</b> · "+esc(pj.ia)+"<br><span class='hora'>em "+pj.em+" min</span>";
@@ -148,8 +151,8 @@ async function carregar(forcar){
   "<p>Matemático 10 · Prof. Paulo Sérgio de Andrade · Fonte: repositório andradepsa/MATEMATICO10</p>";
  document.getElementById("status").textContent=erro
   ? "Mantendo último dado; nova tentativa em 30 segundos."
-  : "Atualizado às "+fmt.format(new Date())+" (horário de São Paulo).";
+  : "Atualizado às "+fmt.format(dataRelogio())+" (horário de São Paulo).";
 }
 document.getElementById("atualizar").addEventListener("click",()=>carregar(true));
-carregar(true); setInterval(()=>carregar(false),30000);
+__relPronto.then(()=>carregar(true)); setInterval(()=>carregar(false),30000);
 </script></body></html>
