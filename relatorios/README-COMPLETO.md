@@ -3401,3 +3401,5 @@ Prova ao vivo exigida: llms.txt 200 no GitHub Pages apos propagacao, mapa e inve
 - Teste bom e ruim: fontes batendo divergencia 0,8s sem alerta; divergencia forcada grande alerta sim; fonte principal caindo usa reserva timeapi.io. Sintaxe de todos os programas ligados conferida.
 - Nao mexido: PORTO SEGURO, interface das paginas, menu e rodape. Programinha de links nao espalhado em massa sem aprovacao de Paulo.
 - Prova ao vivo e repeticao sem forcar registradas na devolutiva da central; sem prova ao vivo, nao fecha.
+
+- Indice comanda 2026-12-27 15:56 America/Sao_Paulo andradepsageral2 central prova real: arquivo dragonfly/program/relogio.py commit 3d0edc1, alteracao pelo indice unico, sem apagar, PORTO SEGURO fora.
