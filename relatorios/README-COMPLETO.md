@@ -1538,105 +1538,115 @@ Indice padrao de todo programa, no inicio do codigo: programa e TOP dono, resumo
 
 Levantamento de programas auxiliares de 2026-12-27 09:35, um por um, 98 arquivos de programa, workflow e documento de programa nos repos dragonfly central, fly e dragonfly-resolver dgfly. Disciplinas so tem caller fino publish-articles.yml e refunil-publicados.yml, programa vive na central. Antes da centralizacao faltava nome exato no organograma: 39. No README completo: 25. Nos dois: 21. Com esta secao, os 98 entram na fonte unica e o organograma passa a mostrar e buscar todos daqui. Estado ativo e inativo esta na coluna Estado: usado e ativo; pausado, desativado, teste, guardado, velho e temporario e inativo ou pontual, nenhum apagado.
 
-| Repo | Arquivo | TOP dono | Funcao | Entrada | Saida | Quem chama | Estado | Organograma | README |
+| AUX | Repo | Arquivo | TOP dono | Funcao | Entrada | Saida | Quem chama | Estado | Organograma antes | README antes |
 |---|---|---|---|---|---|---|---|---|---|
-| dragonfly-resolver | .github/workflows/copy-dragonfly-codes.yml | TOP 23 e dgfly | copia codigo e URL para dgfly com backup antes e depois | papers e Central de Estudos | data do dgfly e backup | agendamento e manual | usado | FALTA | sim |
-| dragonfly-resolver | .github/workflows/local-mmc-test.yml | dgfly teste | teste local do MMC | codigo de teste | resultado do teste | manual | teste, sem uso em producao | FALTA | FALTA |
-| dragonfly-resolver | .github/workflows/register-format-codes.yml | dgfly | registra codigos dos formatos | formatos de codigo | codigos registrados | manual | manual, uso pontual | FALTA | FALTA |
-| dragonfly-resolver | .github/workflows/restore-approved-page.yml | dgfly anexo pausado | restaura copia aprovada da pagina | pagina aprovada | attach.html restaurada | manual | pausado junto com anexo | FALTA | FALTA |
-| dragonfly-resolver | .github/workflows/sync-10mais10.yml | dgfly 10+10 | atualiza 10 consulta e 10 gerar | data codes | paginas dgfly-consulta | agendamento de hora em hora | usado | FALTA | sim |
-| dragonfly-resolver | .github/workflows/sync-data.yml | dgfly | junta export do Worker na pasta data | export codigos | data codes json, pasta nova a 1 GB | agendamento 5 min | usado | FALTA | sim |
-| dragonfly-resolver | .github/workflows/test-rollover.yml | dgfly teste | teste real virada pasta dados | 300 registros teste | repo teste novo | manual | teste, sem uso em producao | FALTA | sim |
-| dragonfly-resolver | .github/workflows/test-secondary.yml | dgfly anexo pausado | teste pagina secundaria anexo | attach.html | resultado teste | manual | pausado junto com anexo | FALTA | FALTA |
-| dragonfly-resolver | program/README.md | documento | documento do programa | leitura IA | orientacao | IA | guardado | sim | sim |
-| dragonfly-resolver | program/backup-identifiers.py | TOP 8 e 23 dgfly | backup identificadores repo separado | papers, Central e dgfly | snapshot com hash | copy-dragonfly-codes.yml | usado | sim | FALTA |
-| dragonfly-resolver | program/build-secondary.py | dgfly anexo pausado | monta pagina secundaria anexo | index.html | attach.html | restore e test-secondary | pausado junto com anexo | sim | FALTA |
-| dragonfly-resolver | program/copy-dragonfly-codes.py | TOP 23 dgfly | copia codigo e URL sem trocar | papers e Central | data dgfly | copy-dragonfly-codes.yml | usado | sim | sim |
-| dragonfly-resolver | program/resolver.py | dgfly TOP 4 | registro e recuperacao local de codigo | URL https | codigo Dragonfly | testes e manual | base local, producao e Worker | sim | FALTA |
-| dragonfly-resolver | program/sync-10mais10.py | dgfly 10+10 | atualiza 10 consulta e 10 gerar | data codes | paginas consulta e gera | sync-10mais10.yml | usado | sim | sim |
-| dragonfly-resolver | program/sync-data.py | dgfly | junta export na pasta data, virada 1 GB | export Worker | data codes json | sync-data.yml e copy codes | usado | sim | sim |
-| dragonfly-resolver | program/test-attach-crypto.mjs | teste anexo pausado | teste cifra anexo AES | documento falso | passa ou falha | local-mmc-test.yml | teste pausado | FALTA | FALTA |
-| dragonfly-resolver | program/test-secondary.mjs | teste anexo pausado | teste pagina secundaria | attach.html | passa ou falha | test-secondary.yml | teste pausado | FALTA | FALTA |
-| dragonfly-resolver | program/test_adversarial.py | teste dgfly | provas adversariais falhas auditoria | casos ruins | passa ou falha | manual | teste | FALTA | FALTA |
-| dragonfly-resolver | program/test_copy_dragonfly_codes.py | teste TOP 23 | teste copia codigos e backup | codigos falsos | passa ou falha | copy-dragonfly-codes.yml | teste | FALTA | FALTA |
-| dragonfly-resolver | program/test_github_rollover.py | teste dgfly | teste real virada pasta GitHub | 300 registros | repo teste novo | test-rollover.yml manual | teste | FALTA | FALTA |
-| dragonfly-resolver | program/test_resolver.py | teste dgfly | provas cadastro e recuperacao | URL falsa | passa ou falha | manual | teste | FALTA | FALTA |
-| dragonfly-resolver | program/test_worker.mjs | teste dgfly | teste Worker com KV falso | codigo falso | passa ou falha | manual | teste | FALTA | FALTA |
-| dragonfly-resolver | program/worker.js | TOP 11 ou dgfly | servidor envio sem login ou resolvedor dgfly | paper aprovado ou URL | inbox GitHub ou codigo e URL | Cloudflare, so envio real | usado, Auditor nao chama | sim | sim |
-| dragonfly | .github/workflows/auditoria-top.yml | Auditores 1 a 34 | roda Auditores no GitHub a cada 6 horas | repositorios e paginas | relatorio so erro real novo em TOP Relatorios | agendamento GitHub | usado | FALTA | FALTA |
-| dragonfly | .github/workflows/backup-codes.yml | TOP 8 | agenda backup dos codigos | mapa de codigos | copia de seguranca | agendamento GitHub | usado | sim | sim |
-| dragonfly | .github/workflows/central-codes.yml | TOP 4 e 23 | agenda registro de codigos | papers e atividades | codigos registrados | agendamento GitHub | usado, agendamento ja falhou antes | sim | sim |
-| dragonfly | .github/workflows/check-central.yml | TOP 3 | agenda verificador da central | paginas da central | relatorio de erros | agendamento, pausado na reversao 22/12 | pausado, conferir antes de religar | sim | sim |
-| dragonfly | .github/workflows/corretor-pagina-top18.yml | TOP 18 | agenda corretor de pagina | paginas velhas DOI cortado | pagina corrigida | agendamento GitHub | usado | sim | sim |
-| dragonfly | .github/workflows/publish-articles.yml | TOP 12 e 13 | publicador unico, disciplinas chamam fino | article-inbox JSON | paper publicado PDF LaTeX pagina codigo | push na inbox e caller da disciplina | usado, producao | sim | sim |
-| dragonfly | .github/workflows/refunil-publicados.yml | reenvio desativado | reenvio de publicados lote 1000 | papers publicados | aprovado fica, barrado sai | manual, uma autorizacao por rodada | desativado, nao religar sem ordem | FALTA | FALTA |
-| dragonfly | .github/workflows/sync-central.yml | TOP 5 e 14 | indexador e sincronizador central | papers das disciplinas | indice e mapas de codigo centrais | agendamento e dispatch com trava | usado | FALTA | sim |
-| dragonfly | .github/workflows/tmp-audit-article-json.yml | TOP 19 apoio | auditoria temporaria de article.json | article.json | relatorio | manual | temporario, provavel velho, nao apagar sem prova | FALTA | FALTA |
-| dragonfly | .github/workflows/volume-check.yml | TOP 9 | mede volume ativo e vira a 1 GB | tamanho das pastas | virada e pasta seguinte preparada | publicacao, sync e agendamento | usado | sim | sim |
-| dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/github_api.py | base TOP 12 | chamadas API GitHub com cuidado de limite | repo e arquivo | resposta API | publish_batch, audit, tests | usado PORTO SEGURO intocavel | sim | sim |
-| dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/github_direct.py | PORTO SEGURO e TOP 10 | envio direto GitHub com login aprovado uma vez | paper aprovado | paper na inbox e codigo resolvendo | fila instalada e IA | usado, original intocavel PORTO SEGURO intocavel | sim | sim |
-| dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/test_github_direct.py | teste PORTO SEGURO | teste envio com login | caso falso | passa ou falha | manual | teste PORTO SEGURO intocavel | sim | sim |
-| dragonfly | _worker.js | TOP 15 e 26 | endereco Cloudflare na frente, GitHub atras, cache | pedido do navegador | pagina fly e api | Cloudflare d-fly | usado | sim | sim |
-| dragonfly | game.js | TOP 15 apoio | pontos e lidos do Game no navegador | clique concluir | pontos guardados no navegador | pagina Game | usado na pagina, falta registro | FALTA | sim |
-| dragonfly | program/ESTENO.md | documento | documento estenotipia pausada | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/README-regenerador-top2.md | documento | documento regenerador TOP 2 | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/REFUNIL-TOP18-README.md | documento | documento reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
-| dragonfly | program/REVERSAO-INTEGRACAO-2026-12-22.md | documento | documento reversao verificador indexador | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
-| dragonfly | program/TOKEN-GITHUB.md | documento | documento token sem login | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/audit.py | TOP 31 velho | auditoria antiga | paginas e JSON | relatorio | check-central e tmp-audit | velho, conferir uso antes de mexer | sim | sim |
-| dragonfly | program/auditoria_top.py | Auditores 1 a 35 | programa unico dos Auditores, 3 conferencias cada | TOP 1 em diante, arquivo pronto GitHub | relatorio so erro real novo | auditoria-top.yml | usado, sem chamar Cloudflare | sim | sim |
-| dragonfly | program/central_codes.py | TOP 4 e 23 | registra codigo de atividades e papers | URL exata | codigo Dragonfly e mapa | central-codes.yml | usado | sim | sim |
-| dragonfly | program/check_central.py | TOP 3 | verifica paginas centrais inteiras e links | catalogo e paginas | relatorio de erros | check-central.yml | usado, workflow pausado | sim | sim |
-| dragonfly | program/check_central_relatorio.md | documento | relatorio TOP 3 gerado | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/common.py | base TOP 2 | constantes, padrao, menu, codigo e funcoes comuns | paper JSON | valores padrao | generate_article, showcase, fila, github_api | usado, base de todos | sim | sim |
-| dragonfly | program/corretor_pagina_top18.py | TOP 18 | corrige pagina velha regenerando | pagina DOI cortado | pagina corrigida | corretor-pagina-top18.yml | usado | sim | sim |
-| dragonfly | program/dispatch_gate.py | TOP 14 | trava anti-rajada do sync, 5 minutos | pedido de dispatch | libera ou segura | publish-articles.yml | usado | sim | sim |
-| dragonfly | program/esteno.py | fora da linha | estenotipia economia de token | acordes | texto expandido | manual | pausado e guardado | FALTA | sim |
-| dragonfly | program/estenotipia/README.md | documento | documento do programa | leitura IA | orientacao | IA | guardado | sim | sim |
-| dragonfly | program/estenotipia/esteno.py | fora da linha | estenotipia economia de token copia na pasta estenotipia | acordes | texto expandido | manual | pausado e guardado | FALTA | sim |
-| dragonfly | program/export_codes.py | TOP 8 | exporta copia de seguranca dos codigos | mapa de codigos | arquivo backup | backup-codes.yml | usado | sim | sim |
-| dragonfly | program/fila_instalada.py | TOP 10 | fila de um milhao na maquina, 40 a cada 5 min | papers aprovados | envio ao servidor dedicado | instalar_fila e maquina da IA | usado nas maquinas | sim | sim |
-| dragonfly | program/forward_inbox.py | TOP 9 e 12 | encaminha inbox para pasta ativa 1 GB | inbox pasta cheia | inbox pasta ativa | publish-articles.yml | usado | sim | sim |
-| dragonfly | program/garantir_nojekyll.py | TOP 12 | garante .nojekyll nas pastas | lista de repos | arquivo .nojekyll | manual, sem workflow periodico provado | usado pontual, falta agendamento e registro | FALTA | FALTA |
-| dragonfly | program/generate_article.py | TOP 2 | gera pagina padrao unica, PDF e LaTeX | article.json | index.html, article.pdf, article.tex | publish_batch | usado, producao | sim | sim |
-| dragonfly | program/generate_projects.py | TOP 15 | gera lista de projetos e disciplinas | projects.json | paginas de projeto | manual e sync | usado | sim | sim |
-| dragonfly | program/generate_showcase.py | TOP 15, 22 e 32 | gera home, stats, sitemap, feed, OAI, robots | indice de papers | paginas centrais | publish_batch e sync | usado | sim | sim |
-| dragonfly | program/github_api.py | base TOP 12 | chamadas API GitHub com cuidado de limite | repo e arquivo | resposta API | publish_batch, audit, tests | usado | sim | sim |
-| dragonfly | program/github_direct.py | PORTO SEGURO e TOP 10 | envio direto GitHub com login aprovado uma vez | paper aprovado | paper na inbox e codigo resolvendo | fila instalada e IA | usado, original intocavel | sim | sim |
-| dragonfly | program/glm_bridge.py | TOP 31 velho | ponte GLM antiga | pedido GLM | resposta GLM | ninguem em producao | pausado, nao usar nos papers | sim | sim |
-| dragonfly | program/hd_tabelinha.py | TOP 9 e 22 | mede tamanho das pastas de 1 GB | API GitHub tamanho repo | tabelinha HD | manual e pagina HD | usado | sim | sim |
-| dragonfly | program/import_central.py | TOP 5 e 14 | importa papers das disciplinas para central | papers disciplina | central atualizada | check-central.yml | usado | sim | sim |
-| dragonfly | program/instalar_fila.py | TOP 10 | instala fila na maquina da IA | maquina nova | fila instalada e servico ligado | IA na instalacao | usado na instalacao | sim | sim |
-| dragonfly | program/liberar_lote_local.py | TOP 10 | libera lote local para fila | papers locais | lote na fila | manual na maquina | usado pontual | sim | sim |
-| dragonfly | program/paper_template.py | TOP 1 e 2 | molde e formato padrao do paper | dados do paper | paper no padrao | generate_showcase e tests | usado | sim | sim |
-| dragonfly | program/pre_test_article.py | TOP 17 | pre-teste do paper antes de publicar | paper JSON | aprovado ou erro exato | publish_batch e refunil | usado | sim | sim |
-| dragonfly | program/publish_batch.py | TOP 12 e 13 | publica lote da inbox, compila PDF e LaTeX | inbox JSON | paper publicado completo | publish-articles.yml | usado, producao | sim | sim |
-| dragonfly | program/quality_check.py | TOP 17 | qualidade, referencia, tema e molde | paper JSON | nota e erros | pre_test_article | usado | sim | sim |
-| dragonfly | program/queue_guard.py | TOP 7 e 10 | vigia fila, reprovado e duplicado | fila da maquina | alerta e limpeza | fila instalada, falta chamar em todas | usado parcial | sim | sim |
-| dragonfly | program/refunil-workflow-central.yml.txt | documento | modelo workflow reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
-| dragonfly | program/refunil-workflow-disciplina.yml.txt | documento | modelo caller reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
-| dragonfly | program/refunil_publicados.py | reenvio desativado | reenvio publicados lote 1000 anti-loop | papers publicados | historico H1 H2 H3 | refunil-publicados.yml manual | desativado, nao religar sem ordem | FALTA | FALTA |
-| dragonfly | program/regenerar_botoes.py | TOP 18 apoio | regenera botoes PDF e LaTeX diretos | paginas velhas | botoes corrigidos | manual | pontual, provavel velho apos TOP 18 | sim | sim |
-| dragonfly | program/regenerar_top2.py | TOP 2 e 18 | regenera paginas padrao TOP 2 e DOI | paginas velhas | pagina nova padrao | manual | pontual | sim | FALTA |
-| dragonfly | program/servidor-endereco.json/EXCLUIDO.md | documento | marca programa velho excluido | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/sync_central.py | TOP 5 e 14 | indexa papers novos e sincroniza codigos | papers disciplinas | indice e mapas centrais | sync-central.yml | usado | sim | sim |
-| dragonfly | program/test_fila_instalada.py | teste TOP 10 | teste da fila instalada | caso falso | passa ou falha | manual | teste | sim | sim |
-| dragonfly | program/test_github_direct.py | teste PORTO SEGURO | teste envio com login | caso falso | passa ou falha | manual | teste | sim | sim |
-| dragonfly | program/test_queue_guard.py | teste TOP 7 e 10 | teste vigia de fila | caso falso | passa ou falha | manual | teste | sim | sim |
-| dragonfly | program/tests.py | teste geral | testes do projeto Dragonfly | casos falsos | passa ou falha | manual | teste | sim | sim |
-| dragonfly | program/verify_code.py | TOP 4, 16 e 23 | verifica codigo resolvendo | codigo Dragonfly | URL certa ou erro | publish-articles e publish_batch | usado | sim | sim |
-| dragonfly | program/verify_publication.py | TOP 3 | verifica publicacao ponta a ponta | paper publicado | aprovado ou erro exato | publish_batch | usado | FALTA | sim |
-| dragonfly | program/vigia_compilador.py | TOP 6 | vigia rodada publicacao e avisa erro | rodadas GitHub | alerta erro exato | agendamento central | usado, religado 27/12 | sim | sim |
-| dragonfly | program/volume_flip.py | TOP 9 | cria pasta nova e vira volume a 1 GB | tamanho pasta ativa | active novo e seguinte preparada | volume-check.yml | usado, virada real ainda nao ocorreu | sim | sim |
-| dragonfly | program/worker-cloudflare-20261224-2334/LEIA-ME.txt | documento | documento Worker envio | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/worker-cloudflare-20261224-2334/schema.sql | documento | tabela limite Worker envio | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | program/worker-cloudflare-20261224-2334/worker.js | TOP 11 ou dgfly | servidor envio sem login ou resolvedor dgfly | paper aprovado ou URL | inbox GitHub ou codigo e URL | Cloudflare, so envio real | usado, Auditor nao chama | sim | sim |
-| dragonfly | program/worker-cloudflare-20261224-2334/wrangler.toml | documento | config Worker envio, sem chave | leitura IA | orientacao | IA | guardado | FALTA | sim |
-| dragonfly | reader-map.js | TOP 15 apoio | mapa de leitores na pagina | dados de leitura | mapa desenhado | pagina central | usado na pagina, falta registro | FALTA | FALTA |
-| dragonfly | stats.js | TOP 22 apoio | estatistica de leitura da pagina | rolagem e tempo | envio para api stats | pagina paper | usado, chama Cloudflare, Auditor nao chama | sim | sim |
-| dragonfly | submit-server.js | TOP 11 antigo | servidor envio sem login versao maquina | lote ate 40 papers | inbox disciplina | maquina da IA | velho, substituido pelo Worker dedicado, nao apagar sem prova | sim | sim |
-| dragonfly | sw.js | TOP 15 apoio | service worker instalar e cache | pedido GET | pagina guardada sem rede | navegador | usado na pagina, falta registro | FALTA | sim |
-| fly | .github/workflows/diagnostico.yml | TOP 22 | gera diagnostico.json da fly | filas e rodadas | diagnostico.json | agendamento 5 min | usado | sim | sim |
-| fly | .github/workflows/fila.yml | TOP 22 e 24 | gera fila.json da fly | inbox das disciplinas | fila.json | agendamento | usado | sim | sim |
+| AUX 1 | dragonfly-resolver | .github/workflows/copy-dragonfly-codes.yml | TOP 23 e dgfly | copia codigo e URL para dgfly com backup antes e depois | papers e Central de Estudos | data do dgfly e backup | agendamento e manual | usado | FALTA | sim |
+| AUX 2 | dragonfly-resolver | .github/workflows/local-mmc-test.yml | dgfly teste | teste local do MMC | codigo de teste | resultado do teste | manual | teste, sem uso em producao | FALTA | FALTA |
+| AUX 3 | dragonfly-resolver | .github/workflows/register-format-codes.yml | dgfly | registra codigos dos formatos | formatos de codigo | codigos registrados | manual | manual, uso pontual | FALTA | FALTA |
+| AUX 4 | dragonfly-resolver | .github/workflows/restore-approved-page.yml | dgfly anexo pausado | restaura copia aprovada da pagina | pagina aprovada | attach.html restaurada | manual | pausado junto com anexo | FALTA | FALTA |
+| AUX 5 | dragonfly-resolver | .github/workflows/sync-10mais10.yml | dgfly 10+10 | atualiza 10 consulta e 10 gerar | data codes | paginas dgfly-consulta | agendamento de hora em hora | usado | FALTA | sim |
+| AUX 6 | dragonfly-resolver | .github/workflows/sync-data.yml | dgfly | junta export do Worker na pasta data | export codigos | data codes json, pasta nova a 1 GB | agendamento 5 min | usado | FALTA | sim |
+| AUX 7 | dragonfly-resolver | .github/workflows/test-rollover.yml | dgfly teste | teste real virada pasta dados | 300 registros teste | repo teste novo | manual | teste, sem uso em producao | FALTA | sim |
+| AUX 8 | dragonfly-resolver | .github/workflows/test-secondary.yml | dgfly anexo pausado | teste pagina secundaria anexo | attach.html | resultado teste | manual | pausado junto com anexo | FALTA | FALTA |
+| AUX 9 | dragonfly-resolver | program/README.md | documento | documento do programa | leitura IA | orientacao | IA | guardado | sim | sim |
+| AUX 10 | dragonfly-resolver | program/backup-identifiers.py | TOP 8 e 23 dgfly | backup identificadores repo separado | papers, Central e dgfly | snapshot com hash | copy-dragonfly-codes.yml | usado | sim | FALTA |
+| AUX 11 | dragonfly-resolver | program/build-secondary.py | dgfly anexo pausado | monta pagina secundaria anexo | index.html | attach.html | restore e test-secondary | pausado junto com anexo | sim | FALTA |
+| AUX 12 | dragonfly-resolver | program/copy-dragonfly-codes.py | TOP 23 dgfly | copia codigo e URL sem trocar | papers e Central | data dgfly | copy-dragonfly-codes.yml | usado | sim | sim |
+| AUX 13 | dragonfly-resolver | program/resolver.py | dgfly TOP 4 | registro e recuperacao local de codigo | URL https | codigo Dragonfly | testes e manual | base local, producao e Worker | sim | FALTA |
+| AUX 14 | dragonfly-resolver | program/sync-10mais10.py | dgfly 10+10 | atualiza 10 consulta e 10 gerar | data codes | paginas consulta e gera | sync-10mais10.yml | usado | sim | sim |
+| AUX 15 | dragonfly-resolver | program/sync-data.py | dgfly | junta export na pasta data, virada 1 GB | export Worker | data codes json | sync-data.yml e copy codes | usado | sim | sim |
+| AUX 16 | dragonfly-resolver | program/test-attach-crypto.mjs | teste anexo pausado | teste cifra anexo AES | documento falso | passa ou falha | local-mmc-test.yml | teste pausado | FALTA | FALTA |
+| AUX 17 | dragonfly-resolver | program/test-secondary.mjs | teste anexo pausado | teste pagina secundaria | attach.html | passa ou falha | test-secondary.yml | teste pausado | FALTA | FALTA |
+| AUX 18 | dragonfly-resolver | program/test_adversarial.py | teste dgfly | provas adversariais falhas auditoria | casos ruins | passa ou falha | manual | teste | FALTA | FALTA |
+| AUX 19 | dragonfly-resolver | program/test_copy_dragonfly_codes.py | teste TOP 23 | teste copia codigos e backup | codigos falsos | passa ou falha | copy-dragonfly-codes.yml | teste | FALTA | FALTA |
+| AUX 20 | dragonfly-resolver | program/test_github_rollover.py | teste dgfly | teste real virada pasta GitHub | 300 registros | repo teste novo | test-rollover.yml manual | teste | FALTA | FALTA |
+| AUX 21 | dragonfly-resolver | program/test_resolver.py | teste dgfly | provas cadastro e recuperacao | URL falsa | passa ou falha | manual | teste | FALTA | FALTA |
+| AUX 22 | dragonfly-resolver | program/test_worker.mjs | teste dgfly | teste Worker com KV falso | codigo falso | passa ou falha | manual | teste | FALTA | FALTA |
+| AUX 23 | dragonfly-resolver | program/worker.js | TOP 11 ou dgfly | servidor envio sem login ou resolvedor dgfly | paper aprovado ou URL | inbox GitHub ou codigo e URL | Cloudflare, so envio real | usado, Auditor nao chama | sim | sim |
+| AUX 24 | dragonfly | .github/workflows/auditoria-top.yml | Auditores 1 a 34 | roda Auditores no GitHub a cada 6 horas | repositorios e paginas | relatorio so erro real novo em TOP Relatorios | agendamento GitHub | usado | FALTA | FALTA |
+| AUX 25 | dragonfly | .github/workflows/backup-codes.yml | TOP 8 | agenda backup dos codigos | mapa de codigos | copia de seguranca | agendamento GitHub | usado | sim | sim |
+| AUX 26 | dragonfly | .github/workflows/central-codes.yml | TOP 4 e 23 | agenda registro de codigos | papers e atividades | codigos registrados | agendamento GitHub | usado, agendamento ja falhou antes | sim | sim |
+| AUX 27 | dragonfly | .github/workflows/check-central.yml | TOP 3 | agenda verificador da central | paginas da central | relatorio de erros | agendamento, pausado na reversao 22/12 | pausado, conferir antes de religar | sim | sim |
+| AUX 28 | dragonfly | .github/workflows/corretor-pagina-top18.yml | TOP 18 | agenda corretor de pagina | paginas velhas DOI cortado | pagina corrigida | agendamento GitHub | usado | sim | sim |
+| AUX 29 | dragonfly | .github/workflows/publish-articles.yml | TOP 12 e 13 | publicador unico, disciplinas chamam fino | article-inbox JSON | paper publicado PDF LaTeX pagina codigo | push na inbox e caller da disciplina | usado, producao | sim | sim |
+| AUX 30 | dragonfly | .github/workflows/refunil-publicados.yml | reenvio desativado | reenvio de publicados lote 1000 | papers publicados | aprovado fica, barrado sai | manual, uma autorizacao por rodada | desativado, nao religar sem ordem | FALTA | FALTA |
+| AUX 31 | dragonfly | .github/workflows/sync-central.yml | TOP 5 e 14 | indexador e sincronizador central | papers das disciplinas | indice e mapas de codigo centrais | agendamento e dispatch com trava | usado | FALTA | sim |
+| AUX 32 | dragonfly | .github/workflows/tmp-audit-article-json.yml | TOP 19 apoio | auditoria temporaria de article.json | article.json | relatorio | manual | temporario, provavel velho, nao apagar sem prova | FALTA | FALTA |
+| AUX 33 | dragonfly | .github/workflows/volume-check.yml | TOP 9 | mede volume ativo e vira a 1 GB | tamanho das pastas | virada e pasta seguinte preparada | publicacao, sync e agendamento | usado | sim | sim |
+| AUX 34 | dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/github_api.py | base TOP 12 | chamadas API GitHub com cuidado de limite | repo e arquivo | resposta API | publish_batch, audit, tests | usado PORTO SEGURO intocavel | sim | sim |
+| AUX 35 | dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/github_direct.py | PORTO SEGURO e TOP 10 | envio direto GitHub com login aprovado uma vez | paper aprovado | paper na inbox e codigo resolvendo | fila instalada e IA | usado, original intocavel PORTO SEGURO intocavel | sim | sim |
+| AUX 36 | dragonfly | PORTO SEGURO - COM LOGIN PRODUÇÃO DE PAPER/program/test_github_direct.py | teste PORTO SEGURO | teste envio com login | caso falso | passa ou falha | manual | teste PORTO SEGURO intocavel | sim | sim |
+| AUX 37 | dragonfly | _worker.js | TOP 15 e 26 | endereco Cloudflare na frente, GitHub atras, cache | pedido do navegador | pagina fly e api | Cloudflare d-fly | usado | sim | sim |
+| AUX 38 | dragonfly | game.js | TOP 15 apoio | pontos e lidos do Game no navegador | clique concluir | pontos guardados no navegador | pagina Game | usado na pagina, falta registro | FALTA | sim |
+| AUX 39 | dragonfly | program/ESTENO.md | documento | documento estenotipia pausada | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 40 | dragonfly | program/README-regenerador-top2.md | documento | documento regenerador TOP 2 | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 41 | dragonfly | program/REFUNIL-TOP18-README.md | documento | documento reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
+| AUX 42 | dragonfly | program/REVERSAO-INTEGRACAO-2026-12-22.md | documento | documento reversao verificador indexador | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
+| AUX 43 | dragonfly | program/TOKEN-GITHUB.md | documento | documento token sem login | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 44 | dragonfly | program/audit.py | TOP 31 velho | auditoria antiga | paginas e JSON | relatorio | check-central e tmp-audit | velho, conferir uso antes de mexer | sim | sim |
+| AUX 45 | dragonfly | program/auditoria_top.py | Auditores 1 a 35 | programa unico dos Auditores, 3 conferencias cada | TOP 1 em diante, arquivo pronto GitHub | relatorio so erro real novo | auditoria-top.yml | usado, sem chamar Cloudflare | sim | sim |
+| AUX 46 | dragonfly | program/central_codes.py | TOP 4 e 23 | registra codigo de atividades e papers | URL exata | codigo Dragonfly e mapa | central-codes.yml | usado | sim | sim |
+| AUX 47 | dragonfly | program/check_central.py | TOP 3 | verifica paginas centrais inteiras e links | catalogo e paginas | relatorio de erros | check-central.yml | usado, workflow pausado | sim | sim |
+| AUX 48 | dragonfly | program/check_central_relatorio.md | documento | relatorio TOP 3 gerado | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 49 | dragonfly | program/common.py | base TOP 2 | constantes, padrao, menu, codigo e funcoes comuns | paper JSON | valores padrao | generate_article, showcase, fila, github_api | usado, base de todos | sim | sim |
+| AUX 50 | dragonfly | program/corretor_pagina_top18.py | TOP 18 | corrige pagina velha regenerando | pagina DOI cortado | pagina corrigida | corretor-pagina-top18.yml | usado | sim | sim |
+| AUX 51 | dragonfly | program/dispatch_gate.py | TOP 14 | trava anti-rajada do sync, 5 minutos | pedido de dispatch | libera ou segura | publish-articles.yml | usado | sim | sim |
+| AUX 52 | dragonfly | program/esteno.py | fora da linha | estenotipia economia de token | acordes | texto expandido | manual | pausado e guardado | FALTA | sim |
+| AUX 53 | dragonfly | program/estenotipia/README.md | documento | documento do programa | leitura IA | orientacao | IA | guardado | sim | sim |
+| AUX 54 | dragonfly | program/estenotipia/esteno.py | fora da linha | estenotipia economia de token copia na pasta estenotipia | acordes | texto expandido | manual | pausado e guardado | FALTA | sim |
+| AUX 55 | dragonfly | program/export_codes.py | TOP 8 | exporta copia de seguranca dos codigos | mapa de codigos | arquivo backup | backup-codes.yml | usado | sim | sim |
+| AUX 56 | dragonfly | program/fila_instalada.py | TOP 10 | fila de um milhao na maquina, 40 a cada 5 min | papers aprovados | envio ao servidor dedicado | instalar_fila e maquina da IA | usado nas maquinas | sim | sim |
+| AUX 57 | dragonfly | program/forward_inbox.py | TOP 9 e 12 | encaminha inbox para pasta ativa 1 GB | inbox pasta cheia | inbox pasta ativa | publish-articles.yml | usado | sim | sim |
+| AUX 58 | dragonfly | program/garantir_nojekyll.py | TOP 12 | garante .nojekyll nas pastas | lista de repos | arquivo .nojekyll | manual, sem workflow periodico provado | usado pontual, falta agendamento e registro | FALTA | FALTA |
+| AUX 59 | dragonfly | program/generate_article.py | TOP 2 | gera pagina padrao unica, PDF e LaTeX | article.json | index.html, article.pdf, article.tex | publish_batch | usado, producao | sim | sim |
+| AUX 60 | dragonfly | program/generate_projects.py | TOP 15 | gera lista de projetos e disciplinas | projects.json | paginas de projeto | manual e sync | usado | sim | sim |
+| AUX 61 | dragonfly | program/generate_showcase.py | TOP 15, 22 e 32 | gera home, stats, sitemap, feed, OAI, robots | indice de papers | paginas centrais | publish_batch e sync | usado | sim | sim |
+| AUX 62 | dragonfly | program/github_api.py | base TOP 12 | chamadas API GitHub com cuidado de limite | repo e arquivo | resposta API | publish_batch, audit, tests | usado | sim | sim |
+| AUX 63 | dragonfly | program/github_direct.py | PORTO SEGURO e TOP 10 | envio direto GitHub com login aprovado uma vez | paper aprovado | paper na inbox e codigo resolvendo | fila instalada e IA | usado, original intocavel | sim | sim |
+| AUX 64 | dragonfly | program/glm_bridge.py | TOP 31 velho | ponte GLM antiga | pedido GLM | resposta GLM | ninguem em producao | pausado, nao usar nos papers | sim | sim |
+| AUX 65 | dragonfly | program/hd_tabelinha.py | TOP 9 e 22 | mede tamanho das pastas de 1 GB | API GitHub tamanho repo | tabelinha HD | manual e pagina HD | usado | sim | sim |
+| AUX 66 | dragonfly | program/import_central.py | TOP 5 e 14 | importa papers das disciplinas para central | papers disciplina | central atualizada | check-central.yml | usado | sim | sim |
+| AUX 67 | dragonfly | program/instalar_fila.py | TOP 10 | instala fila na maquina da IA | maquina nova | fila instalada e servico ligado | IA na instalacao | usado na instalacao | sim | sim |
+| AUX 68 | dragonfly | program/liberar_lote_local.py | TOP 10 | libera lote local para fila | papers locais | lote na fila | manual na maquina | usado pontual | sim | sim |
+| AUX 69 | dragonfly | program/paper_template.py | TOP 1 e 2 | molde e formato padrao do paper | dados do paper | paper no padrao | generate_showcase e tests | usado | sim | sim |
+| AUX 70 | dragonfly | program/pre_test_article.py | TOP 17 | pre-teste do paper antes de publicar | paper JSON | aprovado ou erro exato | publish_batch e refunil | usado | sim | sim |
+| AUX 71 | dragonfly | program/publish_batch.py | TOP 12 e 13 | publica lote da inbox, compila PDF e LaTeX | inbox JSON | paper publicado completo | publish-articles.yml | usado, producao | sim | sim |
+| AUX 72 | dragonfly | program/quality_check.py | TOP 17 | qualidade, referencia, tema e molde | paper JSON | nota e erros | pre_test_article | usado | sim | sim |
+| AUX 73 | dragonfly | program/queue_guard.py | TOP 7 e 10 | vigia fila, reprovado e duplicado | fila da maquina | alerta e limpeza | fila instalada, falta chamar em todas | usado parcial | sim | sim |
+| AUX 74 | dragonfly | program/refunil-workflow-central.yml.txt | documento | modelo workflow reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
+| AUX 75 | dragonfly | program/refunil-workflow-disciplina.yml.txt | documento | modelo caller reenvio desativado | leitura IA | orientacao | IA | guardado | FALTA | FALTA |
+| AUX 76 | dragonfly | program/refunil_publicados.py | reenvio desativado | reenvio publicados lote 1000 anti-loop | papers publicados | historico H1 H2 H3 | refunil-publicados.yml manual | desativado, nao religar sem ordem | FALTA | FALTA |
+| AUX 77 | dragonfly | program/regenerar_botoes.py | TOP 18 apoio | regenera botoes PDF e LaTeX diretos | paginas velhas | botoes corrigidos | manual | pontual, provavel velho apos TOP 18 | sim | sim |
+| AUX 78 | dragonfly | program/regenerar_top2.py | TOP 2 e 18 | regenera paginas padrao TOP 2 e DOI | paginas velhas | pagina nova padrao | manual | pontual | sim | FALTA |
+| AUX 79 | dragonfly | program/servidor-endereco.json/EXCLUIDO.md | documento | marca programa velho excluido | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 80 | dragonfly | program/sync_central.py | TOP 5 e 14 | indexa papers novos e sincroniza codigos | papers disciplinas | indice e mapas centrais | sync-central.yml | usado | sim | sim |
+| AUX 81 | dragonfly | program/test_fila_instalada.py | teste TOP 10 | teste da fila instalada | caso falso | passa ou falha | manual | teste | sim | sim |
+| AUX 82 | dragonfly | program/test_github_direct.py | teste PORTO SEGURO | teste envio com login | caso falso | passa ou falha | manual | teste | sim | sim |
+| AUX 83 | dragonfly | program/test_queue_guard.py | teste TOP 7 e 10 | teste vigia de fila | caso falso | passa ou falha | manual | teste | sim | sim |
+| AUX 84 | dragonfly | program/tests.py | teste geral | testes do projeto Dragonfly | casos falsos | passa ou falha | manual | teste | sim | sim |
+| AUX 85 | dragonfly | program/verify_code.py | TOP 4, 16 e 23 | verifica codigo resolvendo | codigo Dragonfly | URL certa ou erro | publish-articles e publish_batch | usado | sim | sim |
+| AUX 86 | dragonfly | program/verify_publication.py | TOP 3 | verifica publicacao ponta a ponta | paper publicado | aprovado ou erro exato | publish_batch | usado | FALTA | sim |
+| AUX 87 | dragonfly | program/vigia_compilador.py | TOP 6 | vigia rodada publicacao e avisa erro | rodadas GitHub | alerta erro exato | agendamento central | usado, religado 27/12 | sim | sim |
+| AUX 88 | dragonfly | program/volume_flip.py | TOP 9 | cria pasta nova e vira volume a 1 GB | tamanho pasta ativa | active novo e seguinte preparada | volume-check.yml | usado, virada real ainda nao ocorreu | sim | sim |
+| AUX 89 | dragonfly | program/worker-cloudflare-20261224-2334/LEIA-ME.txt | documento | documento Worker envio | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 90 | dragonfly | program/worker-cloudflare-20261224-2334/schema.sql | documento | tabela limite Worker envio | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 91 | dragonfly | program/worker-cloudflare-20261224-2334/worker.js | TOP 11 ou dgfly | servidor envio sem login ou resolvedor dgfly | paper aprovado ou URL | inbox GitHub ou codigo e URL | Cloudflare, so envio real | usado, Auditor nao chama | sim | sim |
+| AUX 92 | dragonfly | program/worker-cloudflare-20261224-2334/wrangler.toml | documento | config Worker envio, sem chave | leitura IA | orientacao | IA | guardado | FALTA | sim |
+| AUX 93 | dragonfly | reader-map.js | TOP 15 apoio | mapa de leitores na pagina | dados de leitura | mapa desenhado | pagina central | usado na pagina, falta registro | FALTA | FALTA |
+| AUX 94 | dragonfly | stats.js | TOP 22 apoio | estatistica de leitura da pagina | rolagem e tempo | envio para api stats | pagina paper | usado, chama Cloudflare, Auditor nao chama | sim | sim |
+| AUX 95 | dragonfly | submit-server.js | TOP 11 antigo | servidor envio sem login versao maquina | lote ate 40 papers | inbox disciplina | maquina da IA | velho, substituido pelo Worker dedicado, nao apagar sem prova | sim | sim |
+| AUX 96 | dragonfly | sw.js | TOP 15 apoio | service worker instalar e cache | pedido GET | pagina guardada sem rede | navegador | usado na pagina, falta registro | FALTA | sim |
+| AUX 97 | fly | .github/workflows/diagnostico.yml | TOP 22 | gera diagnostico.json da fly | filas e rodadas | diagnostico.json | agendamento 5 min | usado | sim | sim |
+| AUX 98 | fly | .github/workflows/fila.yml | TOP 22 e 24 | gera fila.json da fly | inbox das disciplinas | fila.json | agendamento | usado | sim | sim |
 
 Falta fazer registrada, sem apagar nada: decidir com prova, um por vez, velho sem uso audit.py, glm_bridge.py, submit-server.js, tmp-audit-article-json.yml e regenerar_botoes.py; ligar workflow periodico do garantir_nojekyll.py ou declarar manual; cada IA chamar queue_guard.py na fila ou declarar onde ja chama. Reenvio refunil_publicados.py e refunil-publicados.yml desativados, nao religar sem ordem de Paulo. Anexo dgfly pausado junto com seus testes.
+
+## 2026-12-27 09:42 America/Sao_Paulo - Conferencia completa da documentacao e AUX 1 em diante
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo conferir toda a documentacao se falta alguma coisa, auxiliares AUX 1 em diante, atualizar organograma a partir da fonte unica.
+
+Conferencia feita na fonte unica: TOP 1 a 35 presentes, 98 auxiliares presentes um por um, 14 disciplinas, dgfly, Central de Estudos, ORCID, Lattes, Gravatar, LinkedIn, PORTO SEGURO, volume 1 GB, cota Cloudflare 100 mil sem chamar Cloudflare, cache, KDP, TikTok, Chat K10, Udemy, ENEM, Hibernar, fila de um milhao, 40 a cada 5 minutos, stats, HD, fila, diagnostico, sitemap, OAI, feed, robots, nojekyll, queue_guard, garantir_nojekyll, refunil desativado, vendor json_repair, indice padrao e fonte unica. Falta achada: Auditor 3 a 17, 19 e 26 a 34 sem nome explicito um por um nesta fonte, e auxiliar sem numero proprio. Correcao abaixo, so nesta fonte. Organograma atualizado a partir dela, sem texto duplicado.
+
+Auxiliares: AUX 1 a AUX 98 na tabela da secao 09:39, na ordem repo e arquivo do levantamento, cada um com TOP dono e estado ativo ou inativo. Numero AUX nunca troca, auxiliar novo entra no fim, AUX 99 em diante. Busca no organograma por AUX e numero, exemplo AUX 42.
+
+Lista completa TOP e Auditor, Auditor N confere TOP N, Auditor 20 vigia todos e roda por ultimo, TOP 20 corretor dedicado executado pelo Auditor 21: TOP 1 escreve e posta, Auditor 1. TOP 2 gerador da pagina do paper, Auditor 2. TOP 3 verificador de pagina, Auditor 3. TOP 4 resolvedor de identificador, Auditor 4. TOP 5 indexador central, Auditor 5. TOP 6 vigia do compilador, Auditor 6. TOP 7 vigia da fila e reprovados, Auditor 7. TOP 8 backup de identificadores, Auditor 8. TOP 9 volume de 1 GB, Auditor 9. TOP 10 fila de envio na maquina da IA dependente declarado, Auditor 10. TOP 11 Worker de envio dependente declarado sem chamada Cloudflare, Auditor 11. TOP 12 publicador GitHub, Auditor 12. TOP 13 compilador PDF e LaTeX, Auditor 13. TOP 14 sincronizador central, Auditor 14. TOP 15 pagina central fly, Auditor 15. TOP 16 busca pelo codigo, Auditor 16. TOP 17 verificador de qualidade, Auditor 17. TOP 18 corretor automatico de pagina com reenvio desativado, Auditor 18. TOP 19 arquivos do paper, Auditor 19. TOP 20 corretor dedicado e Auditor 20 auditor dos Auditores. TOP 21 paginas dos papers 10 nucleos de fora, Auditor 21. TOP 22 estatisticas e HD, Auditor 22. TOP 23 pasta dos codigos identificador, Auditor 23. TOP 24 fila de entrada, Auditor 24. TOP 25 documentacao README e organograma fonte unica, Auditor 25. TOP 26 cache e endereco Cloudflare sem gastar cota de 100 mil, Auditor 26. TOP 27 temas repetidos, Auditor 27. TOP 28 equilibrio das disciplinas, Auditor 28. TOP 29 chave vencendo sem mostrar valor, Auditor 29. TOP 30 limite do GitHub, Auditor 30. TOP 31 programa velho sem uso sem apagar sozinho, Auditor 31. TOP 32 SEO sitemap feed e OAI, Auditor 32. TOP 33 rodape ORCID e Lattes perene, Auditor 33. TOP 34 home unica e pagina padrao unica, Auditor 34. TOP 35 programas identificados um por um com indice padrao, Auditor 35.
