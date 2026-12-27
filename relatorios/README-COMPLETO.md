@@ -3369,3 +3369,11 @@ Decisao 43 mapear catalogo: relatorios/mapa-catalogo-13-mais-game-20261227.md, C
 Decisao 58 inventario codigos de reserva sem valor: relatorios/inventario-codigos-reserva-20261227.md, so local e dono, nenhum valor. Registro deixa de ser vazio; os 2 orfaos da auditoria vieram sem identificacao e ficam ORFAO-1 e ORFAO-2 com dono TOP 29 ficha 20, sem inventar local. Nao fechado ate identificar e conferir lacre sem abrir.
 Decisao 59 lixeira 90 dias: programa/lixeira_90_dias.py classifica recuperavel ate 90 dias e expirado depois, so simula e nao apaga nada. Prova local: 0 e 90 dias recuperavel, 91 dias expirado, 4 testes verdes nos dois sentidos. Exclusao definitiva segue em lote com autorizacao, nenhum item apagado nesta rodada.
 Prova ao vivo exigida: llms.txt 200 no GitHub Pages apos propagacao, mapa e inventario no repo, esta secao no organograma que carrega esta fonte unica. Sem prova ao vivo, nao fecha.
+
+## Home sem travessao e canonical stats github.io - 2026-12-27 14:24 -03 - andradepsageral@gmail.com
+
+- Home ao vivo https://andradepsa.github.io/fly/ titulo com hifen: Dragonfly - Science Communication and Scientific Articles, crawl 2026-12-27 17:24 UTC, travessao 0 em fly/index.html, dragonfly/index.html e d-fly/index.html no repo.
+- Erro achado: stats.html em fly e dragonfly com canonical https://d-fly.pages.dev/stats.html (5 ocorrencias cada: canonical, hreflang, DC.identifier, og:url e afins); dragonfly/stats.html ainda com 4 travessoes.
+- Correcao: canonical stats para https://andradepsa.github.io/fly/stats.html em fly/stats.html commit 2c61834c5d034bdb5212300c959602ce0d6d5b16 e dragonfly/stats.html mais program/generate_showcase.py commit 69a0ead6bbf4aab4b165209839ec7c0cbd201c8d, para a proxima geracao nao voltar; travessoes da stats central trocados por hifen; site_base geral nao virado.
+- Prova repo relendo: canonical github.io/fly/stats.html, travessao 0, d-fly.pages.dev/stats 0 nos dois. Prova ao vivo: home 200 titulo com hifen e https://andradepsa.github.io/dragonfly/llms.txt 200 crawl 2026-12-27 17:14 UTC; stats https://andradepsa.github.io/fly/stats.html 200 crawl 17:24 UTC, canonical no head nao aparece no extrator de texto, conferir propagacao do commit antes de fechar visual. Sem prova ao vivo do canonical servido, nao fecha.
+- Ganho R$ 0.
