@@ -1509,3 +1509,7 @@ fly/articles com 404, causa sync_central, central_codes e
 generate_showcase gravando pagina central inexistente no fly. Correcao:
 codigo, canonical, feed e sitemap para a pagina da disciplina; 23.977
 codigos dos mapas reparados, mesmo identificador, commit central 2576d75d.
+
+TOP 21 paginas dos papers com Auditor 21 e 10 nucleos de fora da pagina,
+TOP 22 estatisticas e HD com Auditor 22, Auditor 20 vigia 1 a 22
+(Paulo, 2026-12-27 09:09). Commit central 96172000.
