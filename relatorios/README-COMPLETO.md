@@ -1,3 +1,41 @@
+# Indice impecavel de todo o projeto, 2026-12-27 09:50 America/Sao_Paulo
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo criar indice impecavel de todo o projeto, tudo nele, facil de expandir, centralizando relatorios, onde encontrar a informacao.
+
+Como expandir, regra fixa: item novo entra no fim da categoria certa deste indice, com numero novo se tiver numero, nunca trocar numero existente, e secao detalhada no fim deste README com dia, hora e quem fez. Nao criar documentacao fora daqui. Organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ so mostra e busca esta fonte unica, com arvore e sinonimos. Buscar aqui por nome, TOP, Auditor, AUX, disciplina, repo ou endereco.
+
+## Onde encontrar cada informacao
+
+- Regra vigente e decisao de Paulo: buscar neste README por data mais nova, secao no fim vale sobre secao velha.
+- Estado ao vivo de papers: https://andradepsa.github.io/fly/stats.html , fila https://andradepsa.github.io/fly/fila.html , diagnostico https://andradepsa.github.io/fly/diagnostico.html , HD https://andradepsa.github.io/fly/hd.html
+- Paper publicado: pagina da disciplina em https://andradepsa.github.io/fly/ , codigo Dragonfly resolvendo para a propria pagina, pasta do paper com article.json, article.pdf, article.tex e index.html, TOP 19 e Auditor 19.
+- Codigo identificador: https://dgfly.pages.dev/ na frente, fonte perene https://andradepsa.github.io/dragonfly-resolver/ , pasta dos codigos TOP 23 e Auditor 23, backup TOP 8.
+- Erro real novo de programa: pasta TOP Relatorios no repo andradepsa/dragonfly, relatorio AuditorX-dia-mes-ano-horario.md, sem erro nenhum relatorio. Documento dos Auditores padrao NASA na mesma pasta.
+- Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
+- Programa auxiliar: AUX 1 a AUX 98 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 99 em diante.
+- Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
+- Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
+- Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
+- Cloudflare e cache: TOP 11, TOP 26, cota 100 mil sem chamar vazio nem teste, so endereco na frente com GitHub atras, cache pagina 10 minutos.
+- Qualidade e tema: TOP 17, referencia de verdade, tema inedito e forte, reenvio desativado, erro de pagina TOP 18 e TOP 20 corretor.
+- Pagina do paper e molde: TOP 2 pagina padrao unica, TOP 21 paginas 10 nucleos, TOP 34 home unica e pagina padrao unica, home da fly nao mexer sem ordem.
+- Estatistica, SEO e rodape: TOP 22, TOP 32, TOP 33, Latest 10 com atraso de 10 minutos, ORCID, Lattes e Gravatar perenes, LinkedIn so no GitHub.
+- Central de Estudos e site: 13 materias, 10 questoes por pagina, https://andradepsa.github.io/MATEMATICO10/ fonte perene, site pago e so endereco.
+- Equipe e contas: sete conexoes Muse Network compartilhando tudo do projeto, central andradepsageral2@gmail.com e andradepsa@gmail.com so administracao, hibernando postando sozinho, pacote de meia-noite cancelado, e-mail so indispensavel.
+- Livros, camisetas, TikTok e Chat K10: buscar KDP, Reserva Ink, TikTok e Chat K10 neste README, livros remarcados para 2027-01-15.
+- Ganho: so comprovado em painel, meta R$ 1.000.000 sem gastar dinheiro, buscar ganho neste README.
+- Pasta velha de documentacao: documentacao-equipe, Conversas IA do pacote, documento Conversa IA no Drive e copias velhas do organograma, arquivadas sem apagar com aviso procurar esta central de relatorio e organograma.
+
+## Categorias do projeto
+
+1. Dragonfly papers, 14 disciplinas, TOP 1 a TOP 35, Auditor 1 a Auditor 35, AUX 1 a AUX 98.
+2. Resolvedor dgfly 10 mais 10, anexo pausado, divulgacao a instituicoes, Cornell respondeu sem adesao.
+3. Central de Estudos, 13 materias, Treino ENEM, cursos Udemy, loja e livros.
+4. Site Matematico 10, home, entrar nunca inicial, posteridade GitHub Pages.
+5. Equipe de IAs, Muse Network, hibernar, autonomia total, economia de token.
+6. Ganho e sustento, painel prova, livros KDP, camisetas, TikTok, Chat K10.
+7. Documentacao centralizada, esta fonte unica, organograma viewer, TOP Relatorios, historico arquivado sem apagar.
+
 ## TOP 3, TOP 8 e TOP 18 terminados e testados, 2026-12-27 01:17 America/Sao_Paulo
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo em 2026-12-27 00:46 terminar e testar ja que rodam sozinhos no GitHub. Sem parar producao, ritmo devagar, uma disciplina por vez, sem Cloudflare vazio, sem mudar padrao, menu nem rodape, sem excluir paper por erro de pagina. Reenvio/refunil segue desativado e nao foi ligado.
@@ -1666,3 +1704,7 @@ Quem fez: andradepsageral2@gmail.com, ordem de Paulo se pasta documentacao das I
 ## 2026-12-27 09:47 America/Sao_Paulo - Aviso em todas as pastas de relatorio
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo ver todas as pastas de relatorio e colocar aviso documentacao centralizada, central de relatorio e organograma, arquivar velha sem apagar. Aviso AVISO-DOCUMENTACAO-CENTRALIZADA.md colocado em relatorios do MATEMATICO10 commit e2f2a155dfc7, relatorios/historico-20261226-0737 commit 8b52e30d2fb3 e TOP Relatorios do dragonfly commit 9fd84795885c, e nas copias locais velhas do organograma. TOP Relatorios segue vigente para relatorio de erro real novo dos Auditores, sem apagar relatorio antigo. Arquivo velho de relatorio arquivado sem apagar, documentacao so nesta fonte unica.
+
+## 2026-12-27 09:50 America/Sao_Paulo - Indice impecavel criado no topo da fonte unica
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo. Indice no topo deste README com onde encontrar cada informacao, categorias do projeto e regra de expandir no fim da categoria sem trocar numero. Organograma mostra e busca o indice daqui, sem duplicar.
