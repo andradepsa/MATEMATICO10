@@ -1662,3 +1662,7 @@ Nao atualizar documentacao em pasta velha, documento velho nem organograma velho
 ## 2026-12-27 09:46 America/Sao_Paulo - Aviso nas pastas sem uso
 
 Quem fez: andradepsageral2@gmail.com, ordem de Paulo se pasta documentacao das IAs nao tiver uso, arquiva sem apagar e coloca aviso procurar central de relatorio e organograma documentacao centralizada. Aviso colocado em documentacao-equipe e conversas-ia do pacote, arquivo AVISO-ARQUIVADO-2026-12-27.md em cada uma, com endereco desta fonte unica e do organograma. Nada apagado.
+
+## 2026-12-27 09:47 America/Sao_Paulo - Aviso em todas as pastas de relatorio
+
+Quem fez: andradepsageral2@gmail.com, ordem de Paulo ver todas as pastas de relatorio e colocar aviso documentacao centralizada, central de relatorio e organograma, arquivar velha sem apagar. Aviso AVISO-DOCUMENTACAO-CENTRALIZADA.md colocado em relatorios do MATEMATICO10 commit e2f2a155dfc7, relatorios/historico-20261226-0737 commit 8b52e30d2fb3 e TOP Relatorios do dragonfly commit 9fd84795885c, e nas copias locais velhas do organograma. TOP Relatorios segue vigente para relatorio de erro real novo dos Auditores, sem apagar relatorio antigo. Arquivo velho de relatorio arquivado sem apagar, documentacao so nesta fonte unica.
