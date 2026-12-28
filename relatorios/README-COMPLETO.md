@@ -3524,3 +3524,14 @@ Ordem de Paulo: a pagina tem que olhar todas as pastas, a antiga, a atual e a no
 Erro achado por Paulo ao vivo: fly abria pagina vazia Dragonfly Central volume 2, porque o leitor buscava index.html na ativa dragonfly-2, que e so pagina de aviso da pasta. Correcao: leitor d-fly le volumes.json da central, monta a lista de todas as pastas centrais com a ativa primeiro e as outras em seguida, e procura pagina, paper e mapa de codigos em todas, pulando pagina de aviso de volume. Commit d-fly a90ea15; fly apontando para esse leitor commit a0c7332. Codigo publicado separado da prova ao vivo na tela de Paulo.
 
 Estatisticas fly tambem olhando todas as pastas pelo volumes.json, commit cd05191; HD medindo ao vivo ao abrir, sem mexer na tabelinha. Prova na tela de Paulo em 2026-12-28 16:20: home completa 24536 papers, paper antigo abrindo, HD central ativa dragonfly-2 medindo e Biology em atencao.
+
+## Programa correcao/republicacao lote e duas filas (2026-12-28, andradepsageral3@gmail.com)
+
+Ordem de Paulo: posta o programa no git e atualiza o readme e organograma. Organograma so mostra esta fonte unica, sem duplicar.
+
+- Programa: `program/corrigir_lote.py` no repo central andradepsa/dragonfly.
+- Duas filas: fila comum postando papers novos 40/5min e fila propria de republicacao de corrigidos, mesmo programa/sistema aproveitado.
+- Republicacao mantem nome/slug e codigo Dragonfly (`republish=true`), total igual, sem duplicar, sem voltar para fila comum.
+- Correcao troca referencias fora do tema por referencias reais Crossref/DOI real no tema exato, fontes novas diversificando devagar, gates pre_test + quality locais.
+- Prova lote: 704 corrigidos subidos agrupados nas 14 disciplinas, uma autorizacao por lote de disciplina, ritmo baixo respeitando 429; amostra repo Mathematics 17/20 ja com referencias novas, Pages propagando. Nao fechar 704 ao vivo sem conferir pagina a pagina.
+- Uso: `corrigir_lote.py <repo-suffix> <Discipline> <meta> [offset]`, saida article-inbox + relatorio, subida agrupada separada.
