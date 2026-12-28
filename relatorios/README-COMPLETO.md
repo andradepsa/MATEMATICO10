@@ -3493,3 +3493,5 @@ Ordem de Paulo: corrigir as linhas de indice deslocadas que o Auditor 35 apontou
 
 ## Quarentena corrigida prova (2026-12-27 22:14 America/Sao_Paulo, central andradepsageral2@gmail.com)
 - Auditor 10 origem fila 1 milhao sem reserva, 11 cota Worker 40/300 sem chamar Cloudflare, 17 generica em reasons, 29 chaves nome/data registro sem valor, 31 workflow temporario arquivado sem apagar fora producao. Prova separada rodada auditoria-top estado quarentena.
+
+- 2026-12-28 05:52 America/Sao_Paulo central virou dragonfly para dragonfly-2, volumes ativa 2 proxima 3 seguinte 4 criada, antiga 980,2 MB, nova preparada, producao seguindo, prova gravacao nova na dragonfly-2 ainda falta, por andradepsageral2@gmail.com.
