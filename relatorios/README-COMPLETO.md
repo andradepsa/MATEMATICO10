@@ -3516,3 +3516,11 @@ Ordem de Paulo: diversificar locais de busca de referencia real para nao bater l
 ## Virada 1 GB gravando na ativa (2026-12-28 15:20 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: primeiro central, depois outras pastas; depois da virada gravar na pasta nova, nao na antiga, para todas as pastas; arrumar HD mostrando ativa nova gravando, antiga leitura, infinitas pastas, menu e rodape HD intactos. Central: sync_central.py le active de volumes.json, antiga so leitura sem gravar, ativa semeia indice codigos e mapas da antiga e grava so paper novo. Prova real rodada 52356550995 verde em dragonfly-2, commit e3b5e13, 2 papers novos indexados, total 24534 para 24536, data nova na dragonfly-2. Leitor d-fly indice e mapas na ativa com antiga reserva leitura. Disciplinas: publicador central ja encaminha inbox da antiga para ativa por forward_inbox.py; simulacao segura central mais 14 disciplinas flips 15 missing 0, ativa nova grava, antiga encaminha e continua em volumes. HD rotulos ativo gravando e antiga so leitura. PORTO SEGURO intocado, Cloudflare nao chamado.
+
+## Pagina fly olha todas as pastas infinitamente (2026-12-28 16:14 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo: a pagina tem que olhar todas as pastas, a antiga, a atual e a nova, e se tiver outra olhar outra, infinitamente, porque vai criar varias pastas. Combinado das pastas: pasta bate 1 GB, para de gravar e fica so leitura sem apagar; pasta nova vira ativa e grava o novo; antiga continua chamada para leitura; repete infinitamente.
+
+Erro achado por Paulo ao vivo: fly abria pagina vazia Dragonfly Central volume 2, porque o leitor buscava index.html na ativa dragonfly-2, que e so pagina de aviso da pasta. Correcao: leitor d-fly le volumes.json da central, monta a lista de todas as pastas centrais com a ativa primeiro e as outras em seguida, e procura pagina, paper e mapa de codigos em todas, pulando pagina de aviso de volume. Commit d-fly a90ea15; fly apontando para esse leitor commit a0c7332. Codigo publicado separado da prova ao vivo na tela de Paulo.
+
+Estatisticas fly tambem olhando todas as pastas pelo volumes.json, commit cd05191; HD medindo ao vivo ao abrir, sem mexer na tabelinha. Prova na tela de Paulo em 2026-12-28 16:20: home completa 24536 papers, paper antigo abrindo, HD central ativa dragonfly-2 medindo e Biology em atencao.
