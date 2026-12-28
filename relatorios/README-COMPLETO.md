@@ -3453,3 +3453,12 @@ Ordem de Paulo: implementar tudo mantendo ritmo da postagem, sem comprimir JSON 
 - Cache: sw.js v4, estatico css/js/imagem/fonte sai do cache e atualiza atras, html e json rede primeiro para nao segurar numero vivo, activate apaga cache velho.
 - Codigo publicado: fila cron 98cd16b, diagnostico cron 32bf0f8, central-codes d11d2bc, sync-data 61057e8, nojekyll f1dd12c, copy 61b7a00, fila.py 4f3dc20, diagnostico.py 9c5b0de, sw.js 7dc5648.
 - Prova separada: rodadas fila 52191272190 e diagnostico 52191275421 verdes, fila.json compacto ao vivo generated_at 2026-12-27T23:56:25Z. sw v4 no repositorio, pagina viva ainda propagando v3 nesta conferencia.
+
+## Horario quebrado em tudo que precisa, postador espalhado (2026-12-27 21:01 America/Sao_Paulo, central andradepsageral2)
+
+Ordem de Paulo: fazer em tudo que precisa, mantendo o ritmo da postagem.
+- Conferencia de todos os repositorios da conta: so 13 workflows tem cron e todos ja estao em minuto quebrado (central-codes 1, diagnostico 2, sync-data 3, fila 4, sync-10mais10 7, check-central 8/23/38/53 e 18, backup 17, corretor 23, nojekyll 27, auditoria 37, copy 37, sinal-vida 41, w3id 17). Nenhum cron em minuto redondo, nenhuma cadencia mudada.
+- Agendados locais da central ja quebrados: excluir reprovados a cada 10 min no minuto 8, vigia compilador a cada 30 min no minuto 10. KDP 15/01/2027 21:05, 21:20 e 21:35 sao ordem de Paulo, nao mexer.
+- Postador: program/fila_instalada.py P17 horario_quebrado_postador, fase fixa por identidade da IA dentro da janela de 300 segundos, mesma IA sempre no mesmo segundo quebrado ao reiniciar, IAs diferentes em segundos diferentes. Daemon mira fase, fase+300, fase+600 sem deriva e pula janela perdida sem rajada. Ritmo intacto: 40 no total a cada 5 minutos por IA, lote e JSON como estavam. Comando horario-quebrado mostra fase e proxima janela da maquina.
+- Codigo pronto e publicado, separado da prova: fila_instalada.py commit c4bf8de, test_fila_instalada.py commit 60966d8 em andradepsa/dragonfly.
+- Prova de funcionamento separada: teste local OK, offsets das 8 contas 107, 94, 294, 155, 24, 67, 213 e 237 segundos, todos diferentes e fora do minuto redondo; espacamento simulado exato de 300 segundos entre janelas; teste inteiro da fila verde (valido entra, invalido barrado, seco 40, 1 chamada, trava 240s). Nenhuma chamada ao relay ou Cloudflare no teste. Maquina de cada IA pega a fase ao atualizar o postador pelo instalador, sem mudar fila nem ritmo.
