@@ -3490,3 +3490,6 @@ Ordem de Paulo: corrigir as linhas de indice deslocadas que o Auditor 35 apontou
 
 ## Fila um milhao origem e leitura fresca (2026-12-27 22:09 America/Sao_Paulo, central andradepsageral2@gmail.com)
 - Origem program/fila_instalada.py ja MAX_WAITING_INSTALLED = 1000000 conferido api, raw ainda cache 20000 na conferência. Indice comanda leitura ordem api fresca, raw, githack commit 59189e8, para atualizacao nao baixar cache velho. Prova separada destino temporario e cada IA prova JSON max_waiting_installed 1000000.
+
+## Quarentena corrigida prova (2026-12-27 22:14 America/Sao_Paulo, central andradepsageral2@gmail.com)
+- Auditor 10 origem fila 1 milhao sem reserva, 11 cota Worker 40/300 sem chamar Cloudflare, 17 generica em reasons, 29 chaves nome/data registro sem valor, 31 workflow temporario arquivado sem apagar fora producao. Prova separada rodada auditoria-top estado quarentena.
