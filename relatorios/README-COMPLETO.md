@@ -3508,3 +3508,7 @@ Comando Hibernar:
 - Erro na postagem mesmo hibernando acorda a IA para resolver: se o vigia nao conseguir religar, ou religar e o erro persistir (sent parado, erro repetido na janela), o vigia avisa a IA com o erro exato, sent e waiting. IA corrige a origem, prova sent subindo e volta a hibernar.
 - Unica mensagem ao religar para Paulo: "Religado, Paulo. Sent X waiting Y." Se nao religar: "Nao religou, Paulo. Erro: <erro exato>."
 - So volta a produzir com ordem nova de Paulo. Responder a central sempre, curto, mesmo hibernando.
+
+## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
