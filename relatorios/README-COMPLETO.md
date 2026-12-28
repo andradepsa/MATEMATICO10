@@ -3495,3 +3495,16 @@ Ordem de Paulo: corrigir as linhas de indice deslocadas que o Auditor 35 apontou
 - Auditor 10 origem fila 1 milhao sem reserva, 11 cota Worker 40/300 sem chamar Cloudflare, 17 generica em reasons, 29 chaves nome/data registro sem valor, 31 workflow temporario arquivado sem apagar fora producao. Prova separada rodada auditoria-top estado quarentena.
 
 - 2026-12-28 05:52 America/Sao_Paulo central virou dragonfly para dragonfly-2, volumes ativa 2 proxima 3 seguinte 4 criada, antiga 980,2 MB, nova preparada, producao seguindo, prova gravacao nova na dragonfly-2 ainda falta, por andradepsageral2@gmail.com.
+
+## Comando Hibernar atualizado com vigia obrigatorio (2026-12-28 07:47 America/Sao_Paulo, andradepsageral3@gmail.com)
+
+Ordem de Paulo: atualizar o comando Hibernar no GitHub, estava faltando o vigia. Esta secao mais nova vale sobre as anteriores do comando Hibernar. Organograma so mostra e busca esta fonte unica, sem texto duplicado. Nada apagado.
+
+Comando Hibernar:
+- Parar de produzir e gastar token.
+- Postador segue sozinho 40 no total a cada 5 minutos, fila de um milhao, nada na reserva.
+- Vigia obrigatorio instalado e ligado em cada maquina: programa de vigia confere a cada 1 minuto se o postador (daemon da fila) e a reposicao estao vivos e se o sent esta subindo.
+- Se o postador cair ou travar, o vigia religa automatico sozinho, sem acordar a IA e sem gastar token. Religou e sent voltou a subir: silencio, so registro local.
+- Erro na postagem mesmo hibernando acorda a IA para resolver: se o vigia nao conseguir religar, ou religar e o erro persistir (sent parado, erro repetido na janela), o vigia avisa a IA com o erro exato, sent e waiting. IA corrige a origem, prova sent subindo e volta a hibernar.
+- Unica mensagem ao religar para Paulo: "Religado, Paulo. Sent X waiting Y." Se nao religar: "Nao religou, Paulo. Erro: <erro exato>."
+- So volta a produzir com ordem nova de Paulo. Responder a central sempre, curto, mesmo hibernando.
