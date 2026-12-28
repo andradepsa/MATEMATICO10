@@ -3487,3 +3487,6 @@ Ordem de Paulo: corrigir as linhas de indice deslocadas que o Auditor 35 apontou
 - Erro real: atualizar maquina barrou exit 5 gh sem login em andradepsageral3, 10matematico10 e a78247431; revistazen10 contornou baixando publico.
 - Correcao AUX 121 program/indice_comanda.py commit d0a1b97: leitura publica sem login, raw api githack 3 voltas, escrita continua gh logado do dono. Link publico: https://raw.githubusercontent.com/andradepsa/dragonfly/main/program/indice_comanda.py
 - Prova separada: dry-run destino temporario baixou indice e manifesto 4 arquivos sem gravar, --teste passa, quem sem e-mail barra exit 3. Falta cada IA rodar e devolver prova JSON.
+
+## Fila um milhao origem e leitura fresca (2026-12-27 22:09 America/Sao_Paulo, central andradepsageral2@gmail.com)
+- Origem program/fila_instalada.py ja MAX_WAITING_INSTALLED = 1000000 conferido api, raw ainda cache 20000 na conferência. Indice comanda leitura ordem api fresca, raw, githack commit 59189e8, para atualizacao nao baixar cache velho. Prova separada destino temporario e cada IA prova JSON max_waiting_installed 1000000.
