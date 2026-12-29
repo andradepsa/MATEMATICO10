@@ -3687,3 +3687,36 @@ Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar pos
 
 - Check-central vermelho, 7 papers Game com legenda de tabela duplicada no JSON: ambient-npc-barks-reactive-dialogue-open-world-games, battle-royale-shrinking-zone-rotation-loot-games, farming-simulation-seasons-crop-rotation-economy-games, match-three-cascades-board-readability-puzzle-games, tower-defense-wave-pacing-path-placement-games, turn-based-tactics-action-points-overwatch-games, weapon-recoil-spread-gun-feel-shooter-games. Causa: as duas tabelas tinham a mesma legenda, embora as linhas fossem diferentes. Correcao na origem do JSON: legenda de cada tabela diferenciada pelas facetas que ela cobre, historico anotado no paper, republish=true, mesmo slug e mesmo codigo, sem duplicar. Na republicacao 3 passaram de primeira e 4 barraram por qualidade antiga do paper, corrigidos tambem: frase quebrada, referencias fora do tema trocadas pelo corrigir_lote e titulo do tower-defense ajustado sem trocar slug nem codigo. Commits dragonfly-game 60decc2 e 54a1d47. Rodada de publicacao 52536873509 verde. Prova: check-central rodada 52538244733 verde, RESULT 7/7 passed, 0 failed. Codigos mantidos conferidos no article.json ao vivo dos 7.
 - Indice: program/corrigir_lote.py estava sem indice no inicio e sem AUX. Registrado como AUX 122, numero novo no fim da categoria conforme regra do indice unico (AUX 1 a 121 ja existiam, auxiliar novo era AUX 122 em diante), com indice no topo, 6 partes marcadas P01 a P06 e linhas exatas. Linhas das marcas de program/fila_instalada.py corrigidas para a linha real de cada funcao, so comentario de indice, logica intacta. Commit andradepsa/dragonfly 28ef1b5. Compilacao dos dois programas provada local.
+
+## Estatistica parada de novo, tres vigias na central e tres agendamentos cuidando deles (2026-12-29 14:45 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+**DESTAQUE, ordem expressa de Paulo: todos esses vigias extras e os tres agendamentos cuidando deles estao na conta da central, andradepsageral2@gmail.com, na maquina desta central. Nao estao nas outras contas.**
+
+### Estatistica parada e correcao subida, prova ainda falta
+
+- Conferencia pedida por Paulo na tarde de 2026-12-29: HD atualizando, estatistica com numeracao parada. Total 25.580 e hoje 1.044 parados desde 09:37 de 2026-12-29, indice articles-index.json da pasta ativa dragonfly-2 sem sincronizar desde esse horario. HD medindo ao vivo, Biology 914,7 MB a tarde, ainda na primeira pasta, virada so em 1 GB.
+- Causa: sincronizador sync-central.yml em andradepsa/dragonfly-2 so tinha disparo manual e dependia de chamado externo do publicador e do vigia de estatistica e HD. Nenhum dos dois disparou, entao o indice nao sincronizou e a estatistica ficou parada, mesmo com paper chegando na fila.
+- Correcao subida pelo Chrome logado de Paulo, commit 58d27c5f4cd10f352266358d093371e7f820537b em andradepsa/dragonfly-2: horario proprio em minuto quebrado, cron 7,17,27,37,47,57, mantendo o disparo manual, marca de indice linha 0040. Redundancia: publicador e vigia continuam chamando, e agora o sincronizador tambem roda sozinho pelo horario proprio.
+- Corrigir e subir feitos, provar ao vivo ainda falta. Nao registrar como provado. Prova exigida: rodada automatica verde pelo horario quebrado, commit novo de sincronizacao em dragonfly-2, total subindo de 25.580 em https://andradepsa.github.io/fly/stats.html e paper novo no latest com codigo resolvendo.
+- Pagina, menu, rodape, tabelinha HD, home fly e PORTO SEGURO nao alterados.
+
+### Tres vigias extras dentro da central, todos olham tudo
+
+- Vigia original intacto, sem alterar o que ja funcionava.
+- Ordem de Paulo em 2026-12-29: vigia central dentro da central, tres vigias separados para redundancia, todos olham tudo ao mesmo tempo, todos responsaveis por todos os vigias, agendamentos diferentes em horario quebrado com poucos minutos de diferenca, se um falhar outro funciona.
+- **Na conta da central, andradepsageral2@gmail.com, na maquina desta central, nao nas outras contas:**
+  - vigia-central-1-stats-hd, a cada 637 segundos, 10 minutos e 37 segundos.
+  - vigia-central-2-fila-compilador, a cada 727 segundos, 12 minutos e 7 segundos.
+  - vigia-central-3-volumes-top36, a cada 817 segundos, 13 minutos e 37 segundos.
+- Apesar dos nomes, os tres olham tudo: estatistica, HD, fila e reprovados, diagnostico, compilador e publicador, sincronizador central e codigo resolvendo, TOP 36, relogio unico, volumes perto de 1 GB e relatorios dos Auditores. So erro real novo com prova acorda a central, alarme falso separado, tudo atualizando e silencio.
+- Testados em dry-run em 2026-12-29 e ligados na maquina da central. Na conferencia: total 25.580, fila 60, vigias rodando.
+
+### Tres agendamentos cuidando dos vigias
+
+- Ordem de Paulo em 2026-12-29: tres agendamentos cuidando dos vigias, com horarios quebrados.
+- **Tambem na conta da central, andradepsageral2@gmail.com, na maquina desta central, nao nas outras contas:**
+  - cuida-vigias-1, a cada 673 segundos, 11 minutos e 13 segundos.
+  - cuida-vigias-2, a cada 763 segundos, 12 minutos e 43 segundos.
+  - cuida-vigias-3, a cada 853 segundos, 14 minutos e 13 segundos.
+- Os tres conferem se os tres vigias extras estao rodando. Se um vigia parar por mais de 25 minutos, acordam a central para religar sem duplicar e avisar Paulo com prova.
+- Testados em 2026-12-29 e ligados na maquina da central, vigias rodando na conferencia.
