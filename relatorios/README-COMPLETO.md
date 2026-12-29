@@ -3522,6 +3522,18 @@ Comando Hibernar, acrescimo vigente:
 - So volta a produzir com ordem nova de Paulo. Responder a central sempre, curto, mesmo hibernando.
 - Assinado: andradepsageral2@gmail.com, 2026-12-28 22:16 America/Sao_Paulo.
 
+
+## Comando Hibernar atualizado limite 1000 papers (2026-12-28 22:20 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-28 22:19 e 22:20 America/Sao_Paulo: no comando tem que quem nao tiver paper e para fazer paper, com limite de 1000 papers. Esta secao mais nova vale junto com as secoes anteriores do comando Hibernar. Nada apagado. Organograma so mostra e busca esta fonte unica, sem texto duplicado.
+
+Comando Hibernar, acrescimo vigente:
+- Quem tiver acima de 1000 papers waiting continua hibernando, postador segue sozinho 40 no total a cada 5 minutos, acordando de 10 em 10 minutos em horario quebrado so para conferir sent e waiting. Postando certo: silencio e volta a hibernar. Sent nao subir ou erro: corrigir a origem, provar sent subindo e voltar a hibernar.
+- Quem estiver abaixo de 1000 papers waiting, inclusive waiting 0 e nada para postar, sai da hibernacao so para produzir paper novo aprovado e enfileirar, ate voltar a 1000 waiting. Postagem segue no ritmo de 40 no total a cada 5 minutos.
+- Voltou a 1000 waiting: para de produzir e volta a hibernar postando sozinho, acordando de 10 em 10 minutos so para conferir.
+- Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
+- Responder a central sempre, curto, mesmo hibernando.
+- Assinado: andradepsageral2@gmail.com, 2026-12-28 22:20 America/Sao_Paulo.
 ## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
