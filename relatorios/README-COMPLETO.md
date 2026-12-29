@@ -3720,3 +3720,14 @@ Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar pos
   - cuida-vigias-3, a cada 853 segundos, 14 minutos e 13 segundos.
 - Os tres conferem se os tres vigias extras estao rodando. Se um vigia parar por mais de 25 minutos, acordam a central para religar sem duplicar e avisar Paulo com prova.
 - Testados em 2026-12-29 e ligados na maquina da central, vigias rodando na conferencia.
+
+## Vigia central no Cloudflare atualizando tudo pelo MMC (2026-12-29, andradepsageral2)
+
+Ordem de Paulo em 2026-12-29 as 15:00 America/Sao_Paulo: todas as atualizacoes no Cloudflare, todas. O vigia central para atualizar tudo, pelo MMC, tudo tudo tudo. Despertando os outros vigias conforme o MMC, nao todos de uma vez nem em horario fixo.
+
+- Servidor dedicado da central dragonfly-envio-andradepsageral2, na conta Cloudflare da central andradepsageral2@gmail.com, nao nas outras contas. Vigia original intacto. Tres vigias extras e tres agendamentos cuidando deles na maquina da central conferem e chamam o Cloudflare so com problema real.
+- Horario quebrado no Cloudflare: minutos 3, 13, 23, 33, 43 e 53, 144 vezes por dia, longe do limite de 100 mil. Nunca horario inteiro.
+- A cada horario olha tudo: estatistica, HD, fila e reprovados das 14 disciplinas pelo diagnostico, codigo do paper mais novo resolvendo, pagina principal girando uma por vez e um vigia despertado por vez conforme o MMC: minuto 3 diagnostico, 13 fila, 23 vigia estatisticas/HD, 33 TOP 36, 43 volume 1 GB com 3 pastas por vez girando, 53 auditoria. Estatistica tem prioridade em todo horario, so com trabalho real.
+- So dispara com trabalho real. Sem trabalho, nao chama o GitHub. Nunca chamar vazio ou testando. Trava contra duplicar por rodada ativa e espera minima no D1.
+- Chave ja existente salva no segredo, valor nunca registrado. Nao alterar pagina, menu, rodape, tabelinha HD, home fly nem PORTO SEGURO.
+- Codigo publicado e prova sao separados. Prova 2026-12-29: cron 15:03 nao gerou rodada ate 15:04, cron sozinho ainda nao provado. Rota real do vigia as 15:06, fila 55, chegou 25.635, publicado 25.580, disparou com chave ja salva, rodada sync-central 52581844434 verde, commit d86cac5, total 25.580 para 25.915, hoje 1.044 para 1.379, paper novo pagina 200 codigo Dragonfly-M8MZeQfyyiMj. Ampliacao olhar tudo pelo MMC publicada no Cloudflare as 15:17:56 America/Sao_Paulo, versao ativa 4d0bb9b9, cron mantido, proxima execucao 15:23, prova do cron ampliado ainda falta no proximo horario quebrado.
