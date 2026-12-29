@@ -3684,6 +3684,10 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 - 3604, com os acréscimos de 2026-12-28. Vale a versão mais nova registrada aqui, sem apagar as anteriores.
 - **P** com um link significa: 1) conferir a página inteira ao vivo, não só abrir; 2) dizer correto ou errado, direto; 3) se errado, dizer qual é o erro e onde está; 4) dizer se é erro da página ou do dado parado; 5) não corrigir sem Paulo mandar, só conferir, a não ser que ele peça correção.
 - **V** sozinho significa conferir os vigias: 1) vigia central do Cloudflare funcionando? 2) todos os vigias atualizando corretamente? 3) quando foi a última atualização geral de todos os vigias? 4) algum vigia parado ou atrasado, qual? 5) estatística, HD, fila e publicado subindo? 6) se der erro, qual erro e onde? 7) os três vigias extras e os três agendamentos cuidando deles estão ligados?
+- **A** sozinho significa atualização da documentação: conferir e atualizar README completo e índice do topo, dizendo o que estava desatualizado, o que foi atualizado e o que ainda falta, quando foi a última atualização e o que ainda falta atualizar, se está em dia ou atrasado.
+- **A** com um link significa: conferir se a página do link foi atualizada, dizer quando foi a última atualização e se está atualizada ou parada.
+- **A+P** com um link significa: conferir a página inteira e se foi atualizada, dizer correto ou errado, qual é o erro e onde está, se é erro da página ou do dado parado e quando foi a última atualização.
+- **L** sozinho significa listar os comandos do dicionário, igual a lista entregue a Paulo.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
