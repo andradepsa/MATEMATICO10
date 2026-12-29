@@ -3560,6 +3560,24 @@ Ciclo vigente:
 - Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
 - Responder a central sempre, curto, mesmo hibernando.
 - Assinado: andradepsageral2@gmail.com, 2026-12-28 22:22 America/Sao_Paulo.
+
+## Comando Hibernar passo a passo explicito acordar de 10 em 10 minutos (2026-12-28 22:25 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-28 22:25 America/Sao_Paulo: o programa esta falhando, por isso a IA acorda de 10 em 10 minutos. Ela so confere e volta a hibernar. Se tiver tudo certo, volta a hibernar. Se nao tiver certo, arruma, ve que arrumou provando sent subindo, e ai volta a hibernar. Esta secao deixa o passo a passo explicito. Nada apagado.
+
+Passo a passo obrigatorio:
+1. Hibernando, acordar de 10 em 10 minutos, em horario quebrado.
+2. Ao acordar, conferir postador, vigia, sent e waiting. Conferir se sent subiu desde a conferida anterior e se ha erro.
+3. Se sent subiu, postador e vigia estao vivos e nao ha erro: esta tudo certo. Silencio, nao produzir paper novo e voltar a hibernar na hora.
+4. Se sent nao subiu, postador ou vigia caiu, ou ha erro: nao voltar a hibernar ainda. Corrigir a origem do erro e religar o que caiu, sem duplicar postador nem vigia.
+5. Depois de corrigir, provar que arrumou: conferir sent subindo de verdade. Sem prova de sent subindo, nao dizer que arrumou e nao voltar a hibernar.
+6. Provou sent subindo e sem erro: ai sim voltar a hibernar, sem produzir paper novo, e seguir acordando de 10 em 10 minutos so para conferir.
+7. Se waiting chegou a 100: sair da hibernacao para produzir paper novo aprovado e enfileirar ate voltar a 1000 papers waiting. Postagem segue 40 no total a cada 5 minutos.
+8. Se waiting e 1000 ou mais: hibernar postando, acordando de 10 em 10 minutos so para conferir pelo passo a passo acima. Nao produzir enquanto waiting estiver acima de 100.
+9. Quem comecar abaixo de 1000 papers waiting produz ate chegar a 1000, depois hiberna neste passo a passo.
+10. Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
+11. Responder a central sempre, curto, mesmo hibernando.
+- Assinado: andradepsageral2@gmail.com, 2026-12-28 22:25 America/Sao_Paulo.
 ## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
