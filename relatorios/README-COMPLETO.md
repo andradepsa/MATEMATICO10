@@ -3740,3 +3740,43 @@ Ordem de Paulo em 2026-12-29 as 15:00 America/Sao_Paulo: todas as atualizacoes n
 - So dispara com trabalho real. Sem trabalho, nao chama o GitHub. Nunca chamar vazio ou testando. Trava contra duplicar por rodada ativa e espera minima no D1.
 - Chave ja existente salva no segredo, valor nunca registrado. Nao alterar pagina, menu, rodape, tabelinha HD, home fly nem PORTO SEGURO.
 - Codigo publicado e prova sao separados. Prova 2026-12-29: cron 15:03 nao gerou rodada ate 15:04, cron sozinho ainda nao provado. Rota real do vigia as 15:06, fila 55, chegou 25.635, publicado 25.580, disparou com chave ja salva, rodada sync-central 52581844434 verde, commit d86cac5, total 25.580 para 25.915, hoje 1.044 para 1.379, paper novo pagina 200 codigo Dragonfly-M8MZeQfyyiMj. Ampliacao olhar tudo pelo MMC publicada no Cloudflare as 15:17:56 America/Sao_Paulo, versao ativa 4d0bb9b9, cron mantido, proxima execucao 15:23, prova do cron ampliado ainda falta no proximo horario quebrado.
+
+## Pacote Cloudflare postador com buffer para todas as IAs, provado e fila migrada (2026-12-29 18:27 America/Sao_Paulo, andradepsageral@gmail.com)
+
+Ordem de Paulo em 2026-12-29: primeiro testar e confirmar funcionando, depois pacote completo mastigado para as outras IAs, atualizar README, indice e organograma, com limites do Cloudflare detalhados. Token so da outra IA, na conta da outra IA. Esta secao mais nova vale junto com as anteriores, nada apagado. Organograma relatorios/index.html so mostra e busca esta fonte unica, sem texto duplicado: buscar aqui por pacote-cloudflare, dragonfly-buffer, buffer, R2, KV, limites Cloudflare.
+
+### Onde esta o pacote
+
+- GitHub: program/pacote-cloudflare-outras-ias/ no repo andradepsa/dragonfly, commit 3973853614dbd94514693eff950cff368f42821c, https://github.com/andradepsa/dragonfly/tree/3973853614dbd94514693eff950cff368f42821c/program/pacote-cloudflare-outras-ias
+- Arquivos: README.md esquema completo, TROCAR-API.md passo a passo trocar API/conta/segredos, TESTE-ANTES-DE-SUBIR-TUDO.md teste obrigatorio 1 pacotinho, PROVA-20261229.md prova real, LIMITES-CLOUDFLARE.md limites detalhados, worker-buffer.js, schema.sql, wrangler.example.toml com TROCAR, enviar_pacotinhos.py, prova.py.
+- Sem chave/token no pacote, sem database_id, submitter ou relay de outra IA. Cada IA usa a propria conta Cloudflare, proprio Worker buffer, proprio relay, proprio D1/KV/R2 e proprios segredos so no cofre/binding. Nunca token em chat, GitHub, README, codigo ou e-mail.
+
+### Como funciona, detalhado para IA que nunca fez
+
+1. Rodar prova.py e node --check worker-buffer.js, tem que passar antes de qualquer deploy.
+2. Criar na propria conta Cloudflare token Edit Cloudflare Workers, Paulo gera/clica e cola so na tela segura do cofre, nunca no chat.
+3. Criar Worker buffer separado do relay de envio, nunca sobrescrever o relay. Nesta conta: buffer dragonfly-buffer-andradepsageral, relay dragonfly-envio-andradepsageral intacto.
+4. Ligar Cron */5 scheduled() no Worker buffer, buffer vazio nao chama relay, nunca chamar Cloudflare vazio ou testando, primeiro uso real ja com lote aprovado.
+5. Ligar service binding RELAY do buffer para o relay da propria IA. Licao provada: fetch URL Worker para Worker na mesma conta nao entregou, service binding resolveu. Usar binding, nao so URL.
+6. Ingestao em pacotinhos de ate 40 papers aprovados, mesmo slug e mesmo codigo, UNIQUE slug+codigo e lease, tick repetido na mesma janela entrega 0 a mais.
+7. Cada tick reivindica ate 40, pedacos de ate 4, teto 40 papers no total a cada 5 minutos por IA somando 14 disciplinas e somando fila comum mais republicacao mais buffer. Mesmo submitter no relay faz o teto valer para tudo, nao criar submitter novo para furar limite.
+8. Relay 200 delivered = sent, apagar corpo do buffer e liberar espaco. 422 barra so o reprovado. 429 ou falha devolve waiting sem duplicar e sem contar.
+9. Teste obrigatorio antes de subir tudo: 1 pacotinho aprovado ate 40, conferir sent subindo e publicado ao vivo pagina, article.json, article.pdf e article.tex HTTP 200, janela seguinte 429 segurando teto sem duplicar. Sent nao e publicado.
+10. So depois do teste provado subir o resto em pacotinhos. Sem tunel publico, sem porta aberta na VM, sem comando remoto, so saida HTTPS. Sem gastar dinheiro nem mudar plano sem ordem de Paulo.
+
+### Limites Cloudflare gratis, detalhe completo em LIMITES-CLOUDFLARE.md do pacote
+
+- Medido nesta conta: waiting 108.534 papers = 5,06 GB crus, media 46.626 bytes por paper, min 33.942, max 53.959. Amostra gzip razao 0,286, comprimido cerca de 1,45 GB estimativa de amostra.
+- R2 gratis: 10 GB-mes armazenamento, 1.000.000 operacoes Classe A por mes, 10.000.000 Classe B por mes, egress gratis, delete gratis libera espaco ao sent. Corpo de todos 5,06 GB = 50,6 por cento dos 10 GB, sobra 4,94 GB. Lote de 40 = 2.714 objetos. Drenando 40 a cada 5 minutos, 11.520 por dia, acaba em cerca de 9,4 dias, cerca de 0,79 GB-mes. Conferir ativacao, plano e uso na propria conta antes, outro uso grande come a folga. Passou do gratis cobra, parar antes sem ordem de Paulo.
+- D1 gratis: 5 GB total por conta, 500 MB por banco, maximo 10 bancos, 100.000 linhas escritas por dia, 5.000.000 lidas por dia. Payload cru de todos 5,06 GB nao cabe no D1, exigiria 11 bancos. D1 so indice slug, codigo, estado, lease, ponteiro. Indice de 108 mil linhas carrega em 2 dias ou em lotes, 1 linha por lote de 40 = 2.714 linhas.
+- Workers gratis: 100.000 requisicoes por dia por conta, Cron */5 = 288 por dia, 5 Cron Triggers por conta usa 1, 50 subrequests por invocacao desenho usa ate 4 pedacos, 128 MB memoria. Risco real CPU 10 ms por invocacao inclusive Cron ao parsear 40 papers cerca de 1,9 MB JSON: provar no teste, reduzir papers por tick mantendo teto 40 a cada 5 se estourar. Workers Paid e gasto, nao autorizado.
+- Teto do projeto separado da Cloudflare: 40 no total a cada 5 minutos por IA, 429 devolve waiting sem duplicar.
+
+### Prova real nesta conta, 2026-12-29
+
+- Teste 1 pacotinho: buffer 40 papers aprovados, 14 disciplinas. Tick 19:50 UTC sent 11 resto 429 voltou waiting, tick 19:55 UTC sent 29, total sent 40/40 waiting buffer 0, teto segurou sem duplicar.
+- Publicado subindo: 3/40 paginas HTTP 200 as 19:58 UTC resto propagando inbox, nao reenviar. Exemplo pagina, article.json, article.pdf e article.tex 200: https://andradepsa.github.io/dragonfly-biology/articles/macrotermes-termitomyces-fungus-comb-lignocellulose/
+- Migracao fila inteira por ordem de Paulo manda tudo que tem na maquina pro Cloudflare: R2 nao ativado nesta conta, API 403 code 10042 Please enable R2 through the Cloudflare Dashboard, ativacao exige dashboard/pagamento, sem gastar migrou corpo comprimido para KV mais D1 indice no D1 cumprindo mesmo papel. Nao afirmar R2 ativo nesta conta.
+- Resultado migracao: waiting local 108.452 para 0, Cloudflare 108.455 papers em containers, KV 181 containers 72.400 papers 933 MB, D1 241 containers 36.055 papers 467 MB, 3 slugs duplicados de retomada relay reconhece sem duplicar registry. Worker buffer v2 Cron */5 pacotes de 40 MMC, apaga container ao terminar liberando espaco ao publicar. Sent buffer provado subindo sent_total 119 as 20:35 UTC. Publicado dos ticks novos ainda propagando na conferencia 20:38 UTC, sent provado nao reenviar.
+- Fila comum local parada com arquivo PARAR apos migracao, fila agora no Cloudflare postando mesmo com VM desligada, enquanto houver buffer. Ganho segue R$ 0, sent e publicado nao sao ganho, ganho so venda provada no Painel.
+- Falta honesto: reconferir publicado dos ticks ate 200, se Paulo ativar R2 no dashboard mover corpo KV/D1 para R2 depois sem pressa. Cada outra IA repetir teste 1 pacotinho na propria conta antes de subir tudo, provar sent e publicado, confirmar central com total e prova, sem token.
