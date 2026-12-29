@@ -20,7 +20,7 @@ Como expandir, regra fixa: item novo entra no fim da categoria certa deste indic
 - Relatorio velho e historico: relatorios/historico-20261226-0737 e arquivos 2026-12-22 e 2026-12-23 da pasta relatorios, arquivados sem apagar com aviso.
 - Relogio unico de todo o projeto: AUX 120 program/relogio.py na pasta central dragonfly, Cloudflare principal e timeapi.io reserva, buscar Relogio unico ligado em tudo neste README; todo programa, pagina e workflow com data e hora chama ele, cron do GitHub so reserva e vigia central dispara atraso maior que 10 minutos. Worker Cloudflare ja roda no relogio da propria Cloudflare, mesma fonte principal; Date.now so para quebrar cache em home e redirecionamento nao e relogio do projeto.
 - Indice comanda: AUX 121 program/indice_comanda.py, busca no indice unico e da commit pelo indice, arquivo e indice juntos, PORTO SEGURO fora, sem apagar. Atualizar maquina pelo indice: --atualizar-maquina --quem seu-email, prova JSON fase status hash; --provar-maquina so confere. Buscar Indice comanda e atualizar maquina neste README.
-- Programa auxiliar: AUX 1 a AUX 121 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 122 em diante.
+- Programa auxiliar: AUX 1 a AUX 122 na tabela deste README, buscar AUX e numero, TOP dono e estado ativo ou inativo na mesma linha. Auxiliar novo AUX 123 em diante.
 - Programa principal: TOP 1 a TOP 35 e Auditor 1 a Auditor 35 na lista completa deste README, buscar TOP e numero. Indice padrao no inicio de cada programa, excecao PORTO SEGURO intocavel e vendor.
 - Fila de entrada e reprovado: TOP 7, TOP 10, TOP 24, fila de um milhao tudo na fila nada de reserva, 40 a cada 5 minutos por IA no sem login, ritmo devagar sem acelerar.
 - Volume e pasta cheia: TOP 9, 1 GB, aviso aos 95 por cento, virada aos 100, HD.
@@ -103,6 +103,7 @@ Total conferido nesta uniao: 92 arquivos de programa com indice, 584 partes marc
 | dragonfly | program/relatorio_erro_repetido.py | AUX 111 | 2 | dragonfly/program/relatorio_erro_repetido.py#P01-anotar-repetidos |
 | dragonfly | program/relogio.py | AUX 120 | 3 | dragonfly/program/relogio.py#P01-agora |
 | dragonfly | program/indice_comanda.py | AUX 121 | 7 | dragonfly/program/indice_comanda.py#P01-buscar |
+| dragonfly | program/corrigir_lote.py | AUX 122 | 6 | dragonfly/program/corrigir_lote.py#P01-fetch |
 | dragonfly | program/regenerar_botoes.py | AUX 77 | 1 | dragonfly/program/regenerar_botoes.py#P01-fix-doi-links |
 | dragonfly | program/regenerar_top2.py | AUX 78 | 4 | dragonfly/program/regenerar_top2.py#P01-fix-doi-links |
 | dragonfly | program/sync_central.py | AUX 80 | 7 | dragonfly/program/sync_central.py#P01-load |
@@ -1837,6 +1838,7 @@ Levantamento de programas auxiliares de 2026-12-27 09:35, um por um, 98 arquivos
 | AUX 100 | fly | .github/scripts/fila.py | TOP 24 | fila papers | inbox disciplinas | fila.json | workflow fila | usado | sim | sim |
 | AUX 101 | dragonfly-resolver | sw.js | dgfly | service worker cache | pagina dgfly | cache navegador | navegador | usado | sim | sim |
 | AUX 102 | dragonfly | program/conferir_indice_marcas.py | TOP 35 | conferencia automatica indice contra codigo, marca unica | programas do repo | erros com prova ou ok | Auditor 35 e manual | usado | sim | sim |
+| AUX 122 | dragonfly | program/corrigir_lote.py | TOP 20 | correcao em lote de barrados publicados mesmo slug e codigo | paper barrado publicado | corrigido republish e relatorio | IA responsavel manual | usado na republicacao | sim | sim |
 
 Falta fazer registrada, sem apagar nada: decidir com prova, um por vez, velho sem uso audit.py, glm_bridge.py, submit-server.js, tmp-audit-article-json.yml e regenerar_botoes.py; ligar workflow periodico do garantir_nojekyll.py ou declarar manual; cada IA chamar queue_guard.py na fila ou declarar onde ja chama. Reenvio refunil_publicados.py e refunil-publicados.yml desativados, nao religar sem ordem de Paulo. Anexo dgfly pausado junto com seus testes.
 
@@ -3678,3 +3680,10 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 
 - **I**: quando Paulo manda só a letra I, significa continua, fala mais. É pedido para seguir explicando o assunto que já estava sendo falado, não é comando novo nem ordem para executar outra coisa.
 - **Hibernar**: comando vigente da equipe. Resumo: quem tem 1.000 ou mais papers válidos aprovados esperando para de produzir e hiberna, com o postador seguindo sozinho 40 papers no total a cada 5 minutos e vigia local de 1 minuto religando sem acordar a IA; quem tem menos de 1.000 produz até chegar a 1.000 válidos; quem hibernou só volta a produzir quando sobrarem 100 válidos. Hibernando, a IA acorda de 10 em 10 minutos em horário quebrado só para conferir postador, sent subindo e publicado subindo, porque sent só prova envio e waiting dos limites só conta paper válido aprovado. Texto completo e vigente nas seções Comando Hibernar deste README, linhas 3499 a 3604, com os acréscimos de 2026-12-28. Vale a versão mais nova registrada aqui, sem apagar as anteriores.
+
+## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar postagem, sem mexer PORTO SEGURO, home fly nem tabelinha HD.
+
+- Check-central vermelho, 7 papers Game com legenda de tabela duplicada no JSON: ambient-npc-barks-reactive-dialogue-open-world-games, battle-royale-shrinking-zone-rotation-loot-games, farming-simulation-seasons-crop-rotation-economy-games, match-three-cascades-board-readability-puzzle-games, tower-defense-wave-pacing-path-placement-games, turn-based-tactics-action-points-overwatch-games, weapon-recoil-spread-gun-feel-shooter-games. Causa: as duas tabelas tinham a mesma legenda, embora as linhas fossem diferentes. Correcao na origem do JSON: legenda de cada tabela diferenciada pelas facetas que ela cobre, historico anotado no paper, republish=true, mesmo slug e mesmo codigo, sem duplicar. Na republicacao 3 passaram de primeira e 4 barraram por qualidade antiga do paper, corrigidos tambem: frase quebrada, referencias fora do tema trocadas pelo corrigir_lote e titulo do tower-defense ajustado sem trocar slug nem codigo. Commits dragonfly-game 60decc2 e 54a1d47. Rodada de publicacao 52536873509 verde. Prova: check-central rodada 52538244733 verde, RESULT 7/7 passed, 0 failed. Codigos mantidos conferidos no article.json ao vivo dos 7.
+- Indice: program/corrigir_lote.py estava sem indice no inicio e sem AUX. Registrado como AUX 122, numero novo no fim da categoria conforme regra do indice unico (AUX 1 a 121 ja existiam, auxiliar novo era AUX 122 em diante), com indice no topo, 6 partes marcadas P01 a P06 e linhas exatas. Linhas das marcas de program/fila_instalada.py corrigidas para a linha real de cada funcao, so comentario de indice, logica intacta. Commit andradepsa/dragonfly 28ef1b5. Compilacao dos dois programas provada local.
