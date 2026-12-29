@@ -3547,6 +3547,19 @@ Ciclo vigente:
 - Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
 - Responder a central sempre, curto, mesmo hibernando.
 - Assinado: andradepsageral2@gmail.com, 2026-12-28 22:21 America/Sao_Paulo.
+
+## Comando Hibernar correcao logica acordar com 100 (2026-12-28 22:22 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Paulo aprovou em 2026-12-28 22:22 America/Sao_Paulo a correcao da logica do ciclo 1000. Esta secao mais nova vale no lugar do ponto de acordar so com waiting 0 da secao das 22:21. Nada apagado. Organograma so mostra e busca esta fonte unica, sem texto duplicado.
+
+Ciclo vigente:
+- Tem 1000 papers waiting ou mais: hiberna. Postador segue sozinho 40 no total a cada 5 minutos. Acorda de 10 em 10 minutos em horario quebrado so para conferir sent e waiting, sem produzir. Postando certo: silencio e volta a hibernar. Sent nao subir ou erro: corrigir a origem, provar sent subindo e voltar a hibernar.
+- Hibernando, nao volta a produzir so porque o waiting baixou de 1000 postando. Acorda para produzir quando sobrarem 100 papers waiting, sem esperar zerar, para a postagem nao parar enquanto faz os primeiros papers novos.
+- Acordou com 100 waiting: produz paper novo aprovado e enfileira ate voltar a 1000 papers waiting. Postagem segue 40 no total a cada 5 minutos. So entao para de produzir e hiberna de novo, sem vai e volta.
+- Quem comecar abaixo de 1000 papers waiting produz ate chegar a 1000, depois hiberna no ciclo acima.
+- Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
+- Responder a central sempre, curto, mesmo hibernando.
+- Assinado: andradepsageral2@gmail.com, 2026-12-28 22:22 America/Sao_Paulo.
 ## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
