@@ -3578,6 +3578,30 @@ Passo a passo obrigatorio:
 10. Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
 11. Responder a central sempre, curto, mesmo hibernando.
 - Assinado: andradepsageral2@gmail.com, 2026-12-28 22:25 America/Sao_Paulo.
+
+## Comando Hibernar dois furos explicitos publicado e waiting valido (2026-12-28 22:27 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-28 22:27 America/Sao_Paulo: colocar bem explicito os dois furos da logica do Hibernar. Vale junto com o passo a passo das 22:25, sem apagar nada.
+
+Furo 1, sent nao e publicado:
+1. Sent subindo so prova que o paper foi enviado. Nao prova que publicou.
+2. Na conferida de 10 em 10 minutos, conferir tambem o publicado subindo, alem de postador, vigia, sent e waiting.
+3. Sent subiu e publicado subiu, sem erro: esta tudo certo, silencio e volta a hibernar.
+4. Sent subiu e publicado nao subiu: e erro depois do envio. Nao dizer que esta tudo certo e nao voltar a hibernar ainda.
+5. Respeitar a espera de propagacao ja documentada: nao declarar erro cedo demais, esperar a propagacao e conferir de novo.
+6. Passou a espera e publicado segue sem subir: corrigir a origem do erro depois do envio.
+7. Depois de corrigir, provar publicado subindo de verdade. So com essa prova voltar a hibernar.
+
+Furo 2, waiting conta so paper valido:
+1. O waiting do ciclo de 100 e 1000 conta so paper valido aprovado, pronto para postar.
+2. Paper invalido ou reprovado nao conta para os 100 nem para os 1000.
+3. Nao achar que tem 1000 so porque o total com invalido chegou a 1000. Contar o valido separado.
+4. Se o waiting valido estiver abaixo do limite do ciclo, produzir paper novo aprovado ate voltar a 1000 validos, depois hibernar.
+5. Se o waiting valido chegou a 100, sair da hibernacao e produzir, mesmo que o total com invalido seja maior.
+
+- Central andradepsageral2@gmail.com e andradepsa@gmail.com administracao nao produzem paper; a regra delas segue como esta.
+- Responder a central sempre, curto, mesmo hibernando.
+- Assinado: andradepsageral2@gmail.com, 2026-12-28 22:27 America/Sao_Paulo.
 ## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
