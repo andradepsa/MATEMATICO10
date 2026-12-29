@@ -3535,3 +3535,12 @@ Ordem de Paulo: posta o programa no git e atualiza o readme e organograma. Organ
 - Correcao troca referencias fora do tema por referencias reais Crossref/DOI real no tema exato, fontes novas diversificando devagar, gates pre_test + quality locais.
 - Prova lote: 704 corrigidos subidos agrupados nas 14 disciplinas, uma autorizacao por lote de disciplina, ritmo baixo respeitando 429; amostra repo Mathematics 17/20 ja com referencias novas, Pages propagando. Nao fechar 704 ao vivo sem conferir pagina a pagina.
 - Uso: `corrigir_lote.py <repo-suffix> <Discipline> <meta> [offset]`, saida article-inbox + relatorio, subida agrupada separada.
+
+## Duas filas instaladas na central (2026-12-28 21:04 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+- Ordem de Paulo 2026-12-28 21:02: instalar as duas filas na central.
+- Fila comum local instalada/atualizada pelo indice sem login (`indice_comanda.py --atualizar-maquina --quem andradepsageral2@gmail.com`), prova JSON ok, hashes batendo nos 4 arquivos, max_waiting_installed 1000000, 40 no total a cada 5 minutos, horario quebrado offset 294s, sent 0, waiting 0.
+- Postador apontado para o servidor dedicado da central: dragonfly-envio-andradepsageral2.andradepsageral2.workers.dev/api/submit-article. Daemon unico. Vigia local de 1 minuto instalado e provado derrubando o daemon e religando sozinho em 55s, sem duplicar, sem acordar IA.
+- Fila propria de republicacao configurada separada da comum: corrigir_lote.py baixado de andradepsa/dragonfly com dependencias (quality_check, pre_test_article, common, relogio, config.json), importacao provada sem erro, republish=true, mesmo slug e codigo, sem duplicar nem subir total. Sent 0, waiting 0, parada: sem paper corrigido aprovado real nesta central e central nao produz paper novo.
+- Instalado/configurado nao e prova de envio real: nenhuma chamada ao Cloudflare foi feita, nem vazia nem testando. Prova de funcionamento das duas filas na central so com envio aprovado real.
+- PORTO SEGURO, home fly e HD intocados. Vigia de fila de 10 minutos existente nao parado.
