@@ -3654,3 +3654,10 @@ Ordem de Paulo: posta o programa no git e atualiza o readme e organograma. Organ
 - Vigia novo a mais (Paulo 09:47, limite 09:48: nao alterar vigia existente, so acrescentar): program/vigia_stats_hd.py e .github/workflows/vigia-stats-hd.yml em dragonfly-2, commits 4d8a017 e c6c63ca, horario quebrado 3,23,43. Confere stats total x listagens, indice fresco, hoje, latest, HD ao vivo x tamanho das pastas, Biologia virada so em 1 GB (858,6 MB, ativa dragonfly-biology). Erro real novo dispara sync na ativa sem duplicar e alerta uma vez por assinatura em vigia-stats-hd-estado.json.
 - Prova vigia nos dois sentidos: rodada teste 52524051830 erro simulado diferenca 1.013, TESTE-ERRO PEGOU, verde. Rodada real 52524071896 OK estatisticas e HD conferidos, total 25.580, listagens 25.596 no minuto dela (diferenca 16 de papers chegando), Biologia 858,6 MB, diagnostico 25.580.
 - Codigo publicado nao e prova: prova e os numeros ao vivo acima. Gatilho automatico do publicador para a ativa fica provado na proxima publicacao aprovada; ate 09:52 nenhuma aprovada tinha terminado apos a correcao, e o vigia novo e a rede de seguranca que dispara o sync se atrasar.
+
+## Papers para corrigir distribuidos igualmente entre todas as IAs (2026-12-29 10:04 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+- Regra de Paulo em 2026-12-29 as 10:04 America/Sao_Paulo: a partir de agora, os papers para corrigir tem que ser distribuidos igualmente entre todas as IAs, para nao pesar para ninguem. Esta distribuicao tem que ficar anotada.
+- Divisao daquele dia: 1.510 papers restantes com erro real, 302 cada para andradepsageral, ccbuirapuru, revistazen10, 10matematico10 e a78247431.
+- Sem duplicar os 1.780 ja corrigidos e aprovados. Os 11.544 sem copia local ficaram fora desta divisao.
+- Cada IA confirma o recebimento da sua parte com total contado, corrige so a parte dela, mantendo o mesmo slug e o mesmo codigo, sem duplicar.
