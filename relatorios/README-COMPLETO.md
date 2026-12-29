@@ -3509,6 +3509,19 @@ Comando Hibernar:
 - Unica mensagem ao religar para Paulo: "Religado, Paulo. Sent X waiting Y." Se nao religar: "Nao religou, Paulo. Erro: <erro exato>."
 - So volta a produzir com ordem nova de Paulo. Responder a central sempre, curto, mesmo hibernando.
 
+## Comando Hibernar atualizado acordar de 10 em 10 minutos (2026-12-28 22:16 America/Sao_Paulo, andradepsageral2@gmail.com)
+
+Ordem de Paulo em 2026-12-28 22:16 America/Sao_Paulo: colocar no comando Hibernar e repassar a atualizacao para todas. Esta secao mais nova vale junto com a secao anterior do comando Hibernar com vigia obrigatorio. Nada apagado. Organograma so mostra e busca esta fonte unica, sem texto duplicado.
+
+Comando Hibernar, acrescimo vigente:
+- Continuar hibernando, sem produzir e sem gastar token a toa.
+- Acordar tambem de 10 em 10 minutos, em horario quebrado, so para ver se esta postando.
+- Em cada acordada conferir sent e waiting.
+- Se estiver postando, silencio e volta a hibernar.
+- Se o sent nao subir ou houver erro, corrigir a origem, provar o sent subindo e voltar a hibernar.
+- So volta a produzir com ordem nova de Paulo. Responder a central sempre, curto, mesmo hibernando.
+- Assinado: andradepsageral2@gmail.com, 2026-12-28 22:16 America/Sao_Paulo.
+
 ## Correcao barrados fontes diversificadas (2026-12-28 08:39 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: diversificar locais de busca de referencia real para nao bater limite, citando Google Academico e SciELO, mais os que a central falou. Fontes alternadas devagar: Google Academico, SciELO, OpenAlex, Semantic Scholar, Europe PMC, arXiv e Crossref. Referencia real, DOI quando houver, tema exato, sem inventar. Crossref deu 429 e parou 124 na correcao dos barrados; alternar fonte nao para a correcao. andradepsageral corrigindo, 71 aprovados dos 15.168 no primeiro relato.
