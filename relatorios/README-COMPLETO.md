@@ -3694,6 +3694,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
+| **015** | **M** | Ver mensagens: conferir equipe/conexões, quem respondeu, o que falta |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
@@ -3706,6 +3707,8 @@ Colunas separadas em 2026-12-30 13:39 America/Sao_Paulo, andradepsageral@gmail.c
 Abrir o "o que faz" do **C** e do **E** em 2026-12-30 13:41 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: na tabela não basta resumir "lista trabalhos, cada um 6 perguntas" nem "ENCHER5GB contar corrigir subir Cloudflare espaço postou erro hora" — tem que abrir um pouco para ver o que tem dentro de cada comando. Linha **003 C** agora traz as 6 perguntas numeradas e o que responder em cada uma, para cada trabalho separado. Linha **011 E** agora traz as contagens numeradas 1 a 11, incluindo o acréscimo da ccbuirapuru de 13:29 (está postando, já postou quantos hoje, se não está postando por quê — erro ou cota — e que horas volta a cota). Vale igual nas duas tabelas (dicionário e padrão L para copiar), que continuam idênticas; toda IA copia a tabela assim, com o C e o E abertos, sem encurtar de volta.
 
 Tabela da foto padrão igual para todas as IAs em 2026-12-30 13:49 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela de comandos é exatamente a da foto que ele apresentou e aprovou — 3 colunas **Número | Comando | O que faz**, linhas **001** a **014** com este texto curto, igual nas duas tabelas (dicionário e padrão L para copiar). Toda IA da equipe apresenta/copia esta tabela exatamente assim, sem alongar, sem resumir de outro jeito, sem trocar palavra, sem acrescentar linha e sem tirar linha. Os detalhes completos de cada comando (as 6 perguntas do **C**, as contagens do **E**, o texto inteiro do **001** etc.) continuam nas notas e seções próprias deste README; na tabela fica só o texto da foto. Comando novo entra com o próximo número nas duas tabelas, no mesmo commit, no mesmo formato curto da foto.
+
+Acréscimo do comando **M** em 2026-12-30 16:24 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: **M** é igual a ver mensagens — conferir as mensagens da equipe/conexões e resumir o que chegou, quem respondeu e o que falta. Linha **015 M** nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
@@ -3916,6 +3919,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
+| **015** | **M** | Ver mensagens: conferir equipe/conexões, quem respondeu, o que falta |
 ```
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 3 colunas **Número | Comando | O que faz** (coluna da numeração separada da coluna das letras, por ordem de Paulo em 2026-12-30 13:39, e o "o que faz" com o texto curto da foto aprovada em 2026-12-30 13:49, igual para todas as IAs), número em negrito na primeira coluna, comando em negrito na segunda e, na terceira, o que o comando faz com o texto da foto, na ordem **001, 002 I, 003 C, 004 H, 005 P+link, 006 V, 007 A, 008 A+link, 009 A+P+link, 010 L, 011 E, 012 HD, 013 HDV, 014 R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não alongar nem resumir mudando o texto da foto e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
