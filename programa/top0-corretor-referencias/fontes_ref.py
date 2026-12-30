@@ -22,6 +22,20 @@ Fontes (testadas 2026-12-29 22:02 -03):
                                           cooldown; chave gratis destrava
 - DataCite timeout 20s, dblp anti-bot 202, CORE 429 sem chave, SciELO
   articlemeta 404, Google Scholar sem API oficial: fora.
+v2 2026-12-29 22:46 -03 (Paulo: muitas fontes, 36 frentes, nao bater limite):
++ HAL, PLOS, CORE, GBIF Literature, zbMATH Open, DataCite, OSTI, Open
+Library (todas grátis sem chave, testadas ao vivo; CORE 429 apos poucas
+consultas sem chave -> pacing 2s/concorrencia 1/cooldown longo). Fora com
+prova: Fatcat/IA Scholar (verify/sem resposta), OSF (sem busca por tema),
+NASA NTRS/USGS/dblp/ChemRxiv direto/SciELO/Redalyc (403/bot/404), Archive.org
+(qualidade lixo), OpenCitations/Wikidata (sem referencia completa por tema),
+BASE/Lens/Europeana (chave/IP). Arquitetura: subconjunto rotativo de 4
+fontes por consulta (round-robin global), fallback p/ proximos subconjuntos
+e queries so se faltar candidato util; pacing (intervalo minimo) +
+concorrencia por fonte; cooldown 429/403/5xx com Retry-After; cache memoria
++ sqlite compartilhado; dedup DOI/url. Fonte nova so entra com database
+reconhecido (alias editora/revista/indice ou prefixo DOI do registrante);
+sem alias reconhecido, descarta (nao inventa).
 database = alias reconhecido da editora quando da, senao o indice onde a
 referencia foi achada (europe pmc/doaj/pubmed/eric/arxiv/openalex/...),
 todos na theoretical-base-sources.json. Referencia sempre real, DOI real
@@ -73,10 +87,54 @@ SRC_ALIAS = ["games and culture", "annual review of sociology",
              "stanford encyclopedia of philosophy",
              "internet encyclopedia of philosophy"]
 
+DOI_PREFIX_ALIAS = {
+    "10.1016": "elsevier", "10.1007": "springer", "10.1038": "nature",
+    "10.1111": "wiley", "10.1002": "wiley", "10.1080": "taylor francis",
+    "10.1177": "sage journals", "10.1093": "oxford academic",
+    "10.1017": "cambridge university press", "10.1371": "plos one",
+    "10.3389": "frontiers", "10.1021": "acs publications",
+    "10.1039": "royal society of chemistry", "10.1088": "iop publishing",
+    "10.1103": "aps physical review", "10.1063": "aip publishing",
+    "10.1109": "ieee xplore", "10.1145": "acm digital library",
+    "10.5194": "copernicus publications", "10.1029": "agu publications",
+    "10.48550": "arxiv", "10.1101": "biorxiv", "10.31223": "eartharxiv",
+    "10.1090": "american mathematical society", "10.1137": "siam",
+    "10.2307": "jstor", "10.1353": "project muse", "10.1590": "scielo",
+    "10.1186": "biomed central", "10.7554": "elife",
+    "10.1146": "annual reviews", "10.1126": "science",
+    "10.1073": "pnas", "10.1016/j.cell": "cell",
+}
+def alias_doi(doi, publisher="", source="", fallback=""):
+    a = alias(publisher, source, "")
+    if a:
+        return a
+    d = (doi or "").lower().replace("https://doi.org/", "")
+    for pref in sorted(DOI_PREFIX_ALIAS, key=len, reverse=True):
+        if d.startswith(pref + "/") or d.startswith(pref):
+            return DOI_PREFIX_ALIAS[pref]
+    return fallback
+
 # limite de concorrencia por fonte (nao estourar nenhuma)
 SEM = {k: threading.Semaphore(n) for k, n in {
-    "crossref": 4, "europepmc": 4, "doaj": 4, "openaire": 2, "pubmed": 3,
-    "eric": 2, "inspire": 2, "arxiv": 1, "openalex": 2, "semantic": 2}.items()}
+    "crossref": 3, "europepmc": 3, "doaj": 3, "openaire": 2, "pubmed": 3,
+    "eric": 2, "inspire": 2, "arxiv": 1, "openalex": 2, "semantic": 1,
+    "hal": 3, "plos": 3, "core": 1, "gbif": 2, "zbmath": 2,
+    "datacite": 2, "osti": 2, "openlibrary": 2}.items()}
+# intervalo minimo entre inicios de consulta por fonte (s)
+PACE = {"crossref": 0.34, "europepmc": 0.25, "doaj": 0.25, "openaire": 0.5,
+        "pubmed": 0.34, "eric": 0.5, "inspire": 0.5, "arxiv": 3.0,
+        "openalex": 0.5, "semantic": 1.0, "hal": 0.34, "plos": 0.34,
+        "core": 2.0, "gbif": 0.34, "zbmath": 0.5, "datacite": 0.5,
+        "osti": 0.5, "openlibrary": 0.5}
+_PACE_LOCK = threading.Lock()
+_PACE_LAST = {}
+def _pace(fonte):
+    with _PACE_LOCK:
+        start = max(time.time(), _PACE_LAST.get(fonte, 0) + PACE.get(fonte, 0.5))
+        _PACE_LAST[fonte] = start
+    wait = start - time.time()
+    if wait > 0:
+        time.sleep(wait)
 COOLDOWN = {}          # fonte -> epoch ate quando nao chamar (429)
 CD_LOCK = threading.Lock()
 ARXIV_LAST = [0.0]
@@ -135,24 +193,32 @@ def fetch_json(url, timeout=15):
 
 # ---------- cache disco (query repetida entre papers nao chama rede) ----------
 _cache_lock = threading.Lock()
+_mem_cache = {}
 def _cache_conn():
     c = sqlite3.connect(CACHE_DB, timeout=30)
     c.execute("CREATE TABLE IF NOT EXISTS q (k TEXT PRIMARY KEY, v TEXT, ts REAL)")
     return c
 
 def cache_get(key):
+    hit = _mem_cache.get(key)
+    if hit is not None:
+        return hit
     try:
         with _cache_lock:
             c = _cache_conn()
             row = c.execute("SELECT v FROM q WHERE k=?", (key,)).fetchone()
             c.close()
-        return json.loads(row[0]) if row else None
+        refs = json.loads(row[0]) if row else None
+        if refs is not None:
+            _mem_cache[key] = refs
+        return refs
     except Exception:
         return None
 
 def cache_put(key, refs):
     if not refs:
         return
+    _mem_cache[key] = refs
     try:
         with _cache_lock:
             c = _cache_conn()
@@ -226,7 +292,7 @@ def _dollar(v):
 
 def f_openaire(query, rows=30):
     q = urllib.parse.urlencode({"title": query, "size": rows, "format": "json"})
-    d = fetch_json(f"https://api.openaire.eu/search/publications?{q}", timeout=20)
+    d = fetch_json(f"https://api.openaire.eu/search/publications?{q}", timeout=10)
     results = d.get("response", {}).get("results", {}).get("result", [])
     if isinstance(results, dict):
         results = [results]
@@ -365,10 +431,157 @@ def f_semantic(query, rows=30):
             out.append(r)
     return out
 
+
+def f_hal(query, rows=30):
+    q = urllib.parse.urlencode({"q": query, "rows": rows, "wt": "json",
+        "fl": "title_s,authFullName_s,producedDateY_i,doiId_s,journalTitle_s,journalPublisher_s,uri_s"})
+    d = fetch_json(f"https://api.archives-ouvertes.fr/search/?{q}")
+    out = []
+    for it in d.get("response", {}).get("docs", []):
+        title = (it.get("title_s") or [""])[0]
+        journal = it.get("journalTitle_s") or ""
+        doi = it.get("doiId_s") or ""
+        r = mkref(it.get("authFullName_s", []), it.get("producedDateY_i"),
+                  title, journal or "HAL", doi,
+                  alias_doi(doi, it.get("journalPublisher_s"), journal, ""),
+                  url=it.get("uri_s"))
+        if r and r["database"]:
+            out.append(r)
+    return out
+
+def f_plos(query, rows=30):
+    q = urllib.parse.urlencode({"q": query, "rows": rows, "wt": "json",
+        "fl": "id,title,author,publication_date,journal"})
+    d = fetch_json(f"https://api.plos.org/search?{q}")
+    out = []
+    for it in d.get("response", {}).get("docs", []):
+        r = mkref(it.get("author", []), it.get("publication_date"),
+                  it.get("title"), it.get("journal") or "PLOS ONE",
+                  it.get("id"), "plos one")
+        if r:
+            out.append(r)
+    return out
+
+def f_core(query, rows=30):
+    q = urllib.parse.urlencode({"q": query, "limit": min(rows, 20)})
+    d = fetch_json(f"https://api.core.ac.uk/v3/search/works?{q}", timeout=20)
+    out = []
+    for it in d.get("results", []) or []:
+        journals = it.get("journals") or []
+        journal = journals[0].get("title", "") if journals and isinstance(journals[0], dict) else ""
+        doi = it.get("doi") or ""
+        r = mkref([a.get("name", "") for a in it.get("authors", [])],
+                  it.get("yearPublished") or it.get("publishedDate"),
+                  it.get("title"), journal or it.get("publisher") or "CORE",
+                  doi, alias_doi(doi, it.get("publisher"), journal, ""))
+        if r and r["database"]:
+            out.append(r)
+    return out
+
+def f_gbif(query, rows=30):
+    q = urllib.parse.urlencode({"q": query, "limit": rows})
+    d = fetch_json(f"https://api.gbif.org/v1/literature/search?{q}")
+    out = []
+    for it in d.get("results", []) or []:
+        authors = [f"{a.get('lastName','')}, {a.get('firstName','')}".strip(", ")
+                   for a in it.get("authors", [])]
+        doi = ""
+        for t in it.get("tags", []) or []:
+            if isinstance(t, str) and t.startswith("gbifDOI:"):
+                doi = t.split(":", 1)[1]
+        src = it.get("publisher") or "GBIF"
+        r = mkref(authors, it.get("year"), it.get("title"), src, doi, "gbif",
+                  url=(it.get("websites") or [None])[0])
+        if r:
+            out.append(r)
+    return out
+
+def f_zbmath(query, rows=30):
+    q = urllib.parse.urlencode({"search_string": query,
+                                "results_per_page": min(rows, 20)})
+    d = fetch_json(f"https://api.zbmath.org/v1/document/_search?{q}", timeout=20)
+    out = []
+    for it in d.get("result") or []:
+        authors = [a.get("name", "") for a in
+                   (it.get("contributors") or {}).get("authors", [])]
+        title = it.get("title") or {}
+        if isinstance(title, dict):
+            title = title.get("title", "")
+        doi = next((l.get("identifier") for l in it.get("links", []) or []
+                    if l.get("type") == "doi"), "")
+        src = it.get("source") or {}
+        series = (src.get("series") or [{}])[0] if isinstance(src, dict) else {}
+        journal = series.get("title") or "zbMATH Open"
+        year = it.get("year") or (src.get("year") if isinstance(src, dict) else None)
+        r = mkref(authors, year, title, journal, doi, "zbmath",
+                  url=f"https://zbmath.org/{it.get('identifier','')}" if it.get("identifier") else None)
+        if r:
+            out.append(r)
+    return out
+
+def f_datacite(query, rows=30):
+    q = urllib.parse.urlencode({"query": query, "page[size]": min(rows, 20),
+                                "resource-type-id": "journal-article"})
+    d = fetch_json(f"https://api.datacite.org/dois?{q}", timeout=6)
+    out = []
+    for it in d.get("data", []) or []:
+        a = it.get("attributes", {})
+        titles = a.get("titles") or [{}]
+        cont = a.get("container") or {}
+        journal = cont.get("title") or a.get("publisher") or "DataCite"
+        doi = a.get("doi") or it.get("id")
+        r = mkref([c.get("name", "") for c in a.get("creators", [])],
+                  a.get("publicationYear"), titles[0].get("title"),
+                  journal, doi,
+                  alias_doi(doi, a.get("publisher"), journal, ""))
+        if r and r["database"]:
+            out.append(r)
+    return out
+
+def f_osti(query, rows=30):
+    q = urllib.parse.urlencode({"title": query, "rows": min(rows, 20)})
+    d = fetch_json(f"https://www.osti.gov/api/v1/records?{q}", timeout=20)
+    out = []
+    for it in d if isinstance(d, list) else []:
+        if it.get("product_type") not in ("Journal Article", "Conference", "Book"):
+            continue
+        journal = it.get("journal_name") or ""
+        if not journal:
+            continue
+        authors = [re.sub(r"\s*\[.*\]\s*$", "", a) for a in it.get("authors", [])]
+        doi = it.get("doi") or ""
+        r = mkref(authors, it.get("publication_date"), it.get("title"),
+                  journal, doi, alias_doi(doi, "", journal, ""))
+        if r and r["database"]:
+            out.append(r)
+    return out
+
+def f_openlibrary(query, rows=30):
+    q = urllib.parse.urlencode({"q": query, "limit": min(rows, 20),
+        "fields": "title,author_name,first_publish_year,publisher,key,doi"})
+    d = fetch_json(f"https://openlibrary.org/search.json?{q}", timeout=20)
+    out = []
+    for it in d.get("docs", []) or []:
+        pubs = it.get("publisher") or []
+        pub = pubs[0] if pubs else ""
+        db = alias(pub, "", "")
+        if not db:
+            continue
+        doi = (it.get("doi") or [""])[0]
+        r = mkref(it.get("author_name", []), it.get("first_publish_year"),
+                  it.get("title"), pub, doi, db,
+                  url="https://openlibrary.org" + it["key"] if it.get("key") else None)
+        if r:
+            out.append(r)
+    return out
+
 FONTES = {"crossref": f_crossref, "europepmc": f_europepmc, "doaj": f_doaj,
           "openaire": f_openaire, "pubmed": f_pubmed, "eric": f_eric,
           "inspire": f_inspire, "arxiv": f_arxiv, "openalex": f_openalex,
-          "semantic": f_semantic}
+          "semantic": f_semantic, "hal": f_hal, "plos": f_plos,
+          "core": f_core, "gbif": f_gbif, "zbmath": f_zbmath,
+          "datacite": f_datacite, "osti": f_osti,
+          "openlibrary": f_openlibrary}
 
 def _buscar_fonte(fonte, query):
     key = f"{fonte}|{query.lower().strip()}"
@@ -380,6 +593,7 @@ def _buscar_fonte(fonte, query):
     with CD_LOCK:
         if COOLDOWN.get(fonte, 0) > time.time():
             return []
+    _pace(fonte)
     with SEM[fonte]:
         with CD_LOCK:
             if COOLDOWN.get(fonte, 0) > time.time():
@@ -391,10 +605,12 @@ def _buscar_fonte(fonte, query):
             return refs
         except urllib.error.HTTPError as e:
             _stat(fonte, False)
-            if e.code == 429:
-                retry = 60
+            if e.code == 404:
+                return []  # sem resultado (ex. zbMATH), nao e limite
+            if e.code in (429, 403) or e.code >= 500:
+                retry = 120 if e.code == 429 else 300 if e.code == 403 else 60
                 try:
-                    retry = min(int(e.headers.get("Retry-After") or 60), 3600)
+                    retry = min(int(e.headers.get("Retry-After") or retry), 3600)
                 except Exception:
                     pass
                 with CD_LOCK:
@@ -405,17 +621,42 @@ def _buscar_fonte(fonte, query):
             return []
 
 def fontes_da_disciplina(discipline):
-    base = ["crossref", "doaj", "openaire", "openalex", "semantic"]
+    base = ["crossref", "doaj", "openaire", "hal", "core", "datacite",
+            "openalex", "semantic"]
     d = (discipline or "").lower()
     if d in ("biology", "chemistry", "general knowledge", "geography"):
-        base += ["europepmc", "pubmed"]
+        base += ["europepmc", "pubmed", "plos"]
+    if d in ("biology", "geography"):
+        base += ["gbif"]
     if d in ("portuguese", "english", "literature", "history", "philosophy",
              "sociology", "general knowledge", "mathematics", "game",
              "computer science"):
-        base += ["eric"]
+        base += ["eric", "openlibrary"]
+    if d == "mathematics":
+        base += ["zbmath"]
+    if d in ("physics", "chemistry", "geography"):
+        base += ["osti"]
     if d == "physics":
-        base += ["inspire", "europepmc"]
+        base += ["inspire", "europepmc", "plos"]
     return base
+
+_RR = [0]
+_RR_LOCK = threading.Lock()
+def _subconjuntos(fontes, tamanho=4):
+    """Round-robin global: cada chamada comeca num ponto diferente do pool,
+    subconjuntos de `tamanho` fontes; fallback cobre o resto do pool."""
+    with _RR_LOCK:
+        start = _RR[0] % len(fontes)
+        _RR[0] += tamanho
+    # fontes lentas/em cooldown so no fallback, nao travam o 1o subconjunto
+    lentas = {"core", "datacite", "openaire", "openalex", "semantic"}
+    rapidas = [f for f in fontes if f not in lentas]
+    devagar = [f for f in fontes if f in lentas]
+    start = start % max(1, len(rapidas))
+    rot = rapidas[start:] + rapidas[:start]
+    subs = [rot[i:i + tamanho] for i in range(0, len(rot), tamanho)]
+    subs += [devagar[i:i + tamanho] for i in range(0, len(devagar), tamanho)]
+    return subs
 
 def buscar_candidatos(queries, discipline, need, existing_dois, topic_words=None):
     """queries em ordem; fontes em paralelo por query; para quando basta
@@ -436,18 +677,21 @@ def buscar_candidatos(queries, discipline, need, existing_dois, topic_words=None
         return n
 
     for query in queries:
-        if uteis() >= need + 14:
+        if uteis() >= need + 8:
             break
         if not query or not query.strip():
             continue
-        with ThreadPoolExecutor(len(fontes)) as ex:
-            for refs in ex.map(lambda f: _buscar_fonte(f, query), fontes):
-                for r in refs:
-                    k = (r.get("doi") or r.get("url") or "").lower()
-                    if not k or k in seen or k in existing_dois:
-                        continue
-                    seen.add(k)
-                    candidates.append(r)
+        for subset in _subconjuntos(fontes, 4):
+            if uteis() >= need + 8:
+                break
+            with ThreadPoolExecutor(len(subset)) as ex:
+                for refs in ex.map(lambda f: _buscar_fonte(f, query), subset):
+                    for r in refs:
+                        k = (r.get("doi") or r.get("url") or "").lower()
+                        if not k or k in seen or k in existing_dois:
+                            continue
+                        seen.add(k)
+                        candidates.append(r)
         # fallback lento so se ainda falta (Math/Physics/CS/Game)
         if uteis() < need and (discipline or "").lower() in (
                 "mathematics", "physics", "computer science", "game"):
