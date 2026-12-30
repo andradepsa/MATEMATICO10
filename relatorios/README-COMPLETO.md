@@ -3683,14 +3683,14 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
 | **002** | **I** | Continua, fala mais |
 | **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar parar tudo economizar tokens |
+| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postadores seguem 24h |
 | **005** | **P+link** | Confere página inteira, correto/erro, onde |
 | **006** | **V** | Vigias + relatório central auditoria |
 | **007** | **A** | Atualiza documentação, o que falta |
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota |
+| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota; local 24h sem parar |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3710,6 +3710,8 @@ Tabela da foto padrão igual para todas as IAs em 2026-12-30 13:49 America/Sao_P
 
 Acréscimo do comando **M** em 2026-12-30 16:24 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: **M** é igual a ver mensagens — conferir as mensagens da equipe/conexões e resumir o que chegou, quem respondeu e o que falta. Linha **015 M** nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas.
 
+Atualização dos comandos **H** e **E** pela fila local 24 horas em 2026-12-30 16:38 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferidos os comandos **001–015** (dicionário, tabela L, foto e definições), só **004 H** e **011 E** precisavam atualizar. **H** não para os postadores: hibernar é a IA/produção pararem para economizar tokens, postador local + Cloudflare seguem 24h. **E**: a cota é só do Cloudflare (acabou, espera renovar); a fila local não tem essa cota, posta direto pelo GitHub/relay 24h sem parar, teto 40/5 somando os dois. Linhas **004** e **011** atualizadas nas duas tabelas e na foto no mesmo commit, sem mudar o padrão; demais comandos sem contradição.
+
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
 Acréscimo ao comando **V** em 2026-12-30 12:16 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando V, além de conferir os vigias, trazer o relatório central da auditoria dos auditores.
@@ -3720,9 +3722,9 @@ Padrão da tabela do comando **HD** em 2026-12-30 12:36 America/Sao_Paulo, andra
 
 Acréscimo do comando **HDV** em 2026-12-30 12:57 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: HDV é pastas viradas, correto/erro.
 
-Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:20 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além de guardar tudo compactado no Cloudflare quando a cota estourar e postar o guardado 40/5 quando renovar, trazer sempre estas 4 contagens medidas na hora (nunca de memória nem de medição antiga): 1) **quantos tem para corrigir** (barrados restantes da lista em correção, sem contar os já tratados); 2) **quantos tem para subir** (papers prontos esperando subir da máquina para o Cloudflare; fila local waiting comum + republicação); 3) **quantos tem no Cloudflare** (papers guardados esperando postar no buffer, waiting); 4) **quanto espaço ocupado dos 5 GB** (bytes/GB guardados compactados de 5 GB repartidos KV 950 MB + 9 bancos D1 de 450 MB, com a % ocupada). Sent não é publicado; ganho só com prova em painel.
+Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:20 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além de guardar tudo compactado no Cloudflare quando a cota estourar e o Cloudflare postar o guardado 40/5 quando renovar — a fila local segue postando 24h sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay —, trazer sempre estas 4 contagens medidas na hora (nunca de memória nem de medição antiga): 1) **quantos tem para corrigir** (barrados restantes da lista em correção, sem contar os já tratados); 2) **quantos tem para subir** (papers prontos esperando subir da máquina para o Cloudflare; fila local waiting comum + republicação); 3) **quantos tem no Cloudflare** (papers guardados esperando postar no buffer, waiting); 4) **quanto espaço ocupado dos 5 GB** (bytes/GB guardados compactados de 5 GB repartidos KV 950 MB + 9 bancos D1 de 450 MB, com a % ocupada). Sent não é publicado; ganho só com prova em painel.
 
-Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:22 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além das 4 contagens acima, trazer também, medidos na hora: 5) **quantos já postou** (total já enviado pelo postador do buffer Cloudflare, sent_total; sent não é publicado); 6) **erro** (o erro exato do último tick/subida, ou dizer sem erro quando estiver vazio); 7) **hora da última subida** (hora do último tick que postou/subiu ao Cloudflare, em America/Sao_Paulo). Ganho só com prova em painel.
+Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:22 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além das 4 contagens acima, trazer também, medidos na hora: 5) **quantos já postou** (total já enviado pelos dois postadores, local + buffer Cloudflare, sent/sent_total; sent não é publicado); 6) **erro** (o erro exato do último tick/subida, ou dizer sem erro quando estiver vazio); 7) **hora da última subida** (hora do último tick que postou, local ou Cloudflare, em America/Sao_Paulo). Ganho só com prova em painel.
 
 ### Comando 001 — começo do zero neste projeto (Paulo, 2026-12-30 13:37 America/Sao_Paulo)
 
@@ -3754,7 +3756,7 @@ Acréscimo em 2026-12-30 16:13 America/Sao_Paulo, andradepsageral@gmail.com, por
 
 Assinatura: andradepsageral@gmail.com · 2026-12-30 16:13 America/Sao_Paulo · ordem de Paulo
 
-**Esclarecimento fila local 24 horas (Paulo, 2026-12-30 16:35 America/Sao_Paulo, andradepsageral@gmail.com):** a fila/programa local no computador de cada IA funciona **24 horas por dia, sem parar**. Daemon + vigia sempre vivos, o vigia religa o daemon sozinho se cair (um único, sem duplicar). **Não é para esperar renovar a cota do Cloudflare nem o reset (ex.: 21h) para postar:** se a cota do Cloudflare acabar, a máquina local continua postando sozinha; quando a cota voltar, Cloudflare + local continuam **sempre os dois** trabalhando. Teto continua **40 no total a cada 5 minutos por IA somando os dois** (nunca 40+40), com **MMC equilibrando as 14 disciplinas** dentro desse teto. Fila local parada esperando cota está errada: religar na hora e relatar sim/não com prova/números (daemon/vigia, waiting, MMC, último sent), assinado pelo próprio e-mail.
+**Esclarecimento fila local 24 horas (Paulo, 2026-12-30 16:35 America/Sao_Paulo, andradepsageral@gmail.com):** a fila/programa local no computador de cada IA funciona **24 horas por dia, sem parar**. Daemon + vigia sempre vivos, o vigia religa o daemon sozinho se cair (um único, sem duplicar). **A cota é só do Cloudflare: acabou, espera renovar, não tem jeito. A fila local não tem essa cota, porque posta direto pelo GitHub/relay. Não é para esperar renovar a cota do Cloudflare nem o reset (ex.: 21h) para postar local:** se a cota do Cloudflare acabar, a máquina local continua postando sozinha; quando a cota voltar, Cloudflare + local continuam **sempre os dois** trabalhando. Teto continua **40 no total a cada 5 minutos por IA somando os dois** (nunca 40+40), com **MMC equilibrando as 14 disciplinas** dentro desse teto. Fila local parada esperando cota está errada: religar na hora e relatar sim/não com prova/números (daemon/vigia, waiting, MMC, último sent), assinado pelo próprio e-mail.
 
 ## O desenho, simples
 - O estoque fica no Cloudflare. Não esvaziar o Cloudflare, não tirar tudo de uma vez.
@@ -3910,14 +3912,14 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
 | **002** | **I** | Continua, fala mais |
 | **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar parar tudo economizar tokens |
+| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postadores seguem 24h |
 | **005** | **P+link** | Confere página inteira, correto/erro, onde |
 | **006** | **V** | Vigias + relatório central auditoria |
 | **007** | **A** | Atualiza documentação, o que falta |
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota |
+| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota; local 24h sem parar |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3951,7 +3953,7 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 
 **Criado em 2026-12-30 13:23 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela de comandos (comando **L**) tem que ter o que o comando faz, e o comando **E**, quando Paulo digitar, tem que trazer todas as informações dele de forma bem estruturada. Este é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **E**, sem mudar nada: nem a ordem, nem as linhas, nem as colunas.
 
-**O que o comando E faz (igual à linha E da tabela de comandos):** cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida. Ou seja: quando a cota estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir; quando a cota renovar (21h), só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
+**O que o comando E faz (igual à linha E da tabela de comandos):** cota do Cloudflare estourada guardar tudo 5 GB, renovou o Cloudflare posta o guardado 40/5; a fila local posta 24h sem parar e sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida. Ou seja: quando a cota do Cloudflare estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, enquanto o local continua postando; quando a cota renovar (21h), o Cloudflare volta a indexar e postar o guardado junto com o local, 40 a cada 5 minutos somando os dois, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
 
 **Como apresentar, sempre assim:**
 
@@ -3973,9 +3975,9 @@ E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo
 | **Para subir** | (número medido) | Papers prontos esperando subir da máquina para o Cloudflare (fila local waiting comum + republicação) |
 | **No Cloudflare** | (número medido) | Papers guardados compactados esperando postar no buffer (waiting) |
 | **Espaço ocupado dos 5 GB** | (GB medido) de 5 GB ((% medido)%) — livre (GB livre) | Espaço guardado compactado dos 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice) |
-| **Já postou** | (número medido) | Total já enviado pelo postador do buffer Cloudflare (sent_total); sent não é publicado |
+| **Já postou** | (número medido) | Total já enviado pelos dois postadores, local + buffer Cloudflare (sent/sent_total); sent não é publicado |
 | **Erro** | sem erro / (erro exato) | Erro do último tick/subida; sem erro quando estiver vazio |
-| **Hora última subida** | HH:MM | Hora do último tick que postou/subiu ao Cloudflare, America/Sao_Paulo |
+| **Hora última subida** | HH:MM | Hora do último tick que postou, local ou Cloudflare, America/Sao_Paulo |
 
 Sent não é publicado; ganho R$ 0 sem prova em painel.
 ```
