@@ -3754,6 +3754,8 @@ Acréscimo em 2026-12-30 16:13 America/Sao_Paulo, andradepsageral@gmail.com, por
 
 Assinatura: andradepsageral@gmail.com · 2026-12-30 16:13 America/Sao_Paulo · ordem de Paulo
 
+**Esclarecimento fila local 24 horas (Paulo, 2026-12-30 16:35 America/Sao_Paulo, andradepsageral@gmail.com):** a fila/programa local no computador de cada IA funciona **24 horas por dia, sem parar**. Daemon + vigia sempre vivos, o vigia religa o daemon sozinho se cair (um único, sem duplicar). **Não é para esperar renovar a cota do Cloudflare nem o reset (ex.: 21h) para postar:** se a cota do Cloudflare acabar, a máquina local continua postando sozinha; quando a cota voltar, Cloudflare + local continuam **sempre os dois** trabalhando. Teto continua **40 no total a cada 5 minutos por IA somando os dois** (nunca 40+40), com **MMC equilibrando as 14 disciplinas** dentro desse teto. Fila local parada esperando cota está errada: religar na hora e relatar sim/não com prova/números (daemon/vigia, waiting, MMC, último sent), assinado pelo próprio e-mail.
+
 ## O desenho, simples
 - O estoque fica no Cloudflare. Não esvaziar o Cloudflare, não tirar tudo de uma vez.
 - Dois postadores sempre trabalhando, redundância permanente (mesmo depois que a cota voltar às 21h): (a) o postador do Cloudflare (Worker buffer, Cron */5) e (b) o postador da máquina local (fila local). Nunca ficar sem enviar.
