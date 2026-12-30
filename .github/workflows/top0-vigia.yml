@@ -1,0 +1,26 @@
+name: top0-vigia
+# Vigia central (conta da central andradepsageral2, Cloudflare MMC minuto 8)
+# desperta este workflow para conferir e ligar o TOP0 corretor de referencias.
+# O daemon do TOP0 roda na maquina da ccbuirapuru e o vigia local dela religa
+# se cair; aqui fica a prova de que o programa esta integro e foi despertado.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "8 * * * *"
+permissions:
+  contents: read
+concurrency:
+  group: top0-vigia
+  cancel-in-progress: false
+jobs:
+  conferir-top0:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir programa TOP0 integro
+        run: |
+          ls programa/top0-corretor-referencias/
+          python3 -m py_compile programa/top0-corretor-referencias/*.py
+          grep -q "TOP0" programa/top0-corretor-referencias/README.md
+          echo "TOP0 integro, despertado pelo vigia central em $(date -u +%FT%TZ)"
