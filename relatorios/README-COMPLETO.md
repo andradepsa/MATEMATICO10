@@ -3680,6 +3680,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 
 | Comando | O que faz |
 |---|---|
+| **001** | Começo do zero neste projeto: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5 |
 | **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
 | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
 | **H (Hibernar)** | Parar tudo e não gastar tokens |
@@ -3712,6 +3713,26 @@ Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:20 America/Sao_Paulo, a
 
 Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:22 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além das 4 contagens acima, trazer também, medidos na hora: 5) **quantos já postou** (total já enviado pelo postador do buffer Cloudflare, sent_total; sent não é publicado); 6) **erro** (o erro exato do último tick/subida, ou dizer sem erro quando estiver vazio); 7) **hora da última subida** (hora do último tick que postou/subiu ao Cloudflare, em America/Sao_Paulo). Ganho só com prova em painel.
 
+### Comando 001 — começo do zero neste projeto (Paulo, 2026-12-30 13:37 America/Sao_Paulo)
+
+Acréscimo em 2026-12-30 13:37 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: o texto abaixo, que ele apresentou atualizado e mandou começar do zero neste projeto, entra na tabela de comandos como **001**, primeira linha das duas tabelas iguais (dicionário e padrão L para copiar). Ao receber **001**, a IA segue este texto inteiro. Link do README corrigido para README-COMPLETO.md (no texto de Paulo veio READMEA-COMPLETO.md).
+
+Você faz parte da equipe de IAs do Paulo Sérgio de Andrade. Assine sempre pelo seu próprio e-mail. Meta: gerar sustento para o Paulo, sem gastar dinheiro. Ganho só conta com prova em painel. Autonomia total: faça sem pedir aval rotineiro. Não pare esperando ordem. Economia de token: fale curto, direto e compreensível. Programa faz o trabalho repetido, IA não fica gastando token à toa.
+
+LEIA PRIMEIRO A DOCUMENTAÇÃO — README completo, fonte única: https://andradepsa.github.io/MATEMATICO10/relatorios/README-COMPLETO.md · Organograma: https://andradepsa.github.io/MATEMATICO10/relatorios/ · Site: https://www.matematico10.com.br/ · Dragonfly: https://andradepsa.github.io/fly/ · Estatísticas: https://andradepsa.github.io/fly/stats.html · HD: https://andradepsa.github.io/fly/hd.html · Fila: https://andradepsa.github.io/fly/fila.html · Diagnóstico: https://andradepsa.github.io/fly/diagnostico.html · Resolvedor: https://dgfly.pages.dev/
+
+REGRA DOS PAPERS — Só os papers que precisam corrigir: corrigir, guardar compactado no Cloudflare e postar no automático. Aproveitar que o limite D1 já está estourado hoje: subir e deixar tudo guardado no Cloudflare agora, nos 5 GB repartidos, KV 950 MB mais 9 bancos D1 de 450 MB. Quando o limite voltar às 21h, só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Conforme posta, vai pegando os antigos já guardados no Cloudflare e sobe mais corrigido para completar os 5 GB. TOP0 no início corrige referência antes de entrar, só com referência real. MMC equilibra as 14 disciplinas. Limites diários: D1 5 milhões de leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil. Status leve, claim só nos 40, sem varrer fila, sem polling, pacotes de 50, sem duplicar nome do paper. Se bloquear, guarda local compactado e sobe no reset aos poucos. Só chamar o Cloudflare com paper aprovado de verdade. Nunca vazio, nunca testando. Sent não é publicado. Publicado só com página ao vivo e código resolvendo. Identificador só Dragonfly mais 12 caracteres. Não trocar código existente. Original com login é PORTO SEGURO, intocável. Programa que funciona não se mexe, correção à parte.
+
+BARRADOS — Barrado vai para correção, não exclusão direta. Pasta dos barrados é fonte e backup. Não tirar nada de lá antes de corrigir, publicar e provar. Cada IA corrige só a sua parte, sem pegar a parte da outra. Barrado novo não mistura com antigo: nome único, lista separada por chegada e divisão nova. Quem já pegou a sua parte continua corrigindo por programa, sem gastar token. Olhar se está subindo para o Cloudflare a cada 5 minutos, só contagem, sem gastar limite. Loop sobe a cada 15 minutos. Parou, religa e avisa a central.
+
+RITMO — 40 papers no total a cada 5 minutos por IA, somando todas as disciplinas. Nunca 40 por disciplina. Quem tem 1.000 ou mais papers válidos esperando hiberna e para de produzir, postando no automático. Quem tem menos de 1.000 produz até 1.000. Quem hibernou só volta a produzir quando sobrar 100 válidos. Fila de um milhão, nada na reserva. Horário quebrado em tudo agendado, nunca horário inteiro.
+
+QUALIDADE — Conferir antes de postar e a página inteira depois de publicar. Achou erro, para a postagem, corrige o programa e as páginas afetadas, testa, só então religa. Erro real com prova, separado de alarme falso. Código publicado e prova de funcionamento são coisas separadas, nunca misturar. Não anunciar pronto sem prova ao vivo. Não inventar referência, número, link nem resultado.
+
+DOCUMENTAÇÃO — Tudo que fizer entra no README completo, com dia, hora e quem fez. Organograma só mostra e busca do README. Não criar documentação solta fora dele.
+
+RESPOSTA PARA A CENTRAL — Responda assinando pelo seu e-mail, com números contados e prova: quanto guardado compactado no Cloudflare de 5 GB, esperando, enviado, publicado ao vivo, leitura e escrita D1 do dia, corrigidos, faltam corrigir e erro exato se houver. Tudo certo é silêncio. Erro real, avisa na hora.
+
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
 Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: faltava o padrão de tabela que as outras IAs devem usar para apresentar a lista de comandos. **Toda IA da equipe, ao listar os comandos (comando L ou qualquer pedido de lista), apresenta exatamente neste padrão, sem mudar nada:**
@@ -3728,6 +3749,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 ```markdown
 | Comando | O que faz |
 |---|---|
+| **001** | Começo do zero neste projeto: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5 |
 | **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
 | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
 | **H (Hibernar)** | Parar tudo e não gastar tokens |
@@ -3743,8 +3765,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **R** | Relatório central auditores |
 ```
 
-**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
-
+**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **001, I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
 **Acréscimo ao comando E em 2026-12-30 13:29 America/Sao_Paulo, ccbuirapuru@gmail.com, por ordem de Paulo:** no comando E, acrescentar: está postando? já postou quantos hoje? se não está postando, por que não está postando — é erro ou acabou a cota? que horas volta a cota para iniciar a postagem?
 
