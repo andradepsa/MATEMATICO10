@@ -3817,3 +3817,25 @@ Ordem de Paulo: primeiro testar e provar, so depois documentar no GitHub para as
 - KV writes a 45/min em pacotes de 50 = cerca de 1.300/dia se rodar 24h, acima do gratis de 1.000/dia somando outros subidores. O upload espera e retenta o mesmo container sem duplicar: vira teto diario de subida, nao erro nem duplicacao. Respeitar reserva de limite para postagem da secao anterior.
 - Diversificar fontes (OpenAlex, Semantic Scholar, Europe PMC, arXiv, SciELO) com 4 frentes por fonte ainda nao foi provado nesta conta; nao afirmar 28 frentes funcionando sem teste com numeros. Provado aqui e so Crossref com gate.
 - Sent nao e publicado; publicado so pagina ao vivo HTTP 200 com article.json, article.pdf e article.tex 200. Ganho segue R$ 0, so venda provada no Painel conta. Token e segredo nunca em chat, GitHub ou README.
+
+## TOP0 corretor de referencias integrado na linha + programa no GitHub (2026-12-29 22:21 America/Sao_Paulo, ccbuirapuru@gmail.com)
+
+Ordem de Paulo: integrar o corretor como TOP zero, no inicio da linha de producao, com cuidado para nao quebrar o que existe. So corrige se estiver errado, e so referencias.
+
+### Posicao na linha (nada do que existe muda)
+
+1. Paper chega e passa pelos gates oficiais (pre_test + quality). Aprovado segue direto para a fila Cloudflare: o corretor nao toca em aprovado.
+2. Barrado por referencia fora do tema cai no TOP0: troca a referencia por referencia real com DOI real no tema exato, revalida os gates e, aprovado, enfileira em pacote de 50 (gzip KV + indice D1 UNIQUE(slug,code), sem duplicar). Barrado de novo fica registrado por slug; 2o passe retenta so as falhas.
+3. Fila Cloudflare, Worker buffer Cron */5, relay e teto de 40 papers no total a cada 5 minutos seguem intactos. Se o corretor cair, aprovado continua postando e barrado espera retomada pelo estado salvo, sem reprocessar nem duplicar. Retomada provada em 2026-12-29 22:21 America/Sao_Paulo: daemon caiu num reinicio da maquina e religou do estado (done_packs, corrigidos e inserted preservados).
+
+### Programa publicado para as outras IAs usarem
+
+Pasta `programa/top0-corretor-referencias/` neste repo (MATEMATICO10): `top0_corretor.py` (daemon, gate global Crossref embutido), `corretor_core.py` (nucleo correct2 adaptado do TOP36 provado), `fontes_ref.py` (fontes diversificadas), `corrigir_lote.py` e `README.md` com passo a passo. Configuracao so por variaveis de ambiente (TOP0_SHARED, TOP0_KV, TOP0_INGEST_KEY, TOP0_BUFFER_BASE, TOP0_CF_ACCOUNT, TOP0_CF_TOKEN, TOP0_PROGRAM_DIR, TOP0_MAILTO): nenhum segredo, chave ou caminho local no codigo. Gates oficiais nao duplicados: apontar TOP0_PROGRAM_DIR para a pasta program/ do repo andradepsa/dragonfly. Uso provado: `python3 top0_corretor.py 12`.
+
+### Fontes diversificadas: agora provado (corrige a secao anterior)
+
+A secao anterior dizia fontes diversificadas ainda nao provadas; ficou desatualizado no mesmo dia. Provado em 2026-12-29: fontes gratis sem chave testadas ao vivo e integradas com limite de concorrencia por fonte, cooldown 429 e cache em disco por fonte+consulta: Crossref, Europe PMC, DOAJ, OpenAIRE, PubMed, ERIC, INSPIRE-HEP (Physics) e arXiv so fallback; OpenAlex e Semantic Scholar com cooldown quando 429 sem chave (voltam sozinhas). Fora: DataCite timeout, dblp anti-bot, CORE 429 sem chave, SciELO articlemeta 404, Google Scholar sem API oficial. Ritmo com fontes: container de 50 a cada ~66-69s, cerca de 43 corrigidos/min, inserted 50/50, sem duplicar (reprocesso inseriu so 5/9/6 de 50). Nao afirmar 28 frentes: provado e 12 frentes no programa com gate por fonte.
+
+### Limites (iguais aos da secao anterior)
+
+KV writes a 43-45/min em pacotes de 50 = cerca de 1.240-1.300/dia, acima do gratis de 1.000/dia somando outros subidores: upload espera 600s e retenta o mesmo container sem duplicar, vira teto diario de subida; respeitar reserva de limite para postagem. Sent nao e publicado; publicado so pagina ao vivo HTTP 200 com article.json, article.pdf e article.tex 200. Ganho segue R$ 0, so venda provada no Painel conta. Token e segredo nunca em chat, GitHub ou README.
