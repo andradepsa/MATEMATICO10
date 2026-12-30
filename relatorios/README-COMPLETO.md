@@ -3689,7 +3689,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **A+link** | Página atualizada e quando |
 | **A+P+link** | Página inteira + atualização |
 | **L** | Lista comandos nesta tabela |
-| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare e espaço dos 5 GB |
+| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
 | **HD** | Tabela HD ativas atualizada |
 | **HDV** | Pastas viradas, correto/erro |
 | **R** | Relatório central auditores |
@@ -3709,6 +3709,8 @@ Padrão da tabela do comando **HD** em 2026-12-30 12:36 America/Sao_Paulo, andra
 Acréscimo do comando **HDV** em 2026-12-30 12:57 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: HDV é pastas viradas, correto/erro.
 
 Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:20 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além de guardar tudo compactado no Cloudflare quando a cota estourar e postar o guardado 40/5 quando renovar, trazer sempre estas 4 contagens medidas na hora (nunca de memória nem de medição antiga): 1) **quantos tem para corrigir** (barrados restantes da lista em correção, sem contar os já tratados); 2) **quantos tem para subir** (papers prontos esperando subir da máquina para o Cloudflare; fila local waiting comum + republicação); 3) **quantos tem no Cloudflare** (papers guardados esperando postar no buffer, waiting); 4) **quanto espaço ocupado dos 5 GB** (bytes/GB guardados compactados de 5 GB repartidos KV 950 MB + 9 bancos D1 de 450 MB, com a % ocupada). Sent não é publicado; ganho só com prova em painel.
+
+Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:22 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além das 4 contagens acima, trazer também, medidos na hora: 5) **quantos já postou** (total já enviado pelo postador do buffer Cloudflare, sent_total; sent não é publicado); 6) **erro** (o erro exato do último tick/subida, ou dizer sem erro quando estiver vazio); 7) **hora da última subida** (hora do último tick que postou/subiu ao Cloudflare, em America/Sao_Paulo). Ganho só com prova em painel.
 
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
@@ -3735,7 +3737,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **A+link** | Página atualizada e quando |
 | **A+P+link** | Página inteira + atualização |
 | **L** | Lista comandos nesta tabela |
-| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare e espaço dos 5 GB |
+| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
 | **HD** | Tabela HD ativas atualizada |
 | **HDV** | Pastas viradas, correto/erro |
 | **R** | Relatório central auditores |
