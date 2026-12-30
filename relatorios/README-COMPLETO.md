@@ -3678,16 +3678,20 @@ Paulo mandou: programa TOP36 tem que rodar sozinho automatico, sem IA acionando 
 
 Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guardando o que significa cada comando dele, como um dicionário de comandos. Comando novo que Paulo criar entra aqui, sem apagar os anteriores. Se o comando já tiver seção própria neste README, aqui fica só o resumo e o apontamento para a seção completa, sem duplicar o texto inteiro.
 
-- **I**: quando Paulo manda só a letra I, significa continua, fala mais. É pedido para seguir explicando o assunto que já estava sendo falado, não é comando novo nem ordem para executar outra coisa.
-- **C** sozinho significa seis perguntas: 1) o código do programa que estava fazendo terminou? 2) o programa já foi testado? 3) funcionou tudo correto ou deu algum erro? 4) o que ainda falta para ficar pronto? 5) já foi registrado na documentação? 6) já está funcionando sozinho, sem IA fazendo na mão? Responder as seis, separando código terminado, programa testado e prova de funcionamento.
-- **Hibernar**: comando vigente da equipe. Resumo: quem tem 1.000 ou mais papers válidos aprovados esperando para de produzir e hiberna, com o postador seguindo sozinho 40 papers no total a cada 5 minutos e vigia local de 1 minuto religando sem acordar a IA; quem tem menos de 1.000 produz até chegar a 1.000 válidos; quem hibernou só volta a produzir quando sobrarem 100 válidos. Hibernando, a IA acorda de 10 em 10 minutos em horário quebrado só para conferir postador, sent subindo e publicado subindo, porque sent só prova envio e waiting dos limites só conta paper válido aprovado. Texto completo e vigente nas seções Comando Hibernar deste README, linhas 3499 a
-- 3604, com os acréscimos de 2026-12-28. Vale a versão mais nova registrada aqui, sem apagar as anteriores.
-- **P** com um link significa: 1) conferir a página inteira ao vivo, não só abrir; 2) dizer correto ou errado, direto; 3) se errado, dizer qual é o erro e onde está; 4) dizer se é erro da página ou do dado parado; 5) não corrigir sem Paulo mandar, só conferir, a não ser que ele peça correção.
-- **V** sozinho significa conferir os vigias: 1) vigia central do Cloudflare funcionando? 2) todos os vigias atualizando corretamente? 3) quando foi a última atualização geral de todos os vigias? 4) algum vigia parado ou atrasado, qual? 5) estatística, HD, fila e publicado subindo? 6) se der erro, qual erro e onde? 7) os três vigias extras e os três agendamentos cuidando deles estão ligados?
-- **A** sozinho significa atualização da documentação: conferir e atualizar README completo e índice do topo, dizendo o que estava desatualizado, o que foi atualizado e o que ainda falta, quando foi a última atualização e o que ainda falta atualizar, se está em dia ou atrasado.
-- **A** com um link significa: conferir se a página do link foi atualizada, dizer quando foi a última atualização e se está atualizada ou parada.
-- **A+P** com um link significa: conferir a página inteira e se foi atualizada, dizer correto ou errado, qual é o erro e onde está, se é erro da página ou do dado parado e quando foi a última atualização.
-- **L** sozinho significa listar os comandos do dicionário, igual a lista entregue a Paulo.
+| Comando | O que faz |
+|---|---|
+| **I** | Continua, fala mais: seguir explicando o assunto, não executar outra coisa. |
+| **C** | 6 perguntas: 1) código terminou? 2) programa testado? 3) funcionou ou deu erro? 4) o que falta? 5) registrado na documentação? 6) funcionando sozinho, sem IA fazendo na mão? |
+| **Hibernar** | Parar tudo e não gastar tokens. |
+| **P+link** | Conferir página inteira ao vivo: correto/errado, qual erro e onde, erro da página ou dado parado; não corrigir sem Paulo mandar. |
+| **V** | Conferir vigias: vigia central Cloudflare, última atualização geral, vigia parado/atrasado, estatística/HD/fila/publicado subindo, erro exato, três vigias extras e três agendamentos. |
+| **A** | Atualização da documentação README/índice: o que estava desatualizado, o que foi atualizado, o que falta, última atualização, em dia ou atrasado. |
+| **A+link** | Conferir se a página do link foi atualizada e quando. |
+| **A+P+link** | Conferir página inteira e atualização: correto/errado, erro/onde, página ou dado parado, última atualização. |
+| **L** | Listar os comandos do dicionário neste padrão de tabela. |
+| **E (ENCHER5GB)** | Quando a cota estourar, aproveitar a cota estourada para guardar tudo que puder compactado no Cloudflare, até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, MMC equilibrando as 14 disciplinas, pacotes de 50 sem duplicar slug, status leve, claim só nos 40, sem varrer fila, sem polling, respeitando os limites diários (D1 5 milhões leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil). Assim, quando a cota renovar (21h), já está tudo guardado no Cloudflare: só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent não é publicado. Ganho só com prova em painel. |
+
+Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
