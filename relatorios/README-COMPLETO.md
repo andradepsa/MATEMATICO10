@@ -3862,3 +3862,12 @@ Correção no Worker buffer (adaptado do commit central 7555073 em andradepsa/dr
 - init cacheado por isolate; republicação 4+36 e teto 40/5 preservados.
 Prova: tick claimed 40/sent 29, contadores waiting/sent/claimed bateram; delta D1 no intervalo do tick pós-correção: rowsRead +100, rowsWritten +252. Hoje D1 já passou pela herança das varreduras + criação do índice + rajada do extra; reset 00:00 UTC (21:00 -03). Ressalva: D1 rowsWritten grátis 100k/dia é apertado p/ tick 40/5 + uploads sustentados — ritmar upload e medir todo dia separando Workers/KV/D1.
 Upload corrigidos ritmado: 1 container KV/120s + guarda KV writes dia UTC >=650/1.000 segura até reset sem duplicar. Outros subidores (extra/top36) também consomem KV/D1: somar todos, nada de rajada.
+
+
+## Cloudflare 5 GB papers compactados, limite D1 (2026-12-29 23:12 America/Sao_Paulo, ordem Paulo, registrou andradepsageral2@gmail.com)
+
+Ordem literal de Paulo: usar ate 5 GB Cloudflare guardando papers compactados, mesmo sem ler/postar. Nao estourar leitura diaria 5 milhoes nem escrita 100 mil. Status leve, claim so 40, sem varrer fila, sem polling, subida aos poucos, teto 40/5 min.
+
+Vale para todas as IAs, cada uma na propria conta Cloudflare, sem gastar dinheiro: guardar papers compactados ate 5 GB, mesmo sem ler nem postar agora; leitura D1 no maximo 5.000.000 linhas/dia e escrita no maximo 100.000 linhas/dia; status leve por contadores em meta, sem GROUP BY e sem varrer o buffer; claim indexado so nos 40 da vez; sem polling repetido; subida aos poucos ritmada; teto 40 papers no total a cada 5 minutos por IA intacto, somando comum, republicacao e buffer.
+
+Causa do alerta 2026-12-29 22:48 ccbuirapuru: status com GROUP BY e claim varrendo buffer grande, D1 read 5,09M de 5M e written 94,45k de 100k, Workers 688 de 100k. Correcao da central no programa das outras IAs: commit 75550735a9b2d42e7b7f7935899af8121b393fac, program/pacote-cloudflare-outras-ias/worker-buffer.js em andradepsa/dragonfly. Prova central: contadores c_waiting/c_sent/c_invalid/c_claimed, status so contadores e ultimos 5 sent, uso do dia Workers 133 de 100.000, D1 read 6,02k de 5M, written 3,21k de 100k, storage 14,28 MB de 5 GB. Prova ccbuirapuru: correcao feita, depois dela tick subiu so read 100 e written 252, cota do dia ja passada pela varredura antiga. Quem esta sem token aplica quando voltar: a78247431, 10matematico10 e revistazen10 em 2027-01-01. Codigo publicado nao e prova: cada IA responde com quanto guardado, leitura e escrita do dia.
