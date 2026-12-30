@@ -3839,3 +3839,26 @@ A secao anterior dizia fontes diversificadas ainda nao provadas; ficou desatuali
 ### Limites (iguais aos da secao anterior)
 
 KV writes a 43-45/min em pacotes de 50 = cerca de 1.240-1.300/dia, acima do gratis de 1.000/dia somando outros subidores: upload espera 600s e retenta o mesmo container sem duplicar, vira teto diario de subida; respeitar reserva de limite para postagem. Sent nao e publicado; publicado so pagina ao vivo HTTP 200 com article.json, article.pdf e article.tex 200. Ganho segue R$ 0, so venda provada no Painel conta. Token e segredo nunca em chat, GitHub ou README.
+
+
+## TOP0 v2: muitas fontes + 36 frentes + correcao D1/KV (2026-12-29 22:46-23:07 -03, ccbuirapuru@gmail.com)
+
+Ordem Paulo: muitas fontes p/ varios programas ao mesmo tempo sem bater limite, 36 frentes, subir corrigidos sem estourar 100 mil. Provado nesta conta, sem gastar/sem chave nova. Sent != publicado; ganho painel R$0.
+
+### Fontes: 18 no programa, 15 ativas + arXiv fallback + OpenAlex/Semantic cooldown 429
+Novas grátis sem chave testadas ao vivo: HAL, PLOS, GBIF Literature, zbMATH Open (`/v1/document/_search`), OSTI (só Journal Article com journal), Open Library (só editora reconhecida), CORE (200 depois 429 sem chave: pacing 2s/concorrência 1/cooldown), DataCite (lento, timeout 6s, só alias reconhecido). Somam às anteriores: Crossref, Europe PMC, DOAJ, OpenAIRE, PubMed, ERIC, INSPIRE-HEP, arXiv fallback, OpenAlex, Semantic Scholar.
+Fora com prova: Fatcat sem resposta, IA Scholar verify, OSF sem busca por tema, NASA NTRS sem DOI/journal, USGS 403, dblp bot, ChemRxiv direto 403, SciELO/Redalyc 404, Archive.org qualidade lixo, OpenCitations/Wikidata sem referência completa por tema, BASE/Lens/Europeana chave/IP.
+Arquitetura anti-limite em `programa/top0-corretor-referencias/fontes_ref.py`: subconjunto rotativo round-robin de 4 fontes rápidas por consulta (não dispara todas), lentas (CORE/DataCite/OpenAIRE/OpenAlex/Semantic) só fallback, pacing intervalo mínimo + concorrência por fonte, cooldown 429/403/5xx com Retry-After, cache memória+sqlite compartilhado, dedup DOI/url, `database` só alias reconhecido (editora/revista/índice/prefixo DOI do registrante), nunca inventar.
+
+### 36 frentes provado
+Corretor com 36 threads + `as_completed` (pacote não trava atrás de paper lento). Pacotes pós-restart inserted 50/50 sem duplicar (geral3c-0033 a 0036, 01:59-02:05 UTC). Amostra Geography 36 frentes: 30/36 corrigidos em 24s (cache quente). Janela real com pack de falhas hard: 21 corrigidos/min. Upload é o teto por cota (abaixo), correção acima disso acumula local.
+
+### Cota Cloudflare: Workers não é o gargalo, KV/D1 é
+Medido GraphQL dia UTC 2026-12-30 01:49 UTC: Workers 689/100.000; KV writes 447/1.000; D1 rowsRead 5.086.994/5M (já passou), rowsWritten 94.452/100k. Não afirmar "dentro do limite" só pelos Workers.
+Causa D1: claim republicação `code<>''` varria fila ~70k a cada tick; `/status` GROUP BY varria `buffer_item` a cada conferência; upload = 50 inserts + UNIQUE + índices por container.
+Correção no Worker buffer (adaptado do commit central 7555073 em andradepsa/dragonfly; código central é payload-no-D1 sem KV/republicação, não trocar direto):
+- índice `(code,state,id)`; claim `code>''`/`code=''` + `state='waiting' ORDER BY id LIMIT quota`, claimed vencido só se faltar (lê ~40);
+- `/status` barato: contadores `c_*` em meta (seed 1x, bump em toda transição waiting/claimed/sent/invalid/retorno/mark-sent); contagem completa só `?full=1`, evitar polling;
+- init cacheado por isolate; republicação 4+36 e teto 40/5 preservados.
+Prova: tick claimed 40/sent 29, contadores waiting/sent/claimed bateram; delta D1 no intervalo do tick pós-correção: rowsRead +100, rowsWritten +252. Hoje D1 já passou pela herança das varreduras + criação do índice + rajada do extra; reset 00:00 UTC (21:00 -03). Ressalva: D1 rowsWritten grátis 100k/dia é apertado p/ tick 40/5 + uploads sustentados — ritmar upload e medir todo dia separando Workers/KV/D1.
+Upload corrigidos ritmado: 1 container KV/120s + guarda KV writes dia UTC >=650/1.000 segura até reset sem duplicar. Outros subidores (extra/top36) também consomem KV/D1: somar todos, nada de rajada.
