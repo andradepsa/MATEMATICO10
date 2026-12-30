@@ -3764,6 +3764,41 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 | … | (todas as demais ativas, na ordem maior → menor) | … | 1 GB | … | … | OK | — |
 | **Total** | **16 ativas** | **(soma em MB)** | **16 GB** | **(% do total)** | | | |
 
+### Padrão de apresentação do comando E (ENCHER5GB) (todas as IAs)
+
+**Criado em 2026-12-30 13:23 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela de comandos (comando **L**) tem que ter o que o comando faz, e o comando **E**, quando Paulo digitar, tem que trazer todas as informações dele de forma bem estruturada. Este é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **E**, sem mudar nada: nem a ordem, nem as linhas, nem as colunas.
+
+**O que o comando E faz (igual à linha E da tabela de comandos):** cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida. Ou seja: quando a cota estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir; quando a cota renovar (21h), só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
+
+**Como apresentar, sempre assim:**
+
+1. **Título primeiro, uma linha só:** `E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo`, com a hora da medição feita na hora. Nunca apresentar número de memória, de foto antiga nem de medição anterior.
+2. **Uma tabela só, 3 colunas exatas, nesta ordem: Item | Valor | O que é.** Nada de texto corrido solto, lista sem tabela ou tabela com outras colunas.
+3. **7 linhas, sempre as mesmas, sempre nesta ordem, sem omitir nenhuma e sem acrescentar linha:** 1) Para corrigir; 2) Para subir; 3) No Cloudflare; 4) Espaço ocupado dos 5 GB; 5) Já postou; 6) Erro; 7) Hora última subida.
+4. **Coluna Valor:** só o número medido na hora, com separador de milhar (ex.: 3.710; 210.844). Espaço em GB com duas casas + % ocupada + quanto está livre (ex.: 2,28 GB de 5 GB (45,6%) — livre 2,72 GB). Erro: escrever **sem erro** quando estiver vazio, ou o erro exato quando houver. Hora última subida em HH:MM America/Sao_Paulo. Se algum item não der para medir na hora, escrever **não medido** e o motivo na coluna O que é — nunca inventar número, nunca colocar zero no lugar de não medido.
+5. **Coluna O que é:** uma frase curta dizendo o que aquele número significa, igual ao modelo abaixo, para Paulo saber o que é cada linha lendo a tabela. Não trocar o sentido.
+6. **Fecho, uma linha só, depois da tabela:** sent não é publicado; ganho só com prova em painel (com o ganho atual, ex.: ganho R$ 0 sem prova em painel). Nada depois do fecho, salvo Paulo pedir mais.
+
+Modelo pronto para pegar e copiar (trocar só os valores pelos medidos na hora; as linhas, a ordem e a coluna O que é ficam iguais):
+
+```markdown
+E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo
+
+| Item | Valor | O que é |
+|---|---|---|
+| **Para corrigir** | (número medido) | Barrados restantes da lista em correção, sem contar os já tratados |
+| **Para subir** | (número medido) | Papers prontos esperando subir da máquina para o Cloudflare (fila local waiting comum + republicação) |
+| **No Cloudflare** | (número medido) | Papers guardados compactados esperando postar no buffer (waiting) |
+| **Espaço ocupado dos 5 GB** | (GB medido) de 5 GB ((% medido)%) — livre (GB livre) | Espaço guardado compactado dos 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice) |
+| **Já postou** | (número medido) | Total já enviado pelo postador do buffer Cloudflare (sent_total); sent não é publicado |
+| **Erro** | sem erro / (erro exato) | Erro do último tick/subida; sem erro quando estiver vazio |
+| **Hora última subida** | HH:MM | Hora do último tick que postou/subiu ao Cloudflare, America/Sao_Paulo |
+
+Sent não é publicado; ganho R$ 0 sem prova em painel.
+```
+
+Comando **E** respondido fora deste padrão (sem título com hora da medição, sem a tabela de 3 colunas, faltando alguma das 7 linhas, em outra ordem ou com número de memória) está errado. Item novo que Paulo acrescentar ao comando **E** entra neste modelo, na ordem que ele mandar, no mesmo commit em que a linha **E** da tabela de comandos for atualizada, para a tabela do **L** e este padrão continuarem dizendo a mesma coisa.
+
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar postagem, sem mexer PORTO SEGURO, home fly nem tabelinha HD.
