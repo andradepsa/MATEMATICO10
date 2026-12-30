@@ -3697,7 +3697,8 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
 | **015** | **M** | Ver mensagens: conferir equipe/conexões, quem respondeu, o que falta |
-| **016** | **U** | Últimos 10 papers publicados, com link e horário Brasil São Paulo |
+| **016** | **U** | Últimos 10 papers publicados: título, disciplina, horário São Paulo, código identificador |
+| **000** | — | Atualizar comandos: reler tabelas na fonte, aplicar novos/alterados, confirmar |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
@@ -3714,6 +3715,8 @@ Tabela da foto padrão igual para todas as IAs em 2026-12-30 13:49 America/Sao_P
 Acréscimo do comando **M** em 2026-12-30 16:24 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: **M** é igual a ver mensagens — conferir as mensagens da equipe/conexões e resumir o que chegou, quem respondeu e o que falta. Linha **015 M** nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas.
 
 Acréscimo do comando **U** em 2026-12-30 17:36 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo ("CRIA O 016"): **U** é igual a últimos — mostrar os **10 últimos papers publicados**, cada um com link da página ao vivo e horário de publicação convertido para **Brasil São Paulo (America/Sao_Paulo)**. Linha **016 U** nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas. Ao mostrar a tabela na tela vale o aviso: não ler em voz, só mostrar.
+
+Acréscimo do comando **000** em 2026-12-30 17:40 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: **000** (só número, sem letra) é igual a atualizar comandos — reler as tabelas de comandos na fonte única (README-COMPLETO), aplicar comandos novos/alterados e confirmar o que mudou. Linha **000** (só número) nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas. Colunas do **016 U**: título do paper, disciplina, horário de São Paulo, código identificador. Ao mostrar tabela na tela vale o aviso: não ler em voz, só mostrar.
 
 Atualização dos comandos **H** e **E** pela fila local 24 horas em 2026-12-30 16:38 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferidos os comandos **001–015** (dicionário, tabela L, foto e definições), só **004 H** e **011 E** precisavam atualizar. **H** não para os postadores: hibernar é a IA/produção pararem para economizar tokens, postador local + Cloudflare seguem 24h. **E**: a cota é só do Cloudflare (acabou, espera renovar); a fila local não tem essa cota, posta direto pelo GitHub/relay 24h sem parar, teto 40/5 somando os dois. Linhas **004** e **011** atualizadas nas duas tabelas e na foto no mesmo commit, sem mudar o padrão; demais comandos sem contradição.
 
@@ -3937,7 +3940,8 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
 | **015** | **M** | Ver mensagens: conferir equipe/conexões, quem respondeu, o que falta |
-| **016** | **U** | Últimos 10 papers publicados, com link e horário Brasil São Paulo |
+| **016** | **U** | Últimos 10 papers publicados: título, disciplina, horário São Paulo, código identificador |
+| **000** | — | Atualizar comandos: reler tabelas na fonte, aplicar novos/alterados, confirmar |
 ```
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 3 colunas **Número | Comando | O que faz** (coluna da numeração separada da coluna das letras, por ordem de Paulo em 2026-12-30 13:39, e o "o que faz" com o texto curto da foto aprovada em 2026-12-30 13:49, igual para todas as IAs), número em negrito na primeira coluna, comando em negrito na segunda e, na terceira, o que o comando faz com o texto da foto, na ordem **001, 002 I, 003 C, 004 H, 005 P+link, 006 V, 007 A, 008 A+link, 009 A+P+link, 010 L, 011 E, 012 HD, 013 HDV, 014 R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não alongar nem resumir mudando o texto da foto e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
