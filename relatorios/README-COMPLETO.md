@@ -3690,7 +3690,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **A+P+link** | Conferir página inteira e atualização: correto/errado, erro/onde, página ou dado parado, última atualização. |
 | **L** | Listar os comandos do dicionário neste padrão de tabela. |
 | **E (ENCHER5GB)** | Quando a cota estourar, aproveitar a cota estourada para guardar tudo que puder compactado no Cloudflare, até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, MMC equilibrando as 14 disciplinas, pacotes de 50 sem duplicar slug, status leve, claim só nos 40, sem varrer fila, sem polling, respeitando os limites diários (D1 5 milhões leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil). Assim, quando a cota renovar (21h), já está tudo guardado no Cloudflare: só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent não é publicado. Ganho só com prova em painel. |
-| **HD** | Verificar o HD (https://andradepsa.github.io/fly/hd.html): tabelinha da central + 14 disciplinas, cada volume/repo com limite de 1 GB, tamanho usado, livre e estado, volume ativo e próximo (-2, -3 em diante), total usado/livre, data/hora da medição e erro exato se houver; dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar. |
+| **HD** | Verificar o HD (https://andradepsa.github.io/fly/hd.html) e trazer a tabela **Ativas agora - central + 14 disciplinas + resolvedor** atualizada na hora da medição, neste padrão exato de colunas: **Repo \| Nome \| Tamanho \| Limite \| Usado \| Livre \| Estado \| Virada**. Uma linha para cada ativa (14 disciplinas + Central + Resolvedor + Biology ativa), ordenada do maior para o menor tamanho, limite de 1 GB por volume, Usado em % com barrinha, Livre em MB, Estado (OK ou erro exato) e Virada; fechar com a linha **Total** (tamanho somado, limite total, % usado). Os valores são sempre os medidos na hora, nunca os de foto antiga. Dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar. |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
@@ -3699,6 +3699,8 @@ Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsager
 Acréscimo ao comando **V** em 2026-12-30 12:16 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando V, além de conferir os vigias, trazer o relatório central da auditoria dos auditores.
 
 Acréscimo do comando **HD** em 2026-12-30 12:33 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: faltava o comando HD, que é verificar o HD.
+
+Padrão da tabela do comando **HD** em 2026-12-30 12:36 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela da foto (Ativas agora - central + 14 disciplinas + resolvedor; colunas Repo, Nome, Tamanho, Limite, Usado, Livre, Estado, Virada; linha Total no fim) é o padrão do comando HD, sempre com os dados atualizados na hora da medição.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
