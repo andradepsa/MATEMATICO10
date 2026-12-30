@@ -3678,6 +3678,8 @@ Paulo mandou: programa TOP36 tem que rodar sozinho automatico, sem IA acionando 
 
 Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guardando o que significa cada comando dele, como um dicionário de comandos. Comando novo que Paulo criar entra aqui, sem apagar os anteriores. Se o comando já tiver seção própria neste README, aqui fica só o resumo e o apontamento para a seção completa, sem duplicar o texto inteiro.
 
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando.
+
 | Número | Comando | O que faz |
 |---|---|---|
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
@@ -3890,6 +3892,8 @@ if __name__ == '__main__':
 ```
 
 ### Padrão de apresentação da lista de comandos (todas as IAs)
+
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando.
 
 > **AVISO — NÃO MUDAR O PADRÃO QUANDO TIVER ATUALIZAÇÃO (Paulo, 2026-12-30 13:49 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** atualização de comando ou de conteúdo **não autoriza mudar o padrão da tabela**. Manter exatamente o padrão aprovado: uma tabela só, **3 colunas Número | Comando | O que faz**, numeração separada das letras, número e comando em negrito, "o que faz" com o texto curto da foto aprovada, mesma ordem, duas tabelas (dicionário e padrão L) idênticas, iguais para todas as IAs. Só entra/muda o conteúdo que Paulo mandar; o formato só muda se Paulo mandar expressamente e aprovar o novo padrão mostrado antes. Sem aprovação, nenhuma IA muda coluna, ordem, negrito nem texto — copia igual.
 
