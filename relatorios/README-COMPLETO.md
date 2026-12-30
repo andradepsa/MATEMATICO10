@@ -3688,7 +3688,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **A** | Atualização da documentação README/índice: o que estava desatualizado, o que foi atualizado, o que falta, última atualização, em dia ou atrasado. |
 | **A+link** | Conferir se a página do link foi atualizada e quando. |
 | **A+P+link** | Conferir página inteira e atualização: correto/errado, erro/onde, página ou dado parado, última atualização. |
-| **L** | Listar os comandos do dicionário neste padrão de tabela. |
+| **L** | Listar os comandos do dicionário neste padrão de tabela, seguindo o **Padrão de apresentação da lista de comandos** logo abaixo desta tabela. |
 | **E (ENCHER5GB)** | Quando a cota estourar, aproveitar a cota estourada para guardar tudo que puder compactado no Cloudflare, até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, MMC equilibrando as 14 disciplinas, pacotes de 50 sem duplicar slug, status leve, claim só nos 40, sem varrer fila, sem polling, respeitando os limites diários (D1 5 milhões leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil). Assim, quando a cota renovar (21h), já está tudo guardado no Cloudflare: só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent não é publicado. Ganho só com prova em painel. |
 | **HD** | Verificar o HD (https://andradepsa.github.io/fly/hd.html) e trazer a tabela **Ativas agora - central + 14 disciplinas + resolvedor** atualizada na hora da medição, neste padrão exato de colunas: **Repo \| Nome \| Tamanho \| Limite \| Usado \| Livre \| Estado \| Virada**. Uma linha para cada ativa (14 disciplinas + Central + Resolvedor + Biology ativa), ordenada do maior para o menor tamanho, limite de 1 GB por volume, Usado em % com barrinha, Livre em MB, Estado (OK ou erro exato) e Virada; fechar com a linha **Total** (tamanho somado, limite total, % usado). Os valores são sempre os medidos na hora, nunca os de foto antiga. Dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar. |
 | **HDV** | Pastas viradas, correto/erro: verificar as pastas já viradas (volumes antigos, só leitura) da central + 14 disciplinas + resolvedor, conferindo se a ativa é a que grava, se a virada continua só leitura e chamada/leitura sem gravar nela, tamanho/limite de cada uma e se o volumes.json aponta ativa e próxima certos; dizer correto ou o erro exato e onde, se é erro da página ou dado parado; não apagar pasta virada e não corrigir sem Paulo mandar. |
@@ -3705,6 +3705,25 @@ Acréscimo do comando **HD** em 2026-12-30 12:33 America/Sao_Paulo, andradepsage
 Padrão da tabela do comando **HD** em 2026-12-30 12:36 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela da foto (Ativas agora - central + 14 disciplinas + resolvedor; colunas Repo, Nome, Tamanho, Limite, Usado, Livre, Estado, Virada; linha Total no fim) é o padrão do comando HD, sempre com os dados atualizados na hora da medição.
 
 Acréscimo do comando **HDV** em 2026-12-30 12:57 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: HDV é pastas viradas, correto/erro.
+
+### Padrão de apresentação da lista de comandos (todas as IAs)
+
+Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: faltava o padrão de tabela que as outras IAs devem usar para apresentar a lista de comandos. **Toda IA da equipe, ao listar os comandos (comando L ou qualquer pedido de lista), apresenta exatamente neste padrão, sem mudar nada:**
+
+1. **Uma tabela só**, de **2 colunas**, com o cabeçalho exato **Comando | O que faz**. Nada de lista corrida, texto solto, botões ou tabela com outras colunas.
+2. **Todos os comandos do dicionário**, na **mesma ordem** da tabela do dicionário acima, sem omitir nenhum e sem acrescentar comando que não esteja no dicionário.
+3. **Nome do comando em negrito**, igual ao dicionário (ex.: **I**, **H (Hibernar)**, **E (ENCHER5GB)**, **HD**, **HDV**).
+4. **Texto da coluna "O que faz" copiado do dicionário**, sem resumir, sem encurtar e sem reescrever com outras palavras. Paulo tem que saber o que é cada comando lendo a tabela.
+5. **Fonte única:** a lista vigente é só a tabela do dicionário acima. Não criar segunda lista em outro lugar para não confundir; comando novo entra na tabela do dicionário e passa a sair na apresentação automaticamente.
+6. Antes de apresentar, **pegar a lista atualizada neste README no GitHub** (não apresentar de memória nem de foto antiga), porque comando novo pode ter entrado.
+
+Modelo (esqueleto; as linhas são as da tabela do dicionário, todas, na ordem):
+
+| Comando | O que faz |
+|---|---|
+| **I** | (texto exato da linha I do dicionário) |
+| **C** | (texto exato da linha C do dicionário) |
+| … | (todas as demais linhas do dicionário, na mesma ordem, até a última) |
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
