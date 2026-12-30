@@ -3680,20 +3680,20 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 
 | Número | Comando | O que faz |
 |---|---|---|
-| **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
-| **002** | **I** | Continua, fala mais |
-| **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar parar tudo economizar tokens |
-| **005** | **P+link** | Confere página inteira, correto/erro, onde |
-| **006** | **V** | Vigias + relatório central auditoria |
-| **007** | **A** | Atualiza documentação, o que falta |
-| **008** | **A+link** | Página atualizada e quando |
-| **009** | **A+P+link** | Página inteira + atualização |
-| **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota |
-| **012** | **HD** | Tabela HD ativas, total no fim |
-| **013** | **HDV** | Pastas viradas, correto/erro |
-| **014** | **R** | Relatório central auditores, erros quarentena |
+| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos; IA nova recebendo 001 sabe tudo que deve ser feito; se já tiver feito, responde que já está feito |
+| **002** | **I** | Continua, fala mais: seguir explicando o assunto, sem executar outra coisa |
+| **003** | **C** | Abrir por dentro: primeiro a **lista de tudo em que está trabalhando** (pode ser várias coisas ao mesmo tempo) e, **para cada trabalho da lista, separado, sem misturar**, responder as **6 perguntas**: **1) código terminou?** (sim/não, o que falta no código) **2) programa testado?** (sim/não, como testou) **3) funcionou ou deu erro?** (funcionou, ou o erro exato) **4) o que falta?** (o que falta e quantos faltam) **5) registrado na documentação?** (sim/não, onde) **6) funcionando sozinho?** (sem IA fazendo na mão, ou o que ainda depende de IA) |
+| **004** | **H (Hibernar)** | Parar tudo e não gastar tokens |
+| **005** | **P+link** | Conferir a página do link inteira ao vivo: dizer se está correta ou errada, qual é o erro e onde ele está, e se é erro da página ou dado parado; não corrigir sem Paulo mandar |
+| **006** | **V** | Conferir os vigias: vigia parado ou atrasado, última atualização, fila e publicado subindo, erro exato; e trazer o relatório central da auditoria dos auditores |
+| **007** | **A** | Atualizar a documentação (README/índice): o que estava desatualizado, o que foi atualizado, o que falta, última atualização e se está em dia ou atrasado |
+| **008** | **A+link** | Conferir se a página do link foi atualizada e quando foi a última atualização dela |
+| **009** | **A+P+link** | Conferir a página do link inteira e a atualização dela: correto ou errado, qual erro e onde, erro da página ou dado parado, última atualização |
+| **010** | **L** | Listar os comandos nesta tabela padrão: número em uma coluna, comando (letra) em outra e o que faz aberto, para entender cada comando |
+| **011** | **E (ENCHER5GB)** | Abrir por dentro: cota estourada, aproveitar para guardar tudo compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB); quando a cota renovar (21h), só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Ao responder, contar **medido na hora** (nunca de memória): **1) quantos para corrigir** (barrados restantes) **2) quantos para subir** (prontos na máquina esperando Cloudflare) **3) quantos no Cloudflare** (guardados esperando postar) **4) espaço ocupado dos 5 GB** (GB e % ocupados, quanto livre) **5) quantos já postou** (total enviado pelo postador; sent não é publicado) **6) erro** (erro exato do último tick/subida, ou sem erro) **7) hora da última subida** **8) está postando?** (sim/não) **9) já postou quantos hoje?** **10) se não está postando, por quê?** (erro ou acabou a cota) **11) que horas volta a cota** para iniciar a postagem |
+| **012** | **HD** | Verificar o HD e trazer a tabela das pastas ativas (central + 14 disciplinas + resolvedor) atualizada na hora da medição, com tamanho, limite, usado, livre, estado, virada e a linha Total no fim |
+| **013** | **HDV** | Verificar as pastas já viradas (volumes antigos, só leitura): se a ativa é a que grava, se a virada continua só leitura e chamada sem gravar nela, tamanho/limite de cada uma; dizer correto ou o erro exato e onde; não apagar pasta virada e não corrigir sem Paulo mandar |
+| **014** | **R** | Trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos): erros reais, quarentena e o que foi corrigido |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
@@ -3704,8 +3704,6 @@ Numeração dos comandos em 2026-12-30 13:38 America/Sao_Paulo, andradepsageral@
 Colunas separadas em 2026-12-30 13:39 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela de comandos passa a ter **3 colunas — Número | Comando | O que faz** — com a **coluna da numeração separada da coluna das letras** e o **"o que faz" aberto**, escrito por extenso, para ficar mais fácil de entender o que faz cada comando. Vale igual nas duas tabelas (dicionário e padrão L para copiar), que continuam idênticas. Comando novo entra com o próximo número na coluna Número, a letra na coluna Comando e o que faz aberto na terceira coluna, nas duas tabelas, no mesmo commit.
 
 Abrir o "o que faz" do **C** e do **E** em 2026-12-30 13:41 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: na tabela não basta resumir "lista trabalhos, cada um 6 perguntas" nem "ENCHER5GB contar corrigir subir Cloudflare espaço postou erro hora" — tem que abrir um pouco para ver o que tem dentro de cada comando. Linha **003 C** agora traz as 6 perguntas numeradas e o que responder em cada uma, para cada trabalho separado. Linha **011 E** agora traz as contagens numeradas 1 a 11, incluindo o acréscimo da ccbuirapuru de 13:29 (está postando, já postou quantos hoje, se não está postando por quê — erro ou cota — e que horas volta a cota). Vale igual nas duas tabelas (dicionário e padrão L para copiar), que continuam idênticas; toda IA copia a tabela assim, com o C e o E abertos, sem encurtar de volta.
-
-Tabela da foto padrão igual para todas as IAs em 2026-12-30 13:49 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela de comandos é exatamente a da foto que ele apresentou e aprovou — 3 colunas **Número | Comando | O que faz**, linhas **001** a **014** com este texto curto, igual nas duas tabelas (dicionário e padrão L para copiar). Toda IA da equipe apresenta/copia esta tabela exatamente assim, sem alongar, sem resumir de outro jeito, sem trocar palavra, sem acrescentar linha e sem tirar linha. Os detalhes completos de cada comando (as 6 perguntas do **C**, as contagens do **E**, o texto inteiro do **001** etc.) continuam nas notas e seções próprias deste README; na tabela fica só o texto da foto. Comando novo entra com o próximo número nas duas tabelas, no mesmo commit, no mesmo formato curto da foto.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
@@ -3745,37 +3743,39 @@ Acréscimo em 2026-12-30 13:44 America/Sao_Paulo, andradepsageral@gmail.com, por
 
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
+> **AVISO — NÃO MUDAR O PADRÃO QUANDO TIVER ATUALIZAÇÃO (Paulo, 2026-12-30 13:49 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** atualização de comando ou de conteúdo **não autoriza mudar o padrão da tabela**. Ao atualizar, manter exatamente o padrão aprovado: uma tabela só, **3 colunas Número | Comando | O que faz**, coluna da numeração separada da coluna das letras, número e comando em negrito, "o que faz" aberto, mesma ordem, e as duas tabelas (dicionário e padrão L para copiar) **idênticas**, iguais para todas as IAs. Só entra ou muda o conteúdo que Paulo mandar; **o formato só muda se Paulo mandar expressamente mudar o padrão e aprovar o novo padrão mostrado a ele antes**. Sem essa aprovação, nenhuma IA muda coluna, ordem, negrito, texto aberto nem encurta a tabela por conta própria — copia igual. Se uma atualização parecer exigir mudar o formato, parar, mostrar a tabela nova a Paulo e só cadastrar depois que ele aprovar.
+
 Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: faltava o padrão de tabela que as outras IAs devem usar para apresentar a lista de comandos. **Toda IA da equipe, ao listar os comandos (comando L ou qualquer pedido de lista), apresenta exatamente neste padrão, sem mudar nada:**
 
-1. **Uma tabela só**, de **3 colunas**, com o cabeçalho exato **Número | Comando | O que faz**: a **coluna da numeração separada da coluna das letras**, e o **"o que faz" exatamente com o texto curto da foto aprovada por Paulo em 2026-12-30 13:49**. Nada de lista corrida, texto solto, botões ou tabela com outras colunas.
+1. **Uma tabela só**, de **3 colunas**, com o cabeçalho exato **Número | Comando | O que faz**: a **coluna da numeração separada da coluna das letras**, e o **"o que faz" aberto**, escrito por extenso. Nada de lista corrida, texto solto, botões ou tabela com outras colunas.
 2. **Todos os comandos do dicionário**, na **mesma ordem** da tabela do dicionário acima, sem omitir nenhum e sem acrescentar comando que não esteja no dicionário.
-3. **Número em negrito na primeira coluna** (001, 002, 003…) e **nome do comando em negrito na segunda coluna**, igual ao dicionário (ex.: **I**, **H**, **E**, **HD**, **HDV**; o **001** é só número, sem letra —).
-4. **Texto da coluna "O que faz" copiado exatamente da tabela da foto aprovada** (igual à tabela do dicionário acima), sem alongar, sem resumir de outro jeito e sem reescrever com outras palavras. Paulo tem que entender o que faz cada comando só lendo a tabela; o detalhe completo de cada comando fica nas notas e seções próprias deste README.
+3. **Número em negrito na primeira coluna** (001, 002, 003…) e **nome do comando em negrito na segunda coluna**, igual ao dicionário (ex.: **I**, **H (Hibernar)**, **E (ENCHER5GB)**, **HD**, **HDV**; o **001** é só número, sem letra).
+4. **Texto da coluna "O que faz" copiado do dicionário, aberto**, sem resumir, sem encurtar e sem reescrever com outras palavras. Paulo tem que entender o que faz cada comando só lendo a tabela.
 5. **Fonte única:** a lista vigente é só a tabela do dicionário acima. Não criar segunda lista em outro lugar para não confundir; comando novo entra na tabela do dicionário e passa a sair na apresentação automaticamente.
 6. Antes de apresentar, **pegar a lista atualizada neste README no GitHub** (não apresentar de memória nem de foto antiga), porque comando novo pode ter entrado.
 
-**Tabela padrão do comando L, pronta para pegar e copiar (cadastrada em 2026-12-30 13:11 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo):** é esta tabela, do jeito que foi apresentada e aprovada por Paulo, que **toda IA da equipe pega daqui e copia** ao responder o comando **L**. Copiar exatamente assim: mesma ordem, mesmas 3 colunas (Número | Comando | O que faz, numeração separada das letras), número e comando em negrito e o texto da foto do que o comando faz sem mudar, sem alongar nem resumir de novo, sem acrescentar linha e sem tirar linha. Não montar a tabela de memória nem de foto antiga: pegar esta tabela neste README no GitHub e copiar. Comando novo que Paulo criar entra na tabela do dicionário **e nesta tabela padrão, no mesmo commit**, para a cópia continuar sendo a lista vigente; esta tabela padrão não é uma segunda lista solta, é a cópia oficial de apresentação do dicionário.
+**Tabela padrão do comando L, pronta para pegar e copiar (cadastrada em 2026-12-30 13:11 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo):** é esta tabela, do jeito que foi apresentada e aprovada por Paulo, que **toda IA da equipe pega daqui e copia** ao responder o comando **L**. Copiar exatamente assim: mesma ordem, mesmas 3 colunas (Número | Comando | O que faz, numeração separada das letras), número e comando em negrito e o texto aberto do que o comando faz sem mudar, sem resumir de novo, sem acrescentar linha e sem tirar linha. Não montar a tabela de memória nem de foto antiga: pegar esta tabela neste README no GitHub e copiar. Comando novo que Paulo criar entra na tabela do dicionário **e nesta tabela padrão, no mesmo commit**, para a cópia continuar sendo a lista vigente; esta tabela padrão não é uma segunda lista solta, é a cópia oficial de apresentação do dicionário.
 
 ```markdown
 | Número | Comando | O que faz |
 |---|---|---|
-| **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
-| **002** | **I** | Continua, fala mais |
-| **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar parar tudo economizar tokens |
-| **005** | **P+link** | Confere página inteira, correto/erro, onde |
-| **006** | **V** | Vigias + relatório central auditoria |
-| **007** | **A** | Atualiza documentação, o que falta |
-| **008** | **A+link** | Página atualizada e quando |
-| **009** | **A+P+link** | Página inteira + atualização |
-| **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota |
-| **012** | **HD** | Tabela HD ativas, total no fim |
-| **013** | **HDV** | Pastas viradas, correto/erro |
-| **014** | **R** | Relatório central auditores, erros quarentena |
+| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos; IA nova recebendo 001 sabe tudo que deve ser feito; se já tiver feito, responde que já está feito |
+| **002** | **I** | Continua, fala mais: seguir explicando o assunto, sem executar outra coisa |
+| **003** | **C** | Abrir por dentro: primeiro a **lista de tudo em que está trabalhando** (pode ser várias coisas ao mesmo tempo) e, **para cada trabalho da lista, separado, sem misturar**, responder as **6 perguntas**: **1) código terminou?** (sim/não, o que falta no código) **2) programa testado?** (sim/não, como testou) **3) funcionou ou deu erro?** (funcionou, ou o erro exato) **4) o que falta?** (o que falta e quantos faltam) **5) registrado na documentação?** (sim/não, onde) **6) funcionando sozinho?** (sem IA fazendo na mão, ou o que ainda depende de IA) |
+| **004** | **H (Hibernar)** | Parar tudo e não gastar tokens |
+| **005** | **P+link** | Conferir a página do link inteira ao vivo: dizer se está correta ou errada, qual é o erro e onde ele está, e se é erro da página ou dado parado; não corrigir sem Paulo mandar |
+| **006** | **V** | Conferir os vigias: vigia parado ou atrasado, última atualização, fila e publicado subindo, erro exato; e trazer o relatório central da auditoria dos auditores |
+| **007** | **A** | Atualizar a documentação (README/índice): o que estava desatualizado, o que foi atualizado, o que falta, última atualização e se está em dia ou atrasado |
+| **008** | **A+link** | Conferir se a página do link foi atualizada e quando foi a última atualização dela |
+| **009** | **A+P+link** | Conferir a página do link inteira e a atualização dela: correto ou errado, qual erro e onde, erro da página ou dado parado, última atualização |
+| **010** | **L** | Listar os comandos nesta tabela padrão: número em uma coluna, comando (letra) em outra e o que faz aberto, para entender cada comando |
+| **011** | **E (ENCHER5GB)** | Abrir por dentro: cota estourada, aproveitar para guardar tudo compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB); quando a cota renovar (21h), só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Ao responder, contar **medido na hora** (nunca de memória): **1) quantos para corrigir** (barrados restantes) **2) quantos para subir** (prontos na máquina esperando Cloudflare) **3) quantos no Cloudflare** (guardados esperando postar) **4) espaço ocupado dos 5 GB** (GB e % ocupados, quanto livre) **5) quantos já postou** (total enviado pelo postador; sent não é publicado) **6) erro** (erro exato do último tick/subida, ou sem erro) **7) hora da última subida** **8) está postando?** (sim/não) **9) já postou quantos hoje?** **10) se não está postando, por quê?** (erro ou acabou a cota) **11) que horas volta a cota** para iniciar a postagem |
+| **012** | **HD** | Verificar o HD e trazer a tabela das pastas ativas (central + 14 disciplinas + resolvedor) atualizada na hora da medição, com tamanho, limite, usado, livre, estado, virada e a linha Total no fim |
+| **013** | **HDV** | Verificar as pastas já viradas (volumes antigos, só leitura): se a ativa é a que grava, se a virada continua só leitura e chamada sem gravar nela, tamanho/limite de cada uma; dizer correto ou o erro exato e onde; não apagar pasta virada e não corrigir sem Paulo mandar |
+| **014** | **R** | Trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos): erros reais, quarentena e o que foi corrigido |
 ```
 
-**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 3 colunas **Número | Comando | O que faz** (coluna da numeração separada da coluna das letras, por ordem de Paulo em 2026-12-30 13:39, e o "o que faz" com o texto curto da foto aprovada em 2026-12-30 13:49, igual para todas as IAs), número em negrito na primeira coluna, comando em negrito na segunda e, na terceira, o que o comando faz com o texto da foto, na ordem **001, 002 I, 003 C, 004 H, 005 P+link, 006 V, 007 A, 008 A+link, 009 A+P+link, 010 L, 011 E, 012 HD, 013 HDV, 014 R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não alongar nem resumir mudando o texto da foto e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
+**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 3 colunas **Número | Comando | O que faz** (coluna da numeração separada da coluna das letras, por ordem de Paulo em 2026-12-30 13:39, e o "o que faz" aberto para entender cada comando), número em negrito na primeira coluna, comando em negrito na segunda e, na terceira, o que o comando faz por extenso, na ordem **001, 002 I, 003 C, 004 H (Hibernar), 005 P+link, 006 V, 007 A, 008 A+link, 009 A+P+link, 010 L, 011 E (ENCHER5GB), 012 HD, 013 HDV, 014 R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
 **Acréscimo ao comando E em 2026-12-30 13:29 America/Sao_Paulo, ccbuirapuru@gmail.com, por ordem de Paulo:** no comando E, acrescentar: está postando? já postou quantos hoje? se não está postando, por que não está postando — é erro ou acabou a cota? que horas volta a cota para iniciar a postagem?
 
