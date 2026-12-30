@@ -3680,7 +3680,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 
 | Número | Comando | O que faz |
 |---|---|---|
-| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos |
+| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos; IA nova recebendo 001 sabe tudo que deve ser feito; se já tiver feito, responde que já está feito |
 | **002** | **I** | Continua, fala mais: seguir explicando o assunto, sem executar outra coisa |
 | **003** | **C** | Abrir por dentro: primeiro a **lista de tudo em que está trabalhando** (pode ser várias coisas ao mesmo tempo) e, **para cada trabalho da lista, separado, sem misturar**, responder as **6 perguntas**: **1) código terminou?** (sim/não, o que falta no código) **2) programa testado?** (sim/não, como testou) **3) funcionou ou deu erro?** (funcionou, ou o erro exato) **4) o que falta?** (o que falta e quantos faltam) **5) registrado na documentação?** (sim/não, onde) **6) funcionando sozinho?** (sem IA fazendo na mão, ou o que ainda depende de IA) |
 | **004** | **H (Hibernar)** | Parar tudo e não gastar tokens |
@@ -3739,6 +3739,8 @@ DOCUMENTAÇÃO — Tudo que fizer entra no README completo, com dia, hora e quem
 
 RESPOSTA PARA A CENTRAL — Responda assinando pelo seu e-mail, com números contados e prova: quanto guardado compactado no Cloudflare de 5 GB, esperando, enviado, publicado ao vivo, leitura e escrita D1 do dia, corrigidos, faltam corrigir e erro exato se houver. Tudo certo é silêncio. Erro real, avisa na hora.
 
+Acréscimo em 2026-12-30 13:44 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: quando digitar **001** para uma IA nova, ela sabe tudo que deve ser feito por este texto inteiro (documentação, regra dos papers, barrados, ritmo, qualidade, documentação e resposta à central) e começa a fazer sem pedir aval rotineiro. Se a IA já tiver feito o que o **001** manda, ela responde que **já está feito**, com prova/números, sem refazer nem duplicar trabalho.
+
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
 Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: faltava o padrão de tabela que as outras IAs devem usar para apresentar a lista de comandos. **Toda IA da equipe, ao listar os comandos (comando L ou qualquer pedido de lista), apresenta exatamente neste padrão, sem mudar nada:**
@@ -3755,7 +3757,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 ```markdown
 | Número | Comando | O que faz |
 |---|---|---|
-| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos |
+| **001** | — (só número) | Começo do zero neste projeto: ler a documentação, corrigir os papers barrados, guardar compactado no Cloudflare nos 5 GB e postar no automático, 40 a cada 5 minutos; IA nova recebendo 001 sabe tudo que deve ser feito; se já tiver feito, responde que já está feito |
 | **002** | **I** | Continua, fala mais: seguir explicando o assunto, sem executar outra coisa |
 | **003** | **C** | Abrir por dentro: primeiro a **lista de tudo em que está trabalhando** (pode ser várias coisas ao mesmo tempo) e, **para cada trabalho da lista, separado, sem misturar**, responder as **6 perguntas**: **1) código terminou?** (sim/não, o que falta no código) **2) programa testado?** (sim/não, como testou) **3) funcionou ou deu erro?** (funcionou, ou o erro exato) **4) o que falta?** (o que falta e quantos faltam) **5) registrado na documentação?** (sim/não, onde) **6) funcionando sozinho?** (sem IA fazendo na mão, ou o que ainda depende de IA) |
 | **004** | **H (Hibernar)** | Parar tudo e não gastar tokens |
