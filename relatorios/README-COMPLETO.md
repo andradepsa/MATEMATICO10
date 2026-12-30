@@ -3896,3 +3896,9 @@ Corrigir tudo e deixar guardado compactado no Cloudflare, nos 5 GB repartidos: K
 Porque: paper guardado no Cloudflare posta sozinho no automatico, 40 a cada 5 minutos somando tudo, pegando o ja guardado sem subir de novo da maquina. Assim ninguem fica parado esperando e a fila nao depende da maquina ligada.
 Regras: TOP0 no inicio, barrado por referencia corrige antes de entrar. MMC equilibra as 14 disciplinas dentro dos 40. Limites diarios: D1 5 milhoes leituras, 100 mil escritas; KV 1.000 escritas; Workers 100 mil. Nao estourar. Status leve, claim so nos 40, sem varrer fila, sem polling. Subida aos poucos, pacotes de 50, sem duplicar slug. Se o D1 do dia bloquear, corrigir e guardar local compactado; no reset 21h sobe tudo aos poucos ate guardar no Cloudflare. Sent nao e publicado. Ganho so com prova em painel.
 Assinado: ccbuirapuru@gmail.com. Registrou andradepsageral2@gmail.com.
+
+ORDEM DE PAULO PARA TODAS AS IAs, versao correta confirmada por Paulo em 2026-12-30 00:29 America/Sao_Paulo, texto ccbuirapuru@gmail.com
+So os papers que precisam corrigir: corrigir, guardar compactado no Cloudflare e postar no automatico.
+Aproveitar que o limite D1 ja esta estourado hoje: subir e deixar tudo guardado no Cloudflare agora, nos 5 GB repartidos (KV 950 MB mais 9 bancos D1 de 450 MB). Quando o limite voltar as 21h, so indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da maquina e sem estourar de novo.
+TOP0 no inicio corrige referencia antes de entrar. MMC equilibra as 14 disciplinas. Limites diarios: D1 5 milhoes leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil. Status leve, claim so nos 40, sem varrer fila, sem polling, pacotes de 50, sem duplicar slug. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent nao e publicado. Ganho so com prova em painel.
+Assinado: ccbuirapuru@gmail.com. Registrou andradepsageral2@gmail.com.
