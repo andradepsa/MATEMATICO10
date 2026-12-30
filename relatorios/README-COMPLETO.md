@@ -3727,6 +3727,25 @@ Modelo (esqueleto; as linhas são as da tabela do dicionário, todas, na ordem):
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
+### Padrão de apresentação da tabela do comando HD (todas as IAs)
+
+**Padrão aprovado e cadastrado em 2026-12-30 13:06 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **HD**, sem mudar nada:
+
+1. **Uma tabela só**, com o título **Ativas agora - central + 14 disciplinas + resolvedor** e as **8 colunas exatas, nesta ordem: Repo | Nome | Tamanho | Limite | Usado | Livre | Estado | Virada**. Nada de tabela com outras colunas, sem coluna a menos ou a mais.
+2. **Uma linha para cada ativa: 16 linhas** (as 14 disciplinas + Central + Resolvedor, com a Biology na pasta ativa dela), **ordenadas do maior para o menor tamanho**. Não omitir nenhuma ativa.
+3. **Repo** é o nome da disciplina/central/resolvedor (ex.: Philosophy, Central, Resolvedor, Biology); **Nome** é o nome do repositório/volume ativo (ex.: dragonfly-philosophy, dragonfly-2, dragonfly-resolver, dragonfly-biology-2).
+4. **Tamanho** em MB com uma casa decimal; **Limite** de **1 GB** por volume; **Usado** em % com uma casa decimal; **Livre** em MB com uma casa decimal; **Estado** OK ou o erro exato; **Virada** com travessão (—) quando não há virada a fazer.
+5. **Linha Total no fim, em negrito, obrigatória:** **Total | 16 ativas | tamanho somado em MB | 16 GB | % usado do total** (Livre, Estado e Virada vazios na linha Total). Tabela do HD sem a linha Total está errada.
+6. **Valores sempre medidos na hora da medição**, atualizados, nunca os de foto antiga nem de memória. Dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar.
+
+Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior → menor):
+
+| Repo | Nome | Tamanho | Limite | Usado | Livre | Estado | Virada |
+|---|---|---|---|---|---|---|---|
+| Philosophy | dragonfly-philosophy | (MB medido) | 1 GB | (% medido) | (MB medido) | OK | — |
+| … | (todas as demais ativas, na ordem maior → menor) | … | 1 GB | … | … | OK | — |
+| **Total** | **16 ativas** | **(soma em MB)** | **16 GB** | **(% do total)** | | | |
+
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar postagem, sem mexer PORTO SEGURO, home fly nem tabelinha HD.
