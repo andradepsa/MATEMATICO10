@@ -3725,6 +3725,8 @@ Modelo (esqueleto; as linhas são as da tabela do dicionário, todas, na ordem):
 | **C** | (texto exato da linha C do dicionário) |
 | … | (todas as demais linhas do dicionário, na mesma ordem, até a última) |
 
+**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
+
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
 Ordem de Paulo: corrigir os erros reais do relatorio da auditoria, sem parar postagem, sem mexer PORTO SEGURO, home fly nem tabelinha HD.
