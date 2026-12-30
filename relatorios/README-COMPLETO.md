@@ -3680,21 +3680,23 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 
 | Comando | O que faz |
 |---|---|
-| **I** | Continua, fala mais: seguir explicando o assunto, não executar outra coisa. |
-| **C** | Apresentar a lista de tudo em que está trabalhando e, para cada trabalho da lista, responder as 6 perguntas: 1) código terminou? 2) programa testado? 3) funcionou ou deu erro? 4) o que falta? 5) registrado na documentação? 6) funcionando sozinho, sem IA fazendo na mão? Pode estar trabalhando em várias coisas: cada coisa entra na lista com a resposta dela para cada uma das 6 perguntas. |
-| **H (Hibernar)** | Parar tudo e não gastar tokens. |
-| **P+link** | Conferir página inteira ao vivo: correto/errado, qual erro e onde, erro da página ou dado parado; não corrigir sem Paulo mandar. |
-| **V** | Conferir vigias: vigia central Cloudflare, última atualização geral, vigia parado/atrasado, estatística/HD/fila/publicado subindo, erro exato, três vigias extras e três agendamentos, e trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos). |
-| **A** | Atualização da documentação README/índice: o que estava desatualizado, o que foi atualizado, o que falta, última atualização, em dia ou atrasado. |
-| **A+link** | Conferir se a página do link foi atualizada e quando. |
-| **A+P+link** | Conferir página inteira e atualização: correto/errado, erro/onde, página ou dado parado, última atualização. |
-| **L** | Listar os comandos do dicionário neste padrão de tabela, seguindo o **Padrão de apresentação da lista de comandos** logo abaixo desta tabela. |
-| **E (ENCHER5GB)** | Quando a cota estourar, aproveitar a cota estourada para guardar tudo que puder compactado no Cloudflare, até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, MMC equilibrando as 14 disciplinas, pacotes de 50 sem duplicar slug, status leve, claim só nos 40, sem varrer fila, sem polling, respeitando os limites diários (D1 5 milhões leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil). Assim, quando a cota renovar (21h), já está tudo guardado no Cloudflare: só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent não é publicado. Ganho só com prova em painel. |
-| **HD** | Verificar o HD (https://andradepsa.github.io/fly/hd.html) e trazer a tabela **Ativas agora - central + 14 disciplinas + resolvedor** atualizada na hora da medição, neste padrão exato de colunas: **Repo \| Nome \| Tamanho \| Limite \| Usado \| Livre \| Estado \| Virada**. Uma linha para cada ativa (14 disciplinas + Central + Resolvedor + Biology ativa), ordenada do maior para o menor tamanho, limite de 1 GB por volume, Usado em % com barrinha, Livre em MB, Estado (OK ou erro exato) e Virada; fechar com a linha **Total** (tamanho somado, limite total, % usado). Os valores são sempre os medidos na hora, nunca os de foto antiga. Dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar. |
-| **HDV** | Pastas viradas, correto/erro: verificar as pastas já viradas (volumes antigos, só leitura) da central + 14 disciplinas + resolvedor, conferindo se a ativa é a que grava, se a virada continua só leitura e chamada/leitura sem gravar nela, tamanho/limite de cada uma e se o volumes.json aponta ativa e próxima certos; dizer correto ou o erro exato e onde, se é erro da página ou dado parado; não apagar pasta virada e não corrigir sem Paulo mandar. |
-| **R** | Trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos): erros reais, quarentena e o que foi corrigido. |
+| **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
+| **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
+| **H (Hibernar)** | Parar tudo e não gastar tokens |
+| **P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
+| **V** | Confere vigias + relatório central auditoria |
+| **A** | Atualiza documentação README/índice |
+| **A+link** | Página atualizada e quando |
+| **A+P+link** | Página inteira + atualização |
+| **L** | Lista comandos nesta tabela |
+| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5 |
+| **HD** | Tabela HD ativas atualizada |
+| **HDV** | Pastas viradas, correto/erro |
+| **R** | Relatório central auditores |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
+
+Correção da tabela em 2026-12-30 13:15 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela do dicionário acima é a tabela curta da foto aprovada, igual à tabela padrão do comando L logo abaixo, para toda IA pegar e copiar exatamente essa — não a versão longa. Os detalhes completos de cada comando ficam nas notas e seções próprias deste README, sem duplicar na tabela.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
