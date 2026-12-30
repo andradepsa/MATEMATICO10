@@ -3690,7 +3690,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota; local 24h sem parar |
+| **011** | **E** | ENCHER5GB: corrigir, fila local separada (waiting, sent, daemon/vigia, MMC, última subida, erro, 24h), Cloudflare, espaço, volta cota |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3711,6 +3711,8 @@ Tabela da foto padrão igual para todas as IAs em 2026-12-30 13:49 America/Sao_P
 Acréscimo do comando **M** em 2026-12-30 16:24 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: **M** é igual a ver mensagens — conferir as mensagens da equipe/conexões e resumir o que chegou, quem respondeu e o que falta. Linha **015 M** nas duas tabelas (dicionário e padrão L) e foto da tabela atualizada no mesmo commit, sem mudar o padrão nem as outras linhas.
 
 Atualização dos comandos **H** e **E** pela fila local 24 horas em 2026-12-30 16:38 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferidos os comandos **001–015** (dicionário, tabela L, foto e definições), só **004 H** e **011 E** precisavam atualizar. **H** não para os postadores: hibernar é a IA/produção pararem para economizar tokens, postador local + Cloudflare seguem 24h. **E**: a cota é só do Cloudflare (acabou, espera renovar); a fila local não tem essa cota, posta direto pelo GitHub/relay 24h sem parar, teto 40/5 somando os dois. Linhas **004** e **011** atualizadas nas duas tabelas e na foto no mesmo commit, sem mudar o padrão; demais comandos sem contradição.
+
+Dados da fila local no comando **E** em 2026-12-30 16:45 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo ("você não acrescentou os dados da fila local no programa"): o **E (ENCHER5GB)** passa a exigir explicitamente os dados da fila local separados, medidos na hora — waiting local, sent local, daemon+vigia vivos, MMC nas 14 disciplinas, última subida local com hora, erro local e postando 24h sem parar — além de Cloudflare waiting, espaço dos 5 GB, sent do Cloudflare e volta da cota. Não há programa/script próprio do **E** no repo (conferido por busca de código); vale esta definição e o padrão de apresentação abaixo. Linha **011** atualizada nas duas tabelas e na foto no mesmo commit, sem mudar o padrão.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
@@ -3919,7 +3921,7 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, subir, Cloudflare, espaço, postou, erro, hora, postando, hoje, por quê, volta cota; local 24h sem parar |
+| **011** | **E** | ENCHER5GB: corrigir, fila local separada (waiting, sent, daemon/vigia, MMC, última subida, erro, 24h), Cloudflare, espaço, volta cota |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3953,14 +3955,14 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 
 **Criado em 2026-12-30 13:23 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela de comandos (comando **L**) tem que ter o que o comando faz, e o comando **E**, quando Paulo digitar, tem que trazer todas as informações dele de forma bem estruturada. Este é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **E**, sem mudar nada: nem a ordem, nem as linhas, nem as colunas.
 
-**O que o comando E faz (igual à linha E da tabela de comandos):** cota do Cloudflare estourada guardar tudo 5 GB, renovou o Cloudflare posta o guardado 40/5; a fila local posta 24h sem parar e sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida. Ou seja: quando a cota do Cloudflare estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, enquanto o local continua postando; quando a cota renovar (21h), o Cloudflare volta a indexar e postar o guardado junto com o local, 40 a cada 5 minutos somando os dois, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
+**O que o comando E faz (igual à linha E da tabela de comandos):** cota do Cloudflare estourada guardar tudo 5 GB, renovou o Cloudflare posta o guardado 40/5; a fila local posta 24h sem parar e sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay; contar corrigir; dados da fila local separados (waiting local, sent local, daemon+vigia vivos, MMC nas 14 disciplinas, última subida local com hora, erro local, postando 24h sem parar); e Cloudflare (waiting, espaço dos 5 GB, sent do Cloudflare, volta da cota). Ou seja: quando a cota do Cloudflare estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, enquanto o local continua postando; quando a cota renovar (21h), o Cloudflare volta a indexar e postar o guardado junto com o local, 40 a cada 5 minutos somando os dois, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
 
 **Como apresentar, sempre assim:**
 
 1. **Título primeiro, uma linha só:** `E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo`, com a hora da medição feita na hora. Nunca apresentar número de memória, de foto antiga nem de medição anterior.
 2. **Uma tabela só, 3 colunas exatas, nesta ordem: Item | Valor | O que é.** Nada de texto corrido solto, lista sem tabela ou tabela com outras colunas.
-3. **7 linhas, sempre as mesmas, sempre nesta ordem, sem omitir nenhuma e sem acrescentar linha:** 1) Para corrigir; 2) Para subir; 3) No Cloudflare; 4) Espaço ocupado dos 5 GB; 5) Já postou; 6) Erro; 7) Hora última subida.
-4. **Coluna Valor:** só o número medido na hora, com separador de milhar (ex.: 3.710; 210.844). Espaço em GB com duas casas + % ocupada + quanto está livre (ex.: 2,28 GB de 5 GB (45,6%) — livre 2,72 GB). Erro: escrever **sem erro** quando estiver vazio, ou o erro exato quando houver. Hora última subida em HH:MM America/Sao_Paulo. Se algum item não der para medir na hora, escrever **não medido** e o motivo na coluna O que é — nunca inventar número, nunca colocar zero no lugar de não medido.
+3. **13 linhas, sempre as mesmas, sempre nesta ordem, sem omitir nenhuma e sem acrescentar linha:** 1) Para corrigir; 2) Fila local — waiting; 3) Fila local — sent; 4) Fila local — daemon+vigia; 5) Fila local — MMC; 6) Fila local — última subida; 7) Fila local — erro; 8) Fila local — postando 24h; 9) No Cloudflare; 10) Espaço ocupado dos 5 GB; 11) Cloudflare — sent; 12) Está postando / hoje / por quê; 13) Volta da cota. Os dados da fila local vão sempre separados dos do Cloudflare, nunca somados numa linha só.
+4. **Coluna Valor:** só o número medido na hora, com separador de milhar (ex.: 3.710; 210.844). Espaço em GB com duas casas + % ocupada + quanto está livre (ex.: 2,28 GB de 5 GB (45,6%) — livre 2,72 GB). Erro local: escrever **sem erro** quando estiver vazio, ou o erro exato quando houver. Última subida local em HH:MM America/Sao_Paulo. Daemon+vigia: vivos ou o que caiu. MMC: equilibrando as 14 disciplinas dentro do teto 40/5 total, ou o erro exato. Se algum item não der para medir na hora, escrever **não medido** e o motivo na coluna O que é — nunca inventar número, nunca colocar zero no lugar de não medido.
 5. **Coluna O que é:** uma frase curta dizendo o que aquele número significa, igual ao modelo abaixo, para Paulo saber o que é cada linha lendo a tabela. Não trocar o sentido.
 6. **Fecho, uma linha só, depois da tabela:** sent não é publicado; ganho só com prova em painel (com o ganho atual, ex.: ganho R$ 0 sem prova em painel). Nada depois do fecho, salvo Paulo pedir mais.
 
@@ -3972,17 +3974,23 @@ E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo
 | Item | Valor | O que é |
 |---|---|---|
 | **Para corrigir** | (número medido) | Barrados restantes da lista em correção, sem contar os já tratados |
-| **Para subir** | (número medido) | Papers prontos esperando subir da máquina para o Cloudflare (fila local waiting comum + republicação) |
+| **Fila local — waiting** | (número medido) | Papers esperando na fila local da máquina (waiting comum + republicação), separados do Cloudflare |
+| **Fila local — sent** | (número medido) | Total já enviado pelo postador local (sent local); sent não é publicado |
+| **Fila local — daemon+vigia** | vivos / (o que caiu) | Daemon e vigia da fila local vivos, religando sozinho se cair |
+| **Fila local — MMC** | sim / (erro exato) | MMC equilibrando as 14 disciplinas dentro do teto 40/5 no total, nunca 40 por disciplina |
+| **Fila local — última subida** | HH:MM | Hora da última subida do postador local, America/Sao_Paulo |
+| **Fila local — erro** | sem erro / (erro exato) | Erro exato do último tick/subida local; sem erro quando estiver vazio |
+| **Fila local — postando 24h** | sim / não — (por quê) | Fila local postando 24 horas sem parar, sem esperar cota; cota é só do Cloudflare |
 | **No Cloudflare** | (número medido) | Papers guardados compactados esperando postar no buffer (waiting) |
 | **Espaço ocupado dos 5 GB** | (GB medido) de 5 GB ((% medido)%) — livre (GB livre) | Espaço guardado compactado dos 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice) |
-| **Já postou** | (número medido) | Total já enviado pelos dois postadores, local + buffer Cloudflare (sent/sent_total); sent não é publicado |
-| **Erro** | sem erro / (erro exato) | Erro do último tick/subida; sem erro quando estiver vazio |
-| **Hora última subida** | HH:MM | Hora do último tick que postou, local ou Cloudflare, America/Sao_Paulo |
+| **Cloudflare — sent** | (número medido) | Total já enviado pelo postador Cloudflare (sent_total); sent não é publicado |
+| **Está postando / hoje / por quê** | sim / não — (por quê) | Os dois postadores trabalhando, teto 40/5 somando os dois; já postou hoje sim/não; se não, o porquê exato |
+| **Volta da cota** | HH:MM | Hora que volta a cota do Cloudflare, America/Sao_Paulo; a fila local não espera |
 
 Sent não é publicado; ganho R$ 0 sem prova em painel.
 ```
 
-Comando **E** respondido fora deste padrão (sem título com hora da medição, sem a tabela de 3 colunas, faltando alguma das 7 linhas, em outra ordem ou com número de memória) está errado. Item novo que Paulo acrescentar ao comando **E** entra neste modelo, na ordem que ele mandar, no mesmo commit em que a linha **E** da tabela de comandos for atualizada, para a tabela do **L** e este padrão continuarem dizendo a mesma coisa.
+Comando **E** respondido fora deste padrão (sem título com hora da medição, sem a tabela de 3 colunas, faltando alguma das 13 linhas (em especial os dados da fila local separados), em outra ordem ou com número de memória) está errado. Item novo que Paulo acrescentar ao comando **E** entra neste modelo, na ordem que ele mandar, no mesmo commit em que a linha **E** da tabela de comandos for atualizada, para a tabela do **L** e este padrão continuarem dizendo a mesma coisa.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
