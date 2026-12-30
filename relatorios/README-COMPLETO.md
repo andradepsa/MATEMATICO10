@@ -3681,23 +3681,25 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | Comando | O que faz |
 |---|---|
 | **001** | Começo do zero neste projeto: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5 |
-| **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
-| **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **H (Hibernar)** | Parar tudo e não gastar tokens |
-| **P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
-| **V** | Confere vigias + relatório central auditoria |
-| **A** | Atualiza documentação README/índice |
-| **A+link** | Página atualizada e quando |
-| **A+P+link** | Página inteira + atualização |
-| **L** | Lista comandos nesta tabela |
-| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
-| **HD** | Tabela HD ativas atualizada |
-| **HDV** | Pastas viradas, correto/erro |
-| **R** | Relatório central auditores |
+| **002 I** | Continua, fala mais: seguir explicando, não executar outra coisa |
+| **003 C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
+| **004 H (Hibernar)** | Parar tudo e não gastar tokens |
+| **005 P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
+| **006 V** | Confere vigias + relatório central auditoria |
+| **007 A** | Atualiza documentação README/índice |
+| **008 A+link** | Página atualizada e quando |
+| **009 A+P+link** | Página inteira + atualização |
+| **010 L** | Lista comandos nesta tabela |
+| **011 E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
+| **012 HD** | Tabela HD ativas atualizada |
+| **013 HDV** | Pastas viradas, correto/erro |
+| **014 R** | Relatório central auditores |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
 Correção da tabela em 2026-12-30 13:15 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: a tabela do dicionário acima é a tabela curta da foto aprovada, igual à tabela padrão do comando L logo abaixo, para toda IA pegar e copiar exatamente essa — não a versão longa. Os detalhes completos de cada comando ficam nas notas e seções próprias deste README, sem duplicar na tabela.
+
+Numeração dos comandos em 2026-12-30 13:38 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: todos os comandos numerados em sequência nas duas tabelas iguais (dicionário e padrão L para copiar) — **001**, **002 I**, **003 C**, **004 H (Hibernar)**, **005 P+link**, **006 V**, **007 A**, **008 A+link**, **009 A+P+link**, **010 L**, **011 E (ENCHER5GB)**, **012 HD**, **013 HDV**, **014 R**. Comando novo entra com o próximo número da sequência, nas duas tabelas, no mesmo commit.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
@@ -3750,22 +3752,22 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | Comando | O que faz |
 |---|---|
 | **001** | Começo do zero neste projeto: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5 |
-| **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
-| **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **H (Hibernar)** | Parar tudo e não gastar tokens |
-| **P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
-| **V** | Confere vigias + relatório central auditoria |
-| **A** | Atualiza documentação README/índice |
-| **A+link** | Página atualizada e quando |
-| **A+P+link** | Página inteira + atualização |
-| **L** | Lista comandos nesta tabela |
-| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
-| **HD** | Tabela HD ativas atualizada |
-| **HDV** | Pastas viradas, correto/erro |
-| **R** | Relatório central auditores |
+| **002 I** | Continua, fala mais: seguir explicando, não executar outra coisa |
+| **003 C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
+| **004 H (Hibernar)** | Parar tudo e não gastar tokens |
+| **005 P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
+| **006 V** | Confere vigias + relatório central auditoria |
+| **007 A** | Atualiza documentação README/índice |
+| **008 A+link** | Página atualizada e quando |
+| **009 A+P+link** | Página inteira + atualização |
+| **010 L** | Lista comandos nesta tabela |
+| **011 E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5; contar corrigir, subir, Cloudflare, espaço dos 5 GB, já postou, erro e hora última subida |
+| **012 HD** | Tabela HD ativas atualizada |
+| **013 HDV** | Pastas viradas, correto/erro |
+| **014 R** | Relatório central auditores |
 ```
 
-**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **001, I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
+**Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **001, 002 I, 003 C, 004 H (Hibernar), 005 P+link, 006 V, 007 A, 008 A+link, 009 A+P+link, 010 L, 011 E (ENCHER5GB), 012 HD, 013 HDV, 014 R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
 **Acréscimo ao comando E em 2026-12-30 13:29 America/Sao_Paulo, ccbuirapuru@gmail.com, por ordem de Paulo:** no comando E, acrescentar: está postando? já postou quantos hoje? se não está postando, por que não está postando — é erro ou acabou a cota? que horas volta a cota para iniciar a postagem?
 
