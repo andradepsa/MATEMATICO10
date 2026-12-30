@@ -3745,6 +3745,9 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
+
+**Acréscimo ao comando E em 2026-12-30 13:29 America/Sao_Paulo, ccbuirapuru@gmail.com, por ordem de Paulo:** no comando E, acrescentar: está postando? já postou quantos hoje? se não está postando, por que não está postando — é erro ou acabou a cota? que horas volta a cota para iniciar a postagem?
+
 ### Padrão de apresentação da tabela do comando HD (todas as IAs)
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:06 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **HD**, sem mudar nada:
