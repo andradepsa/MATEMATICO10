@@ -3901,6 +3901,19 @@ if __name__ == '__main__':
     print('leva ok; espera a fila local baixar antes da proxima leva')
 ```
 
+### Auditoria do 001 — instalação do zero sem dúvida (Paulo, 2026-12-30 18:10 America/Sao_Paulo)
+
+Acréscimo em 2026-12-30 18:10 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferido o **001** inteiro (texto original + renovação TOP0→TOP1/alternância). Faltava a ordem de instalação e a precedência; fica assim, sem mudar padrão nem tabelas. **Precedência:** onde o texto original e a renovação divergirem, vale a renovação mais nova — em especial, aprovado no TOP0 **não** volta ao Cloudflare; vai só ao TOP1 dentro da máquina. Guardar no Cloudflare 5 GB é estoque/barrado corrigido aguardando pelo fluxo, não aprovado do TOP0 em loop.
+
+**Checklist da IA nova, nesta ordem, testando com 1 antes de ligar tudo:**
+1. Identidade: assinar o próprio e-mail; central é andradepsageral2@gmail.com. Sem parte atribuída, não pegar barrado de outra IA: pedir à central a sua parte/lista e aguardar atribuição; enquanto isso só instalar e testar.
+2. Ler este README inteiro, comandos **000–016** e páginas ligadas no 001 (organograma, Dragonfly, Statistics, HD, fila, diagnóstico, resolvedor, TOPs https://andradepsa.github.io/fly/tops.html). Tabela de comando na tela: só mostrar com aviso, não ler em voz; internamente ler tudo.
+3. Programinhas: neste repo `program/comandos.py` e `program/u.py`; chamar comando = executar e mostrar a saída. Fila local: `program/instalar_fila.py` + `program/fila_instalada.py` no repo andradepsa/dragonfly. Reinstalação pode sobrescrever correções locais: reaplicar JSON puro sem gzip, pedaços até 4/300KB somando 40, retry sem duplicar, 422 só barra reprovado.
+4. Cloudflare só na própria conta, sem gastar: pacote `program/pacote-cloudflare-outras-ias/` no repo andradepsa/dragonfly; Worker relay e Worker buffer separados, nunca sobrescrever relay; D1/KV próprios, 5 GB repartidos KV 950 MB + 9 D1 de 450 MB; Cron */5; status leve/claim só 40. Token/chave só da própria IA, no cofre/binding/tela segura de Paulo quando só ele pode digitar; nunca em chat, README, código ou e-mail. Sem acesso/token, parar nessa etapa e relatar erro exato — não inventar acesso nem usar conta de outra IA.
+5. Mesmo submitter no relay para fila local + buffer, teto 40/5 total somando os dois e as 14 disciplinas, MMC. Fila local 24h com daemon+vigia únicos; cota é só do Cloudflare, local não espera reset 21h America/Sao_Paulo.
+6. Teste com 1 paper aprovado pelo fluxo: corrigir/gate, enfileirar, segunda passagem duplicate sem reenviar, inbox no GitHub, publicado só com página ao vivo + PDF/LaTeX + código resolvendo. Sent/inbox não é publicado. Só depois levas pequenas/pacotes de 50.
+7. Relato: quanto subiu **hoje no dia**; acumulado só rotulado desde quando e se perguntarem total geral. Registrar no README dia/hora/quem/prova e responder à central assinado. Já feito responde já feito com prova, sem refazer.
+
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
 > **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando. Só vale ao mostrar na tela, para não gastar token; internamente, para modificar, a IA lê tudo (Paulo, 2026-12-30 16:51 America/Sao_Paulo).
