@@ -3912,6 +3912,8 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 
 **Tabela padrão do comando L, pronta para pegar e copiar (cadastrada em 2026-12-30 13:11 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo):** é esta tabela, do jeito que foi apresentada e aprovada por Paulo, que **toda IA da equipe pega daqui e copia** ao responder o comando **L**. Copiar exatamente assim: mesma ordem, mesmas 3 colunas (Número | Comando | O que faz, numeração separada das letras), número e comando em negrito e o texto da foto do que o comando faz sem mudar, sem alongar nem resumir de novo, sem acrescentar linha e sem tirar linha. Não montar a tabela de memória nem de foto antiga: pegar esta tabela neste README no GitHub e copiar. Comando novo que Paulo criar entra na tabela do dicionário **e nesta tabela padrão, no mesmo commit**, para a cópia continuar sendo a lista vigente; esta tabela padrão não é uma segunda lista solta, é a cópia oficial de apresentação do dicionário.
 
+**Apresentação do L (Paulo, 2026-12-30 16:48 America/Sao_Paulo):** a tabela que Paulo puxar começa com o aviso escrito no início — **"AVISO: NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item"** — e a IA só mostra a tabela, sem ler em voz.
+
 ```markdown
 | Número | Comando | O que faz |
 |---|---|---|
