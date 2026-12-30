@@ -3682,7 +3682,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 |---|---|
 | **I** | Continua, fala mais: seguir explicando o assunto, não executar outra coisa. |
 | **C** | Apresentar a lista de tudo em que está trabalhando e, para cada trabalho da lista, responder as 6 perguntas: 1) código terminou? 2) programa testado? 3) funcionou ou deu erro? 4) o que falta? 5) registrado na documentação? 6) funcionando sozinho, sem IA fazendo na mão? Pode estar trabalhando em várias coisas: cada coisa entra na lista com a resposta dela para cada uma das 6 perguntas. |
-| **Hibernar** | Parar tudo e não gastar tokens. |
+| **H (Hibernar)** | Parar tudo e não gastar tokens. |
 | **P+link** | Conferir página inteira ao vivo: correto/errado, qual erro e onde, erro da página ou dado parado; não corrigir sem Paulo mandar. |
 | **V** | Conferir vigias: vigia central Cloudflare, última atualização geral, vigia parado/atrasado, estatística/HD/fila/publicado subindo, erro exato, três vigias extras e três agendamentos, e trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos). |
 | **A** | Atualização da documentação README/índice: o que estava desatualizado, o que foi atualizado, o que falta, última atualização, em dia ou atrasado. |
@@ -3691,6 +3691,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **L** | Listar os comandos do dicionário neste padrão de tabela. |
 | **E (ENCHER5GB)** | Quando a cota estourar, aproveitar a cota estourada para guardar tudo que puder compactado no Cloudflare, até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, MMC equilibrando as 14 disciplinas, pacotes de 50 sem duplicar slug, status leve, claim só nos 40, sem varrer fila, sem polling, respeitando os limites diários (D1 5 milhões leituras e 100 mil escritas; KV 1.000 escritas; Workers 100 mil). Assim, quando a cota renovar (21h), já está tudo guardado no Cloudflare: só indexa e posta o guardado, 40 a cada 5 minutos somando tudo, sem re-subir da máquina e sem estourar de novo. Se bloquear, guarda local compactado e sobe no reset aos poucos. Sent não é publicado. Ganho só com prova em painel. |
 | **HD** | Verificar o HD (https://andradepsa.github.io/fly/hd.html) e trazer a tabela **Ativas agora - central + 14 disciplinas + resolvedor** atualizada na hora da medição, neste padrão exato de colunas: **Repo \| Nome \| Tamanho \| Limite \| Usado \| Livre \| Estado \| Virada**. Uma linha para cada ativa (14 disciplinas + Central + Resolvedor + Biology ativa), ordenada do maior para o menor tamanho, limite de 1 GB por volume, Usado em % com barrinha, Livre em MB, Estado (OK ou erro exato) e Virada; fechar com a linha **Total** (tamanho somado, limite total, % usado). Os valores são sempre os medidos na hora, nunca os de foto antiga. Dizer se é erro da página ou dado parado; não corrigir sem Paulo mandar. |
+| **R** | Trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos): erros reais, quarentena e o que foi corrigido. |
 
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
@@ -3922,3 +3923,15 @@ Conversa Paulo com ccbuirapuru registrada 2026-12-30 01:00 America/Sao_Paulo, re
 
 ## Virada 1 GB todas pastas/projetos (2026-12-30 09:20 America/Sao_Paulo, ccbuirapuru@gmail.com)
 Ordem Paulo: programe a virada e coloque no HD com secao para cada pasta de cada projeto. Indice TOP 9 seguido: central+14 pelo program/volume_flip.py + volumes.json, resolvedor pelo sync-data, demais pastas pelo program/volume_flip_all.py + volumes-all.json (76 pastas, 6 projetos), chamado pelo mesmo volume-check. Regra: 95% prepara proxima -2,-3..., 1 GB vira active, antiga continua chamada, nada apaga/move. HD https://andradepsa.github.io/fly/hd.html com secao por projeto/pasta, tamanho ao vivo, limite 1 GB, proxima e estado. Teste seco provado sem duplicar delegado.
+
+## Atualização de documentação comando A (2026-12-30 12:42 America/Sao_Paulo, andradepsageral@gmail.com)
+
+Estava desatualizado: tabela de comandos sem a letra **H** do Hibernar (ordem de Paulo 12:24) e sem o comando **R** do relatório central da auditoria dos auditores (ordem de Paulo 12:16-12:17; o V já trazia o relatório, faltava a letra própria); carimbo de versão do organograma (relatorios/index.html) parado em 2026-12-29 18:27; sem registro da correção da auditoria TOP de hoje e da expansão Durable Objects/Worker v5 desta conta.
+
+Atualizado nesta rodada: **H (Hibernar)** e **R** na tabela de comandos; carimbo do organograma para 2026-12-30 12:42 (o organograma só mostra/busca este README fonte única, sem duplicar texto).
+
+Registro auditoria TOP 2026-12-30: auditoria_top.py (Auditor 1 a 35, Auditor 20 vigia todos) rodada em dry-run deu 14 erros reais e 16 em quarentena; causa era ler o repo central velho dragonfly em vez do ativo dragonfly-2 (volumes.json) e tratar cópia local parcial como programa sumido. Corrigido em program/auditoria_top.py no repo andradepsa/dragonfly, commit 596d7d9eba7d2107a7d79606c1fb07e83565bfea; nova rodada dry-run: erros reais 0, quarentena 10 (nenhuma é erro real). Não era erro de conta nem de publicação.
+
+Registro expansão Cloudflare andradepsageral 2026-12-29/30: papers do geral3 (50.000 + 55.844 = 105.844 validados, sem duplicar) guardados em Durable Objects atrás da fila; Worker dragonfly-buffer-andradepsageral v5 com 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice), source=auto pela fração do teto, status leve por contadores, claim só 40, teto 40 a cada 5 minutos somando tudo. DO antigo drenando sem mover. Sent não é publicado; ganho só com prova em painel (R$ 0).
+
+O que falta: manifesto slug a slug dos barrados 71.232 (parte andradepsageral extra6/pack-076 a lote3/pack-033) ainda não chegou; TOP0 segue corrigindo a lista global; pacote Cloudflare para outras IAs ainda não registra Durable Objects/Worker v5. Última atualização antes desta: 2026-12-30 12:36 (padrão tabela HD, commit 4579ec3). Documentação em dia nesta rodada.
