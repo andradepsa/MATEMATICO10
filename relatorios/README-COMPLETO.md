@@ -3717,13 +3717,25 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 5. **Fonte única:** a lista vigente é só a tabela do dicionário acima. Não criar segunda lista em outro lugar para não confundir; comando novo entra na tabela do dicionário e passa a sair na apresentação automaticamente.
 6. Antes de apresentar, **pegar a lista atualizada neste README no GitHub** (não apresentar de memória nem de foto antiga), porque comando novo pode ter entrado.
 
-Modelo (esqueleto; as linhas são as da tabela do dicionário, todas, na ordem):
+**Tabela padrão do comando L, pronta para pegar e copiar (cadastrada em 2026-12-30 13:11 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo):** é esta tabela, do jeito que foi apresentada e aprovada por Paulo, que **toda IA da equipe pega daqui e copia** ao responder o comando **L**. Copiar exatamente assim: mesma ordem, mesmas 2 colunas, comando em negrito e o texto do que o comando é/faz sem mudar, sem resumir de novo, sem acrescentar linha e sem tirar linha. Não montar a tabela de memória nem de foto antiga: pegar esta tabela neste README no GitHub e copiar. Comando novo que Paulo criar entra na tabela do dicionário **e nesta tabela padrão, no mesmo commit**, para a cópia continuar sendo a lista vigente; esta tabela padrão não é uma segunda lista solta, é a cópia oficial de apresentação do dicionário.
 
+```markdown
 | Comando | O que faz |
 |---|---|
-| **I** | (texto exato da linha I do dicionário) |
-| **C** | (texto exato da linha C do dicionário) |
-| … | (todas as demais linhas do dicionário, na mesma ordem, até a última) |
+| **I** | Continua, fala mais: seguir explicando, não executar outra coisa |
+| **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
+| **H (Hibernar)** | Parar tudo e não gastar tokens |
+| **P+link** | Confere página inteira, correto/erro, não corrige sem mandar |
+| **V** | Confere vigias + relatório central auditoria |
+| **A** | Atualiza documentação README/índice |
+| **A+link** | Página atualizada e quando |
+| **A+P+link** | Página inteira + atualização |
+| **L** | Lista comandos nesta tabela |
+| **E (ENCHER5GB)** | Cota estourada guardar tudo 5 GB, renovou posta 40/5 |
+| **HD** | Tabela HD ativas atualizada |
+| **HDV** | Pastas viradas, correto/erro |
+| **R** | Relatório central auditores |
+```
 
 **Padrão aprovado e cadastrado em 2026-12-30 13:04 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário — uma tabela só, 2 colunas **Comando | O que faz**, comando em negrito na primeira coluna e, na segunda, o que o comando é/faz, na ordem **I, C, H (Hibernar), P+link, V, A, A+link, A+P+link, L, E (ENCHER5GB), HD, HDV, R** — é o padrão que **todas as IAs da equipe** devem usar para apresentar a lista de comandos. Na tabela tem que aparecer o que é cada comando; não apresentar só a letra, não resumir a ponto de mudar o sentido e não trocar o texto do dicionário. Comando novo que Paulo criar entra na tabela do dicionário e passa a sair nesta apresentação, na ordem do dicionário, sem criar segunda lista.
 
