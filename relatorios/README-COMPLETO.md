@@ -3678,7 +3678,7 @@ Paulo mandou: programa TOP36 tem que rodar sozinho automatico, sem IA acionando 
 
 Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guardando o que significa cada comando dele, como um dicionário de comandos. Comando novo que Paulo criar entra aqui, sem apagar os anteriores. Se o comando já tiver seção própria neste README, aqui fica só o resumo e o apontamento para a seção completa, sem duplicar o texto inteiro.
 
-> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando.
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando. Só vale ao mostrar na tela, para não gastar token; internamente, para modificar, a IA lê tudo (Paulo, 2026-12-30 16:51 America/Sao_Paulo).
 
 | Número | Comando | O que faz |
 |---|---|---|
@@ -3893,7 +3893,7 @@ if __name__ == '__main__':
 
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
-> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando.
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:48 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** ao puxar **L** ou qualquer listagem de comandos, **só mostrar a tabela, sem falar/ler a tabela toda em voz e sem explicar item por item**. Paulo já sabe o que é cada comando. Só vale ao mostrar na tela, para não gastar token; internamente, para modificar, a IA lê tudo (Paulo, 2026-12-30 16:51 America/Sao_Paulo).
 
 > **AVISO — NÃO MUDAR O PADRÃO QUANDO TIVER ATUALIZAÇÃO (Paulo, 2026-12-30 13:49 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** atualização de comando ou de conteúdo **não autoriza mudar o padrão da tabela**. Manter exatamente o padrão aprovado: uma tabela só, **3 colunas Número | Comando | O que faz**, numeração separada das letras, número e comando em negrito, "o que faz" com o texto curto da foto aprovada, mesma ordem, duas tabelas (dicionário e padrão L) idênticas, iguais para todas as IAs. Só entra/muda o conteúdo que Paulo mandar; o formato só muda se Paulo mandar expressamente e aprovar o novo padrão mostrado antes. Sem aprovação, nenhuma IA muda coluna, ordem, negrito nem texto — copia igual.
 
@@ -3915,6 +3915,8 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 **Apresentação do L (Paulo, 2026-12-30 16:48 America/Sao_Paulo):** a tabela que Paulo puxar começa com o aviso escrito no início — **"AVISO: NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item"** — e a IA só mostra a tabela, sem ler em voz.
 
 ```markdown
+**NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item**
+
 | Número | Comando | O que faz |
 |---|---|---|
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
@@ -3940,6 +3942,8 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 
 ### Padrão de apresentação da tabela do comando HD (todas as IAs)
 
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:51 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** só nas **tabelas dos comandos**, no início da tabela que Paulo puxar/mostrar na tela: **só mostrar, sem ler em voz e sem explicar item por item**, para não gastar token. Isto é só na hora de mostrar na tela; **internamente, para modificar, a IA lê tudo**.
+
 **Padrão aprovado e cadastrado em 2026-12-30 13:06 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela apresentada a ele nesse horário é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **HD**, sem mudar nada:
 
 1. **Uma tabela só**, com o título **Ativas agora - central + 14 disciplinas + resolvedor** e as **8 colunas exatas, nesta ordem: Repo | Nome | Tamanho | Limite | Usado | Livre | Estado | Virada**. Nada de tabela com outras colunas, sem coluna a menos ou a mais.
@@ -3951,6 +3955,8 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 
 Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior → menor):
 
+**NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item**
+
 | Repo | Nome | Tamanho | Limite | Usado | Livre | Estado | Virada |
 |---|---|---|---|---|---|---|---|
 | Philosophy | dragonfly-philosophy | (MB medido) | 1 GB | (% medido) | (MB medido) | OK | — |
@@ -3958,6 +3964,8 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 | **Total** | **16 ativas** | **(soma em MB)** | **16 GB** | **(% do total)** | | | |
 
 ### Padrão de apresentação do comando E (ENCHER5GB) (todas as IAs)
+
+> **AVISO PARA AS IAs — NÃO LER A TABELA EM VOZ (Paulo, 2026-12-30 16:51 America/Sao_Paulo, registrado por andradepsageral@gmail.com):** só nas **tabelas dos comandos**, no início da tabela que Paulo puxar/mostrar na tela: **só mostrar, sem ler em voz e sem explicar item por item**, para não gastar token. Isto é só na hora de mostrar na tela; **internamente, para modificar, a IA lê tudo**.
 
 **Criado em 2026-12-30 13:23 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela de comandos (comando **L**) tem que ter o que o comando faz, e o comando **E**, quando Paulo digitar, tem que trazer todas as informações dele de forma bem estruturada. Este é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **E**, sem mudar nada: nem a ordem, nem as linhas, nem as colunas.
 
@@ -3975,6 +3983,8 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 Modelo pronto para pegar e copiar (trocar só os valores pelos medidos na hora; as linhas, a ordem e a coluna O que é ficam iguais):
 
 ```markdown
+**NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item**
+
 E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo
 
 | Item | Valor | O que é |
