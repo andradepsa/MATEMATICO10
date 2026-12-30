@@ -3684,7 +3684,7 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **C** | Apresentar a lista de tudo em que está trabalhando e, para cada trabalho da lista, responder as 6 perguntas: 1) código terminou? 2) programa testado? 3) funcionou ou deu erro? 4) o que falta? 5) registrado na documentação? 6) funcionando sozinho, sem IA fazendo na mão? Pode estar trabalhando em várias coisas: cada coisa entra na lista com a resposta dela para cada uma das 6 perguntas. |
 | **Hibernar** | Parar tudo e não gastar tokens. |
 | **P+link** | Conferir página inteira ao vivo: correto/errado, qual erro e onde, erro da página ou dado parado; não corrigir sem Paulo mandar. |
-| **V** | Conferir vigias: vigia central Cloudflare, última atualização geral, vigia parado/atrasado, estatística/HD/fila/publicado subindo, erro exato, três vigias extras e três agendamentos. |
+| **V** | Conferir vigias: vigia central Cloudflare, última atualização geral, vigia parado/atrasado, estatística/HD/fila/publicado subindo, erro exato, três vigias extras e três agendamentos, e trazer o relatório central da auditoria dos auditores (Auditor 1 a 35, Auditor 20 vigia todos). |
 | **A** | Atualização da documentação README/índice: o que estava desatualizado, o que foi atualizado, o que falta, última atualização, em dia ou atrasado. |
 | **A+link** | Conferir se a página do link foi atualizada e quando. |
 | **A+P+link** | Conferir página inteira e atualização: correto/errado, erro/onde, página ou dado parado, última atualização. |
@@ -3694,6 +3694,8 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 Atualização da tabela em 2026-12-30 12:08 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: padrão de tabela ao listar os comandos (comando L), acréscimo do comando **E (ENCHER5GB)** e **Hibernar** ficando só o comando de parar tudo e não gastar tokens.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
+
+Acréscimo ao comando **V** em 2026-12-30 12:16 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando V, além de conferir os vigias, trazer o relatório central da auditoria dos auditores.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
