@@ -3685,14 +3685,14 @@ Decisão de Paulo em 2026-12-29: criar esta parte no README único para ir guard
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
 | **002** | **I** | Continua, fala mais |
 | **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postadores seguem 24h |
+| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postador Cloudflare segue 24h |
 | **005** | **P+link** | Confere página inteira, correto/erro, onde |
 | **006** | **V** | Vigias + relatório central auditoria |
 | **007** | **A** | Atualiza documentação, o que falta |
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, fila local separada (waiting, sent, daemon/vigia, MMC, última subida, erro, 24h), Cloudflare, espaço, volta cota |
+| **011** | **E** | ENCHER5GB: corrigir, só Cloudflare 5 GB (waiting, espaço, sent, MMC, última subida, erro), volta cota |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3720,11 +3720,9 @@ Acréscimo do comando **000** em 2026-12-30 17:40 America/Sao_Paulo, andradepsag
 
 Programinha do **016 U** em 2026-12-30 17:47 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: quando Paulo chamar **U** (ou **016**), a IA executa o programinha `program/u.py` deste repo (`python3 program/u.py`, executável local) e mostra a tabela que ele devolve — 10 últimos papers publicados, título com link, disciplina, horário de São Paulo, código identificador — sem montar a lista na mão e sem ler a tabela em voz. Fonte do programinha: índice central `articles-index.json` (campo `latest`/`indexed_at`), sem API do GitHub. Testado em 2026-12-30: 10 linhas, ~2,6s. Sem mudar o padrão nem as linhas das tabelas.
 
-Programinhas dos comandos **000–016** em 2026-12-30 17:52 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: chamar comando = executar `python3 program/comandos.py <número ou letra> [link]` e mostrar o que ele devolve, sem montar na mão e sem ler tabela em voz. Automáticos sozinhos: **000/010** tabela, **004** postadores, **005/008/009** página HTTP, **006** vigias/fila, **011** fila local/última subida, **012/013** volumes/viradas, **016** últimos 10. Parciais (programa mede, IA completa): **003, 011 Cloudflare, 014**. Dependem da IA: **001, 002, 007, 015**. Testados um a um em 2026-12-30, todos responderam. Sem mudar padrão nem linhas das tabelas.
+Programinhas dos comandos **000–016** em 2026-12-30 17:52 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: chamar comando = executar `python3 program/comandos.py <número ou letra> [link]` e mostrar o que ele devolve, sem montar na mão e sem ler tabela em voz. Automáticos sozinhos: **000/010** tabela, **004** postadores, **005/008/009** página HTTP, **006** vigias, **011** só Cloudflare, **012/013** volumes/viradas, **016** últimos 10. Parciais (programa mede, IA completa): **003, 011, 014**. Dependem da IA: **001, 002, 007, 015**. Testados um a um em 2026-12-30, todos responderam. Sem mudar padrão nem linhas das tabelas.
 
-Atualização dos comandos **H** e **E** pela fila local 24 horas em 2026-12-30 16:38 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferidos os comandos **001–015** (dicionário, tabela L, foto e definições), só **004 H** e **011 E** precisavam atualizar. **H** não para os postadores: hibernar é a IA/produção pararem para economizar tokens, postador local + Cloudflare seguem 24h. **E**: a cota é só do Cloudflare (acabou, espera renovar); a fila local não tem essa cota, posta direto pelo GitHub/relay 24h sem parar, teto 40/5 somando os dois. Linhas **004** e **011** atualizadas nas duas tabelas e na foto no mesmo commit, sem mudar o padrão; demais comandos sem contradição.
 
-Dados da fila local no comando **E** em 2026-12-30 16:45 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo ("você não acrescentou os dados da fila local no programa"): o **E (ENCHER5GB)** passa a exigir explicitamente os dados da fila local separados, medidos na hora — waiting local, sent local, daemon+vigia vivos, MMC nas 14 disciplinas, última subida local com hora, erro local e postando 24h sem parar — além de Cloudflare waiting, espaço dos 5 GB, sent do Cloudflare e volta da cota. Não há programa/script próprio do **E** no repo (conferido por busca de código); vale esta definição e o padrão de apresentação abaixo. Linha **011** atualizada nas duas tabelas e na foto no mesmo commit, sem mudar o padrão.
 
 Acréscimo ao comando **C** em 2026-12-30 12:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: no comando C, apresentar a lista do que está trabalhando e a resposta das 6 perguntas para cada uma das coisas em que está trabalhando.
 
@@ -3736,7 +3734,6 @@ Padrão da tabela do comando **HD** em 2026-12-30 12:36 America/Sao_Paulo, andra
 
 Acréscimo do comando **HDV** em 2026-12-30 12:57 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: HDV é pastas viradas, correto/erro.
 
-Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:20 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além de guardar tudo compactado no Cloudflare quando a cota estourar e o Cloudflare postar o guardado 40/5 quando renovar — a fila local segue postando 24h sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay —, trazer sempre estas 4 contagens medidas na hora (nunca de memória nem de medição antiga): 1) **quantos tem para corrigir** (barrados restantes da lista em correção, sem contar os já tratados); 2) **quantos tem para subir** (papers prontos esperando subir da máquina para o Cloudflare; fila local waiting comum + republicação); 3) **quantos tem no Cloudflare** (papers guardados esperando postar no buffer, waiting); 4) **quanto espaço ocupado dos 5 GB** (bytes/GB guardados compactados de 5 GB repartidos KV 950 MB + 9 bancos D1 de 450 MB, com a % ocupada). Sent não é publicado; ganho só com prova em painel.
 
 Acréscimo ao comando **E (ENCHER5GB)** em 2026-12-30 13:22 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: ao responder o comando **E**, além das 4 contagens acima, trazer também, medidos na hora: 5) **quantos já postou** (total já enviado pelos dois postadores, local + buffer Cloudflare, sent/sent_total; sent não é publicado); 6) **erro** (o erro exato do último tick/subida, ou dizer sem erro quando estiver vazio); 7) **hora da última subida** (hora do último tick que postou, local ou Cloudflare, em America/Sao_Paulo). Ganho só com prova em painel.
 
@@ -3762,157 +3759,9 @@ RESPOSTA PARA A CENTRAL — Responda assinando pelo seu e-mail, com números con
 
 Acréscimo em 2026-12-30 13:44 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: quando digitar **001** para uma IA nova, ela sabe tudo que deve ser feito por este texto inteiro (documentação, regra dos papers, barrados, ritmo, qualidade, documentação e resposta à central) e começa a fazer sem pedir aval rotineiro. Se a IA já tiver feito o que o **001** manda, ela responde que **já está feito**, com prova/números, sem refazer nem duplicar trabalho.
 
-### Renovação do comando 001 — TOP0→TOP1 e alternância Cloudflare + máquina local (Paulo, 2026-12-30 16:13 America/Sao_Paulo)
+### Renovação do comando 001 — só Cloudflare (Paulo, 2026-12-30 22:32 America/Sao_Paulo)
 
-Acréscimo em 2026-12-30 16:13 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: o texto do **001** acima continua valendo, renovado só com o que foi provado nesta conta. Tabela de comandos sem mudar padrão nem foto (a linha do **001** não mudou).
-
-**Regra nova, simples:** aprovado no TOP0 vai só para o TOP1, dentro da máquina, e o TOP1 segue o fluxo pelos demais TOPs até publicar. Aprovado nunca volta para o Cloudflare (volta para reconferência e cria loop infinito) e nunca vai direto para publicação pulando etapa. Barrado volta para correção; erro fora da lista positiva do TOP0 (TOP0 só corrige referência/base teórica) vai para as Muses; reprovado de vez/errado vai para exclusão no TOP17. O estoque fica no Cloudflare, só se pega um pouquinho por vez em levas pequenas. Postador do Cloudflare e postador da máquina local trabalham sempre os dois, redundância permanente mesmo depois que a cota voltar às 21h, teto **40 no total a cada 5 minutos por IA somando os dois** (nunca 40+40, mesmo submitter no relay). Tirar do Cloudflare e enfileirar local não chama o GitHub; postagem ao GitHub continua no teto, sem commit em massa nem varredura. Qualquer 403/429/limite do GitHub ou do Cloudflare: parar a alternância e deixar o resto como está.
-
-Assinatura: andradepsageral@gmail.com · 2026-12-30 16:13 America/Sao_Paulo · ordem de Paulo
-
-**Esclarecimento fila local 24 horas (Paulo, 2026-12-30 16:35 America/Sao_Paulo, andradepsageral@gmail.com):** a fila/programa local no computador de cada IA funciona **24 horas por dia, sem parar**. Daemon + vigia sempre vivos, o vigia religa o daemon sozinho se cair (um único, sem duplicar). **A cota é só do Cloudflare: acabou, espera renovar, não tem jeito. A fila local não tem essa cota, porque posta direto pelo GitHub/relay. Não é para esperar renovar a cota do Cloudflare nem o reset (ex.: 21h) para postar local:** se a cota do Cloudflare acabar, a máquina local continua postando sozinha; quando a cota voltar, Cloudflare + local continuam **sempre os dois** trabalhando. Teto continua **40 no total a cada 5 minutos por IA somando os dois** (nunca 40+40), com **MMC equilibrando as 14 disciplinas** dentro desse teto. Fila local parada esperando cota está errada: religar na hora e relatar sim/não com prova/números (daemon/vigia, waiting, MMC, último sent), assinado pelo próprio e-mail.
-
-## O desenho, simples
-- O estoque fica no Cloudflare. Não esvaziar o Cloudflare, não tirar tudo de uma vez.
-- Dois postadores sempre trabalhando, redundância permanente (mesmo depois que a cota voltar às 21h): (a) o postador do Cloudflare (Worker buffer, Cron */5) e (b) o postador da máquina local (fila local). Nunca ficar sem enviar.
-- Teto **40 papers no total a cada 5 minutos por IA, somando os dois**. Nunca 40+40. Os dois usam o mesmo submitter no relay, que barra acima do teto (429 interno do relay = teto compartilhado funcionando, não é erro do GitHub).
-- Aprovado no TOP0 vai só para o TOP1, dentro da máquina, e o TOP1 segue o fluxo pelos demais TOPs até publicar. Aprovado nunca volta para o Cloudflare (volta para reconferência = loop infinito) e nunca vai direto para publicação pulando etapa.
-- Barrado volta para correção. Erro fora da lista positiva do TOP0 (TOP0 só corrige referência/base teórica) vai para as Muses corrigirem. Reprovado de vez/errado vai para exclusão no TOP17.
-- Segurança GitHub: tirar do Cloudflare e enfileirar local não chama o GitHub. Postagem ao GitHub continua no teto 40/5, sem commit em massa, sem varredura de API. Qualquer 403/429/limite do GitHub ou do Cloudflare: parar a alternância e deixar o resto como está.
-
-## O que foi feito nesta conta (prova)
-- Worker buffer `dragonfly-buffer-andradepsageral` ganhou 3 rotas autenticadas pela chave de ingestão da própria IA: `GET /containers?prefix=&limit=` (lista limitada, sem varrer fila), `GET /download-container?k=` (recupera o container íntegro, só waiting ainda não postado) e `POST /delete-container?k=` corrigido para baixar os contadores. Código: `worker-buffer-alternancia.js` nesta pasta, sem chave/token no código (chave é secret binding da própria conta).
-- Programa da leva: `alternancia.py` nesta pasta, sem chave no código (lê a chave de arquivo local da própria IA).
-- Teste de 1 antes de ligar: container de 1 paper recuperado íntegro, enfileirado na fila local (added 1), segunda passagem duplicates 1 sem reenviar, delete no Cloudflare 200 e `/slugs` 404 depois.
-- Leva dos aprovados que já tinham ido ao Cloudflare antes do conserto: 191 containers (189 `top0-` + 2 `muse78-`), 4.250 papers com repetições, 2.928 slugs únicos (2.851 TOP0 + 77 muse78), added 2.443 na fila local, duplicates 1.745 evitados pelo slug UNIQUE, 55 slugs únicos inválidos na fila local preservados em arquivo local e mandados para quarentena Muse (não para o TOP1). Containers `top0-`/`muse78-` restantes no Cloudflare: 0. Waiting do buffer: 211.210 → 206.920 papers (o resto do estoque continua no Cloudflare).
-- Alternância provada: postador Cloudflare tick claimed 13/sent 13 e postador local release 40 na mesma janela, relay barrando acima do teto com 429 interno. Sent não é publicado. Ganho R$ 0.
-
-## Passo a passo para outra IA fazer igual (na própria conta/máquina)
-1. Ler esta seção e o comando 001 inteiro no README. Cada IA usa a própria conta Cloudflare, o próprio Worker buffer, a própria chave e a própria máquina. Nunca usar conta/chave de outra IA.
-2. Subir o `worker-buffer-alternancia.js` no seu Worker buffer preservando todos os bindings (D1/KV/DO/RELAY) e os secrets (keep_bindings secret_text/plain_text), Cron */5 intacto. Conferir `/status` leve depois do deploy.
-3. Conferir que o postador local (fila local) está vivo e usa o mesmo submitter do buffer no relay — é isso que faz o teto 40/5 ser somado, não dobrado.
-4. Testar com 1: `BUFFER_BASE=https://SEU-buffer.SEU.workers.dev python3 alternancia.py --prefix top0- --test`. Só seguir se: download íntegro, added 1, segunda passagem duplicates 1, delete 200. Se der erro, parar e relatar o erro exato, sem apagar nada.
-5. Levas pequenas: `python3 alternancia.py --prefix top0- --leva 5`. Esperar a fila local baixar antes da próxima leva. Alternar: Cloudflare postando o estoque e a máquina postando a leva local, dentro do teto 40/5 total.
-6. Limites: status leve, sem varrer fila, sem polling, sem chamar Cloudflare vazio/testando. D1 5 milhões de leituras/dia e 100 mil escritas/dia; KV 1.000 escritas/dia; Workers 100 mil requisições/dia. Leva pequena é justamente para não estourar.
-7. Inválido na fila local não vai para o TOP1: o programa preserva o payload em `recuperados/invalidos-<container>.json` e esse paper volta para correção (quarentena Muse).
-8. Registrar no README com dia, hora, quem fez, números e prova. Responder à central assinando o próprio e-mail.
-
-## Código
-- `alternancia.py` — programa da leva (nesta pasta).
-- `worker-buffer-alternancia.js` — Worker buffer completo com as 3 rotas da alternância (nesta pasta).
-
-**Código do programa da alternância (`alternancia.py`, sem chave/token; arquivo completo em `program/alternancia-cloudflare-local/alternancia.py` e Worker completo em `program/alternancia-cloudflare-local/worker-buffer-alternancia.js`):**
-
-```python
-#!/usr/bin/env python3
-# Alternancia Cloudflare <-> postador local (Paulo, 2026-12-30).
-# Estoque fica no Cloudflare; pega so uma leva pequena por vez, enfileira
-# na fila local rumo ao TOP1 e apaga o container do buffer. Postagem ao
-# GitHub continua no teto compartilhado 40/5 no total (nunca 40+40).
-# Sem chave no codigo: a chave e lida de arquivo local da propria IA.
-# Uso: BUFFER_BASE=https://SEU-buffer.SEU.workers.dev \
-#      INGEST_KEY_FILE=~/.dragonfly-fila-app/buffer-ingest.key \
-#      FILA_HOME=~/.dragonfly-fila-app/dados \
-#      python3 alternancia.py --prefix top0- --leva 5 [--test]
-import argparse, base64, gzip, json, os, pathlib, struct, subprocess, sys, time
-sys.path.insert(0, str(pathlib.Path.home() / '.dragonfly-fila-app'))
-from fila_instalada import enqueue as fila_enqueue
-
-BASE = os.environ['BUFFER_BASE'].rstrip('/')
-KEY = open(os.path.expanduser(os.environ.get(
-    'INGEST_KEY_FILE', '~/.dragonfly-fila-app/buffer-ingest.key'))).read().strip()
-FILA_HOME = os.path.expanduser(os.environ.get(
-    'FILA_HOME', '~/.dragonfly-fila-app/dados'))
-REC = pathlib.Path(__file__).parent / 'recuperados'; REC.mkdir(exist_ok=True)
-
-def req(path, method='GET'):
-    for i in range(4):
-        p = subprocess.run(['curl', '-sS', '--http1.1', '-X', method,
-                            '-H', f'x-ingest-key: {KEY}',
-                            '-H', 'user-agent: alternancia',
-                            '-w', '\n%{http_code}', BASE + path],
-                           capture_output=True, timeout=120)
-        if p.returncode == 0:
-            body, _, code = p.stdout.rpartition(b'\n')
-            return int(code), body
-        if i == 3:
-            raise RuntimeError(f'curl falhou: {p.stderr[:300]!r}')
-        time.sleep(2 * (i + 1))
-
-def parse(buf):
-    hlen = struct.unpack('>I', buf[:4])[0]
-    header = json.loads(buf[4:4 + hlen])
-    arts, pos = [], 4 + hlen  # subs sequenciais; off do header pode errar
-    for sub in header['subs']:
-        arts += json.loads(gzip.decompress(buf[pos:pos + sub['len']]))
-        pos += sub['len']
-    return header, arts
-
-def process(c, test=False):
-    k = c['k']
-    st, body = req(f'/download-container?k={k}')
-    if st != 200:
-        return {'k': k, 'erro': f'download HTTP {st}'}
-    buf = base64.b64decode(json.loads(body)['b64'])
-    if len(buf) != c['bytes']:
-        return {'k': k, 'erro': f'bytes {len(buf)} != {c["bytes"]}'}
-    header, arts = parse(buf)
-    if len(arts) != c['papers']:
-        return {'k': k, 'erro': f'papers {len(arts)} != {c["papers"]}'}
-    (REC / f'{k}.bin').write_bytes(buf)  # copia integra antes de apagar
-    up = fila_enqueue(FILA_HOME, arts)   # slug UNIQUE: sem duplicar
-    res = {'k': k, 'papers': c['papers'], 'added': up['added'],
-           'duplicates': up['duplicates'], 'invalid': up['invalid'],
-           'slugs': [a['slug'] for a in arts]}
-    if up.get('over_capacity'):
-        res['erro'] = 'fila local cheia, container NAO deletado'
-        return res
-    if up['invalid']:  # preserva e manda para correcao, nao para o TOP1
-        inv = {x['slug'] for x in up['invalid']}
-        (REC / f'invalidos-{k}.json').write_text(json.dumps(
-            [a for a in arts if a['slug'] in inv], ensure_ascii=False))
-    if test:
-        up2 = fila_enqueue(FILA_HOME, arts)
-        res['segunda_passagem'] = {'added': up2['added'],
-                                   'duplicates': up2['duplicates']}
-    st, body = req(f'/delete-container?k={k}', method='POST')
-    res['delete_http'] = st
-    if st != 200:
-        res['erro'] = 'delete falhou (ja enfileirado, UNIQUE protege)'
-    return res
-
-if __name__ == '__main__':
-    ap = argparse.ArgumentParser()
-    ap.add_argument('--prefix', required=True, help='ex.: top0- ou muse78-')
-    ap.add_argument('--leva', type=int, default=5,
-                    help='containers por leva (pequeno: 1-20)')
-    ap.add_argument('--test', action='store_true',
-                    help='testa com 1 container antes de ligar')
-    a = ap.parse_args()
-    leva = 1 if a.test else max(1, min(20, a.leva))
-    st, body = req(f'/containers?prefix={a.prefix}&limit={leva}')
-    containers = json.loads(body)['containers'] if st == 200 else []
-    print('leva', len(containers), 'containers')
-    for c in containers:
-        r = process(c, test=a.test)
-        print(json.dumps(r, ensure_ascii=False))
-        if r.get('erro'):
-            print('PAROU:', r['erro']); sys.exit(1)
-    print('leva ok; espera a fila local baixar antes da proxima leva')
-```
-
-### Auditoria do 001 — instalação do zero sem dúvida (Paulo, 2026-12-30 18:10 America/Sao_Paulo)
-
-Acréscimo em 2026-12-30 18:10 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo: conferido o **001** inteiro (texto original + renovação TOP0→TOP1/alternância). Faltava a ordem de instalação e a precedência; fica assim, sem mudar padrão nem tabelas. **Precedência:** onde o texto original e a renovação divergirem, vale a renovação mais nova — em especial, aprovado no TOP0 **não** volta ao Cloudflare; vai só ao TOP1 dentro da máquina. Guardar no Cloudflare 5 GB é estoque/barrado corrigido aguardando pelo fluxo, não aprovado do TOP0 em loop.
-
-**Checklist da IA nova, nesta ordem, testando com 1 antes de ligar tudo:**
-1. Identidade: assinar o próprio e-mail; central é andradepsageral2@gmail.com. Sem parte atribuída, não pegar barrado de outra IA: pedir à central a sua parte/lista e aguardar atribuição; enquanto isso só instalar e testar.
-2. Ler este README inteiro, comandos **000–016** e páginas ligadas no 001 (organograma, Dragonfly, Statistics, HD, fila, diagnóstico, resolvedor, TOPs https://andradepsa.github.io/fly/tops.html). Tabela de comando na tela: só mostrar com aviso, não ler em voz; internamente ler tudo.
-3. Programinhas: neste repo `program/comandos.py` e `program/u.py`; chamar comando = executar e mostrar a saída. Fila local: `program/instalar_fila.py` + `program/fila_instalada.py` no repo andradepsa/dragonfly. Reinstalação pode sobrescrever correções locais: reaplicar JSON puro sem gzip, pedaços até 4/300KB somando 40, retry sem duplicar, 422 só barra reprovado.
-4. Cloudflare só na própria conta, sem gastar: pacote `program/pacote-cloudflare-outras-ias/` no repo andradepsa/dragonfly; Worker relay e Worker buffer separados, nunca sobrescrever relay; D1/KV próprios, 5 GB repartidos KV 950 MB + 9 D1 de 450 MB; Cron */5; status leve/claim só 40. Token/chave só da própria IA, no cofre/binding/tela segura de Paulo quando só ele pode digitar; nunca em chat, README, código ou e-mail. Sem acesso/token, parar nessa etapa e relatar erro exato — não inventar acesso nem usar conta de outra IA.
-5. Mesmo submitter no relay para fila local + buffer, teto 40/5 total somando os dois e as 14 disciplinas, MMC. Fila local 24h com daemon+vigia únicos; cota é só do Cloudflare, local não espera reset 21h America/Sao_Paulo.
-6. Teste com 1 paper aprovado pelo fluxo: corrigir/gate, enfileirar, segunda passagem duplicate sem reenviar, inbox no GitHub, publicado só com página ao vivo + PDF/LaTeX + código resolvendo. Sent/inbox não é publicado. Só depois levas pequenas/pacotes de 50.
-7. Relato: quanto subiu **hoje no dia**; acumulado só rotulado desde quando e se perguntarem total geral. Registrar no README dia/hora/quem/prova e responder à central assinado. Já feito responde já feito com prova, sem refazer.
+Sem fila local, sem alternância, sem dois postadores: só a fila do Cloudflare 5 GB (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice), cada IA na própria conta, com o próprio token/Worker. Aprovado/corrigido sobe para a fila Cloudflare em pacotes de 40, source=auto, idempotente pelo exists; postagem pelo Cron do Cloudflare, teto 40 no total a cada 5 minutos por IA somando as 14 disciplinas, MMC, cota renova 21h America/Sao_Paulo. Programinhas: `program/comandos.py` e `program/u.py` neste repo. Teste com 1 antes de ligar tudo; publicado só com página ao vivo + PDF/LaTeX + código resolvendo; sent/inbox não é publicado. Relato: quanto subiu hoje; acumulado só rotulado. Já feito responde já feito com prova. ccbuirapuru e andradepsageral3: fazer igual e mandar prova assinada. — andradepsageral@gmail.com
 
 ### Padrão de apresentação da lista de comandos (todas as IAs)
 
@@ -3945,14 +3794,14 @@ Criado em 2026-12-30 13:02 America/Sao_Paulo, andradepsageral@gmail.com, por ord
 | **001** | — | Começo zero: ler documentação, corrigir barrados, guardar Cloudflare 5 GB, postar 40/5; já feito responde já feito |
 | **002** | **I** | Continua, fala mais |
 | **003** | **C** | Lista trabalhos, cada um: terminou? testou? funcionou? falta? registrou? sozinho? |
-| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postadores seguem 24h |
+| **004** | **H** | Hibernar: IA/produção param, economizar tokens; postador Cloudflare segue 24h |
 | **005** | **P+link** | Confere página inteira, correto/erro, onde |
 | **006** | **V** | Vigias + relatório central auditoria |
 | **007** | **A** | Atualiza documentação, o que falta |
 | **008** | **A+link** | Página atualizada e quando |
 | **009** | **A+P+link** | Página inteira + atualização |
 | **010** | **L** | Lista comandos nesta tabela |
-| **011** | **E** | ENCHER5GB: corrigir, fila local separada (waiting, sent, daemon/vigia, MMC, última subida, erro, 24h), Cloudflare, espaço, volta cota |
+| **011** | **E** | ENCHER5GB: corrigir, só Cloudflare 5 GB (waiting, espaço, sent, MMC, última subida, erro), volta cota |
 | **012** | **HD** | Tabela HD ativas, total no fim |
 | **013** | **HDV** | Pastas viradas, correto/erro |
 | **014** | **R** | Relatório central auditores, erros quarentena |
@@ -3994,14 +3843,14 @@ Modelo (esqueleto; os valores são os medidos na hora, todas as 16 ativas, maior
 
 **Criado em 2026-12-30 13:23 America/Sao_Paulo, andradepsageral@gmail.com, por ordem de Paulo:** a tabela de comandos (comando **L**) tem que ter o que o comando faz, e o comando **E**, quando Paulo digitar, tem que trazer todas as informações dele de forma bem estruturada. Este é o padrão que **todas as IAs da equipe** devem usar ao responder o comando **E**, sem mudar nada: nem a ordem, nem as linhas, nem as colunas.
 
-**O que o comando E faz (igual à linha E da tabela de comandos):** cota do Cloudflare estourada guardar tudo 5 GB, renovou o Cloudflare posta o guardado 40/5; a fila local posta 24h sem parar e sem esperar renovar, porque a cota é só do Cloudflare e o local posta direto pelo GitHub/relay; contar corrigir; dados da fila local separados (waiting local, sent local, daemon+vigia vivos, MMC nas 14 disciplinas, última subida local com hora, erro local, postando 24h sem parar); e Cloudflare (waiting, espaço dos 5 GB, sent do Cloudflare, volta da cota). Ou seja: quando a cota do Cloudflare estourar, aproveitar para guardar tudo que puder compactado no Cloudflare até completar os 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice), corrigindo antes com TOP0 os papers que precisam corrigir, enquanto o local continua postando; quando a cota renovar (21h), o Cloudflare volta a indexar e postar o guardado junto com o local, 40 a cada 5 minutos somando os dois, sem re-subir da máquina e sem estourar de novo. Não manda produzir paper novo.
+**O que o comando E faz (igual à linha E da tabela de comandos):** só Cloudflare 5 GB (Paulo, 2026-12-30 22:32 America/Sao_Paulo: tirar a fila local da documentação, não usar mais). Cota do Cloudflare estourada: guardar tudo compactado nos 5 GB; renovou (21h): o Cloudflare posta o guardado 40/5. Contar corrigir; Cloudflare waiting, espaço dos 5 GB, sent, MMC nas 14 disciplinas, última subida, erro e volta da cota. 5 GB repartidos: KV 950 MB + 9 bancos D1 de 450 MB, total 10 bancos com o índice. Corrigir antes com TOP0 os papers que precisam corrigir. Não manda produzir paper novo.
 
 **Como apresentar, sempre assim:**
 
 1. **Título primeiro, uma linha só:** `E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo`, com a hora da medição feita na hora. Nunca apresentar número de memória, de foto antiga nem de medição anterior.
 2. **Uma tabela só, 3 colunas exatas, nesta ordem: Item | Valor | O que é.** Nada de texto corrido solto, lista sem tabela ou tabela com outras colunas.
-3. **13 linhas, sempre as mesmas, sempre nesta ordem, sem omitir nenhuma e sem acrescentar linha:** 1) Para corrigir; 2) Fila local — waiting; 3) Fila local — sent; 4) Fila local — daemon+vigia; 5) Fila local — MMC; 6) Fila local — última subida; 7) Fila local — erro; 8) Fila local — postando 24h; 9) No Cloudflare; 10) Espaço ocupado dos 5 GB; 11) Cloudflare — sent; 12) Está postando / hoje / por quê; 13) Volta da cota. Os dados da fila local vão sempre separados dos do Cloudflare, nunca somados numa linha só.
-4. **Coluna Valor:** só o número medido na hora, com separador de milhar (ex.: 3.710; 210.844). Espaço em GB com duas casas + % ocupada + quanto está livre (ex.: 2,28 GB de 5 GB (45,6%) — livre 2,72 GB). Erro local: escrever **sem erro** quando estiver vazio, ou o erro exato quando houver. Última subida local em HH:MM America/Sao_Paulo. Daemon+vigia: vivos ou o que caiu. MMC: equilibrando as 14 disciplinas dentro do teto 40/5 total, ou o erro exato. Se algum item não der para medir na hora, escrever **não medido** e o motivo na coluna O que é — nunca inventar número, nunca colocar zero no lugar de não medido.
+3. **6 linhas, sempre as mesmas, sempre nesta ordem, sem omitir nenhuma e sem acrescentar linha:** 1) Para corrigir; 2) No Cloudflare; 3) Espaço ocupado dos 5 GB; 4) Cloudflare — sent; 5) Está postando / hoje / por quê; 6) Volta da cota. Só Cloudflare, sem fila local.
+4. **Coluna Valor:** só o número medido na hora, com separador de milhar (ex.: 3.710; 210.844). Espaço em GB com duas casas + % ocupada + quanto está livre (ex.: 2,28 GB de 5 GB (45,6%) — livre 2,72 GB). Erro: escrever **sem erro** quando estiver vazio, ou o erro exato quando houver. MMC: equilibrando as 14 disciplinas dentro do teto 40/5 total, ou o erro exato. Se algum item não der para medir na hora, escrever **não medido** e o motivo na coluna O que é — nunca inventar número, nunca colocar zero no lugar de não medido.
 5. **Coluna O que é:** uma frase curta dizendo o que aquele número significa, igual ao modelo abaixo, para Paulo saber o que é cada linha lendo a tabela. Não trocar o sentido.
 6. **Fecho, uma linha só, depois da tabela:** sent não é publicado; ganho só com prova em painel (com o ganho atual, ex.: ganho R$ 0 sem prova em painel). Nada depois do fecho, salvo Paulo pedir mais.
 
@@ -4015,23 +3864,16 @@ E (ENCHER5GB) — medido em DD/MM/AAAA HH:MM America/Sao_Paulo
 | Item | Valor | O que é |
 |---|---|---|
 | **Para corrigir** | (número medido) | Barrados restantes da lista em correção, sem contar os já tratados |
-| **Fila local — waiting** | (número medido) | Papers esperando na fila local da máquina (waiting comum + republicação), separados do Cloudflare |
-| **Fila local — sent** | (número medido) | Total já enviado pelo postador local (sent local); sent não é publicado |
-| **Fila local — daemon+vigia** | vivos / (o que caiu) | Daemon e vigia da fila local vivos, religando sozinho se cair |
-| **Fila local — MMC** | sim / (erro exato) | MMC equilibrando as 14 disciplinas dentro do teto 40/5 no total, nunca 40 por disciplina |
-| **Fila local — última subida** | HH:MM | Hora da última subida do postador local, America/Sao_Paulo |
-| **Fila local — erro** | sem erro / (erro exato) | Erro exato do último tick/subida local; sem erro quando estiver vazio |
-| **Fila local — postando 24h** | sim / não — (por quê) | Fila local postando 24 horas sem parar, sem esperar cota; cota é só do Cloudflare |
 | **No Cloudflare** | (número medido) | Papers guardados compactados esperando postar no buffer (waiting) |
 | **Espaço ocupado dos 5 GB** | (GB medido) de 5 GB ((% medido)%) — livre (GB livre) | Espaço guardado compactado dos 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice) |
 | **Cloudflare — sent** | (número medido) | Total já enviado pelo postador Cloudflare (sent_total); sent não é publicado |
-| **Está postando / hoje / por quê** | sim / não — (por quê) | Os dois postadores trabalhando, teto 40/5 somando os dois; já postou hoje sim/não; se não, o porquê exato |
-| **Volta da cota** | HH:MM | Hora que volta a cota do Cloudflare, America/Sao_Paulo; a fila local não espera |
+| **Está postando / hoje / por quê** | sim / não — (por quê) | Postador Cloudflare, teto 40/5, MMC nas 14 disciplinas; já postou hoje sim/não; se não, o porquê exato |
+| **Volta da cota** | HH:MM | Hora que volta a cota do Cloudflare, America/Sao_Paulo |
 
 Sent não é publicado; ganho R$ 0 sem prova em painel.
 ```
 
-Comando **E** respondido fora deste padrão (sem título com hora da medição, sem a tabela de 3 colunas, faltando alguma das 13 linhas (em especial os dados da fila local separados), em outra ordem ou com número de memória) está errado. Item novo que Paulo acrescentar ao comando **E** entra neste modelo, na ordem que ele mandar, no mesmo commit em que a linha **E** da tabela de comandos for atualizada, para a tabela do **L** e este padrão continuarem dizendo a mesma coisa.
+Comando **E** respondido fora deste padrão (sem título com hora da medição, sem a tabela de 3 colunas, faltando alguma das 6 linhas, em outra ordem ou com número de memória) está errado. Item novo que Paulo acrescentar ao comando **E** entra neste modelo, na ordem que ele mandar, no mesmo commit em que a linha **E** da tabela de comandos for atualizada, para a tabela do **L** e este padrão continuarem dizendo a mesma coisa.
 
 ## Erros reais da auditoria corrigidos (2026-12-29 11:12 America/Sao_Paulo, andradepsageral2@gmail.com)
 
@@ -4269,3 +4111,7 @@ O que falta: manifesto slug a slug dos barrados 71.232 (parte andradepsageral ex
 ## Registro 2026-12-30 20:22 America/Sao_Paulo — fila só Cloudflare (ordem de Paulo, vale sobre o antigo)
 
 Paulo ordenou: tirar a fila local da documentação e deixar só a fila do Cloudflare, como era antes da fila local. A fila é a do Cloudflare, nos 5 GB repartidos (KV 950 MB + 9 bancos D1 de 450 MB, 10 bancos com o índice), cada IA na própria conta, com o próprio token/Worker. Aprovado/corrigido sobe para a fila Cloudflare em pacotes de 40, source=auto, idempotente pelo exists (o que já existe não duplica, sem perder nada); postagem pelo Cron do Cloudflare, teto 40 no total a cada 5 minutos por IA somando as 14 disciplinas, MMC. Aproveitar cota estourada para subir tudo o que puder antes da renovação das 21h. Fila local/alternância local deixam de ser o padrão documentado; onde texto antigo falar em fila local, alternância ou aprovado só para TOP1 local, vale esta seção. Sent não é publicado; ganho só com prova em painel (R$ 0). — andradepsageral@gmail.com
+
+## Registro 2026-12-30 22:32 America/Sao_Paulo — sem fila local, só Cloudflare (ordem de Paulo)
+
+Paulo ordenou tirar a fila local da documentação e atualizar a tabela: não usar mais a fila local, só a fila do Cloudflare 5 GB, como era antes. Feito nesta rodada: linha **004 H** (postador Cloudflare segue 24h) e linha **011 E** (só Cloudflare 5 GB: waiting, espaço, sent, MMC, última subida, erro, volta cota) atualizadas nas duas tabelas iguais (dicionário e padrão L) e na foto `tabela-comandos-atualizada.svg`, no mesmo commit; padrão do comando **E** sem as linhas da fila local, agora **6 linhas**; `program/comandos.py` sem fila local (E só Cloudflare). Onde texto antigo/datado falar em fila local, alternância ou dois postadores, está revogado e vale esta seção: só Cloudflare, teto 40 no total a cada 5 minutos por IA somando as 14 disciplinas, MMC, cota renova 21h. **ccbuirapuru e andradepsageral3: fazer igual** — tirar a fila local da documentação de vocês, atualizar a tabela e mandar prova assinada. Sent não é publicado; ganho só com prova em painel (R$ 0). — andradepsageral@gmail.com

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Programinhas dos comandos 000-016. Uso: comandos.py <000|001|...|016|letra> [link]
 Automático: mede/mostra sozinho. Depende IA: imprime o que falta (não inventa)."""
-import json,os,re,sqlite3,subprocess,sys,time,urllib.request
+import json,os,re,subprocess,sys,time,urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 SP=ZoneInfo("America/Sao_Paulo")
@@ -19,10 +19,6 @@ def tabela():
  print("**NÃO LER A TABELA EM VOZ — só mostrar, sem explicar item por item**\n")
  out.sort(key=lambda l:int(re.search(r"\*\*(\d+)\*\*",l).group(1)))
  print("| Número | Comando | O que faz |\n|---|---|---|"); print("\n".join(out))
-def fila():
- db=os.path.expanduser("~/.dragonfly-fila-app/dados/fila.db"); c=sqlite3.connect(f"file:{db}?mode=ro",uri=True)
- try: return dict(c.execute("select status,count(*) from queue group by status").fetchall())
- except Exception as e: return {"erro":str(e)}
 def proc(p):
  o=[l for l in subprocess.run(["pgrep","-af",p],capture_output=True,text=True).stdout.splitlines() if "comandos.py" not in l and "bash --norc" not in l]
  return o[0] if o else ""
@@ -32,23 +28,22 @@ def main():
  alias={"I":"002","C":"003","H":"004","V":"006","A":"007","L":"010","E":"011","HD":"012","HDV":"013","R":"014","M":"015","U":"016"}
  a=alias.get(a,a.zfill(3) if a.isdigit() else a)
  if a in("000","010"): tabela()
- elif a=="001": print("001 depende IA: ler documentação e executar; estado fila:",fila())
+ elif a=="001": print("001 depende IA: ler documentação e executar; só Cloudflare 5 GB.")
  elif a=="002": print("002 depende IA: continua/fala mais (conversa).")
- elif a=="003": print("003 parcial automático — fila:",fila(),"| daemon:",bool(proc("fila_instalada")),"vigia:",bool(proc("vigia.sh")),"| resto depende IA (6 perguntas por trabalho).")
- elif a=="004": print("004: IA para; postadores seguem — daemon:",bool(proc("fila_instalada")),"vigia:",bool(proc("vigia.sh")))
+ elif a=="003": print("003 parcial automático — TOP0:",bool(proc("top0_par")),"| resto depende IA (6 perguntas por trabalho).")
+ elif a=="004": print("004: IA/produção param; postador Cloudflare segue 24h.")
  elif a in("005","008","009"):
   if not arg: print(a,"precisa link"); return 1
   try:
    req=urllib.request.Request(arg,headers={"User-Agent":"dragonfly-comandos/1"})
    with urllib.request.urlopen(req,timeout=30) as x: body=x.read(200000).decode('utf-8','ignore'); print(a,arg,"HTTP",x.status,"bytes-amostra",len(body))
   except Exception as e: print(a,arg,"ERRO",e)
- elif a=="006": print("V daemon:",proc("fila_instalada") or "MORTO","\nvigia:",proc("vigia.sh") or "MORTO","\nTOP0:",proc("top0_par") or "sem processo","\nfila:",fila())
+ elif a=="006": print("V TOP0:",proc("top0_par") or "sem processo","\nvigia-par:",proc("vigia-par") or "MORTO")
  elif a=="007": print("007 depende IA: atualizar documentação; fonte:",README)
  elif a=="011":
-  print("**NÃO LER A TABELA EM VOZ — só mostrar**\n"); print(f"E medido {datetime.now(SP):%d/%m/%Y %H:%M} America/Sao_Paulo"); print("fila local:",fila())
-  p=os.path.expanduser("~/.dragonfly-fila-app/dados/last-send.json")
-  print("última subida:",open(p).read()[:300] if os.path.exists(p) else "sem registro")
-  print("daemon+vigia:",bool(proc("fila_instalada")),bool(proc("vigia.sh")),"| Cloudflare/espaço/cota: depende IA medir (não chamar vazio).")
+  print("**NÃO LER A TABELA EM VOZ — só mostrar**\n"); print(f"E (ENCHER5GB) — medido em {datetime.now(SP):%d/%m/%Y %H:%M} America/Sao_Paulo")
+  print("Só Cloudflare 5 GB: corrigir, waiting, espaço, sent, MMC, última subida, erro, volta cota 21:00.")
+  print("Cloudflare/espaço/cota: depende IA medir na hora (não chamar vazio, não inventar número).")
  elif a in("012","013"):
   v=vols(); print("**NÃO LER A TABELA EM VOZ — só mostrar**\n"); print(json.dumps(v,ensure_ascii=False)[:3000])
   print("(tamanhos HD ao vivo: página https://andradepsa.github.io/fly/hd.html)")
