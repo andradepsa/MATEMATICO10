@@ -149,6 +149,11 @@ border-radius:.7rem;padding:1rem;margin-top:1rem;min-height:4rem}
 table{border-collapse:collapse;width:100%}th,td{padding:.3rem .5rem;
 border-bottom:1px solid var(--linha);text-align:left}
 footer{text-align:center;color:var(--suave);padding:1.5rem}
+html,body{max-width:100%;overflow-x:hidden}svg,img{max-width:100%}
+th,td{overflow-wrap:anywhere}select{max-width:100%}
+@media(max-width:44rem){header{padding:1.2rem .8rem .4rem}
+main{padding:.8rem .8rem 2rem}.cartao{min-width:7rem;flex:1 1 7rem;
+padding:.6rem .5rem}footer{padding:1rem .8rem}}
 """
 
 
