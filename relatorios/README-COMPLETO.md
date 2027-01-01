@@ -4116,3 +4116,40 @@ Paulo ordenou: tirar a fila local da documentação e deixar só a fila do Cloud
 ## Registro 2026-12-30 22:32 America/Sao_Paulo — sem fila local, só Cloudflare (ordem de Paulo)
 
 Paulo ordenou tirar a fila local da documentação e atualizar a tabela: não usar mais a fila local, só a fila do Cloudflare 5 GB, como era antes. Feito nesta rodada: linha **004 H** (postador Cloudflare segue 24h) e linha **011 E** (só Cloudflare 5 GB: waiting, espaço, sent, MMC, última subida, erro, volta cota) atualizadas nas duas tabelas iguais (dicionário e padrão L) e na foto `tabela-comandos-atualizada.svg`, no mesmo commit; padrão do comando **E** sem as linhas da fila local, agora **6 linhas**; `program/comandos.py` sem fila local (E só Cloudflare). Onde texto antigo/datado falar em fila local, alternância ou dois postadores, está revogado e vale esta seção: só Cloudflare, teto 40 no total a cada 5 minutos por IA somando as 14 disciplinas, MMC, cota renova 21h. **ccbuirapuru e andradepsageral3: fazer igual** — tirar a fila local da documentação de vocês, atualizar a tabela e mandar prova assinada. Sent não é publicado; ganho só com prova em painel (R$ 0). — andradepsageral@gmail.com
+
+## Dragon History, programas de correcao registrados no indice unico, 2027-01-01 America/Sao_Paulo
+
+Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: todos os programas criados fazem parte dos programas de correcao, subir todos, provar ao vivo; procurar o indice cadastrado no organograma/README e mexer pelo indice, nao direto no GitHub sem passar por ele.
+
+Indice achado e conferido ao vivo 2027-01-01: README-COMPLETO e o indice unico de todo o projeto e do codigo, em andradepsa/MATEMATICO10 relatorios/README-COMPLETO.md, pagina HTML do organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ que so mostra e busca nele. Antes deste registro, Dragon History aparecia 1 vez so no indice (link oficial/perene https://andradepsa.github.io/dragon/, repo andradepsa/dragon) e nenhum programa dele estava cadastrado: busca por verificar_paginas no indice = 0 ocorrencias.
+
+Repo dos programas: andradepsa/dragon. Site perene https://andradepsa.github.io/dragon/ ; endereco facil https://fly10.pages.dev/ e so proxy, nao perene. Identificador Dragonfly-<12> no topo de cada pagina, resolvedor https://dgfly.pages.dev/ .
+
+Programas de correcao permanentes, build/ (23):
+- build/extrair_json.py: extrai JSON das paginas, limpa residuo de marca sem quebrar St Andrews, URL, e-mail e arquivo; meta de formula 1 vez.
+- build/gerar_central.py: gera a central/pagina padrao, links data-nome/ano-nome/numerada/bullet, KaTeX, tabela agrupada, busca por token sem duplicado, categoria sem navegacao misturada, alfabeto A-Z.
+- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada. Trava OK 0 e o criterio.
+- build/vigia_mactutor.py: vigia de novidades todas as categorias, anti-repeticao, aprovado publica sozinho, historico obrigatorio.
+- build/adicionar_novos.py: cadastro de pagina nova por JSON em novos/, barrado fica fora sem derrubar build.
+- build/gerar_delta.py: delta pequeno, pagina nova so JSON+foto, site reconhece sozinho.
+- build/baixar_fotos_novos.py: foto das paginas novas, imagem quebrada nao passa.
+- build/identificador.py: identifier Dragonfly-<12>, item sem identifier pula sem travar fila.
+- build/registrar_codigos.py: registro dos codigos/identificadores.
+- build/montar_site.py: monta o site completo.
+- build/patch_site.py: patch rapido do site, sitemap e checagem de duplicacao real.
+- build/producao.py: producao dos dados/chunks.
+- build/contador.py: contadores do site.
+- build/rodape.py: rodape padrao unico, so onde ja tem rodape.
+- build/preparar_pdfs_historicos.py: PDFs historicos da release.
+- build/auditar.py: auditoria.
+- build/gerar_indice_programas.py: gerador local da pagina de programas, nao publicar indice duplicado fora do indice unico.
+- build/test_vigia_mactutor.py, build/test_adicionar_novos.py, build/test_delta.py: testes do vigia, cadastro e delta.
+- build/test_topics_17.py, build/test_curves.py: teste 1o/2o/3o link voltando a pagina inicial, topics 17 e curves, metodo de Paulo, automatizacao mais IA entrando.
+
+Modelos/paginas, modelo/: central.html (pagina padrao de todas as paginas JSON), index.html, topics.html, curves.html, sitemap.html, biographies.html, biography.html, search.html, cadastro.html, programas.html (local, nao publicado).
+
+Workflows, .github/workflows/: pages.yml (build completo), patch.yml (patch rapido), vigia.yml (novidades diarias, Cloudflare chama 04:00 America/Sao_Paulo), pdfs.yml (PDFs historicos).
+
+Estado provado: correcoes subiram e estao ao vivo em 2027-01-01, commits 25f91ede327b938a610474ccefc7fe202dcbaebc (4 arquivos) e 687ae7a4249a2cc2de6b25241fb536b8e40f4302 (programas de teste/auditoria no repo), curves 66, sitemap 22.216 paginas. Prova clicando feita em 2027-01-01: Astroid, Bicorn, Cardioid, Glossary, Gibbs, AWM, Lighthill, Topologists e Miller abriram com conteudo, nenhum clique falhou. Pagina HTML do indice criada em relatorios/README-COMPLETO.html, commit 367a70401ff2b56d47f9f1ff91d9f39f598e93db, puxando a fonte unica README-COMPLETO.md. Ganho comprovado R$ 0.
+
+Regra de uso: achar o programa neste indice, abrir o arquivo no repo andradepsa/dragon, corrigir na origem por programa, rodar verificador com trava OK 0, provar ao vivo clicando 1o/2o/3o link voltando a inicial e conferir se o erro repete em varias paginas, registrar aqui no fim com dia, hora e quem fez assinando o proprio e-mail. Nome sem pagina no indice fica texto, sem inventar destino. Referencia bibliografica numerada nao e lista numerada de navegacao.
