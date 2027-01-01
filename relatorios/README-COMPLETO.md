@@ -1,8 +1,74 @@
 # Indice unico de todo o projeto e do codigo, 2026-12-27 10:05 America/Sao_Paulo
 
-## IA: MANTER ESTE INDICE ATUALIZADO, SEMPRE (ordem de Paulo, 2027-01-01)
+## IA: MANTER ESTE INDICE ATUALIZADO, SEMPRE (ordem de Paulo, 2027-01-01, detalhado 2027-01-01 11:07 America/Sao_Paulo)
 
-Toda IA que criar, alterar, corrigir ou apagar qualquer programa, parte de programa (funcao, classe, metodo, secao, pagina, modelo, workflow, job ou passo), pagina ou regra do projeto TEM que atualizar este indice no mesmo commit da alteracao: registrar cada programa e cada parte nova/alterada com arquivo e linha, no fim deste README, com dia, hora America/Sao_Paulo e quem fez assinando o proprio e-mail. Nao deixar para depois, nao criar outro indice/README/documentacao fora daqui, nao anunciar pronto sem o indice atualizado e sem prova ao vivo. Antes de mexer em qualquer codigo, procurar o programa e a parte neste indice; se nao estiver registrado, registrar primeiro. Organograma e pagina HTML so mostram e buscam esta fonte unica. Quem incluiu esta instrucao no topo: andradepsageral@gmail.com, 2027-01-01, porque faltava a ordem explicita no topo.
+Este e o indice unico de todo o projeto e de todo o codigo: arquivo relatorios/README-COMPLETO.md no repo andradepsa/MATEMATICO10. A pagina HTML relatorios/README-COMPLETO.html e o organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ sao so visualizadoras e busca: elas puxam este arquivo ao vivo, mostram a arvore de titulos e acham a parte pelo nome. Quem edita e commita e a IA, seguindo este indice. Nao criar outro indice, README ou documentacao fora daqui. Quem expandiu esta instrucao: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: detalhar para IA nenhuma ter duvida de como manter o indice atualizado, cada programa e cada parte com arquivo, linha e o que ela faz.
+
+### O que este indice guarda e para que serve (capacidades)
+
+1. Manter cada parte de cada programa e de cada codigo cadastrada: programa, arquivo, repo, cada parte (funcao, classe, metodo, secao comentada, pagina/modelo, workflow, job e passo) com a linha onde ela comeca e o que ela faz.
+2. Procurar e ir direto ao local correto: buscar aqui o nome do programa ou da parte, ler arquivo e linha, abrir o arquivo exato na linha exata, sem ficar procurando no GitHub na mao.
+3. Saber o que cada parte faz antes de mexer: o registro diz a funcao da parte, entradas, saidas e efeitos, quem chama e dependencias, e como testar e provar.
+4. Atualizar programa a partir do indice e commitar programa e indice juntos: a IA procura no indice, vai ao arquivo e a linha exatos, altera o programa, atualiza o registro da parte neste indice e commita os dois juntos (regra do commit logo abaixo).
+5. Cadastrar parte nova, alterar parte existente, apagar parte que sumiu, renomear parte e corrigir a linha quando a parte mudar de lugar.
+6. Registrar dependencias e quem chama: quem usa a parte, o que ela usa, o que quebra se ela mudar.
+7. Registrar como testar e como provar: comando de teste, trava, prova ao vivo clicando, o que conta como pronto.
+8. Assinatura e data em tudo: quem fez assinando o proprio e-mail, dia e hora America/Sao_Paulo.
+9. Exemplo preenchido no fim desta instrucao, para copiar o formato sem duvida.
+
+### Quando atualizar (sem excecao)
+
+Atualizar este indice na mesma rodada, antes de anunciar pronto, sempre que: criar programa novo; criar parte nova em programa existente; alterar o comportamento, a assinatura, a entrada, a saida ou o efeito de uma parte; apagar programa ou parte; renomear programa, arquivo ou parte; mover parte de linha (mesmo sem mudar o comportamento, a linha registrada tem que ser corrigida); mudar quem chama, dependencia, teste ou trava; mudar pagina, modelo, workflow, job ou passo; corrigir erro em programa (o registro da correcao entra aqui). Nao deixar para depois. Se a alteracao foi feita e o indice nao foi atualizado, o trabalho nao esta pronto.
+
+### Como mexer em programa por intermedio do indice (passo a passo)
+
+1. Procurar neste indice o programa e a parte (nome, arquivo, TOP, AUX, repo). Se nao estiver cadastrado, cadastrar primeiro, lendo o codigo, antes de alterar.
+2. Ler no registro: arquivo, linha onde a parte comeca, o que ela faz, entradas/saidas/efeitos, quem chama/dependencias, como testar.
+3. Abrir o arquivo exato na linha exata no repo dele e conferir se o codigo naquela linha e mesmo a parte registrada. Se a linha nao bate, corrigir a linha no indice na mesma rodada e seguir pela parte certa, nao pela linha velha.
+4. Alterar o programa na origem, por programa, sem quebrar o que ja funciona e sem mudar padrao aprovado sem ordem de Paulo.
+5. Rodar o teste/trava registrado para aquela parte e para o programa; erro no proprio programa de correcao tambem se procura e se corrige.
+6. Atualizar o registro da parte neste indice: linha nova se mudou, o que ela faz se o comportamento mudou, quem chama/dependencia se mudou, teste se mudou, dia, hora e assinatura de quem fez.
+7. Commitar programa e indice juntos: mesmo commit quando programa e indice estao no mesmo repo; quando estao em repos diferentes (exemplo: programa em andradepsa/dragon, indice em andradepsa/MATEMATICO10), commits na mesma rodada, um citando o hash do outro na mensagem e no registro, sem anunciar pronto entre um commit e o outro.
+8. Provar ao vivo: reler o arquivo de volta no GitHub, abrir a pagina publicada e clicar/conferir o que mudou; pagina HTML do indice puxa esta fonte, entao conferir nela a busca achando a parte. Cache/propagacao do Pages pode atrasar minutos: dizer isso, nao declarar erro nem pronto sem conferir.
+9. So entao anunciar pronto, com commit, contagem do que mudou e prova. Ganho so com venda/matricula provada em painel; pagina no ar, commit e clique nao sao ganho.
+
+### O que registrar de cada programa
+
+Repo e arquivo (caminho inteiro), o que o programa faz no geral, quantas linhas e quantas partes, quem e o dono/responsavel quando houver (TOP/AUX/conta), onde ele roda (maquina, GitHub Actions, Cloudflare, navegador), entradas e saidas principais, programas que ele chama e programas que chamam ele, teste/trava dele, estado (ativo, parado, local nao publicado) e a lista das partes dele, cada uma no formato abaixo.
+
+### O que registrar de cada parte (formato obrigatorio)
+
+Uma linha por parte, neste formato: linha N, nome da parte: faz O QUE ELA FAZ; entra ENTRADAS; sai SAIDAS/EFEITOS; quem chama QUEM CHAMA/DEPENDENCIAS; teste COMO TESTAR/PROVAR. Campo que nao se aplica se escreve "nao se aplica", nao se omite em silencio quando a duvida pode existir. O que a parte faz se escreve lendo o codigo, nunca inventando funcao pelo nome. Parte e: funcao, classe, metodo, secao comentada de script sem funcao, pagina/modelo inteiro quando nao tem funcao, workflow, job e passo de workflow. Parte interna que so existe dentro de outra (variavel/fila interna) entra quando ela tem papel proprio no comportamento, como nas listas ja registradas.
+
+### Cadastrar, alterar, apagar, renomear, corrigir linha
+
+- Parte nova: entra na lista do programa dela, na ordem da linha, com linha, nome, o que faz, entradas/saidas, quem chama e teste; atualizar a contagem de partes do programa e o total da secao.
+- Parte alterada: atualizar a linha dela e o que ela faz no mesmo registro; nao criar linha duplicada para a mesma parte.
+- Parte apagada: tirar da lista, atualizar contagens e registrar no fim deste README, com dia, hora e assinatura, que a parte foi apagada e por que; nao apagar o historico das secoes velhas.
+- Parte renomeada: trocar o nome na lista mantendo arquivo e linha, e registrar nome velho para nome novo no fim, para busca pelo nome velho nao se perder.
+- Parte que mudou de linha: corrigir o numero da linha na lista; se varias partes do mesmo arquivo mudaram de linha por uma insercao, corrigir todas as linhas afetadas na mesma rodada, conferindo por programa de inventario (AST do Python, funcoes do JS, secoes comentadas, jobs/passos) e nao na mao uma a uma sem conferir.
+- Programa novo: secao/lista nova no fim deste README e, quando tiver numero (TOP/AUX), numero novo no fim da categoria certa, nunca trocar numero existente.
+- Programa apagado ou parado: marcar estado no registro e registrar no fim com dia, hora e assinatura; nao sumir com o registro.
+
+### Dependencias e quem chama
+
+Registrar nos dois sentidos quando souber: a parte diz quem chama ela e o que ela chama/usa (outro programa, arquivo de dados, servico, workflow). Antes de alterar uma parte, olhar quem chama para nao quebrar quem depende dela; depois de alterar, testar tambem quem chama. Dependencia que nao foi conferida se escreve "nao conferido", nao se inventa.
+
+### Como testar e provar (registrar junto da parte)
+
+Cada programa registra o teste dele: comando exato, trava e criterio de passar (exemplo: verificador com Trava OK 0), teste automatizado e teste abrindo de uma em uma quando for pagina (1o, 2o, 3o link voltando a pagina inicial, metodo de Paulo), e a prova ao vivo exigida (pagina publicada aberta e clicada, arquivo relido no GitHub, busca na pagina HTML do indice achando a parte). Codigo pronto publicado e prova de funcionamento sao separados: so fecha com os dois. Erro achado numa pagina: conferir se o mesmo padrao existe em varias outras paginas, nao so na pagina achada. Referencia bibliografica numerada nao e lista numerada de navegacao, nao confundir no teste nem na correcao.
+
+### Assinatura, data e historico
+
+Toda secao nova no fim deste README leva dia, hora America/Sao_Paulo e quem fez assinando o proprio e-mail. Secao mais nova no fim vale sobre secao velha quando houver conflito, sem apagar a velha. Mensagem de commit cita o que mudou e quem fez. Segredo, senha, token e codigo nunca entram no indice. Sem escrita no repo: preparar alteracao e registro e mandar para quem tem escrita, nao inventar commit nem prova.
+
+### Exemplo preenchido (copiar o formato)
+
+Programa: repo andradepsa/dragon, build/verificar_paginas.py (178 linhas, 3 partes): verificador robusto Dragon History; roda na maquina e no build; entra indice/chunks da producao; sai relatorio de padroes e trava; quem chama: montar_site.py na verificacao pre-publicacao e a IA antes de publicar; teste: rodar o verificador sobre a producao, criterio Trava OK 0, e provar ao vivo clicando nas paginas corrigidas.
+- linha 17, id_of: faz derivar o id DH-... do caminho da pagina; entra caminho; sai id; quem chama: main deste programa; teste: parte do teste do verificador, Trava OK 0.
+- linha 21, resolve: faz resolver link espelhando o linkHref da central, incluindo @Glossary e pagina-pai; entra item, href, ids e origens; sai destino ou nada; quem chama: main; teste: idem.
+- linha 44, main: faz varrer indice/chunks, travar categoria pobre e residuo e inventariar os padroes; entra pasta da producao; sai relatorio e codigo de saida da trava; quem chama: CLI, montar_site.py e a IA; teste: Trava OK 0 mais prova ao vivo clicando.
+Registro da rodada: 2027-01-01 11:07 America/Sao_Paulo, andradepsageral@gmail.com, ordem de Paulo detalhar esta instrucao e completar o que cada parte faz nas 215 partes do Dragon History registradas no fim deste README.
 
 ## IA primeira vez, leia isto primeiro
 Programa dragonfly/program/indice_comanda.py AUX 121, baixar exato: gh api repos/andradepsa/dragonfly/contents/program/indice_comanda.py --jq .content | base64 -d > indice_comanda.py depois python3 indice_comanda.py --ajuda-primeira-vez e --teste autoteste sem escrita, busca frase sinonimo vale ex horario unico, top 1 exato sem top 10, par repo arquivo juntos conferido, parcial completar com --completar-registro sem reaplicar nem duplicar, registro com seu e-mail quem fez data relogio unico. Maquina velha: python3 indice_comanda.py --atualizar-maquina --quem seu-email baixa pelo indice postador relogio indice queue_guard, backup sem apagar fila dados, religa daemon unico e devolve prova JSON fase horario quebrado status hash; --dry-run ensaia sem gravar, --provar-maquina so confere. Devolutiva da IA para central e essa prova JSON; codigo publicado nao e maquina atualizada.
@@ -4160,52 +4226,271 @@ Regra de uso: achar o programa neste indice, abrir o arquivo no repo andradepsa/
 
 ## Dragon History, cada programa e cada parte registrados no indice, 2027-01-01 America/Sao_Paulo
 
-Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, cada parte registrada no indice; conferir no topo do indice a instrucao para a IA manter o indice atualizado e incluir se faltar. Faltava a ordem explicita, foi incluida no topo deste README nesta mesma rodada. Repo andradepsa/dragon. Parte = funcao/classe/metodo (Python), funcao (JS), secao comentada (script sem funcao), pagina/modelo e job (workflow), com a linha onde comeca no arquivo atual. Programa novo ou parte nova entra aqui no mesmo commit da alteracao.
+Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, cada parte registrada no indice; conferir no topo do indice a instrucao para a IA manter o indice atualizado e incluir se faltar. Faltava a ordem explicita, foi incluida no topo deste README nesta mesma rodada. Repo andradepsa/dragon. Parte = funcao/classe/metodo (Python), funcao (JS), secao comentada (script sem funcao), pagina/modelo e job (workflow), com a linha onde comeca no arquivo atual. Programa novo ou parte nova entra aqui no mesmo commit da alteracao. Em 2027-01-01 11:07 America/Sao_Paulo, andradepsageral@gmail.com completou o que cada parte faz, lendo o codigo, sem inventar funcao.
 
 ### Programas Python build/ (22 programas)
 
-- build/adicionar_novos.py (200 linhas, 5 partes): _ler (linha 36); registrar_codigo (linha 43); candidatos_manual (linha 54); cadastrar (linha 69); main (linha 147).
-- build/auditar.py (66 linhas, 2 partes): body (linha 12); idof (linha 31).
-- build/baixar_fotos_novos.py (51 linhas, 2 partes): fetch (linha 10); main (linha 13).
-- build/contador.py (120 linhas, 4 partes): pct (linha 18); fmt (linha 21); etapa (linha 24); gerar (linha 36).
-- build/extrair_json.py (349 linhas, 17 partes): clean (linha 19); main_html (linha 41); class Node (linha 56); Node.__init__ (linha 58); class DOM (linha 62); DOM.__init__ (linha 63); DOM.handle_starttag (linha 66); DOM.handle_startendtag (linha 70); DOM.handle_endtag (linha 72); DOM.handle_data (linha 76); skipped (linha 79); node_text (linha 83); walk (linha 104); has_block_child (linha 110); full_body (linha 116); item (linha 188); main (linha 316).
-- build/gerar_central.py (144 linhas, 6 partes): script principal (linha 1); card de indice (sem foto/subtitulo; detalhe carrega chunk) (linha 9); regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError, (linha 120); limpo 2026-12-31 (Paulo): sem abas/botoes de secao, sem hero/badge, cada coisa no seu cant (linha 124); OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido (linha 136); Glossary leve: por letra, busca, link direto ao termo (Paulo: travou) (linha 139).
-- build/gerar_delta.py (66 linhas, 2 partes): _abs (linha 19); gerar (linha 22).
-- build/gerar_indice_programas.py (99 linhas, 2 partes): descricao (linha 27); main (linha 49).
-- build/identificador.py (61 linhas, 5 partes): code_for_url (linha 15); code_for_alias (linha 18); code_for_page (linha 22); bare (linha 38); annotate_indice (linha 46).
-- build/montar_site.py (67 linhas, 7 partes): script principal (linha 1); aprovados do vigia (novos/*.json) entram no site: cadastro no indice/chunk (linha 11); central de producao (gerar_central) por cima da do modelo (linha 41); telinha de cadastro na pastinha propria (Paulo: facil de achar) (linha 43); botao Download PDF: sem isto attachButton quebra no build completo (linha 47); contador: quanto subiu / quanto falta (contador.html + contador.json) (linha 49); verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado): (linha 64).
-- build/patch_site.py (206 linhas, 24 partes): script principal (linha 1); fotos das paginas novas: novos-img/ -> _site/ (mesmo caminho do JSON) (linha 21); aprovados do vigia (novos/*.json) entram tambem no quick patch: (linha 27); identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31): (linha 36); prova minima: letras linkadas + central le letra (linha 58); trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro (linha 64); let repetido em escopos separados (for) e valido; quem julga (linha 69); auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards (linha 80); autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno (linha 88); limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagi (linha 92); menu topo exato (Paulo 2026-12-31): Home Biographies History Topics Curves Site Map (sem S (linha 99); menu superior sem Search (Paulo 2026-12-31) (linha 104); Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so enderec (linha 110); rodape limpo/organizado 2026-12-31 (Paulo: feio, organizar): links curtos (linha 114); formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual, (linha 122); home Paulo 2026-12-31: sem hero grande, so titulo+menu, destaques aleatorios (linha 138); home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha (linha 143); home sem A-Z repetido + destaques aleatorios diferentes a cada abertura (linha 149); OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista, (linha 154); Glossary leve 2026-12-31 (Paulo: abriu e travou): por letra, busca de (linha 160); identificador CORRETO padrao dgfly (Paulo 2026-12-31): Dragonfly-<12>, (linha 166); rodape-fonte unico: toda pagina com rodape igual a build/rodape.py (linha 185); Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF (linha 193); THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/ (linha 199).
-- build/preparar_pdfs_historicos.py (68 linhas, 5 partes): asset (linha 13); manifest (linha 14); verify (linha 28); hist (linha 43); upload (linha 46).
-- build/producao.py (171 linhas, 2 partes): resolve (linha 24); main (linha 31).
-- build/registrar_codigos.py (42 linhas, 2 partes): reg (linha 15); main (linha 25).
-- build/rodape.py (6 linhas, 1 partes): rodape (linha 5).
-- build/test_adicionar_novos.py (87 linhas, 2 partes): item (linha 12); main (linha 16).
-- build/test_curves.py (61 linhas, 2 partes): resolve (linha 10); pat (linha 21).
-- build/test_delta.py (39 linhas, 2 partes): script principal (linha 1); 2a rodada sem mudanca: nada regrava (foto sozinha nao mexe no delta) (linha 31).
-- build/test_topics_17.py (82 linhas, 2 partes): resolve (linha 11); patterns (linha 28).
-- build/test_vigia_mactutor.py (80 linhas, 2 partes): pagina (linha 10); main (linha 14).
-- build/verificar_paginas.py (178 linhas, 3 partes): id_of (linha 17); resolve (linha 21); main (linha 44).
-- build/vigia_mactutor.py (563 linhas, 27 partes): agora (linha 40); _hash_obj (linha 43); hash_conteudo (linha 46); registrar (linha 51); gravar_atomico (linha 58); ler_json_redundante (linha 72); carregar_estado (linha 84); salvar_estado (linha 97); alerta (linha 102); _limpar_texto (linha 113); id_derivado (linha 126); autocorrigir (linha 130); qualidade (linha 202); avaliar (linha 225); hashes_do_indice (linha 269); extrair_html (linha 289); _inventario_zip (linha 299); scan_zip (linha 305); scan_dir (linha 319); fetch_retry (linha 334); scan_sitemap (linha 352); assets_novos (linha 377); scan_crawl (linha 388); _item_teste (linha 440); health (linha 446); auditoria (linha 480); main (linha 504).
+- build/adicionar_novos.py (200 linhas, 5 partes):
+  - linha 36, _ler: faz le um JSON do arquivo; se nao existe, devolve o padrao dado.
+  - linha 43, registrar_codigo: faz registra o codigo real no resolvedor dgfly, idempotente pela URL canonica.
+  - linha 54, candidatos_manual: faz lista os candidatos manuais: arquivos novos/*.json em ordem.
+  - linha 69, cadastrar: faz nucleo do cadastro: revalida qualidade (barrado nao entra), dedup por id/src/hash contra indice e lote, atualizado substitui no chunk mantendo o codigo; devolve resumo, itens de chunk, itens de indice e codigos.
+  - linha 147, main: faz CLI do cadastro (--vigia aprovados, --check): roda o cadastro e grava indice/chunk/novos.
+- build/auditar.py (66 linhas, 2 partes):
+  - linha 12, body: faz junta o corpo (body) do item num texto so, para contar residuos.
+  - linha 31, idof: faz deriva o id DH-... do caminho da pagina.
+- build/baixar_fotos_novos.py (51 linhas, 2 partes):
+  - linha 10, fetch: faz baixa uma URL e devolve os bytes (User-Agent do vigia, timeout 60s).
+  - linha 13, main: faz percorre novos/*.json sem imagem, busca a foto na origem, grava em novos-img/ e atualiza o JSON; imagem quebrada nao passa.
+- build/contador.py (120 linhas, 4 partes):
+  - linha 18, pct: faz percentual feito/total (100 se total zero).
+  - linha 21, fmt: faz formata numero com separador de milhar.
+  - linha 24, etapa: faz monta e imprime a linha de uma etapa do contador: feito, falta, percentual.
+  - linha 36, gerar: faz gera contador.html e contador.json do site a partir dos dados (arquivos, bytes, itens, palavras, imagens, PDFs que faltam).
+- build/extrair_json.py (349 linhas, 17 partes):
+  - linha 19, clean: faz limpa HTML/texto: tira script/style, quebra de linha vira espaco, normaliza entidades e residuo de marca sem quebrar St Andrews, URL, e-mail e nome de arquivo.
+  - linha 41, main_html: faz le a pagina do ZIP e recorta o <main> dela.
+  - linha 56, class Node: faz classe do no da arvore DOM (tag, atributos, filhos, pai).
+  - linha 58, Node.__init__: faz inicializa o no com tag, atributos, pai e lista de filhos vazia.
+  - linha 62, class DOM: faz parser HTML que monta a arvore DOM da pagina.
+  - linha 63, DOM.__init__: faz inicializa o parser com raiz e pilha de nos abertos.
+  - linha 66, DOM.handle_starttag: faz tag de abertura: cria o no, pendura no pai e empilha se nao for tag vazia (void).
+  - linha 70, DOM.handle_startendtag: faz tag auto-fechada: cria o no sem empilhar.
+  - linha 72, DOM.handle_endtag: faz tag de fechamento: desempilha ate casar com a tag aberta.
+  - linha 76, DOM.handle_data: faz texto solto: anexa ao no aberto.
+  - linha 79, skipped: faz decide se o no e pulado (tag ou classe de navegacao/lixo).
+  - linha 83, node_text: faz texto de um bloco; formula KaTeX vira o TeX da annotation uma vez so, sem duplicar.
+  - linha 104, walk: faz percorre a arvore inteira gerando cada no.
+  - linha 110, has_block_child: faz detecta se o no tem descendente bloco/lista (container nao vira bloco gigante).
+  - linha 116, full_body: faz extrai todos os blocos do <main> na ordem: paragrafos, citacoes, listas, quick-info, titulos de secao com prefixo ##, item numerado com numero.
+  - linha 188, item: faz extrai qualquer pagina padrao para o schema generico: titulo, subtitulo, meta, corpo, links, imagens, identifier.
+  - linha 316, main: faz CLI: abre o ZIP fonte, extrai todas as secoes, gera chunks e indice e imprime contagens.
+- build/gerar_central.py (144 linhas, 6 partes):
+  - linha 1, script principal: faz script principal: gera a central de producao a partir de modelo/central.html injetando o indice.
+  - linha 9, card de indice (sem foto/subtitulo; detalhe carrega chunk): faz secao: card de indice sem foto/subtitulo; o detalhe carrega o chunk.
+  - linha 120, regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError,: faz secao/trava: regressao let view duplicado (modelo + JS novo) da SyntaxError e trava a central; nao duplicar declaracao.
+  - linha 124, limpo 2026-12-31 (Paulo): sem abas/botoes de secao, sem hero/badge, cada coisa no seu cant: faz secao: layout limpo, sem abas/botoes de secao, sem hero/badge, cada coisa no seu cantinho.
+  - linha 136, OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido: faz secao: OfTheDay limpo, titulo com data, lista Born/Died, poster, sem Related poluido.
+  - linha 139, Glossary leve: por letra, busca, link direto ao termo (Paulo: travou): faz secao: Glossary leve por letra, com busca e link direto ao termo.
+- build/gerar_delta.py (66 linhas, 2 partes):
+  - linha 19, _abs: faz transforma caminho relativo de foto em URL absoluta (raw novos-img/).
+  - linha 22, gerar: faz gera o delta pequeno: delta/indice.json e chunk so com pagina/foto nova, site reconhece sozinho.
+- build/gerar_indice_programas.py (99 linhas, 2 partes):
+  - linha 27, descricao: faz extrai a descricao de um programa (docstring/titulo do arquivo).
+  - linha 49, main: faz CLI local: lista todos os programas e gera modelo/programas.html (local, nao publicar indice duplicado fora do indice unico).
+- build/identificador.py (61 linhas, 5 partes):
+  - linha 15, code_for_url: faz gera o codigo Dragonfly-<12> do hash SHA-256 da URL.
+  - linha 18, code_for_alias: faz codigo de pagina do arquivo pela URL canonica central.html#alias.
+  - linha 22, code_for_page: faz codigo de pagina principal; home usa a raiz do site.
+  - linha 38, bare: faz normaliza variantes do codigo (Dragonfly-, DRAGONFLY_, DRA., GON~, FLY- ou os 12 soltos).
+  - linha 46, annotate_indice: faz anota o codigo Dragonfly correto em todos os itens do indice.json e confere unicidade.
+- build/montar_site.py (67 linhas, 7 partes):
+  - linha 1, script principal: faz script principal: monta _site (GitHub Pages) a partir de producao/volumes.
+  - linha 11, aprovados do vigia (novos/*.json) entram no site: cadastro no indice/chunk: faz secao: aprovados do vigia (novos/*.json) entram no site, cadastro no indice/chunk antes da copia; barrado nao entra e nao bloqueia o resto.
+  - linha 41, central de producao (gerar_central) por cima da do modelo: faz secao: central de producao (gerar_central) por cima da central do modelo.
+  - linha 43, telinha de cadastro na pastinha propria (Paulo: facil de achar): faz secao: telinha de cadastro na pastinha propria, facil de achar.
+  - linha 47, botao Download PDF: sem isto attachButton quebra no build completo: faz secao: botao Download PDF no site; sem isto o attachButton quebra no build completo.
+  - linha 49, contador: quanto subiu / quanto falta (contador.html + contador.json): faz secao: contador quanto subiu/quanto falta (contador.html + contador.json).
+  - linha 64, verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado):: faz secao: verificacao pre-publicacao no build completo, so sobe aprovado; patch_site aplica modelo atual e travas sobre _site.
+- build/patch_site.py (206 linhas, 24 partes):
+  - linha 1, script principal: faz script principal: atualizacao rapida, aplica paginas/modelo alterados sobre o _site ja publicado.
+  - linha 21, fotos das paginas novas: novos-img/ -> _site/ (mesmo caminho do JSON): faz secao: fotos das paginas novas, novos-img/ para _site/ no mesmo caminho do JSON.
+  - linha 27, aprovados do vigia (novos/*.json) entram tambem no quick patch:: faz secao: aprovados do vigia entram tambem no quick patch, cadastro direto no indice/chunk do _site com dedup por id/src.
+  - linha 36, identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):: faz secao: identificador Dragonfly-<12> em todas as paginas do indice; DH- fica so apelido interno/busca.
+  - linha 58, prova minima: letras linkadas + central le letra: faz secao: prova minima, letras linkadas e central le a letra.
+  - linha 64, trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro: faz secao/trava: JS com declaracao duplicada morre inteiro e trava a central; nunca publicar script invalido.
+  - linha 69, let repetido em escopos separados (for) e valido; quem julga: faz secao: let repetido em escopos separados e valido; quem julga duplicacao real e o node --check.
+  - linha 80, auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards: faz secao/auditoria: nada de MODEL, links mortos ou busca generica nos cards.
+  - linha 88, autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno: faz secao: pagina de autor limpa e isolada, sem hero/busca/abas/cartoes, Related so interno.
+  - linha 92, limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagi: faz secao: layout limpo, sem abas/botoes no topo, sem badge/hero, menu so 5 links, cada pagina so o seu.
+  - linha 99, menu topo exato (Paulo 2026-12-31): Home Biographies History Topics Curves Site Map (sem S: faz secao: menu do topo exato Home, Biographies, History Topics, Curves, Site Map.
+  - linha 104, menu superior sem Search (Paulo 2026-12-31): faz secao: menu superior sem Search.
+  - linha 110, Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so enderec: faz secao: rodape/Site Map com oficial/perene GitHub e fly10 so endereco facil.
+  - linha 114, rodape limpo/organizado 2026-12-31 (Paulo: feio, organizar): links curtos: faz secao: rodape limpo e organizado, links curtos com nome, sem URL longa escrita.
+  - linha 122, formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,: faz secao: formatacao das paginas principais, CSS unico, menu em abas igual, contador no mesmo padrao, responsivo.
+  - linha 138, home Paulo 2026-12-31: sem hero grande, so titulo+menu, destaques aleatorios: faz secao: home sem hero grande, so titulo, menu e destaques aleatorios.
+  - linha 143, home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha: faz secao: home em grade completa sem buraco na ultima linha.
+  - linha 149, home sem A-Z repetido + destaques aleatorios diferentes a cada abertura: faz secao: home sem A-Z repetido e destaques diferentes a cada abertura.
+  - linha 154, OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista,: faz secao: OfTheDay limpo, sem slug nem simbolo solto, Born/Died em lista, poster linkado, navegacao de dia.
+  - linha 160, Glossary leve 2026-12-31 (Paulo: abriu e travou): por letra, busca de: faz secao: Glossary leve por letra com busca de verbete e link direto ao termo, sem renderizar todos de uma vez.
+  - linha 166, identificador CORRETO padrao dgfly (Paulo 2026-12-31): Dragonfly-<12>,: faz secao: identificador Dragonfly-<12> no topo abaixo do titulo e Page ID no rodape; DH- so apelido de busca.
+  - linha 185, rodape-fonte unico: toda pagina com rodape igual a build/rodape.py: faz secao: rodape-fonte unico, toda pagina com rodape igual a build/rodape.py.
+  - linha 193, Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF: faz secao: categorias entram na lista, link dgfly abaixo do identificador, botao PDF.
+  - linha 199, THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/: faz secao: THIS LINK e selos Miller, fila na ordem, destino externo/interno/arquivo, miniatura clicavel.
+- build/preparar_pdfs_historicos.py (68 linhas, 5 partes):
+  - linha 13, asset: faz nome do asset na Release: troca / por __ no caminho.
+  - linha 14, manifest: faz monta o manifesto dos PDFs historicos do ZIP (caminho, tamanho, hash).
+  - linha 28, verify: faz confere os links de PDF dos dados contra o manifesto: ok, faltando, exemplos.
+  - linha 43, hist: faz grava evento no historico pdfs-historico.jsonl com data/hora UTC.
+  - linha 46, upload: faz sobe os PDFs que faltam para a Release do GitHub usando token do ambiente/cofre, sem publicar sozinho.
+- build/producao.py (171 linhas, 2 partes):
+  - linha 24, resolve: faz resolve referencia relativa contra o caminho base e normaliza; externo/ancora devolve nada.
+  - linha 31, main: faz CLI da producao completa local: extrai do ZIP, gera volumes/chunks, indice, imagens e contagens.
+- build/registrar_codigos.py (42 linhas, 2 partes):
+  - linha 15, reg: faz registra uma URL no resolvedor dgfly com ate 6 tentativas.
+  - linha 25, main: faz CLI: cadastra paginas principais e itens no resolvedor e grava o mapa build/codigos.json.
+- build/rodape.py (6 linhas, 1 partes):
+  - linha 5, rodape: faz devolve o HTML do rodape unico Dragon History para a pagina (fonte unica, so onde ja tem rodape).
+- build/test_adicionar_novos.py (87 linhas, 2 partes):
+  - linha 12, item: faz fabrica item de teste com titulo, origem e corpo de N palavras.
+  - linha 16, main: faz teste do cadastro em pasta temporaria: aprovado entra, barrado fica fora, dedup e atualizado mantendo codigo.
+- build/test_curves.py (61 linhas, 2 partes):
+  - linha 10, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
+  - linha 21, pat: faz detecta e conta os padroes de erro conhecidos no item de curva (formula crua, duplicado, THIS LINK, etc.).
+- build/test_delta.py (39 linhas, 2 partes):
+  - linha 1, script principal: faz script de teste do delta: pagina nova + foto sobem so os arquivos minimos.
+  - linha 31, 2a rodada sem mudanca: nada regrava (foto sozinha nao mexe no delta): faz secao do teste: segunda rodada sem mudanca nao regrava nada; foto sozinha nao mexe no delta.
+- build/test_topics_17.py (82 linhas, 2 partes):
+  - linha 11, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
+  - linha 28, patterns: faz detecta e conta os padroes de erro conhecidos no item de topico.
+- build/test_vigia_mactutor.py (80 linhas, 2 partes):
+  - linha 10, pagina: faz fabrica pagina HTML de teste com titulo e corpo.
+  - linha 14, main: faz testes ponta a ponta do vigia em pasta temporaria: secoes, novo, repetido, atualizado, barrado, estado.
+- build/verificar_paginas.py (178 linhas, 3 partes):
+  - linha 17, id_of: faz deriva o id DH-... do caminho da pagina.
+  - linha 21, resolve: faz resolve link espelhando o linkHref da central, incluindo @Glossary e pagina-pai.
+  - linha 44, main: faz CLI do verificador robusto: varre indice/chunks, trava categoria pobre e residuo, inventaria pagina vazia, THIS LINK, data-nome, ano-nome, lista numerada sem link, alfabeto, formula duplicada, apostrofo e tabela; Trava OK 0 e o criterio.
+- build/vigia_mactutor.py (563 linhas, 27 partes):
+  - linha 40, agora: faz data/hora atual em UTC no formato ISO.
+  - linha 43, _hash_obj: faz hash SHA-256 de um objeto JSON ordenado.
+  - linha 46, hash_conteudo: faz hash do conteudo que importa do item; detecta pagina atualizada, nao so nova.
+  - linha 51, registrar: faz registra evento no historico JSONL com quando e responsavel assinado.
+  - linha 58, gravar_atomico: faz grava arquivo de forma atomica e redundante: temporario, fsync, rename, guarda .bak anterior.
+  - linha 72, ler_json_redundante: faz le JSON com autocorrecao: corrompido tenta o .bak; sem .bak, erro claro.
+  - linha 84, carregar_estado: faz carrega o estado do vigia ou devolve estado vazio inicial.
+  - linha 97, salvar_estado: faz salva o estado com carimbo de atualizado.
+  - linha 102, alerta: faz grava alerta do vigia (nivel e mensagens) para a Vigia Central ler.
+  - linha 113, _limpar_texto: faz limpa texto do item e anota as correcoes feitas.
+  - linha 126, id_derivado: faz deriva o id DH-... do caminho de origem.
+  - linha 130, autocorrigir: faz autocorrige o candidato: deriva o que falta, limpa residuo, realinha THIS LINK corpo x links, dedup; sem inventar conteudo.
+  - linha 202, qualidade: faz julga qualidade do item e devolve erros e avisos.
+  - linha 225, avaliar: faz classifica candidatos em novo, atualizado, repetido ou barrado, com autocorrecao de ate 3 tentativas e historico.
+  - linha 269, hashes_do_indice: faz hashes do conteudo atual a partir dos chunks, para detectar atualizacao.
+  - linha 289, extrair_html: faz extrai item de um HTML solto reaproveitando o extrator oficial.
+  - linha 299, _inventario_zip: faz inventario do ZIP fonte: nomes e raiz interna.
+  - linha 305, scan_zip: faz varre o ZIP e monta candidatos e assets.
+  - linha 319, scan_dir: faz varre uma pasta local e monta candidatos e assets.
+  - linha 334, fetch_retry: faz baixa URL com ate 3 tentativas e espera entre elas.
+  - linha 352, scan_sitemap: faz varre o sitemap ao vivo e baixa so pagina nova, sequencial, sem sobrecarregar.
+  - linha 377, assets_novos: faz separa assets novos e mudados contra o estado/conhecidos.
+  - linha 388, scan_crawl: faz varre por sementes (home, Recent, indice de todas as secoes) e baixa so pagina nova.
+  - linha 440, _item_teste: faz fabrica item de teste de uma secao.
+  - linha 446, health: faz autoteste ponta a ponta sem rede: secoes, categoria nova, autocorrecao, repetido, atualizado, barrado, estado corrompido.
+  - linha 480, auditoria: faz auditoria completa local: indice, secoes, codigos, categorias e vigia.
+  - linha 504, main: faz CLI do vigia: health, auditoria, scan-zip/dir/sitemap/crawl, avaliar e gravar aprovados/historico/estado.
 
 ### Modelos e paginas modelo/ (11 arquivos)
 
-- modelo/biographies.html (137 linhas, 4 partes): esc (linha 99); persons (linha 100); show (linha 109); done (linha 111).
-- modelo/biography.html (104 linhas, 1 partes): pagina/modelo inteiro: Leonhard Euler (1707–1783) — Dragon History | Dragonfly (linha 1).
-- modelo/cadastro.html (15 linhas, 1 partes): pagina/modelo inteiro: Dragon History — New entry (linha 1).
-- modelo/central.html (4250 linhas, 27 partes): renderMath (linha 3973); imgMark (linha 3974); linkFirst (linha 3976); thisQueue (linha 3999); linkify (linha 4000); tt (linha 4009); tt (linha 4014); paras (linha 4021); cur (linha 4032); normHrefPath (linha 4044); linkHref (linha 4049); hit (linha 4063); resolveThisUrl (linha 4070); t (linha 4075); imgTag (linha 4080); ofdId (linha 4100); L (linha 4103); idx (linha 4111); posters (linha 4116); thisLinks (linha 4122); exact (linha 4141); glossaryBody (linha 4170); t (linha 4177); initGlossary (linha 4196); card (linha 4230); show (linha 4231); load (linha 4241).
-- modelo/curves.html (100 linhas, 1 partes): pagina/modelo inteiro: Famous Curves — Dragon History | Dragonfly (linha 1).
-- modelo/index.html (170 linhas, 1 partes): esc (linha 150).
-- modelo/programas.html (99 linhas, 1 partes): pagina/modelo inteiro: Programs Index — Dragon History | Dragonfly (linha 1).
-- modelo/search.html (103 linhas, 1 partes): pagina/modelo inteiro: Search — Dragon History | Dragonfly (linha 1).
-- modelo/sitemap.html (99 linhas, 1 partes): pagina/modelo inteiro: Site Map — Dragon History | Dragonfly (linha 1).
-- modelo/topics.html (100 linhas, 1 partes): pagina/modelo inteiro: History Topics — Dragon History | Dragonfly (linha 1).
-- modelo/dragon-pdf.js (517 linhas, 20 partes): mathClean (linha 20); clean (linha 40); charW (linha 66); u (linha 68); textW (linha 72); wrap (linha 76); Pdf (linha 93); col (linha 108); esc (linha 111); spaces (linha 151); extra (linha 154); obj (linha 233); push (linha 267); head (linha 271); generate (linha 300); portrait (linha 334); imageToJpeg (linha 462); downloadPdf (linha 483); srcs (linha 484); attachButton (linha 497).
+- modelo/biographies.html (137 linhas, 4 partes):
+  - linha 99, esc: faz escapa HTML (&, <, >, aspas) para mostrar texto sem quebrar a pagina.
+  - linha 100, persons: faz filtra a lista de pessoas das biografias, fora indices e paginas que nao sao pessoa.
+  - linha 109, show: faz mostra a lista de biografias da letra escolhida.
+  - linha 111, done: faz callback: carrega o indice (com cache), filtra pela letra, ordena e renderiza a lista.
+- modelo/biography.html (104 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Leonhard Euler (1707–1783) — Dragon History | Dragonfly: faz pagina/modelo inteira de autor (exemplo Leonhard Euler): padrao visual da pagina de biografia.
+- modelo/cadastro.html (15 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Dragon History — New entry: faz pagina/modelo inteira: telinha de cadastro, formulario que baixa o JSON no formato exato para jogar em novos/.
+- modelo/central.html (4250 linhas, 27 partes):
+  - linha 3973, renderMath: faz renderiza formulas KaTeX no elemento, com retry enquanto o KaTeX defer nao carregou.
+  - linha 3974, imgMark: faz troca marcador [[IMG:...]] por imagem de diagrama inline com alt.
+  - linha 3976, linkFirst: faz linka a primeira ocorrencia de um termo no HTML respeitando fronteira de palavra.
+  - linha 3999, thisQueue: faz fila dos links THIS LINK do item, na ordem, para casar corpo x destino.
+  - linha 4000, linkify: faz linka no texto titulos, nomes e listas data-nome/ano-nome/numerada/bullet que tem destino no indice; sem destino fica texto.
+  - linha 4009, tt: faz tokens do titulo do candidato para casar nome primeiro+ultimo unico.
+  - linha 4014, tt: faz tokens do titulo do candidato para casar sobrenome+inicial unico.
+  - linha 4021, paras: faz filtra paragrafos removendo Quick Info e Cross-references duplicados do corpo.
+  - linha 4032, cur: faz letra atual da pagina Miller pelo caminho mathword/<letra>/, para o alfabeto A-Z.
+  - linha 4044, normHrefPath: faz normaliza caminho de href relativo: entidades, query fora, .. resolvido.
+  - linha 4049, linkHref: faz resolve o href de um link do item para destino da central, externo, @Glossary ou pagina-pai.
+  - linha 4063, hit: faz acha no indice o item cujo src casa com o caminho resolvido.
+  - linha 4070, resolveThisUrl: faz destino de um THIS LINK: linkHref ou, se vazio, pelo titulo do link.
+  - linha 4075, t: faz limpa o titulo do link tirando prefixo de secao (History Topics, Other, Biographies).
+  - linha 4080, imgTag: faz monta a imagem do item, com link para a imagem grande quando existe.
+  - linha 4100, ofdId: faz monta o id OfTheDay do mes e dia.
+  - linha 4103, L: faz monta link de navegacao de dia do OfTheDay (anterior/seguinte/hoje).
+  - linha 4111, idx: faz indice de itens usado pelo OfTheDay para achar biografias.
+  - linha 4116, posters: faz fila dos links de poster do OfTheDay.
+  - linha 4122, thisLinks: faz fila dos THIS LINK do OfTheDay, na ordem.
+  - linha 4141, exact: faz acha link de titulo exato com o nome, fora poster, no OfTheDay.
+  - linha 4170, glossaryBody: faz monta o corpo do Glossary: verbetes por letra, navegacao A-Z com letra sem termo desativada, busca e link ao termo.
+  - linha 4177, t: faz limpa o titulo do link usado no Glossary.
+  - linha 4196, initGlossary: faz ativa a letra do Glossary, busca de verbete e ancora direta ao termo.
+  - linha 4230, card: faz monta o cartao de um item nas listas de busca/categoria/secao.
+  - linha 4231, show: faz renderiza a rota atual da central: item, categoria, secao, busca ou lista.
+  - linha 4241, load: faz carrega indice, delta e chunks e inicia a central.
+- modelo/curves.html (100 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Famous Curves — Dragon History | Dragonfly: faz pagina/modelo inteira Famous Curves: cards das curvas ligando para a central.
+- modelo/index.html (170 linhas, 1 partes):
+  - linha 150, esc: faz escapa HTML dos destaques da home.
+- modelo/programas.html (99 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Programs Index — Dragon History | Dragonfly: faz pagina/modelo inteira Programs Index gerada local; nao publicar, indice unico e este README.
+- modelo/search.html (103 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Search — Dragon History | Dragonfly: faz pagina/modelo inteira de busca do Dragon History.
+- modelo/sitemap.html (99 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: Site Map — Dragon History | Dragonfly: faz pagina/modelo inteira Site Map: secoes e total de paginas.
+- modelo/topics.html (100 linhas, 1 partes):
+  - linha 1, pagina/modelo inteiro: History Topics — Dragon History | Dragonfly: faz pagina/modelo inteira History Topics: cards dos topicos ligando para a central.
+- modelo/dragon-pdf.js (517 linhas, 20 partes):
+  - linha 20, mathClean: faz limpa formula TeX para texto legivel no PDF (gregas, comandos, simbolos).
+  - linha 40, clean: faz limpa texto para o PDF: entidades HTML e marcacao fora.
+  - linha 66, charW: faz largura de um caractere na fonte e tamanho dados.
+  - linha 68, u: faz largura unicode com fallback pela tabela de larguras.
+  - linha 72, textW: faz largura total de um texto somando os caracteres.
+  - linha 76, wrap: faz quebra texto em linhas que cabem na largura maxima.
+  - linha 93, Pdf: faz construtor do documento PDF: titulo, identifier, paginas e imagens.
+  - linha 108, col: faz converte cor RGB em texto de operador PDF.
+  - linha 111, esc: faz escapa string para o PDF, incluindo nao-ASCII.
+  - linha 151, spaces: faz conta os espacos da linha para justificar.
+  - linha 154, extra: faz espaco extra entre palavras para a linha ficar justificada.
+  - linha 233, obj: faz adiciona objeto ao PDF e devolve o numero dele.
+  - linha 267, push: faz anexa string/bytes na saida do PDF contando o tamanho.
+  - linha 271, head: faz cabecalho do objeto PDF com offset para a tabela xref.
+  - linha 300, generate: faz monta o PDF da pagina: titulo, caixa do identifier, link dgfly, foto, texto justificado, referencias, rodape e colofao.
+  - linha 334, portrait: faz escolhe o retrato da biografia (primeira imagem JPEG) para a pagina do PDF.
+  - linha 462, imageToJpeg: faz carrega uma imagem e converte para JPEG via canvas.
+  - linha 483, downloadPdf: faz baixa as imagens, gera o PDF e dispara o download no navegador.
+  - linha 484, srcs: faz lista ate 40 imagens do item para entrar no PDF.
+  - linha 497, attachButton: faz cria o botao Download PDF na pagina e liga o clique.
 
 ### Workflows .github/workflows/ (4 arquivos)
 
-- .github/workflows/pages.yml (62 linhas, 10 partes): Dragon History - build and deploy Pages (linha 1); job build-deploy (linha 14); passo "Contador 1/7 checkout" (linha 21); passo "Contador 2/7 Download source ZIP (public Archive.org upload)" (linha 26); passo "Contador 3/7 Extract full text to JSON (one central page for all JSON (linha 33); passo "Contador 4/7 Build site + counter page" (linha 40); passo "Contador 5/7 Configure Pages" (linha 45); passo "Contador 6/7 Upload Pages artifact" (linha 48); passo "Contador 7/7 Deploy Pages" (linha 55); passo "Contador final - publicado" (linha 59).
-- .github/workflows/patch.yml (42 linhas, 4 partes): Dragon History - quick patch (no ZIP download) (linha 1); job patch-deploy (linha 13); passo Download previous Pages artifact (already published site) (linha 20); passo Apply changed pages + counter (quick) (linha 29).
-- .github/workflows/pdfs.yml (47 linhas, 4 partes): Dragon History - historical PDFs to Release (linha 1); job pdfs (linha 10); passo Download source ZIP (public Archive.org upload) (linha 15); passo Upload missing historical PDFs (574) to Release, verified (linha 20).
-- .github/workflows/vigia.yml (88 linhas, 12 partes): Dragon History - vigia MacTutor (todas categorias) (linha 1); job vigia (linha 16); passo Indice publicado (fonte da verdade do que ja tem) (linha 21); passo Health + auditoria (Vigia Central le vigia-status.json) (linha 26); passo Varredura novidades todas categorias (so baixa pagina nova) (linha 34); passo Cadastro automatico (aprovado -> novos/ + identifier real; barrado nao (linha 42); passo Cadastro automatico manual (JSON jogado em novos/ entra sozinho) (linha 50); passo Foto das paginas novas (baixa arquivo p/ novos-img) (linha 58); passo Delta pequeno (publica so o novo, sem republicar o site) (linha 60); passo Guardar aprovados/historico (artefato, nada some) (linha 64); passo Historico/status no repo (Vigia Central verifica daqui) (linha 74); passo Publicado pelo delta (sem patch, sem republicar o site) (linha 85).
+- .github/workflows/pages.yml (62 linhas, 10 partes):
+  - linha 1, Dragon History - build and deploy Pages: faz workflow do build completo e deploy do GitHub Pages.
+  - linha 14, job build-deploy: faz job unico build-deploy.
+  - linha 21, passo "Contador 1/7 checkout": faz passo: checkout do repo.
+  - linha 26, passo "Contador 2/7 Download source ZIP (public Archive.org upload)": faz passo: baixa o ZIP fonte publico do Archive.org.
+  - linha 33, passo "Contador 3/7 Extract full text to JSON (one central page for all JSON: faz passo: extrai texto completo para JSON (uma central para todos os JSON).
+  - linha 40, passo "Contador 4/7 Build site + counter page": faz passo: monta o site e a pagina contador.
+  - linha 45, passo "Contador 5/7 Configure Pages": faz passo: configura o GitHub Pages.
+  - linha 48, passo "Contador 6/7 Upload Pages artifact": faz passo: sobe o artefato do Pages.
+  - linha 55, passo "Contador 7/7 Deploy Pages": faz passo: deploy do Pages.
+  - linha 59, passo "Contador final - publicado": faz passo: registro final publicado com contador.
+- .github/workflows/patch.yml (42 linhas, 4 partes):
+  - linha 1, Dragon History - quick patch (no ZIP download): faz workflow do patch rapido, sem baixar o ZIP.
+  - linha 13, job patch-deploy: faz job unico patch-deploy.
+  - linha 20, passo Download previous Pages artifact (already published site): faz passo: baixa o artefato do Pages anterior (site ja publicado).
+  - linha 29, passo Apply changed pages + counter (quick): faz passo: aplica paginas alteradas e contador sobre o site.
+- .github/workflows/pdfs.yml (47 linhas, 4 partes):
+  - linha 1, Dragon History - historical PDFs to Release: faz workflow dos PDFs historicos para a Release.
+  - linha 10, job pdfs: faz job unico pdfs.
+  - linha 15, passo Download source ZIP (public Archive.org upload): faz passo: baixa o ZIP fonte publico do Archive.org.
+  - linha 20, passo Upload missing historical PDFs (574) to Release, verified: faz passo: sobe os PDFs historicos que faltam (574) para a Release, verificados.
+- .github/workflows/vigia.yml (88 linhas, 12 partes):
+  - linha 1, Dragon History - vigia MacTutor (todas categorias): faz workflow do vigia MacTutor, todas as categorias (Cloudflare chama todo dia 04:00 America/Sao_Paulo).
+  - linha 16, job vigia: faz job unico vigia.
+  - linha 21, passo Indice publicado (fonte da verdade do que ja tem): faz passo: indice publicado, fonte da verdade do que ja tem.
+  - linha 26, passo Health + auditoria (Vigia Central le vigia-status.json): faz passo: health e auditoria; Vigia Central le vigia-status.json.
+  - linha 34, passo Varredura novidades todas categorias (so baixa pagina nova): faz passo: varredura de novidades de todas as categorias, so baixa pagina nova.
+  - linha 42, passo Cadastro automatico (aprovado -> novos/ + identifier real; barrado nao: faz passo: cadastro automatico, aprovado vai para novos/ com identifier real; barrado nao entra.
+  - linha 50, passo Cadastro automatico manual (JSON jogado em novos/ entra sozinho): faz passo: cadastro manual, JSON jogado em novos/ entra sozinho.
+  - linha 58, passo Foto das paginas novas (baixa arquivo p/ novos-img): faz passo: foto das paginas novas, baixa arquivo para novos-img/.
+  - linha 60, passo Delta pequeno (publica so o novo, sem republicar o site): faz passo: delta pequeno, publica so o novo sem republicar o site.
+  - linha 64, passo Guardar aprovados/historico (artefato, nada some): faz passo: guarda aprovados e historico como artefato, nada some.
+  - linha 74, passo Historico/status no repo (Vigia Central verifica daqui): faz passo: historico e status no repo para a Vigia Central verificar.
+  - linha 85, passo Publicado pelo delta (sem patch, sem republicar o site): faz passo: registro publicado pelo delta, sem patch e sem republicar o site.
 
-Total registrado nesta secao: 37 arquivos de programa/modelo/workflow, 215 partes, cada uma com arquivo e linha. Conferido por programa de inventario (AST do Python, funcoes do JS, secoes comentadas, jobs/passos dos workflows) sobre os arquivos atuais do repo andradepsa/dragon em 2027-01-01. Ganho comprovado R$ 0. — andradepsageral@gmail.com
+Total registrado nesta secao: 37 arquivos de programa/modelo/workflow, 215 partes, cada uma com arquivo, linha onde comeca e o que ela faz (conferido lendo o codigo em 2027-01-01; antes era so nome e linha, faltava o que faz, completado nesta rodada por ordem de Paulo). Ganho comprovado R$ 0. — andradepsageral@gmail.com
+
+## Registro 2027-01-01 11:07 America/Sao_Paulo — instrucao detalhada do indice e o que cada parte faz (ordem de Paulo)
+
+Quem fez: andradepsageral@gmail.com. Paulo ordenou colocar no indice, de forma detalhada e sem duvida para IA nenhuma, como manter este indice atualizado: cada programa e cada parte com arquivo e linha, cada parte documentada com o que ela faz, atualizar programa por intermedio do indice e commitar programa e indice juntos, pagina HTML so visualizadora/busca e quem edita e commita e a IA seguindo o indice, cadastrar/alterar/apagar/renomear parte e corrigir linha, dependencias/quem chama, como testar e provar, assinatura/data e exemplo. Feito: instrucao expandida no topo deste README (capacidades do indice, quando atualizar, passo a passo por intermedio do indice, formato obrigatorio por programa e por parte, cadastrar/alterar/apagar/renomear/corrigir linha, dependencias, teste/prova, assinatura/data, exemplo preenchido). Conferidas as 215 partes do Dragon History registradas acima: tinham arquivo, linha e nome, faltava o que cada uma faz; completado lendo o codigo dos 37 arquivos (22 programas Python em build/, 11 modelos/paginas em modelo/, 4 workflows), 215 de 215 partes agora com o que ela faz, sem inventar funcao. Pagina HTML relatorios/README-COMPLETO.html puxa esta fonte ao vivo. Ganho comprovado R$ 0. — andradepsageral@gmail.com
