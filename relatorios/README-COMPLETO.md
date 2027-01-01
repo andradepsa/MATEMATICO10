@@ -4197,24 +4197,25 @@ Repo dos programas: andradepsa/dragon. Site perene https://andradepsa.github.io/
 
 Programas de correcao permanentes, build/ (23):
 - build/extrair_json.py: extrai JSON das paginas, limpa residuo de marca sem quebrar St Andrews, URL, e-mail e arquivo; meta de formula 1 vez. Euler 2027-01-01 (commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71): clean (linha 19) normaliza parenteses, pontuacao e ordinal ("( Calculus )" vira "(Calculus)", "8 th" vira "8th", "1707-1783 :" sem espaco antes dos dois-pontos, frase colada "1923.The" ganha espaco) para o titulo do link casar com o corpo; links extraidos pelo DOM em item (linha 193, bloco linha 219): ancora de verdade do DOM, sem titulo gigante de <a> dentro de data-popup, ancora sem href (destino name/id) e href com < > fora.
-- build/gerar_central.py: gera a central/pagina padrao, links data-nome/ano-nome/numerada/bullet, KaTeX, tabela agrupada, busca por token sem duplicado, categoria sem navegacao misturada, alfabeto A-Z.
-- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada, LINK_TITULO_GIGANTE (Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71: titulo de link >80 com Died...Summary, link sem href, href com < >, parenteses/ordinal nao normalizados; bloco linha 105, entra na soma da trava linha 200). Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
-- build/vigia_mactutor.py: vigia de novidades todas as categorias, anti-repeticao, aprovado publica sozinho, historico obrigatorio.
+- build/gerar_central.py (154 linhas): gera a central/pagina padrao, links data-nome/ano-nome/numerada/bullet, KaTeX, tabela agrupada, busca por token sem duplicado, categoria sem navegacao misturada, alfabeto A-Z; card com destino real (linha 10), lista da secao ordenada sem cartao da propria secao nem derivado/applet/letra vazia (linha 93), jump direto #jump-ano abre Chronological no ano (linha 117), travas Countries/categoria/jump (linhas 138-143).
+- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada, LINK_TITULO_GIGANTE (Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71: titulo de link >80 com Died...Summary, link sem href, href com < >, parenteses/ordinal nao normalizados; bloco linha 105, entra na soma da trava linha 200); JUMP_SEM_DESTINO/JUMP_HASH_PAGINA_VAZIA (bloco linha 94: alvo #jump-* tem que existir como cabecalho, central sem href="#jump-), NAVEGACAO_SECAO_RENDERIZADA (linha 197: cauda de navegacao/Related repetido nao volta), APOSTROFO_QUEBRADO sem falso positivo (linha 84: padrao sem espaco, citacao legitima nao barra). Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 224 no _site antes do deploy.
+- build/vigia_mactutor.py (585 linhas): vigia de novidades todas as categorias, anti-repeticao, aprovado publica sozinho, historico obrigatorio; _limpar_texto (linha 113) limpa titulo/corpo do novo igual ao extrair_json.clean (parenteses/pontuacao/ordinal/apostrofo/marca) e qualidade (linha 215) barra link titulo gigante/quebrado na origem, sem derrubar o build (trava 10, commit dragon 918c9f6dd6c2c465c36cd22e77b8fe63a4efa66e).
 - build/adicionar_novos.py: cadastro de pagina nova por JSON em novos/, barrado fica fora sem derrubar build.
 - build/gerar_delta.py: delta pequeno, pagina nova so JSON+foto, site reconhece sozinho; _trava_verificador (linha 17) roda verificar_paginas em cada item novo antes do commit do Vigia, trava reprova e nada publica (commit dragon 99902b9a).
 - build/baixar_fotos_novos.py: foto das paginas novas, imagem quebrada nao passa.
 - build/identificador.py: identifier Dragonfly-<12>, item sem identifier pula sem travar fila.
 - build/registrar_codigos.py: registro dos codigos/identificadores.
 - build/montar_site.py: monta o site completo.
-- build/patch_site.py: patch rapido do site, sitemap e checagem de duplicacao real; linha 208 roda verificar_paginas no _site antes do deploy e, no build completo, auditar.py+test_curves.py+test_topics_17.py portateis para historico do run (commit dragon 99902b9a).
+- build/patch_site.py (243 linhas): patch rapido do site, sitemap e checagem de duplicacao real; linha 58 trava Biographies (lista da letra logo abaixo do alfabeto, delta mesclado, navegacao fora da lista), linha 93 trava hubs 3 niveis (categorias faltantes, sem duplicado, card com destino, lista sem derivado/applet, Related limpo, titulo vazio legivel linha 101, cadastro publicado com 41 secoes linha 102), linha 224 roda verificar_paginas no _site antes do deploy e, no build completo, linha 233 roda auditar.py+test_curves.py+test_topics_17.py+test_hubs_50.py portateis para historico do run (commits dragon 99902b9a, 15161993fe6be6a781876332a1945af56326890d, b5ac3575d1d43f6ca60aed5f3d0569344c735945).
 - build/producao.py: producao dos dados/chunks.
 - build/contador.py: contadores do site.
 - build/rodape.py: rodape padrao unico, so onde ja tem rodape.
 - build/preparar_pdfs_historicos.py: PDFs historicos da release.
-- build/auditar.py: auditoria portatil (base por argumento/DH_PRODUCAO/producao do CI ou local), roda no build completo via patch_site.py linha 217.
+- build/auditar.py: auditoria portatil (base por argumento/DH_PRODUCAO/producao do CI ou local), roda no build completo via patch_site.py linha 233.
 - build/gerar_indice_programas.py: gerador local da pagina de programas, nao publicar indice duplicado fora do indice unico.
 - build/test_vigia_mactutor.py, build/test_adicionar_novos.py, build/test_delta.py: testes do vigia, cadastro e delta.
-- build/test_topics_17.py, build/test_curves.py: teste 1o/2o/3o link voltando a pagina inicial, topics 17 e curves, metodo de Paulo, automatizacao mais IA entrando.
+- build/test_topics_17.py (84 linhas), build/test_curves.py (63 linhas): teste 1o/2o/3o link voltando a pagina inicial, topics 17 e curves, metodo de Paulo, automatizacao mais IA entrando; rodam no build completo via patch_site.py linha 233.
+- build/test_hubs_50.py (81 linhas): testa uma por uma as 50 paginas centrais (9 hubs nomeados + 41 secoes), 1o/2o/3o link e 4o clicado voltando e repetindo, cadastro 41 secoes no modelo e no publicado; roda no build completo via patch_site.py linha 233 (commit dragon b5ac3575d1d43f6ca60aed5f3d0569344c735945), criterio TOTAL hubs=50 erros=0.
 
 Modelos/paginas, modelo/: central.html (pagina padrao de todas as paginas JSON), index.html, topics.html, curves.html, sitemap.html, biographies.html, biography.html, search.html, cadastro.html, programas.html (local, nao publicado).
 
@@ -4228,7 +4229,7 @@ Regra de uso: achar o programa neste indice, abrir o arquivo no repo andradepsa/
 
 Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, cada parte registrada no indice; conferir no topo do indice a instrucao para a IA manter o indice atualizado e incluir se faltar. Faltava a ordem explicita, foi incluida no topo deste README nesta mesma rodada. Repo andradepsa/dragon. Parte = funcao/classe/metodo (Python), funcao (JS), secao comentada (script sem funcao), pagina/modelo e job (workflow), com a linha onde comeca no arquivo atual. Programa novo ou parte nova entra aqui no mesmo commit da alteracao. Em 2027-01-01 11:07 America/Sao_Paulo, andradepsageral@gmail.com completou o que cada parte faz, lendo o codigo, sem inventar funcao.
 
-### Programas Python build/ (22 programas)
+### Programas Python build/ (23 programas)
 
 - build/adicionar_novos.py (200 linhas, 5 partes):
   - linha 36, _ler: faz le um JSON do arquivo; se nao existe, devolve o padrao dado.
@@ -4236,7 +4237,7 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 54, candidatos_manual: faz lista os candidatos manuais: arquivos novos/*.json em ordem.
   - linha 69, cadastrar: faz nucleo do cadastro: revalida qualidade (barrado nao entra), dedup por id/src/hash contra indice e lote, atualizado substitui no chunk mantendo o codigo; devolve resumo, itens de chunk, itens de indice e codigos.
   - linha 147, main: faz CLI do cadastro (--vigia aprovados, --check): roda o cadastro e grava indice/chunk/novos.
-- build/auditar.py (67 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou producao local; chamado por patch_site.py linha 217 no build completo.
+- build/auditar.py (67 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou producao local; chamado por patch_site.py linha 233 no build completo.
   - linha 13, body: faz junta o corpo (body) do item num texto so, para contar residuos.
   - linha 32, idof: faz deriva o id DH-... do caminho da pagina.
 - build/baixar_fotos_novos.py (51 linhas, 2 partes):
@@ -4265,13 +4266,13 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 121, full_body: faz extrai todos os blocos do <main> na ordem: paragrafos, citacoes, listas, quick-info, titulos de secao com prefixo ##, item numerado com numero.
   - linha 193, item: faz extrai qualquer pagina padrao para o schema generico: titulo, subtitulo, meta, corpo, links, imagens, identifier; links pelo DOM (bloco linha 219): so ancora de verdade da arvore, atributo nao e filho, entao <a> dentro de data-popup nao vira titulo gigante ate o proximo </a> (Map/Quotations/Poster voltam a ter link); ancora sem href (destino name/id) e href com < > ficam fora; link so-imagem entra pelo alt ou "View image", THIS LINK entra toda ocorrencia na ordem do corpo.
   - linha 329, main: faz CLI: abre o ZIP fonte, extrai todas as secoes, gera chunks e indice e imprime contagens.
-- build/gerar_central.py (144 linhas, 6 partes):
+- build/gerar_central.py (154 linhas, 6 partes):
   - linha 1, script principal: faz script principal: gera a central de producao a partir de modelo/central.html injetando o indice.
-  - linha 9, card de indice (sem foto/subtitulo; detalhe carrega chunk): faz secao: card de indice sem foto/subtitulo; o detalhe carrega o chunk.
-  - linha 120, regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError,: faz secao/trava: regressao let view duplicado (modelo + JS novo) da SyntaxError e trava a central; nao duplicar declaracao.
-  - linha 124, limpo 2026-12-31 (Paulo): sem abas/botoes de secao, sem hero/badge, cada coisa no seu cant: faz secao: layout limpo, sem abas/botoes de secao, sem hero/badge, cada coisa no seu cantinho.
-  - linha 136, OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido: faz secao: OfTheDay limpo, titulo com data, lista Born/Died, poster, sem Related poluido.
-  - linha 139, Glossary leve: por letra, busca, link direto ao termo (Paulo: travou): faz secao: Glossary leve por letra, com busca e link direto ao termo.
+  - linha 9, card de indice (sem foto/subtitulo; detalhe carrega chunk): faz secao: card de indice sem foto/subtitulo e com destino real central.html#codigo (hub 3 niveis, linha 10); o detalhe carrega o chunk; new_js linha 11: show linha 66 lista ordenada sem cartao da propria secao/derivado/applet/letra vazia (linha 93), load linha 103 com jump direto #jump-ano abrindo Chronological no ano (linha 117); travas linhas 138-143 (hub, Countries limpo, categoria real, jump sem pagina vazia).
+  - linha 127, regressao 2026-12-31: 'let view' duplicado (modelo + new_js) = SyntaxError,: faz secao/trava: regressao let view duplicado (modelo + JS novo) da SyntaxError e trava a central; nao duplicar declaracao.
+  - linha 131, limpo 2026-12-31 (Paulo): sem abas/botoes de secao, sem hero/badge, cada coisa no seu cant: faz secao: layout limpo, sem abas/botoes de secao, sem hero/badge, cada coisa no seu cantinho.
+  - linha 146, OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido: faz secao: OfTheDay limpo, titulo com data, lista Born/Died, poster, sem Related poluido.
+  - linha 149, Glossary leve: por letra, busca, link direto ao termo (Paulo: travou): faz secao: Glossary leve por letra, com busca e link direto ao termo.
 - build/gerar_delta.py (89 linhas, 3 partes):
   - linha 17, _trava_verificador: faz correcao permanente junto do Vigia: roda build/verificar_paginas.py sobre cada item novo do chunk (base indice-publicado.json) antes do commit do Vigia; trava (residuo/categoria pobre/formula duplicada/apostrofo/tabela) reprova com SystemExit e nada publica; sem base/chunk em teste local isolado pula sem inventar; devolve verificador TRAVA OK e quantidade de itens.
   - linha 41, _abs: faz transforma caminho relativo de foto em URL absoluta (raw novos-img/).
@@ -4293,33 +4294,34 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 47, botao Download PDF: sem isto attachButton quebra no build completo: faz secao: botao Download PDF no site; sem isto o attachButton quebra no build completo.
   - linha 49, contador: quanto subiu / quanto falta (contador.html + contador.json): faz secao: contador quanto subiu/quanto falta (contador.html + contador.json).
   - linha 64, verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado):: faz secao: verificacao pre-publicacao no build completo, so sobe aprovado; patch_site aplica modelo atual e travas sobre _site.
-- build/patch_site.py (227 linhas, 26 partes):
+- build/patch_site.py (243 linhas, 27 partes):
   - linha 1, script principal: faz script principal: atualizacao rapida, aplica paginas/modelo alterados sobre o _site ja publicado.
   - linha 21, fotos das paginas novas: novos-img/ -> _site/ (mesmo caminho do JSON): faz secao: fotos das paginas novas, novos-img/ para _site/ no mesmo caminho do JSON.
   - linha 27, aprovados do vigia (novos/*.json) entram tambem no quick patch:: faz secao: aprovados do vigia entram tambem no quick patch, cadastro direto no indice/chunk do _site com dedup por id/src.
   - linha 36, identificador correto padrao dgfly em TODAS as 22.216 (Paulo 2026-12-31):: faz secao: identificador Dragonfly-<12> em todas as paginas do indice; DH- fica so apelido interno/busca.
-  - linha 58, prova minima: letras linkadas + central le letra: faz secao: prova minima, letras linkadas e central le a letra.
-  - linha 64, trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro: faz secao/trava: JS com declaracao duplicada morre inteiro e trava a central; nunca publicar script invalido.
-  - linha 69, let repetido em escopos separados (for) e valido; quem julga: faz secao: let repetido em escopos separados e valido; quem julga duplicacao real e o node --check.
-  - linha 80, auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards: faz secao/auditoria: nada de MODEL, links mortos ou busca generica nos cards.
-  - linha 88, autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno: faz secao: pagina de autor limpa e isolada, sem hero/busca/abas/cartoes, Related so interno.
-  - linha 92, limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagi: faz secao: layout limpo, sem abas/botoes no topo, sem badge/hero, menu so 5 links, cada pagina so o seu.
-  - linha 99, menu topo exato (Paulo 2026-12-31): Home Biographies History Topics Curves Site Map (sem S: faz secao: menu do topo exato Home, Biographies, History Topics, Curves, Site Map.
+  - linha 58, prova minima: letras linkadas + central le letra: faz secao: prova minima, letras linkadas e central le a letra; Biographies: lista da letra logo abaixo do alfabeto (letter-list antes de Featured, linha 65), delta mesclado e navegacao fora da lista de pessoas (linha 66), letra vazia com aviso (linha 67).
+  - linha 70, trava anti-regressao 2026-12-31: JS com declaracao duplicada morre inteiro: faz secao/trava: JS com declaracao duplicada morre inteiro e trava a central; nunca publicar script invalido.
+  - linha 75, let repetido em escopos separados (for) e valido; quem julga: faz secao: let repetido em escopos separados e valido; quem julga duplicacao real e o node --check.
+  - linha 86, auditoria 2026-12-31: nada de MODEL, links mortos ou busca generica nos cards: faz secao/auditoria: nada de MODEL, links mortos ou busca generica nos cards.
+  - linha 93, hubs 3 niveis (Paulo 2027-01-01): faz secao/trava: toda categoria com card (Topics African-American/Other/Outings, Biographies African-American), Curves sem duplicado (63 named curves), home 41 secoes, card com destino real e lista sem derivado/applet/letra vazia (linha 99), applet/navegacao fora do Related (linha 100), titulo vazio legivel do id sem codigo cru (linha 101), cadastro publicado cadastro/index.html com 41 secoes (linha 102, nao o cadastro.html apagado).
+  - linha 120, autor limpo 2026-12-31: isolado, sem hero/busca/abas/cartoes, Related so interno: faz secao: pagina de autor limpa e isolada, sem hero/busca/abas/cartoes, Related so interno.
+  - linha 108, limpo 2026-12-31 (Paulo): sem abas/botoes topo, sem badge/hero, menu so 5 links, cada pagi: faz secao: layout limpo, sem abas/botoes no topo, sem badge/hero, menu so 5 links, cada pagina so o seu.
+  - linha 115, menu topo exato (Paulo 2026-12-31): Home Biographies History Topics Curves Site Map (sem S: faz secao: menu do topo exato Home, Biographies, History Topics, Curves, Site Map.
   - linha 104, menu superior sem Search (Paulo 2026-12-31): faz secao: menu superior sem Search.
-  - linha 110, Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so enderec: faz secao: rodape/Site Map com oficial/perene GitHub e fly10 so endereco facil.
-  - linha 114, rodape limpo/organizado 2026-12-31 (Paulo: feio, organizar): links curtos: faz secao: rodape limpo e organizado, links curtos com nome, sem URL longa escrita.
-  - linha 122, formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,: faz secao: formatacao das paginas principais, CSS unico, menu em abas igual, contador no mesmo padrao, responsivo.
+  - linha 126, Dragon History rodape/Site Map (Paulo 2026-12-31): oficial/perene GitHub, fly10 so enderec: faz secao: rodape/Site Map com oficial/perene GitHub e fly10 so endereco facil.
+  - linha 130, rodape limpo/organizado 2026-12-31 (Paulo: feio, organizar): links curtos: faz secao: rodape limpo e organizado, links curtos com nome, sem URL longa escrita.
+  - linha 170, formatacao paginas principais 2026-12-31: CSS unico, menu em abas igual,: faz secao: formatacao das paginas principais, CSS unico, menu em abas igual, contador no mesmo padrao, responsivo.
   - linha 138, home Paulo 2026-12-31: sem hero grande, so titulo+menu, destaques aleatorios: faz secao: home sem hero grande, so titulo, menu e destaques aleatorios.
-  - linha 143, home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha: faz secao: home em grade completa sem buraco na ultima linha.
-  - linha 149, home sem A-Z repetido + destaques aleatorios diferentes a cada abertura: faz secao: home sem A-Z repetido e destaques diferentes a cada abertura.
+  - linha 159, home retangulo fechado 2026-12-31: grade completa sem buraco ultima linha: faz secao: home em grade completa sem buraco na ultima linha.
+  - linha 165, home sem A-Z repetido + destaques aleatorios diferentes a cada abertura: faz secao: home sem A-Z repetido e destaques diferentes a cada abertura.
   - linha 154, OfTheDay limpo 2026-12-31: sem slug, sem 'Ⓟ' solto, Born/Died em lista,: faz secao: OfTheDay limpo, sem slug nem simbolo solto, Born/Died em lista, poster linkado, navegacao de dia.
-  - linha 160, Glossary leve 2026-12-31 (Paulo: abriu e travou): por letra, busca de: faz secao: Glossary leve por letra com busca de verbete e link direto ao termo, sem renderizar todos de uma vez.
-  - linha 166, identificador CORRETO padrao dgfly (Paulo 2026-12-31): Dragonfly-<12>,: faz secao: identificador Dragonfly-<12> no topo abaixo do titulo e Page ID no rodape; DH- so apelido de busca.
-  - linha 185, rodape-fonte unico: toda pagina com rodape igual a build/rodape.py: faz secao: rodape-fonte unico, toda pagina com rodape igual a build/rodape.py.
-  - linha 193, Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF: faz secao: categorias entram na lista, link dgfly abaixo do identificador, botao PDF.
-  - linha 199, THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/: faz secao: THIS LINK e selos Miller, fila na ordem, destino externo/interno/arquivo, miniatura clicavel.
-  - linha 208, correcao permanente no build/patch (Paulo 2027-01-01): verificar_paginas no _site: faz secao/trava: roda build/verificar_paginas.py sobre o _site inteiro antes de publicar/deploy; trava reprova o deploy (assert returncode 0); no Vigia diario a mesma trava roda nos novos via gerar_delta.py linha 17.
-  - linha 217, auditoria permanente no build completo: faz secao: se producao/dados existe (pages.yml; no patch rapido nao), roda auditar.py, test_curves.py e test_topics_17.py portateis sobre producao e imprime padroes/exit no historico do run; auditoria nao trava, quem trava publicacao e o verificar_paginas da linha 208.
+  - linha 176, Glossary leve 2026-12-31 (Paulo: abriu e travou): por letra, busca de: faz secao: Glossary leve por letra com busca de verbete e link direto ao termo, sem renderizar todos de uma vez.
+  - linha 182, identificador CORRETO padrao dgfly (Paulo 2026-12-31): Dragonfly-<12>,: faz secao: identificador Dragonfly-<12> no topo abaixo do titulo e Page ID no rodape; DH- so apelido de busca.
+  - linha 201, rodape-fonte unico: toda pagina com rodape igual a build/rodape.py: faz secao: rodape-fonte unico, toda pagina com rodape igual a build/rodape.py.
+  - linha 209, Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF: faz secao: categorias entram na lista, link dgfly abaixo do identificador, botao PDF.
+  - linha 215, THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/: faz secao: THIS LINK e selos Miller, fila na ordem, destino externo/interno/arquivo, miniatura clicavel.
+  - linha 224, correcao permanente no build/patch (Paulo 2027-01-01): verificar_paginas no _site: faz secao/trava: roda build/verificar_paginas.py sobre o _site inteiro antes de publicar/deploy; trava reprova o deploy (assert returncode 0); no Vigia diario a mesma trava roda nos novos via gerar_delta.py linha 17.
+  - linha 233, auditoria permanente no build completo: faz secao: se producao/dados existe (pages.yml; no patch rapido nao), roda auditar.py, test_curves.py, test_topics_17.py e test_hubs_50.py portateis sobre producao e imprime padroes/exit no historico do run; auditoria nao trava, quem trava publicacao e o verificar_paginas da linha 208.
 - build/preparar_pdfs_historicos.py (68 linhas, 5 partes):
   - linha 13, asset: faz nome do asset na Release: troca / por __ no caminho.
   - linha 14, manifest: faz monta o manifesto dos PDFs historicos do ZIP (caminho, tamanho, hash).
@@ -4337,13 +4339,20 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
 - build/test_adicionar_novos.py (87 linhas, 2 partes):
   - linha 12, item: faz fabrica item de teste com titulo, origem e corpo de N palavras.
   - linha 16, main: faz teste do cadastro em pasta temporaria: aprovado entra, barrado fica fora, dedup e atualizado mantendo codigo.
-- build/test_curves.py (63 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 217 no build completo.
+- build/test_curves.py (63 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 233 no build completo.
   - linha 12, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
   - linha 23, pat: faz detecta e conta os padroes de erro conhecidos no item de curva (formula crua, duplicado, THIS LINK, etc.).
 - build/test_delta.py (39 linhas, 2 partes):
   - linha 1, script principal: faz script de teste do delta: pagina nova + foto sobem so os arquivos minimos.
   - linha 31, 2a rodada sem mudanca: nada regrava (foto sozinha nao mexe no delta): faz secao do teste: segunda rodada sem mudanca nao regrava nada; foto sozinha nao mexe no delta.
-- build/test_topics_17.py (84 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 217 no build completo.
+- build/test_hubs_50.py (81 linhas, 6 partes): portatil, base por argumento ou producao/; chamado por patch_site.py linha 233 no build completo e pela IA/Vigia; criterio TOTAL hubs=50 erros=0 (linha 80).
+  - linha 12, full: faz carrega o item completo do chunk (com fallback sem split pNN) com cache por chunk.
+  - linha 19, resolve: faz resolve href fonte ../../Secao/Nome/ para id DH-SECAO-NOME se existir no indice.
+  - linha 25, links3: faz devolve os 3 primeiros links internos distintos do item, sem ele mesmo.
+  - linha 33, check: faz confere hub em 3 niveis e 4o clicado (L1/L2/L3/L4clicado), destino e titulo vazio (idTitle na central), imprime OK/ERRO por hub e acumula erros.
+  - linha 52, hubs nomeados: faz secao: 9 hubs nomeados (Home, Biographies, Topics, Curves, Site Map, Search, Biography, Programas, Cadastro) pelos links estaticos do modelo, sem Explore generico, Programas sem arquivo fora do repo, Cadastro com 41 secoes no modelo/cadastro.html e no publicado cadastro/index.html (linhas 68-72).
+  - linha 74, 41 secoes: faz secao: cada secao da central uma por uma com a mesma filtragem do gerar_central (sem cartao da propria secao, derivado/applet/letra vazia fora), ordenada, 3 primeiros cards conferidos.
+- build/test_topics_17.py (84 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 233 no build completo.
   - linha 13, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
   - linha 30, patterns: faz detecta e conta os padroes de erro conhecidos no item de topico.
 - build/test_vigia_mactutor.py (80 linhas, 2 partes):
@@ -4352,8 +4361,8 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
 - build/verificar_paginas.py (205 linhas, 3 partes; Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71, era 178 linhas):
   - linha 17, id_of: faz deriva o id DH-... do caminho da pagina.
   - linha 21, resolve: faz resolve link espelhando o linkHref da central, incluindo @Glossary e pagina-pai.
-  - linha 44, main: faz CLI do verificador robusto: varre indice/chunks, trava categoria pobre, residuo e LINK_TITULO_GIGANTE (bloco linha 105: titulo de link >80 com Died...Summary vindo de <a> dentro de data-popup, link sem href, href com < >, parenteses/ordinal nao normalizados "( " ou "8 th"; entra na soma da trava linha 200, reprova publicacao), inventaria pagina vazia, THIS LINK, data-nome, ano-nome, lista numerada sem link, alfabeto, formula duplicada, apostrofo e tabela; Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
-- build/vigia_mactutor.py (563 linhas, 27 partes):
+  - linha 44, main: faz CLI do verificador robusto: varre indice/chunks, trava categoria pobre, residuo e LINK_TITULO_GIGANTE (bloco linha 105: titulo de link >80 com Died...Summary vindo de <a> dentro de data-popup, link sem href, href com < >, parenteses/ordinal nao normalizados "( " ou "8 th"; entra na soma da trava linha 200, reprova publicacao), inventaria pagina vazia, THIS LINK, data-nome, ano-nome, lista numerada sem link, alfabeto, formula duplicada, apostrofo sem falso positivo (linha 84, padrao sem espaco) e tabela; trava tambem JUMP_SEM_DESTINO (bloco linha 94), JUMP_HASH_PAGINA_VAZIA e NAVEGACAO_SECAO_RENDERIZADA na central (linhas 194-198), soma da trava linha 200; Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 224 no _site antes do deploy.
+- build/vigia_mactutor.py (585 linhas, 27 partes):
   - linha 40, agora: faz data/hora atual em UTC no formato ISO.
   - linha 43, _hash_obj: faz hash SHA-256 de um objeto JSON ordenado.
   - linha 46, hash_conteudo: faz hash do conteudo que importa do item; detecta pagina atualizada, nao so nova.
@@ -4363,64 +4372,66 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 84, carregar_estado: faz carrega o estado do vigia ou devolve estado vazio inicial.
   - linha 97, salvar_estado: faz salva o estado com carimbo de atualizado.
   - linha 102, alerta: faz grava alerta do vigia (nivel e mensagens) para a Vigia Central ler.
-  - linha 113, _limpar_texto: faz limpa texto do item e anota as correcoes feitas.
-  - linha 126, id_derivado: faz deriva o id DH-... do caminho de origem.
-  - linha 130, autocorrigir: faz autocorrige o candidato: deriva o que falta, limpa residuo, realinha THIS LINK corpo x links, dedup; sem inventar conteudo.
-  - linha 202, qualidade: faz julga qualidade do item e devolve erros e avisos.
-  - linha 225, avaliar: faz classifica candidatos em novo, atualizado, repetido ou barrado, com autocorrecao de ate 3 tentativas e historico.
-  - linha 269, hashes_do_indice: faz hashes do conteudo atual a partir dos chunks, para detectar atualizacao.
-  - linha 289, extrair_html: faz extrai item de um HTML solto reaproveitando o extrator oficial.
-  - linha 299, _inventario_zip: faz inventario do ZIP fonte: nomes e raiz interna.
-  - linha 305, scan_zip: faz varre o ZIP e monta candidatos e assets.
-  - linha 319, scan_dir: faz varre uma pasta local e monta candidatos e assets.
-  - linha 334, fetch_retry: faz baixa URL com ate 3 tentativas e espera entre elas.
-  - linha 352, scan_sitemap: faz varre o sitemap ao vivo e baixa so pagina nova, sequencial, sem sobrecarregar.
-  - linha 377, assets_novos: faz separa assets novos e mudados contra o estado/conhecidos.
-  - linha 388, scan_crawl: faz varre por sementes (home, Recent, indice de todas as secoes) e baixa so pagina nova.
-  - linha 440, _item_teste: faz fabrica item de teste de uma secao.
-  - linha 446, health: faz autoteste ponta a ponta sem rede: secoes, categoria nova, autocorrecao, repetido, atualizado, barrado, estado corrompido.
-  - linha 480, auditoria: faz auditoria completa local: indice, secoes, codigos, categorias e vigia.
-  - linha 504, main: faz CLI do vigia: health, auditoria, scan-zip/dir/sitemap/crawl, avaliar e gravar aprovados/historico/estado.
+  - linha 113, _limpar_texto: faz limpa texto do item e anota as correcoes feitas; igual ao extrair_json.clean: parenteses/pontuacao/ordinal normalizados, apostrofo quebrado sem espaco (citacao legitima intacta) e residuo de marca sem quebrar St Andrews/URL/e-mail/arquivo, corpo e titulo juntos para o link casar (trava 10 dos novos, commit 918c9f6dd6c2c465c36cd22e77b8fe63a4efa66e).
+  - linha 139, id_derivado: faz deriva o id DH-... do caminho de origem.
+  - linha 143, autocorrigir: faz autocorrige o candidato: deriva o que falta, limpa residuo, realinha THIS LINK corpo x links, dedup; sem inventar conteudo.
+  - linha 215, qualidade: faz julga qualidade do item e devolve erros e avisos; barra na origem link titulo gigante/quebrado (mesma trava LINK_TITULO_GIGANTE do verificar_paginas) para o novo nao derrubar o build inteiro.
+  - linha 247, avaliar: faz classifica candidatos em novo, atualizado, repetido ou barrado, com autocorrecao de ate 3 tentativas e historico.
+  - linha 291, hashes_do_indice: faz hashes do conteudo atual a partir dos chunks, para detectar atualizacao.
+  - linha 311, extrair_html: faz extrai item de um HTML solto reaproveitando o extrator oficial.
+  - linha 321, _inventario_zip: faz inventario do ZIP fonte: nomes e raiz interna.
+  - linha 327, scan_zip: faz varre o ZIP e monta candidatos e assets.
+  - linha 341, scan_dir: faz varre uma pasta local e monta candidatos e assets.
+  - linha 356, fetch_retry: faz baixa URL com ate 3 tentativas e espera entre elas.
+  - linha 374, scan_sitemap: faz varre o sitemap ao vivo e baixa so pagina nova, sequencial, sem sobrecarregar.
+  - linha 399, assets_novos: faz separa assets novos e mudados contra o estado/conhecidos.
+  - linha 410, scan_crawl: faz varre por sementes (home, Recent, indice de todas as secoes) e baixa so pagina nova.
+  - linha 462, _item_teste: faz fabrica item de teste de uma secao.
+  - linha 468, health: faz autoteste ponta a ponta sem rede: secoes, categoria nova, autocorrecao, repetido, atualizado, barrado, estado corrompido.
+  - linha 502, auditoria: faz auditoria completa local: indice, secoes, codigos, categorias e vigia.
+  - linha 526, main: faz CLI do vigia: health, auditoria, scan-zip/dir/sitemap/crawl, avaliar e gravar aprovados/historico/estado.
 
 ### Modelos e paginas modelo/ (11 arquivos)
 
-- modelo/biographies.html (137 linhas, 4 partes):
+- modelo/biographies.html (146 linhas, 4 partes):
   - linha 99, esc: faz escapa HTML (&, <, >, aspas) para mostrar texto sem quebrar a pagina.
-  - linha 100, persons: faz filtra a lista de pessoas das biografias, fora indices e paginas que nao sao pessoa.
-  - linha 109, show: faz mostra a lista de biografias da letra escolhida.
-  - linha 111, done: faz callback: carrega o indice (com cache), filtra pela letra, ordena e renderiza a lista.
+  - linha 100, persons: faz filtra a lista de pessoas das biografias, fora indices, categoria/letra/cronologico e paginas que nao sao pessoa (navegacao nao e pessoa, linha 106).
+  - linha 112, show: faz mostra a lista de biografias da letra escolhida logo abaixo do alfabeto (letter-list linha 90, antes de Featured), com rolagem ate a lista e aviso de letra vazia.
+  - linha 114, done: faz callback: carrega o indice (com cache) mesclado com delta/indice.json (linha 126, pagina nova do vigia entra sem republicar), filtra pela letra, ordena e renderiza a lista.
 - modelo/biography.html (104 linhas, 1 partes):
   - linha 1, pagina/modelo inteiro: Leonhard Euler (1707–1783) — Dragon History | Dragonfly: faz pagina/modelo inteira de autor (exemplo Leonhard Euler): padrao visual da pagina de biografia.
 - modelo/cadastro.html (15 linhas, 1 partes):
-  - linha 1, pagina/modelo inteiro: Dragon History — New entry: faz pagina/modelo inteira: telinha de cadastro, formulario que baixa o JSON no formato exato para jogar em novos/.
-- modelo/central.html (4250 linhas, 27 partes):
+  - linha 1, pagina/modelo inteiro: Dragon History — New entry: faz pagina/modelo inteira: telinha de cadastro, formulario que baixa o JSON no formato exato para jogar em novos/, select com as 41 secoes (45 opcoes com tipos); a publicada e cadastro/index.html (21 linhas, 47 opcoes: 41 secoes + 6 tipos), travada em patch_site.py linha 102 e test_hubs_50.py linhas 68-72.
+- modelo/central.html (4260 linhas, 29 partes):
   - linha 3973, renderMath: faz renderiza formulas KaTeX no elemento, com retry enquanto o KaTeX defer nao carregou.
   - linha 3974, imgMark: faz troca marcador [[IMG:...]] por imagem de diagrama inline com alt.
   - linha 3976, linkFirst: faz linka a primeira ocorrencia de um termo no HTML respeitando fronteira de palavra.
-  - linha 3999, thisQueue: faz fila dos links THIS LINK do item, na ordem, para casar corpo x destino.
-  - linha 4000, linkify: faz linka no texto titulos, nomes e listas data-nome/ano-nome/numerada/bullet que tem destino no indice; sem destino fica texto.
-  - linha 4009, tt: faz tokens do titulo do candidato para casar nome primeiro+ultimo unico.
-  - linha 4014, tt: faz tokens do titulo do candidato para casar sobrenome+inicial unico.
-  - linha 4021, paras: faz filtra paragrafos removendo Quick Info e Cross-references duplicados do corpo.
-  - linha 4032, cur: faz letra atual da pagina Miller pelo caminho mathword/<letra>/, para o alfabeto A-Z.
-  - linha 4044, normHrefPath: faz normaliza caminho de href relativo: entidades, query fora, .. resolvido.
-  - linha 4049, linkHref: faz resolve o href de um link do item para destino da central, externo, @Glossary ou pagina-pai.
-  - linha 4063, hit: faz acha no indice o item cujo src casa com o caminho resolvido.
-  - linha 4070, resolveThisUrl: faz destino de um THIS LINK: linkHref ou, se vazio, pelo titulo do link.
-  - linha 4075, t: faz limpa o titulo do link tirando prefixo de secao (History Topics, Other, Biographies).
-  - linha 4080, imgTag: faz monta a imagem do item, com link para a imagem grande quando existe.
-  - linha 4100, ofdId: faz monta o id OfTheDay do mes e dia.
-  - linha 4103, L: faz monta link de navegacao de dia do OfTheDay (anterior/seguinte/hoje).
-  - linha 4111, idx: faz indice de itens usado pelo OfTheDay para achar biografias.
-  - linha 4116, posters: faz fila dos links de poster do OfTheDay.
-  - linha 4122, thisLinks: faz fila dos THIS LINK do OfTheDay, na ordem.
-  - linha 4141, exact: faz acha link de titulo exato com o nome, fora poster, no OfTheDay.
-  - linha 4170, glossaryBody: faz monta o corpo do Glossary: verbetes por letra, navegacao A-Z com letra sem termo desativada, busca e link ao termo.
-  - linha 4177, t: faz limpa o titulo do link usado no Glossary.
-  - linha 4196, initGlossary: faz ativa a letra do Glossary, busca de verbete e ancora direta ao termo.
-  - linha 4230, card: faz monta o cartao de um item nas listas de busca/categoria/secao.
-  - linha 4231, show: faz renderiza a rota atual da central: item, categoria, secao, busca ou lista.
-  - linha 4241, load: faz carrega indice, delta e chunks e inicia a central.
+  - linha 4000, thisQueue: faz fila dos links THIS LINK do item, na ordem, para casar corpo x destino.
+  - linha 4001, linkify: faz linka no texto titulos, nomes e listas data-nome/ano-nome/numerada/bullet que tem destino no indice; sem destino fica texto.
+  - linha 4010, tt: faz tokens do titulo do candidato para casar nome primeiro+ultimo unico.
+  - linha 4015, tt: faz tokens do titulo do candidato para casar sobrenome+inicial unico.
+  - linha 4022, paras: faz filtra paragrafos removendo Quick Info e Cross-references duplicados do corpo.
+  - linha 4037, cur: faz letra atual da pagina Miller pelo caminho mathword/<letra>/, para o alfabeto A-Z.
+  - linha 4049, normHrefPath: faz normaliza caminho de href relativo: entidades, query fora, .. resolvido.
+  - linha 4054, linkHref: faz resolve o href de um link do item para destino da central, externo, @Glossary ou pagina-pai.
+  - linha 4068, hit: faz acha no indice o item cujo src casa com o caminho resolvido.
+  - linha 4075, resolveThisUrl: faz destino de um THIS LINK: linkHref ou, se vazio, pelo titulo do link.
+  - linha 4080, t: faz limpa o titulo do link tirando prefixo de secao (History Topics, Other, Biographies).
+  - linha 4089, imgTag: faz monta a imagem do item, com link para a imagem grande quando existe.
+  - linha 4107, idTitle: faz titulo legivel derivado do id (sem secao, sem codigo cru) para item de titulo vazio, hubs 50.
+  - linha 4108, displayTitle: faz titulo exibido do item: titulo real ou idTitle; OfTheDay com data legivel.
+  - linha 4110, ofdId: faz monta o id OfTheDay do mes e dia.
+  - linha 4113, L: faz monta link de navegacao de dia do OfTheDay (anterior/seguinte/hoje).
+  - linha 4121, idx: faz indice de itens usado pelo OfTheDay para achar biografias.
+  - linha 4126, posters: faz fila dos links de poster do OfTheDay.
+  - linha 4132, thisLinks: faz fila dos THIS LINK do OfTheDay, na ordem.
+  - linha 4151, exact: faz acha link de titulo exato com o nome, fora poster, no OfTheDay.
+  - linha 4180, glossaryBody: faz monta o corpo do Glossary: verbetes por letra, navegacao A-Z com letra sem termo desativada, busca e link ao termo.
+  - linha 4187, t: faz limpa o titulo do link usado no Glossary.
+  - linha 4206, initGlossary: faz ativa a letra do Glossary, busca de verbete e ancora direta ao termo.
+  - linha 4240, card: faz monta o cartao de um item nas listas de busca/categoria/secao.
+  - linha 4241, show: faz renderiza a rota atual da central: item, categoria, secao, busca ou lista.
+  - linha 4251, load: faz carrega indice, delta e chunks e inicia a central.
 - modelo/curves.html (100 linhas, 1 partes):
   - linha 1, pagina/modelo inteiro: Famous Curves — Dragon History | Dragonfly: faz pagina/modelo inteira Famous Curves: cards das curvas ligando para a central.
 - modelo/index.html (170 linhas, 1 partes):
@@ -4754,3 +4765,18 @@ Assinado: andradepsageral@gmail.com. Ganho R$ 0.
 - Prova ao vivo 2027-01-01: health 200 ok; resolve Dragonfly-r58dOYbowBYY 200 Biology; desconhecido 404; malformado 400; register artigo existente 200 existing:true mesmo codigo; register https://www.matematico10.com.br/ 201 Dragonfly-hfLQl5Qh43HG e repetido 200 existing:true mesmo codigo (sem duplicar); http 400; GET register 405; search 200; export 200 count 1; stats 200; /r/Dragonfly-hfLQl5Qh43HG abriu Matematico 10. Prova clicando na home fly fica para browser do pai apos propagacao.
 - Pendente honesto: d-fly.pages.dev/api/register segue 503 ate religar D1 DB=dragonfly-stats na conta andradepsa e redeploy; docs apontam a base que funciona. Ganho R$ 0.
 Assinado: andradepsageral@gmail.com.
+
+## Registro 2027-01-01 13:02 America/Sao_Paulo — Dragon History: correcoes Chronological/Countries/Biographies/Euler/hubs/jump direto e build destravado trava 10
+
+Quem fez: andradepsageral@gmail.com. Atualizacao deste indice a partir do remoto atual (andradepsa/MATEMATICO10 main d8b9277f8bd0c0d45d67527027fc306f08bcb8e5, arquivo relido na hora, sem regredir registro anterior; parte ja cadastrada teve so linha/descricao atualizadas, sem duplicar). Correcoes provadas no repo andradepsa/dragon, em ordem:
+- 093665c15190a398db004cdb07520dd1a201ef68 Chronological: datas sem nada na frente, jump interno por data-jump sem trocar o hash nem abrir pagina vazia (modelo/central.html linha 3988, cabecalho jump linha 4029); trava no verificador JUMP_SEM_DESTINO/JUMP_HASH_PAGINA_VAZIA (build/verificar_paginas.py linhas 94 e 194).
+- 1c7673b6bcc332f30ef587abac60997831da7597 Countries limpo: sem cauda de navegacao da secao no corpo, Related sem repetir paises, lista ordenada sem o cartao da propria secao; trava NAVEGACAO_SECAO_RENDERIZADA (verificar_paginas.py linha 197) e travas no gerar_central.py linhas 138-139.
+- 3b19d7138cbd7c7fd85abe68caa15ce3e3747783 Biographies: letra mostra a lista logo abaixo do alfabeto (modelo/biographies.html 146 linhas, letter-list linha 90, show linha 112), delta mesclado (linha 126), navegacao fora da lista de pessoas (persons linha 100); trava patch_site.py linha 58.
+- 044e5439e5cbf04aab0bb45ac61b294db42b5b71 Euler: links pelo DOM sem titulo gigante de data-popup, Map/Quotations/Poster linkam, trava LINK_TITULO_GIGANTE (ja registrado acima em 11:24; linhas conferidas de novo: extrair_json.py 362, verificar_paginas.py 205).
+- 15161993fe6be6a781876332a1945af56326890d Hubs 3 niveis: categorias faltantes com card, sem duplicado, card com destino real, lista sem derivado/applet/letra vazia, Related limpo; trava patch_site.py linha 93 e gerar_central.py linha 93.
+- 74856b7e8caf22330db573b9648a6b9e2cb6065f Hubs 50 um por um: titulo vazio legivel (modelo/central.html idTitle linha 4107, displayTitle linha 4108), cadastro 41 secoes (modelo/cadastro.html 15 linhas; publicado cadastro/index.html 21 linhas), build/test_hubs_50.py novo (ja registrado acima em 11:33; agora cadastrado tambem na secao detalhada, 81 linhas, 6 partes).
+- 79113281d2ddbb91c0389026d90b971355e620c7 Jump direto: abrir #jump-1500 abre Chronological ja no ano, nao pagina vazia (gerar_central.py linha 117; hash jump-* nao vira item, linha 122).
+- b5ac3575d1d43f6ca60aed5f3d0569344c735945 test_hubs_50 junto do build/Vigia permanente: patch_site.py linha 233 roda auditar+test_curves+test_topics_17+test_hubs_50 no build completo para historico do run.
+- 918c9f6dd6c2c465c36cd22e77b8fe63a4efa66e Build destravado, trava 10 dos novos corrigida na origem: vigia limpa titulo/corpo do novo igual ao extrator (_limpar_texto linha 113) e qualidade barra link gigante/quebrado na origem (linha 215), apostrofo sem falso positivo no verificador (linha 84) e no vigia, mais travas hubs/cadastro/testes no patch (linhas 93, 101, 102, 233) e saida inteira do verificador no build (linha 224).
+
+Partes/linhas atuais conferidas no codigo (~/workspace/mactutor/dragon-repo, igual ao repo andradepsa/dragon): build/patch_site.py 243 linhas, 27 partes (verificar_paginas linha 224, auditoria/testes linha 233); build/test_hubs_50.py 81 linhas, 6 partes (full 12, resolve 19, links3 25, check 33, hubs nomeados 52, 41 secoes 74); build/test_curves.py 63 linhas, 2 partes (resolve 12, pat 23); build/test_topics_17.py 84 linhas, 2 partes (resolve 13, patterns 30); build/vigia_mactutor.py 585 linhas, 27 partes (_limpar_texto 113, id_derivado 139, autocorrigir 143, qualidade 215, avaliar 247, main 526); build/extrair_json.py 362 linhas, 17 partes (clean 19, item 193, main 329); build/verificar_paginas.py 205 linhas, 3 partes (id_of 17, resolve 21, main 44, soma da trava 200); build/gerar_central.py 154 linhas, 6 partes (card 9, regressao 127, limpo 131, OfTheDay 146, Glossary 149); modelo/central.html 4260 linhas, 29 partes (idTitle 4107, displayTitle 4108, card 4240, show 4241, load 4251); modelo/biographies.html 146 linhas, 4 partes (esc 99, persons 100, show 112, done 114); modelo/cadastro.html 15 linhas, 1 parte, 41 secoes; cadastro/index.html publicado 21 linhas, 41 secoes + 6 tipos. Total da secao Dragon History: 218 para 227 partes (test_hubs_50 +6, trava hubs do patch_site +1, idTitle/displayTitle +2; nenhuma parte apagada). Ganho comprovado R$ 0. — andradepsageral@gmail.com
