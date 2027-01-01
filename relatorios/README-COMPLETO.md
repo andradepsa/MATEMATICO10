@@ -64,7 +64,7 @@ Toda secao nova no fim deste README leva dia, hora America/Sao_Paulo e quem fez 
 
 ### Exemplo preenchido (copiar o formato)
 
-Programa: repo andradepsa/dragon, build/verificar_paginas.py (178 linhas, 3 partes): verificador robusto Dragon History; roda na maquina e no build; entra indice/chunks da producao; sai relatorio de padroes e trava; quem chama: montar_site.py na verificacao pre-publicacao e a IA antes de publicar; teste: rodar o verificador sobre a producao, criterio Trava OK 0, e provar ao vivo clicando nas paginas corrigidas.
+Programa: repo andradepsa/dragon, build/verificar_paginas.py (178 linhas, 3 partes): verificador robusto Dragon History; roda na maquina e no build; entra indice/chunks da producao; sai relatorio de padroes e trava; quem chama: gerar_delta.py (_trava_verificador, linha 17) em cada item novo antes do commit do Vigia, patch_site.py (linha 208) sobre o _site antes do deploy/build completo, montar_site.py na verificacao pre-publicacao e a IA antes de publicar; teste: rodar o verificador sobre a producao, criterio Trava OK 0, e provar ao vivo clicando nas paginas corrigidas.
 - linha 17, id_of: faz derivar o id DH-... do caminho da pagina; entra caminho; sai id; quem chama: main deste programa; teste: parte do teste do verificador, Trava OK 0.
 - linha 21, resolve: faz resolver link espelhando o linkHref da central, incluindo @Glossary e pagina-pai; entra item, href, ids e origens; sai destino ou nada; quem chama: main; teste: idem.
 - linha 44, main: faz varrer indice/chunks, travar categoria pobre e residuo e inventariar os padroes; entra pasta da producao; sai relatorio e codigo de saida da trava; quem chama: CLI, montar_site.py e a IA; teste: Trava OK 0 mais prova ao vivo clicando.
@@ -4198,20 +4198,20 @@ Repo dos programas: andradepsa/dragon. Site perene https://andradepsa.github.io/
 Programas de correcao permanentes, build/ (23):
 - build/extrair_json.py: extrai JSON das paginas, limpa residuo de marca sem quebrar St Andrews, URL, e-mail e arquivo; meta de formula 1 vez.
 - build/gerar_central.py: gera a central/pagina padrao, links data-nome/ano-nome/numerada/bullet, KaTeX, tabela agrupada, busca por token sem duplicado, categoria sem navegacao misturada, alfabeto A-Z.
-- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada. Trava OK 0 e o criterio.
+- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada. Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
 - build/vigia_mactutor.py: vigia de novidades todas as categorias, anti-repeticao, aprovado publica sozinho, historico obrigatorio.
 - build/adicionar_novos.py: cadastro de pagina nova por JSON em novos/, barrado fica fora sem derrubar build.
-- build/gerar_delta.py: delta pequeno, pagina nova so JSON+foto, site reconhece sozinho.
+- build/gerar_delta.py: delta pequeno, pagina nova so JSON+foto, site reconhece sozinho; _trava_verificador (linha 17) roda verificar_paginas em cada item novo antes do commit do Vigia, trava reprova e nada publica (commit dragon 99902b9a).
 - build/baixar_fotos_novos.py: foto das paginas novas, imagem quebrada nao passa.
 - build/identificador.py: identifier Dragonfly-<12>, item sem identifier pula sem travar fila.
 - build/registrar_codigos.py: registro dos codigos/identificadores.
 - build/montar_site.py: monta o site completo.
-- build/patch_site.py: patch rapido do site, sitemap e checagem de duplicacao real.
+- build/patch_site.py: patch rapido do site, sitemap e checagem de duplicacao real; linha 208 roda verificar_paginas no _site antes do deploy e, no build completo, auditar.py+test_curves.py+test_topics_17.py portateis para historico do run (commit dragon 99902b9a).
 - build/producao.py: producao dos dados/chunks.
 - build/contador.py: contadores do site.
 - build/rodape.py: rodape padrao unico, so onde ja tem rodape.
 - build/preparar_pdfs_historicos.py: PDFs historicos da release.
-- build/auditar.py: auditoria.
+- build/auditar.py: auditoria portatil (base por argumento/DH_PRODUCAO/producao do CI ou local), roda no build completo via patch_site.py linha 217.
 - build/gerar_indice_programas.py: gerador local da pagina de programas, nao publicar indice duplicado fora do indice unico.
 - build/test_vigia_mactutor.py, build/test_adicionar_novos.py, build/test_delta.py: testes do vigia, cadastro e delta.
 - build/test_topics_17.py, build/test_curves.py: teste 1o/2o/3o link voltando a pagina inicial, topics 17 e curves, metodo de Paulo, automatizacao mais IA entrando.
@@ -4236,9 +4236,9 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 54, candidatos_manual: faz lista os candidatos manuais: arquivos novos/*.json em ordem.
   - linha 69, cadastrar: faz nucleo do cadastro: revalida qualidade (barrado nao entra), dedup por id/src/hash contra indice e lote, atualizado substitui no chunk mantendo o codigo; devolve resumo, itens de chunk, itens de indice e codigos.
   - linha 147, main: faz CLI do cadastro (--vigia aprovados, --check): roda o cadastro e grava indice/chunk/novos.
-- build/auditar.py (66 linhas, 2 partes):
-  - linha 12, body: faz junta o corpo (body) do item num texto so, para contar residuos.
-  - linha 31, idof: faz deriva o id DH-... do caminho da pagina.
+- build/auditar.py (67 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou producao local; chamado por patch_site.py linha 217 no build completo.
+  - linha 13, body: faz junta o corpo (body) do item num texto so, para contar residuos.
+  - linha 32, idof: faz deriva o id DH-... do caminho da pagina.
 - build/baixar_fotos_novos.py (51 linhas, 2 partes):
   - linha 10, fetch: faz baixa uma URL e devolve os bytes (User-Agent do vigia, timeout 60s).
   - linha 13, main: faz percorre novos/*.json sem imagem, busca a foto na origem, grava em novos-img/ e atualiza o JSON; imagem quebrada nao passa.
@@ -4272,9 +4272,10 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 124, limpo 2026-12-31 (Paulo): sem abas/botoes de secao, sem hero/badge, cada coisa no seu cant: faz secao: layout limpo, sem abas/botoes de secao, sem hero/badge, cada coisa no seu cantinho.
   - linha 136, OfTheDay limpo: titulo data, lista Born/Died, poster, sem Related poluido: faz secao: OfTheDay limpo, titulo com data, lista Born/Died, poster, sem Related poluido.
   - linha 139, Glossary leve: por letra, busca, link direto ao termo (Paulo: travou): faz secao: Glossary leve por letra, com busca e link direto ao termo.
-- build/gerar_delta.py (66 linhas, 2 partes):
-  - linha 19, _abs: faz transforma caminho relativo de foto em URL absoluta (raw novos-img/).
-  - linha 22, gerar: faz gera o delta pequeno: delta/indice.json e chunk so com pagina/foto nova, site reconhece sozinho.
+- build/gerar_delta.py (89 linhas, 3 partes):
+  - linha 17, _trava_verificador: faz correcao permanente junto do Vigia: roda build/verificar_paginas.py sobre cada item novo do chunk (base indice-publicado.json) antes do commit do Vigia; trava (residuo/categoria pobre/formula duplicada/apostrofo/tabela) reprova com SystemExit e nada publica; sem base/chunk em teste local isolado pula sem inventar; devolve verificador TRAVA OK e quantidade de itens.
+  - linha 41, _abs: faz transforma caminho relativo de foto em URL absoluta (raw novos-img/).
+  - linha 44, gerar: faz gera o delta pequeno: delta/indice.json e chunk so com pagina/foto nova, chama _trava_verificador antes de gravar/publicar, site reconhece sozinho; devolve itens, arquivos e resultado da trava.
 - build/gerar_indice_programas.py (99 linhas, 2 partes):
   - linha 27, descricao: faz extrai a descricao de um programa (docstring/titulo do arquivo).
   - linha 49, main: faz CLI local: lista todos os programas e gera modelo/programas.html (local, nao publicar indice duplicado fora do indice unico).
@@ -4292,7 +4293,7 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 47, botao Download PDF: sem isto attachButton quebra no build completo: faz secao: botao Download PDF no site; sem isto o attachButton quebra no build completo.
   - linha 49, contador: quanto subiu / quanto falta (contador.html + contador.json): faz secao: contador quanto subiu/quanto falta (contador.html + contador.json).
   - linha 64, verificacao pre-publicacao no build completo tambem (Paulo: so sobe aprovado):: faz secao: verificacao pre-publicacao no build completo, so sobe aprovado; patch_site aplica modelo atual e travas sobre _site.
-- build/patch_site.py (206 linhas, 24 partes):
+- build/patch_site.py (227 linhas, 26 partes):
   - linha 1, script principal: faz script principal: atualizacao rapida, aplica paginas/modelo alterados sobre o _site ja publicado.
   - linha 21, fotos das paginas novas: novos-img/ -> _site/ (mesmo caminho do JSON): faz secao: fotos das paginas novas, novos-img/ para _site/ no mesmo caminho do JSON.
   - linha 27, aprovados do vigia (novos/*.json) entram tambem no quick patch:: faz secao: aprovados do vigia entram tambem no quick patch, cadastro direto no indice/chunk do _site com dedup por id/src.
@@ -4317,6 +4318,8 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 185, rodape-fonte unico: toda pagina com rodape igual a build/rodape.py: faz secao: rodape-fonte unico, toda pagina com rodape igual a build/rodape.py.
   - linha 193, Paulo 2026-12-31: categorias entram, link abaixo identificador, botao PDF: faz secao: categorias entram na lista, link dgfly abaixo do identificador, botao PDF.
   - linha 199, THIS LINK + selos Miller 2026-12-31: fila na ordem, destino externo/interno/: faz secao: THIS LINK e selos Miller, fila na ordem, destino externo/interno/arquivo, miniatura clicavel.
+  - linha 208, correcao permanente no build/patch (Paulo 2027-01-01): verificar_paginas no _site: faz secao/trava: roda build/verificar_paginas.py sobre o _site inteiro antes de publicar/deploy; trava reprova o deploy (assert returncode 0); no Vigia diario a mesma trava roda nos novos via gerar_delta.py linha 17.
+  - linha 217, auditoria permanente no build completo: faz secao: se producao/dados existe (pages.yml; no patch rapido nao), roda auditar.py, test_curves.py e test_topics_17.py portateis sobre producao e imprime padroes/exit no historico do run; auditoria nao trava, quem trava publicacao e o verificar_paginas da linha 208.
 - build/preparar_pdfs_historicos.py (68 linhas, 5 partes):
   - linha 13, asset: faz nome do asset na Release: troca / por __ no caminho.
   - linha 14, manifest: faz monta o manifesto dos PDFs historicos do ZIP (caminho, tamanho, hash).
@@ -4334,15 +4337,15 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
 - build/test_adicionar_novos.py (87 linhas, 2 partes):
   - linha 12, item: faz fabrica item de teste com titulo, origem e corpo de N palavras.
   - linha 16, main: faz teste do cadastro em pasta temporaria: aprovado entra, barrado fica fora, dedup e atualizado mantendo codigo.
-- build/test_curves.py (61 linhas, 2 partes):
-  - linha 10, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
-  - linha 21, pat: faz detecta e conta os padroes de erro conhecidos no item de curva (formula crua, duplicado, THIS LINK, etc.).
+- build/test_curves.py (63 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 217 no build completo.
+  - linha 12, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
+  - linha 23, pat: faz detecta e conta os padroes de erro conhecidos no item de curva (formula crua, duplicado, THIS LINK, etc.).
 - build/test_delta.py (39 linhas, 2 partes):
   - linha 1, script principal: faz script de teste do delta: pagina nova + foto sobem so os arquivos minimos.
   - linha 31, 2a rodada sem mudanca: nada regrava (foto sozinha nao mexe no delta): faz secao do teste: segunda rodada sem mudanca nao regrava nada; foto sozinha nao mexe no delta.
-- build/test_topics_17.py (82 linhas, 2 partes):
-  - linha 11, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
-  - linha 28, patterns: faz detecta e conta os padroes de erro conhecidos no item de topico.
+- build/test_topics_17.py (84 linhas, 2 partes): portatil, base por argumento, DH_PRODUCAO, producao/ do CI ou local; chamado por patch_site.py linha 217 no build completo.
+  - linha 13, resolve: faz resolve o href de um item para o item destino nos dados, ou nada se externo/vazio.
+  - linha 30, patterns: faz detecta e conta os padroes de erro conhecidos no item de topico.
 - build/test_vigia_mactutor.py (80 linhas, 2 partes):
   - linha 10, pagina: faz fabrica pagina HTML de teste com titulo e corpo.
   - linha 14, main: faz testes ponta a ponta do vigia em pasta temporaria: secoes, novo, repetido, atualizado, barrado, estado.
@@ -4489,8 +4492,12 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 74, passo Historico/status no repo (Vigia Central verifica daqui): faz passo: historico e status no repo para a Vigia Central verificar.
   - linha 85, passo Publicado pelo delta (sem patch, sem republicar o site): faz passo: registro publicado pelo delta, sem patch e sem republicar o site.
 
-Total registrado nesta secao: 37 arquivos de programa/modelo/workflow, 215 partes, cada uma com arquivo, linha onde comeca e o que ela faz (conferido lendo o codigo em 2027-01-01; antes era so nome e linha, faltava o que faz, completado nesta rodada por ordem de Paulo). Ganho comprovado R$ 0. — andradepsageral@gmail.com
+Total registrado nesta secao: 37 arquivos de programa/modelo/workflow, 218 partes, cada uma com arquivo, linha onde comeca e o que ela faz (conferido lendo o codigo em 2027-01-01; antes era so nome e linha, faltava o que faz, completado nesta rodada por ordem de Paulo). Ganho comprovado R$ 0. — andradepsageral@gmail.com
 
 ## Registro 2027-01-01 11:07 America/Sao_Paulo — instrucao detalhada do indice e o que cada parte faz (ordem de Paulo)
 
 Quem fez: andradepsageral@gmail.com. Paulo ordenou colocar no indice, de forma detalhada e sem duvida para IA nenhuma, como manter este indice atualizado: cada programa e cada parte com arquivo e linha, cada parte documentada com o que ela faz, atualizar programa por intermedio do indice e commitar programa e indice juntos, pagina HTML so visualizadora/busca e quem edita e commita e a IA seguindo o indice, cadastrar/alterar/apagar/renomear parte e corrigir linha, dependencias/quem chama, como testar e provar, assinatura/data e exemplo. Feito: instrucao expandida no topo deste README (capacidades do indice, quando atualizar, passo a passo por intermedio do indice, formato obrigatorio por programa e por parte, cadastrar/alterar/apagar/renomear/corrigir linha, dependencias, teste/prova, assinatura/data, exemplo preenchido). Conferidas as 215 partes do Dragon History registradas acima: tinham arquivo, linha e nome, faltava o que cada uma faz; completado lendo o codigo dos 37 arquivos (22 programas Python em build/, 11 modelos/paginas em modelo/, 4 workflows), 215 de 215 partes agora com o que ela faz, sem inventar funcao. Pagina HTML relatorios/README-COMPLETO.html puxa esta fonte ao vivo. Ganho comprovado R$ 0. — andradepsageral@gmail.com
+
+## Registro 2027-01-01 11:11 America/Sao_Paulo — trava do verificar_paginas junto do Vigia e do build (commit dragon 99902b9a)
+
+Quem fez: andradepsageral@gmail.com. Mudanca provada no repo andradepsa/dragon, commit 99902b9a, registrada neste indice por intermedio dele: build/gerar_delta.py linha 17, _trava_verificador, roda build/verificar_paginas.py em cada item novo antes do commit do Vigia, trava reprova e nada publica (gerar_delta agora 89 linhas, 3 partes; _abs linha 41, gerar linha 44); build/patch_site.py linha 208 roda verificar_paginas sobre o _site antes do deploy e linha 217, no build completo, roda auditar.py, test_curves.py e test_topics_17.py portateis (base por argumento/DH_PRODUCAO/producao do CI ou local) para historico do run, sem travar, quem trava e o verificar_paginas (patch_site agora 227 linhas, 26 partes; auditar 67 linhas, body linha 13 e idof linha 32; test_curves 63 linhas, resolve linha 12 e pat linha 23; test_topics_17 84 linhas, resolve linha 13 e patterns linha 30). Total da secao Dragon History atualizado de 215 para 218 partes, cada uma com arquivo, linha onde comeca e o que ela faz. Ganho comprovado R$ 0. — andradepsageral@gmail.com
