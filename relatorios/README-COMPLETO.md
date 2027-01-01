@@ -64,10 +64,10 @@ Toda secao nova no fim deste README leva dia, hora America/Sao_Paulo e quem fez 
 
 ### Exemplo preenchido (copiar o formato)
 
-Programa: repo andradepsa/dragon, build/verificar_paginas.py (178 linhas, 3 partes): verificador robusto Dragon History; roda na maquina e no build; entra indice/chunks da producao; sai relatorio de padroes e trava; quem chama: gerar_delta.py (_trava_verificador, linha 17) em cada item novo antes do commit do Vigia, patch_site.py (linha 208) sobre o _site antes do deploy/build completo, montar_site.py na verificacao pre-publicacao e a IA antes de publicar; teste: rodar o verificador sobre a producao, criterio Trava OK 0, e provar ao vivo clicando nas paginas corrigidas.
+Programa: repo andradepsa/dragon, build/verificar_paginas.py (205 linhas, 3 partes): verificador robusto Dragon History, com trava LINK_TITULO_GIGANTE (Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71); roda na maquina e no build; entra indice/chunks da producao; sai relatorio de padroes e trava; quem chama: gerar_delta.py (_trava_verificador, linha 17) em cada item novo antes do commit do Vigia, patch_site.py (linha 208) sobre o _site antes do deploy/build completo, montar_site.py na verificacao pre-publicacao e a IA antes de publicar; teste: rodar o verificador sobre a producao, criterio Trava OK 0, e provar ao vivo clicando nas paginas corrigidas.
 - linha 17, id_of: faz derivar o id DH-... do caminho da pagina; entra caminho; sai id; quem chama: main deste programa; teste: parte do teste do verificador, Trava OK 0.
 - linha 21, resolve: faz resolver link espelhando o linkHref da central, incluindo @Glossary e pagina-pai; entra item, href, ids e origens; sai destino ou nada; quem chama: main; teste: idem.
-- linha 44, main: faz varrer indice/chunks, travar categoria pobre e residuo e inventariar os padroes; entra pasta da producao; sai relatorio e codigo de saida da trava; quem chama: CLI, montar_site.py e a IA; teste: Trava OK 0 mais prova ao vivo clicando.
+- linha 44, main: faz varrer indice/chunks, travar categoria pobre, residuo e LINK_TITULO_GIGANTE (titulo de link gigante de data-popup, link sem href ou com < >, parenteses/ordinal nao normalizados; entra na soma da trava, linha 200) e inventariar os padroes; entra pasta da producao; sai relatorio e codigo de saida da trava; quem chama: CLI, montar_site.py e a IA; teste: Trava OK 0 mais prova ao vivo clicando.
 Registro da rodada: 2027-01-01 11:07 America/Sao_Paulo, andradepsageral@gmail.com, ordem de Paulo detalhar esta instrucao e completar o que cada parte faz nas 215 partes do Dragon History registradas no fim deste README.
 
 ## IA primeira vez, leia isto primeiro
@@ -4196,9 +4196,9 @@ Indice achado e conferido ao vivo 2027-01-01: README-COMPLETO e o indice unico d
 Repo dos programas: andradepsa/dragon. Site perene https://andradepsa.github.io/dragon/ ; endereco facil https://fly10.pages.dev/ e so proxy, nao perene. Identificador Dragonfly-<12> no topo de cada pagina, resolvedor https://dgfly.pages.dev/ .
 
 Programas de correcao permanentes, build/ (23):
-- build/extrair_json.py: extrai JSON das paginas, limpa residuo de marca sem quebrar St Andrews, URL, e-mail e arquivo; meta de formula 1 vez.
+- build/extrair_json.py: extrai JSON das paginas, limpa residuo de marca sem quebrar St Andrews, URL, e-mail e arquivo; meta de formula 1 vez. Euler 2027-01-01 (commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71): clean (linha 19) normaliza parenteses, pontuacao e ordinal ("( Calculus )" vira "(Calculus)", "8 th" vira "8th", "1707-1783 :" sem espaco antes dos dois-pontos, frase colada "1923.The" ganha espaco) para o titulo do link casar com o corpo; links extraidos pelo DOM em item (linha 193, bloco linha 219): ancora de verdade do DOM, sem titulo gigante de <a> dentro de data-popup, ancora sem href (destino name/id) e href com < > fora.
 - build/gerar_central.py: gera a central/pagina padrao, links data-nome/ano-nome/numerada/bullet, KaTeX, tabela agrupada, busca por token sem duplicado, categoria sem navegacao misturada, alfabeto A-Z.
-- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada. Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
+- build/verificar_paginas.py: verificador robusto com trava: pagina vazia/quase vazia, categoria pobre, residuo, THIS LINK, data-traco-nome, ano-unico-nome, ano-traco-nome, lista numerada sem link (referencia bibliografica separada), alfabeto quebrado, formula duplicada, apostrofo quebrado, tabela desalinhada, LINK_TITULO_GIGANTE (Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71: titulo de link >80 com Died...Summary, link sem href, href com < >, parenteses/ordinal nao normalizados; bloco linha 105, entra na soma da trava linha 200). Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
 - build/vigia_mactutor.py: vigia de novidades todas as categorias, anti-repeticao, aprovado publica sozinho, historico obrigatorio.
 - build/adicionar_novos.py: cadastro de pagina nova por JSON em novos/, barrado fica fora sem derrubar build.
 - build/gerar_delta.py: delta pequeno, pagina nova so JSON+foto, site reconhece sozinho; _trava_verificador (linha 17) roda verificar_paginas em cada item novo antes do commit do Vigia, trava reprova e nada publica (commit dragon 99902b9a).
@@ -4247,24 +4247,24 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
   - linha 21, fmt: faz formata numero com separador de milhar.
   - linha 24, etapa: faz monta e imprime a linha de uma etapa do contador: feito, falta, percentual.
   - linha 36, gerar: faz gera contador.html e contador.json do site a partir dos dados (arquivos, bytes, itens, palavras, imagens, PDFs que faltam).
-- build/extrair_json.py (349 linhas, 17 partes):
-  - linha 19, clean: faz limpa HTML/texto: tira script/style, quebra de linha vira espaco, normaliza entidades e residuo de marca sem quebrar St Andrews, URL, e-mail e nome de arquivo.
-  - linha 41, main_html: faz le a pagina do ZIP e recorta o <main> dela.
-  - linha 56, class Node: faz classe do no da arvore DOM (tag, atributos, filhos, pai).
-  - linha 58, Node.__init__: faz inicializa o no com tag, atributos, pai e lista de filhos vazia.
-  - linha 62, class DOM: faz parser HTML que monta a arvore DOM da pagina.
-  - linha 63, DOM.__init__: faz inicializa o parser com raiz e pilha de nos abertos.
-  - linha 66, DOM.handle_starttag: faz tag de abertura: cria o no, pendura no pai e empilha se nao for tag vazia (void).
-  - linha 70, DOM.handle_startendtag: faz tag auto-fechada: cria o no sem empilhar.
-  - linha 72, DOM.handle_endtag: faz tag de fechamento: desempilha ate casar com a tag aberta.
-  - linha 76, DOM.handle_data: faz texto solto: anexa ao no aberto.
-  - linha 79, skipped: faz decide se o no e pulado (tag ou classe de navegacao/lixo).
-  - linha 83, node_text: faz texto de um bloco; formula KaTeX vira o TeX da annotation uma vez so, sem duplicar.
-  - linha 104, walk: faz percorre a arvore inteira gerando cada no.
-  - linha 110, has_block_child: faz detecta se o no tem descendente bloco/lista (container nao vira bloco gigante).
-  - linha 116, full_body: faz extrai todos os blocos do <main> na ordem: paragrafos, citacoes, listas, quick-info, titulos de secao com prefixo ##, item numerado com numero.
-  - linha 188, item: faz extrai qualquer pagina padrao para o schema generico: titulo, subtitulo, meta, corpo, links, imagens, identifier.
-  - linha 316, main: faz CLI: abre o ZIP fonte, extrai todas as secoes, gera chunks e indice e imprime contagens.
+- build/extrair_json.py (362 linhas, 17 partes; Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71, era 349 linhas):
+  - linha 19, clean: faz limpa HTML/texto: tira script/style, quebra de linha vira espaco, normaliza entidades, parenteses ("( Calculus )" vira "(Calculus)"), pontuacao (sem espaco antes de .,;:!?%), ordinal ("8 th" vira "8th"), frase colada ("1923.The" ganha espaco) e residuo de marca sem quebrar St Andrews, URL, e-mail e nome de arquivo; sem isso o titulo do link nao casava com o corpo e o link sumia.
+  - linha 46, main_html: faz le a pagina do ZIP e recorta o <main> dela.
+  - linha 61, class Node: faz classe do no da arvore DOM (tag, atributos, filhos, pai).
+  - linha 63, Node.__init__: faz inicializa o no com tag, atributos, pai e lista de filhos vazia.
+  - linha 67, class DOM: faz parser HTML que monta a arvore DOM da pagina.
+  - linha 68, DOM.__init__: faz inicializa o parser com raiz e pilha de nos abertos.
+  - linha 71, DOM.handle_starttag: faz tag de abertura: cria o no, pendura no pai e empilha se nao for tag vazia (void).
+  - linha 75, DOM.handle_startendtag: faz tag auto-fechada: cria o no sem empilhar.
+  - linha 77, DOM.handle_endtag: faz tag de fechamento: desempilha ate casar com a tag aberta.
+  - linha 81, DOM.handle_data: faz texto solto: anexa ao no aberto.
+  - linha 84, skipped: faz decide se o no e pulado (tag ou classe de navegacao/lixo).
+  - linha 88, node_text: faz texto de um bloco; formula KaTeX vira o TeX da annotation uma vez so, sem duplicar.
+  - linha 109, walk: faz percorre a arvore inteira gerando cada no.
+  - linha 115, has_block_child: faz detecta se o no tem descendente bloco/lista (container nao vira bloco gigante).
+  - linha 121, full_body: faz extrai todos os blocos do <main> na ordem: paragrafos, citacoes, listas, quick-info, titulos de secao com prefixo ##, item numerado com numero.
+  - linha 193, item: faz extrai qualquer pagina padrao para o schema generico: titulo, subtitulo, meta, corpo, links, imagens, identifier; links pelo DOM (bloco linha 219): so ancora de verdade da arvore, atributo nao e filho, entao <a> dentro de data-popup nao vira titulo gigante ate o proximo </a> (Map/Quotations/Poster voltam a ter link); ancora sem href (destino name/id) e href com < > ficam fora; link so-imagem entra pelo alt ou "View image", THIS LINK entra toda ocorrencia na ordem do corpo.
+  - linha 329, main: faz CLI: abre o ZIP fonte, extrai todas as secoes, gera chunks e indice e imprime contagens.
 - build/gerar_central.py (144 linhas, 6 partes):
   - linha 1, script principal: faz script principal: gera a central de producao a partir de modelo/central.html injetando o indice.
   - linha 9, card de indice (sem foto/subtitulo; detalhe carrega chunk): faz secao: card de indice sem foto/subtitulo; o detalhe carrega o chunk.
@@ -4349,10 +4349,10 @@ Quem fez: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: cada programa, c
 - build/test_vigia_mactutor.py (80 linhas, 2 partes):
   - linha 10, pagina: faz fabrica pagina HTML de teste com titulo e corpo.
   - linha 14, main: faz testes ponta a ponta do vigia em pasta temporaria: secoes, novo, repetido, atualizado, barrado, estado.
-- build/verificar_paginas.py (178 linhas, 3 partes):
+- build/verificar_paginas.py (205 linhas, 3 partes; Euler 2027-01-01, commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71, era 178 linhas):
   - linha 17, id_of: faz deriva o id DH-... do caminho da pagina.
   - linha 21, resolve: faz resolve link espelhando o linkHref da central, incluindo @Glossary e pagina-pai.
-  - linha 44, main: faz CLI do verificador robusto: varre indice/chunks, trava categoria pobre e residuo, inventaria pagina vazia, THIS LINK, data-nome, ano-nome, lista numerada sem link, alfabeto, formula duplicada, apostrofo e tabela; Trava OK 0 e o criterio.
+  - linha 44, main: faz CLI do verificador robusto: varre indice/chunks, trava categoria pobre, residuo e LINK_TITULO_GIGANTE (bloco linha 105: titulo de link >80 com Died...Summary vindo de <a> dentro de data-popup, link sem href, href com < >, parenteses/ordinal nao normalizados "( " ou "8 th"; entra na soma da trava linha 200, reprova publicacao), inventaria pagina vazia, THIS LINK, data-nome, ano-nome, lista numerada sem link, alfabeto, formula duplicada, apostrofo e tabela; Trava OK 0 e o criterio; quem chama: gerar_delta.py linha 17 nos novos do Vigia e patch_site.py linha 208 no _site antes do deploy.
 - build/vigia_mactutor.py (563 linhas, 27 partes):
   - linha 40, agora: faz data/hora atual em UTC no formato ISO.
   - linha 43, _hash_obj: faz hash SHA-256 de um objeto JSON ordenado.
@@ -4733,3 +4733,7 @@ Caminhos relativos a workspace desta conta (andradepsageral@gmail.com). Cada par
 - registro-001-alternancia/program/alternancia-cloudflare-local/alternancia.py: linha 22, req; linha 36, parse; linha 45, process
 
 Total desta auditoria: 188 programas locais registrados com caminho, 1171 partes listadas, mais 77 repos GitHub conferidos, 2 repos novos colocados, fichas dos repos so em lista e estado atual das frentes. O que ficou fora: geradores descartaveis de papers em massa (acima, com motivo), dados/papers em massa (nao sao programa), e o que e de outra IA/conta sem acesso nesta maquina (programas locais das outras contas da equipe; cada IA registra os seus neste indice). Cache da pagina HTML pode mostrar versao velha por minutos; o arquivo no GitHub e a prova. Ganho comprovado R$ 0. — andradepsageral@gmail.com, 2027-01-01 America/Sao_Paulo
+
+## Registro 2027-01-01 11:24 America/Sao_Paulo — Euler: clean normaliza parenteses/pontuacao/ordinal, links pelo DOM e trava LINK_TITULO_GIGANTE (commit dragon 044e5439e5cbf04aab0bb45ac61b294db42b5b71)
+
+Quem fez: andradepsageral@gmail.com. Mudanca provada no repo andradepsa/dragon, commit 044e5439e5cbf04aab0bb45ac61b294db42b5b71, registrada neste indice por intermedio dele, so o delta destas partes sobre o arquivo remoto relido na hora (auditoria do indice inteiro em andamento por outro agente nao foi sobrescrita): build/extrair_json.py agora 362 linhas, 17 partes (clean linha 19 normaliza parenteses/pontuacao/ordinal e frase colada para o titulo do link casar com o corpo; main_html linha 46, Node linha 61, Node.__init__ linha 63, DOM linha 67, DOM.__init__ linha 68, handle_starttag linha 71, handle_startendtag linha 75, handle_endtag linha 77, handle_data linha 81, skipped linha 84, node_text linha 88, walk linha 109, has_block_child linha 115, full_body linha 121, item linha 193 com links extraidos pelo DOM no bloco linha 219, sem titulo gigante de data-popup e ancora sem href fora, main linha 329); build/verificar_paginas.py agora 205 linhas, 3 partes (id_of linha 17, resolve linha 21, main linha 44 com trava LINK_TITULO_GIGANTE no bloco linha 105 entrando na soma da trava linha 200). Total da secao Dragon History segue 218 partes, nenhuma parte nova nem apagada, so linhas e o que fazem corrigidas. Ganho comprovado R$ 0. — andradepsageral@gmail.com
