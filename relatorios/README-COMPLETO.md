@@ -1,5 +1,12 @@
 # Indice unico de todo o projeto e do codigo, 2026-12-27 10:05 America/Sao_Paulo
 
+## ATENCAO Dragon History: atualizar pagina exige rodar o Vigia (Paulo, 2027-01-01 23:59 America/Sao_Paulo; andradepsageral@gmail.com)
+
+JSON novo ou alterado commitado so em `novos/**` do repo `andradepsa/dragon` NAO dispara o build do GitHub Pages: o workflow `pages.yml` tem `paths-ignore: ['novos/**', 'novos-img/**', 'delta/**', ...]`. Mesmo disparando o Pages na mao, o site continua mostrando o pacote delta velho, porque quem reconhece o pacote novo e regenera `delta/` e o Vigia.
+
+Para atualizar pagina do Dragon History: 1) commitar o JSON em `novos/`; 2) rodar o Vigia: GitHub Actions do repo dragon, workflow `vigia.yml` (Dragon History - vigia MacTutor), Run workflow na branch main; 3) esperar ele registrar o JSON, regenerar `delta/` e publicar; 4) verificar a pagina ao vivo clicando. Build verde NAO prova pagina atualizada. Exemplo real 2027-01-01: pagina de Paulo v15 commitada (3c34d49), build #57 verde, pagina ainda velha; so o Vigia #12 reconhece o pacote novo.
+
+
 ## IA: MANTER ESTE INDICE ATUALIZADO, SEMPRE (ordem de Paulo, 2027-01-01, detalhado 2027-01-01 11:07 America/Sao_Paulo)
 
 Este e o indice unico de todo o projeto e de todo o codigo: arquivo relatorios/README-COMPLETO.md no repo andradepsa/MATEMATICO10. A pagina HTML relatorios/README-COMPLETO.html e o organograma https://andradepsa.github.io/MATEMATICO10/relatorios/ sao so visualizadoras e busca: elas puxam este arquivo ao vivo, mostram a arvore de titulos e acham a parte pelo nome. Quem edita e commita e a IA, seguindo este indice. Nao criar outro indice, README ou documentacao fora daqui. Quem expandiu esta instrucao: andradepsageral@gmail.com, ordem de Paulo 2027-01-01: detalhar para IA nenhuma ter duvida de como manter o indice atualizado, cada programa e cada parte com arquivo, linha e o que ela faz.
